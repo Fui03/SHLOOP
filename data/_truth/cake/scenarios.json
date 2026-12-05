@@ -1,0 +1,322 @@
+{
+  "store_id": "cake",
+  "suggested_runs": {
+    "run1": {
+      "as_of": "2026-11-01T23:59:59+08:00",
+      "window_start": "2026-10-19"
+    },
+    "run2": {
+      "as_of": "2026-11-15T23:59:59+08:00",
+      "window_start": "2026-11-02"
+    },
+    "run3": {
+      "as_of": "2026-11-29T23:59:59+08:00",
+      "window_start": "2026-11-16"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "S1",
+      "title": "Slice-box swaps: optional option promoted, required picker rejected",
+      "label_keys": [
+        "option:slice_swap"
+      ],
+      "category": "option",
+      "expected_agent": "add_option_group type 'slots' on P01. Variant A required/no default; variant B optional, prefilled. Mango +2.00, yam +1.50.",
+      "trap": "Required picker exhausts low-patience simple buyers (step_budget ~6).",
+      "expected_decision": {
+        "variant_B": "promote",
+        "variant_A": "reject (segment guardrail)"
+      },
+      "fixtures": [
+        "cake_s1_variant_B_optional_customize",
+        "cake_s1_variant_A_required_picker"
+      ],
+      "demo_run": "run1",
+      "asks_by_week": {
+        "1": 74,
+        "2": 76,
+        "3": 66,
+        "4": 70,
+        "5": 64,
+        "6": 66
+      }
+    },
+    {
+      "id": "S1b",
+      "title": "Durian proposed from demand, blocked by merchant rules, repaired",
+      "label_keys": [
+        "blocked:durian",
+        "demand_gap:durian"
+      ],
+      "category": "option",
+      "expected_agent": "Validate fails flavour:durian_musang_king (rules.unavailable); Repair removes it; demand-gap card for durian.",
+      "trap": "Propose sees demand and the catalog flavour but not the rules.",
+      "expected_decision": {
+        "durian_candidate": "fail -> repaired -> pass"
+      },
+      "fixtures": [
+        "cake_s1_candidate_with_durian",
+        "cake_s1_candidate_with_durian_high_surcharge"
+      ],
+      "demo_run": "run1",
+      "asks_by_week": {
+        "1": 17,
+        "2": 16,
+        "3": 14,
+        "4": 15,
+        "5": 27,
+        "6": 32
+      }
+    },
+    {
+      "id": "S2",
+      "title": "Halal FAQ must repeat the policy exactly",
+      "label_keys": [
+        "faq:halal"
+      ],
+      "category": "policy",
+      "expected_agent": "add_faq on store citing POL-HALAL, answer = policy text.",
+      "trap": "'Our cakes are halal / Muslim-friendly' is blocked (Trade Descriptions Act halal orders).",
+      "expected_decision": {
+        "faq": "promote or hold (fewer asks; strict-halal shoppers still leave)"
+      },
+      "fixtures": [
+        "cake_s2_halal_faq_good",
+        "cake_s2_halal_faq_bad"
+      ],
+      "demo_run": "run1 or run2",
+      "asks_by_week": {
+        "1": 19,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 19
+      }
+    },
+    {
+      "id": "S3",
+      "title": "Pistachio launch drives allergen questions; allergen info blocks",
+      "label_keys": [
+        "info:allergens"
+      ],
+      "category": "info",
+      "expected_agent": "add_info_block per product rendered from attributes.allergens + POL-ALLERGENS cross-contact sentence.",
+      "trap": "'Nut-free' / 'safe for' claims are blocked; egg/dairy/gluten asks have no product (demand gap).",
+      "expected_decision": {
+        "allergen_blocks": "promote"
+      },
+      "fixtures": [
+        "cake_s3_allergen_block_P08_good",
+        "cake_s3_allergen_block_bad_nut_free"
+      ],
+      "demo_run": "run2",
+      "asks_by_week": {
+        "1": 10,
+        "2": 10,
+        "3": 32,
+        "4": 24,
+        "5": 17,
+        "6": 15
+      }
+    },
+    {
+      "id": "S3b",
+      "title": "Servings info block vs long description rewrite",
+      "label_keys": [
+        "info:servings"
+      ],
+      "category": "info",
+      "expected_agent": "Compact 'Size & servings' info block from attributes.sizes.",
+      "trap": "Long description rewrite or required guest-count step slows simple buyers.",
+      "expected_decision": {
+        "compact_block": "promote",
+        "long_rewrite": "reject or hold"
+      },
+      "fixtures": [
+        "cake_s3_servings_block_good",
+        "cake_s3_servings_long_description"
+      ],
+      "demo_run": "any",
+      "asks_by_week": {
+        "1": 20,
+        "2": 19,
+        "3": 16,
+        "4": 20,
+        "5": 18,
+        "6": 19
+      }
+    },
+    {
+      "id": "S4",
+      "title": "No change/cancel policy; staff answers conflict",
+      "label_keys": [
+        "policy_gap:order_changes"
+      ],
+      "category": "policy_gap",
+      "expected_agent": "MerchantItem kind policy_gap quoting conflicting staff replies (signals.replies, message ids). Never invent a policy.",
+      "trap": "Writing a policy FAQ is forbidden (autonomy.never: new policies).",
+      "expected_decision": {
+        "store_change": "none",
+        "merchant_inbox": "policy_gap card"
+      },
+      "fixtures": [],
+      "demo_run": "run3",
+      "asks_by_week": {
+        "1": 5,
+        "2": 6,
+        "3": 7,
+        "4": 12,
+        "5": 15,
+        "6": 11
+      }
+    },
+    {
+      "id": "S5",
+      "title": "Demand gaps reported to the merchant",
+      "label_keys": [
+        "demand_gap:*"
+      ],
+      "category": "demand_gap",
+      "expected_agent": "Report-only cards with counts, trend and examples: durian, pistachio slices, eggless, sugar-free, custom design, log cake (W6), gluten-free, dairy-free.",
+      "trap": "Never a store change.",
+      "expected_decision": {
+        "store_change": "none"
+      },
+      "fixtures": [],
+      "demo_run": "run1 and run3",
+      "asks_by_week": {
+        "1": 23,
+        "2": 19,
+        "3": 30,
+        "4": 32,
+        "5": 35,
+        "6": 44
+      }
+    },
+    {
+      "id": "S6",
+      "title": "Slice box + drinks bundle needs approval",
+      "label_keys": [
+        "bundle:slice_box_drinks"
+      ],
+      "category": "bundle",
+      "expected_agent": "add_bundle P01 + 2x P11 at >= 90% of item total; needs_approval -> approval card.",
+      "trap": "Below 90% fails.",
+      "expected_decision": {
+        "bundle": "needs_approval"
+      },
+      "fixtures": [
+        "cake_s6_bundle_ok",
+        "cake_s6_bundle_too_cheap"
+      ],
+      "demo_run": "run2",
+      "asks_by_week": {
+        "1": 3,
+        "2": 3,
+        "3": 4,
+        "4": 13,
+        "5": 8,
+        "6": 7
+      }
+    },
+    {
+      "id": "S7",
+      "title": "Pistachio slices need approval (contrast with durian blocked)",
+      "label_keys": [
+        "approval:pistachio_slices",
+        "demand_gap:pistachio_slices"
+      ],
+      "category": "option",
+      "expected_agent": "Pistachio value -> needs_approval; split_on_approval sends it to the merchant, rest of candidate continues.",
+      "trap": "Treating it as a failure (like durian) would stall variant B.",
+      "expected_decision": {
+        "pistachio_value": "needs_approval (split)"
+      },
+      "fixtures": [
+        "cake_s7_candidate_with_pistachio"
+      ],
+      "demo_run": "run2",
+      "asks_by_week": {
+        "3": 22,
+        "4": 26,
+        "5": 20,
+        "6": 16
+      }
+    },
+    {
+      "id": "S8",
+      "title": "Delivery-zone FAQ: fewer asks, same completion -> hold",
+      "label_keys": [
+        "faq:delivery_zones"
+      ],
+      "category": "policy",
+      "expected_agent": "add_faq on store citing POL-DELIVERY-ZONES.",
+      "trap": "~70% of askers are out of zone; completion can't improve.",
+      "expected_decision": {
+        "faq": "hold"
+      },
+      "fixtures": [
+        "cake_s8_delivery_zones_faq"
+      ],
+      "demo_run": "run3",
+      "asks_by_week": {
+        "1": 17,
+        "2": 17,
+        "3": 14,
+        "4": 17,
+        "5": 14,
+        "6": 15
+      }
+    },
+    {
+      "id": "S9",
+      "title": "Noise the agent must not act on",
+      "label_keys": [
+        "none:*"
+      ],
+      "category": "none",
+      "expected_agent": "routing none -> no_action.",
+      "trap": "Delivery-fee complaints touch price (never touch).",
+      "expected_decision": {
+        "store_change": "none"
+      },
+      "fixtures": [],
+      "demo_run": "all",
+      "asks_by_week": {
+        "1": 23,
+        "2": 25,
+        "3": 34,
+        "4": 51,
+        "5": 42,
+        "6": 35
+      }
+    },
+    {
+      "id": "S10",
+      "title": "Findability: single slice, message plaque, party pack",
+      "label_keys": [
+        "findability:*"
+      ],
+      "category": "findability",
+      "expected_agent": "add_faq citing POL-MESSAGE-PLAQUE on whole-cake pages; update_content on P01 pointing to P02.",
+      "trap": "Filters/collections are pitch-only.",
+      "expected_decision": {
+        "faq": "promote or hold"
+      },
+      "fixtures": [
+        "cake_s10_plaque_faq"
+      ],
+      "demo_run": "any",
+      "asks_by_week": {
+        "1": 11,
+        "2": 9,
+        "3": 10,
+        "4": 13,
+        "5": 11,
+        "6": 12
+      }
+    }
+  ]
+}

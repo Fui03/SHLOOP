@@ -1,0 +1,75 @@
+{
+ "policies": [
+  {
+   "id": "POL-DELIVERY-ZONES",
+   "title": "Delivery areas and fees",
+   "text": "We deliver Tuesday to Sunday in two zones. Zone A (RM10): Petaling Jaya except Kota Damansara (including Damansara Utama, Damansara Jaya, Kelana Jaya, Ara Damansara, Bandar Utama and Mutiara Damansara), TTDI, Subang Jaya, USJ, Sunway, Bangsar, Mont Kiara, Sri Hartamas and Damansara Heights. Zone B (RM18): KL city centre, Bangsar South, Old Klang Road, Cheras, Kepong, Setapak, Sri Petaling, Bukit Jalil, Seri Kembangan, Puchong, Ampang, Kota Damansara, Damansara Perdana, Sungai Buloh, Shah Alam, Setia Alam, Kota Kemuning and Klang town. Delivery in Zone A is free for orders of RM150 and above. We don't deliver to other areas, including Cyberjaya, Putrajaya, Kajang, Bangi, Semenyih, Rawang and Port Klang. If you're outside our zones, you can pick up from our SS2 counter or book your own courier to collect from us, at your own risk. Not sure which zone you're in? Send us your postcode."
+  },
+  {
+   "id": "POL-DELIVERY-TIMING",
+   "title": "Delivery and pickup timing",
+   "text": "Delivery slots are 11am–2pm, 2pm–5pm and 5pm–8pm, Tuesday to Sunday. Same-day delivery or pickup is available for slice boxes, single slices, cupcakes, kek lapis and drinks when the order is paid by 2pm and a slot is still open. Whole cakes need at least 2 days' notice: order by 2pm two days before your delivery or pickup date. There are no deliveries or pickups on Mondays."
+  },
+  {
+   "id": "POL-PICKUP",
+   "title": "Self-pickup",
+   "text": "Pick up from our ground-floor counter in SS2, Petaling Jaya, Tuesday to Sunday, 10am–7pm. Please show your order number. There's no dine-in. Street parking is in front of the shop (pay with the council parking app), and if you WhatsApp us when you arrive we can bring your order out. The same order cut-off times as delivery apply."
+  },
+  {
+   "id": "POL-PAYMENT",
+   "title": "Payment",
+   "text": "We accept FPX online banking, Visa and Mastercard, Touch 'n Go eWallet and DuitNow QR, paid on the website at checkout. Orders are confirmed only after full payment. We don't accept cash on delivery, manual bank transfers or buy-now-pay-later. If a payment fails but money was deducted, your bank usually reverses it within 3–5 working days; send us a screenshot and we'll check."
+  },
+  {
+   "id": "POL-HALAL",
+   "title": "Halal status",
+   "text": "Kek Kita Bakehouse is not halal-certified: we do not hold a Malaysian halal certificate from JAKIM or JAIS. We do not use pork, lard, alcohol or gelatin in any of our products, and we buy our ingredients from suppliers that hold halal certification."
+  },
+  {
+   "id": "POL-ALLERGENS",
+   "title": "Allergens",
+   "text": "Our kitchen handles wheat, eggs, milk, soy, coconut and tree nuts (pistachio). We do not use peanuts or sesame. Products with nuts are made in a separate batch, but everything is made in one shared kitchen, so we cannot guarantee that any product is free from traces of nuts. Ask us for the allergen details of any product."
+  },
+  {
+   "id": "POL-STORAGE",
+   "title": "Storage and freshness",
+   "text": "Keep cakes refrigerated (0–4°C) and eat them within 3 days of delivery. Don't leave cakes out of the fridge for more than 2 hours. Burnt Basque Cheesecake tastes best after 20 minutes at room temperature. Kek lapis keeps for 14 days at room temperature in an airtight container."
+  },
+  {
+   "id": "POL-MESSAGE-PLAQUE",
+   "title": "Messages on cakes",
+   "text": "We can add a chocolate message plaque (RM8) to any whole cake, with up to 20 characters. Add the Chocolate Message Plaque from the More section and type your message in the order notes. We don't make custom designs, photo prints or fondant figures."
+  },
+  {
+   "id": "POL-BULK-ORDERS",
+   "title": "Bulk and corporate orders",
+   "text": "For 10 or more slice boxes or cupcake boxes, please order at least 3 days ahead and WhatsApp us first. We can issue an invoice or quotation with your company name. We don't offer bulk discounts."
+  },
+  {
+   "id": "POL-OPENING-HOURS",
+   "title": "Opening hours",
+   "text": "Our pickup counter is open Tuesday to Sunday, 10am–7pm, and closed on Mondays. You can order online any time. We reply to chats Tuesday to Sunday, 10am–9pm, and more slowly on Mondays."
+  },
+  {
+   "id": "POL-DEEPAVALI-2026",
+   "title": "Deepavali opening",
+   "text": "We are open as usual on Deepavali, Sunday 8 November, for pickup and delivery. As always, we are closed on Monday 9 November.",
+   "validFrom": "2026-10-26",
+   "validTo": "2026-11-09"
+  },
+  {
+   "id": "PROMO-1111",
+   "title": "11.11 deal",
+   "text": "11.11 deal, 9–15 November: free Zone A delivery when your item subtotal is RM111 or more. After 15 November, normal delivery fees apply.",
+   "validFrom": "2026-11-09",
+   "validTo": "2026-11-15"
+  },
+  {
+   "id": "POL-YEAR-END-2026",
+   "title": "Christmas and year-end schedule",
+   "text": "Christmas orders are open. The last delivery day before Christmas is Thursday 24 December, and whole cakes for that day must be ordered by 2pm on Tuesday 22 December. We are closed on 25 and 26 December.",
+   "validFrom": "2026-11-23",
+   "validTo": "2026-12-26"
+  }
+ ]
+}

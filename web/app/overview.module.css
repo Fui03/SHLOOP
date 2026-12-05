@@ -1,0 +1,28 @@
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 16px; }
+.kpi { display: flex; flex-direction: column; gap: 6px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; cursor: help; }
+.kpiLabel { color: var(--muted); font-size: 13px; font-weight: 600; }
+.kpiValue { font-size: 28px; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.up, .down { font-size: 13px; font-weight: 600; }
+.up { color: var(--good); }
+.down { color: var(--bad); }
+
+.grid { display: grid; grid-template-columns: 3fr 2fr; gap: 16px; }
+.grid > * { margin-bottom: 16px; }
+.cardHead { display: flex; justify-content: space-between; align-items: baseline; }
+.link { color: var(--accent-strong); font-size: 14px; font-weight: 600; text-decoration: none; }
+.link:hover { text-decoration: underline; }
+
+.list { list-style: none; margin: 0; padding: 0; }
+.list li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 11px 0; border-top: 1px solid var(--line); font-size: 14px; }
+.list li:first-child { border-top: 0; padding-top: 2px; }
+.rowLink { color: var(--text); font-weight: 600; text-decoration: none; }
+.rowLink:hover { color: var(--accent-strong); text-decoration: underline; }
+.right { display: flex; align-items: center; gap: 10px; font-size: 13px; white-space: nowrap; }
+.badgeWarn, .badgeInfo { padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.badgeWarn { background: var(--warn-soft); color: var(--warn); }
+.badgeInfo { background: var(--accent-soft); color: var(--accent-strong); }
+
+@media (max-width: 1000px) {
+  .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid { grid-template-columns: 1fr; }
+}

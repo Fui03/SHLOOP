@@ -1,0 +1,27 @@
+{
+  "id": "prop_001",
+  "diagnosisId": "diag_001",
+  "hypothesis": "Buyers want to choose the colour of each top in the Thermal Duo; a colour option lets them buy without asking.",
+  "patches": [
+    {
+      "id": "patch_001",
+      "type": "add_option_group",
+      "target": "product:B01",
+      "payload": {
+        "id": "colour",
+        "label": "Colour of each top",
+        "type": "slots",
+        "count": 2,
+        "required": false,
+        "default": ["grey", "grey"],
+        "values": [
+          { "id": "grey", "label": "Heather grey", "surcharge": 0 },
+          { "id": "beige", "label": "Beige", "surcharge": 0 },
+          { "id": "navy", "label": "Navy", "surcharge": 0 }
+        ]
+      },
+      "sourceRefs": ["catalog:B01.page.option_groups.size"]
+    }
+  ],
+  "createdAt": "2026-11-05T09:00:00+08:00"
+}

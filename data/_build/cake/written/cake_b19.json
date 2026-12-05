@@ -1,0 +1,1450 @@
+[
+  {
+    "id": "cake-t0811",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "hi, checking on my order"
+      },
+      {
+        "from": "customer",
+        "text": "suppose to reach my office in sunway 2-5pm today, still nothing"
+      },
+      {
+        "from": "customer",
+        "text": "hello? it's a surprise for the team's anniversary so i kinda need to know when it's coming",
+        "gap_minutes": 16
+      },
+      {
+        "from": "staff",
+        "text": "Hi Wen Jie, so sorry for the slow reply, it's been non-stop with the 11.11 orders today 🙏 Let me check with the rider on {ORDER_ID} now."
+      },
+      {
+        "from": "staff",
+        "text": "Thanks for waiting dear. The rider is already in Sunway with one more drop before yours, so he should reach your office in around 15–20 minutes. He'll call you when he's at the lobby. Sorry it's going a little past the slot 🙏",
+        "gap_minutes": 5
+      },
+      {
+        "from": "customer",
+        "text": "ok it's here, cheesecake looks good. team totally didn't see it coming 👍",
+        "gap_minutes": 24
+      }
+    ]
+  },
+  {
+    "id": "cake-t0812",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Hi admin, i paid for a slice box to be delivered to puchong this sat evening. can i push it to sunday instead?"
+      },
+      {
+        "from": "customer",
+        "text": "it's a surprise for my dad at our condo function room and management just told me the room is taken on sat 🙄"
+      },
+      {
+        "from": "customer",
+        "text": "hello anyone? need to sort this out today",
+        "gap_minutes": 22
+      },
+      {
+        "from": "staff",
+        "text": "Hi Jia Hui, sorry for the wait, we're quite swamped this week 🙏 Yes, we can move the date for you. Sunday 15 Nov is fine. Same slot, 5pm–8pm?"
+      },
+      {
+        "from": "customer",
+        "text": "yes same slot. and if the function room thing falls through again can i just cancel and get my money back?"
+      },
+      {
+        "from": "staff",
+        "text": "Sorry dear, once paid we can't cancel or refund, but we can always move the date for you again 🙏 Just WhatsApp us as early as you can."
+      },
+      {
+        "from": "customer",
+        "text": "hmm ok. bit strict but fine"
+      },
+      {
+        "from": "customer",
+        "text": "the rider needs to go to the function room not our unit. i'll send a waze pin on sunday"
+      },
+      {
+        "from": "staff",
+        "text": "Noted! I've updated {ORDER_ID} to Sunday 15 Nov, 5pm–8pm, delivery to Puchong. Do send the pin and the rider will head straight to the function room 😊"
+      },
+      {
+        "from": "customer",
+        "text": "ok tq"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0813",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Kek mana yang ada kacang? Anak saya buat birthday 3 tahun, tapi ada sorang kawan dia alergi kacang. Saya nampak kek pistachio baru tu, terus risau pula 😅"
+      },
+      {
+        "from": "staff",
+        "text": "Hai Puan Hafizah 😊 Terima kasih sebab tanya dulu. Satu-satunya kek kami yang ada kacang dalam resepi ialah Pistachio Kunafa (pistachio). Kami langsung tak guna kacang tanah atau bijan."
+      },
+      {
+        "from": "staff",
+        "text": "Tapi saya kena jujur, semua kek dibuat dalam dapur yang sama. Produk kacang dibuat dalam batch berasingan, tapi kami tak boleh jamin mana-mana kek bebas sepenuhnya daripada kesan kacang 🙏"
+      },
+      {
+        "from": "customer",
+        "text": "Oh, slice box ni pun sama la ye? Nampak comel untuk budak-budak"
+      },
+      {
+        "from": "staff",
+        "text": "Ya, sama. Slice box tak ada kacang dalam resepi, cuma ada gandum, telur, susu, soya dan kelapa (dalam slice pandan). Tapi sebab dapur dikongsi, mungkin ada kesan kacang."
+      },
+      {
+        "from": "customer",
+        "text": "Okay faham. Saya tanya mak budak tu dulu dia okay ke tak, nanti saya roger balik ye! Parti hari Sabtu ni, start pukul 7 malam 😆"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0814",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Hi boss, saw ur pistachio kunafa post just now 😋"
+      },
+      {
+        "from": "customer",
+        "text": "Can put one slice of that inside the slice box ah? Take out the matcha one. Wanna surprise a colleague who's leaving, send to our office"
+      },
+      {
+        "from": "staff",
+        "text": "Hi Hafiz. Sorry, the Pistachio Kunafa is whole 7-inch cake only, RM148. We don't sell it by the slice and it can't go into the slice box. Noted though, you're not the first to ask. – Lina"
+      },
+      {
+        "from": "customer",
+        "text": "Ohh whole cake only ah. For one small surprise that one too much already lah. Nvm then, tq ya"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0815",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Good evening saw ur story on the slice box just now looks lovely"
+      },
+      {
+        "from": "customer",
+        "text": "i would like to enquire if it is possible to change the chocolate fudge slice to burnt cheesecake instead my sister gets migraines whenever she takes chocolate so i would rather avoid it altogether"
+      },
+      {
+        "from": "customer",
+        "text": "also we will have a few elderly relatives over so prefer things not too sweet if possible"
+      },
+      {
+        "from": "staff",
+        "text": "Good evening, thank you for the kind words. Yes, we can change Chocolate Fudge to Burnt Basque Cheesecake at no extra charge, since both are in the standard box. For the older guests, our Mango Passion Cheesecake is light and not too sweet, if you'd like to swap another slice for it (+RM2 a slice)."
+      },
+      {
+        "from": "staff",
+        "text": "The online box comes as a fixed set, so the swap is done by hand:\n- order the Signature Slice Box on our website\n- in Order Notes, write: chocolate → burnt cheesecake\n- we pack it accordingly"
+      },
+      {
+        "from": "customer",
+        "text": "i see so i cannot select it on the website itself i have to type it in the notes and trust that it will be done"
+      },
+      {
+        "from": "customer",
+        "text": "is it possible for me to just place the order with u here on instagram and pay u directly that would be much simpler for me"
+      },
+      {
+        "from": "staff",
+        "text": "Sorry, we can only take orders and payment through the website checkout. I go through the notes myself before the kitchen packs, so it will be done."
+      },
+      {
+        "from": "customer",
+        "text": "thank u for explaining but honestly it feels like quite a lot of steps for one slice and i am not very comfortable doing it thru notes"
+      },
+      {
+        "from": "customer",
+        "text": "i think i will hold off for now and perhaps look again another time"
+      },
+      {
+        "from": "staff",
+        "text": "Understood, no problem at all. If you change your mind, just message us here. Enjoy the gathering with your sister and the family."
+      }
+    ]
+  },
+  {
+    "id": "cake-t0816",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Good evening. Do you all deliver to Kota Damansara ah? And how much is the delivery?"
+      },
+      {
+        "from": "customer",
+        "text": "Thinking of getting the kek lapis for my in-laws, we're having Sunday lunch at their place"
+      },
+      {
+        "from": "staff",
+        "text": "Good evening. Yes, Kota Damansara is in our Zone B, delivery is RM18. We deliver Tuesday to Sunday, in 11am–2pm, 2pm–5pm or 5pm–8pm slots."
+      },
+      {
+        "from": "customer",
+        "text": "Oh Zone B. The 11.11 free delivery doesn't count ah?"
+      },
+      {
+        "from": "staff",
+        "text": "The 11.11 free delivery is for Zone A only, on orders of RM111 and above. Kota Damansara is Zone B, so the RM18 still applies, sorry."
+      },
+      {
+        "from": "customer",
+        "text": "Hmm ok. Should I get it sent on Saturday or earlier? Sat afternoon I might be out, but scared it won't be fresh if too early"
+      },
+      {
+        "from": "staff",
+        "text": "Kek lapis is fine. It keeps 14 days at room temperature in an airtight container, so Friday is no problem. Tomorrow's 2pm–5pm slot is still open."
+      },
+      {
+        "from": "customer",
+        "text": "Ok then Friday safer lah. The gift box with ribbon worth it or not? Since it's for the in-laws, want it to look proper"
+      },
+      {
+        "from": "staff",
+        "text": "The gift box is +RM6, so RM64 for the kek lapis. It comes boxed with a ribbon and looks nice for gifting. You can pick it on the same page under Packaging."
+      },
+      {
+        "from": "customer",
+        "text": "Ok I take the gift box lah. Placed already, {ORDER_ID}, Friday 2-5pm"
+      },
+      {
+        "from": "staff",
+        "text": "Received, thank you. It'll be with you tomorrow afternoon."
+      }
+    ]
+  },
+  {
+    "id": "cake-t0817",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Salam"
+      },
+      {
+        "from": "customer",
+        "text": "slice box ni blh tukar choc fudge dgn flavour lain?"
+      },
+      {
+        "from": "customer",
+        "text": "cousins nk yg fruity sikit"
+      },
+      {
+        "from": "staff",
+        "text": "Waalaikumsalam. Yes boleh. Any of the default flavours is a free swap. Kalau nak fruity, ada Mango Passion Cheesecake, +RM2 a slice. Yam Coconut Crumble is +RM1.50."
+      },
+      {
+        "from": "customer",
+        "text": "mango kena top up eh"
+      },
+      {
+        "from": "staff",
+        "text": "Ya. You order the box on the website, tulis swap dalam Order Notes, then we send you a RM2 top-up link on WhatsApp. Kalau pilih default flavour lain, no top-up."
+      },
+      {
+        "from": "customer",
+        "text": "ok x payah la mango"
+      },
+      {
+        "from": "customer",
+        "text": "lotus je. 2 lotus"
+      },
+      {
+        "from": "staff",
+        "text": "Ok, choc → Lotus Biscoff, so the box will have 2 Lotus. Free. Just write it in Order Notes masa checkout."
+      },
+      {
+        "from": "customer",
+        "text": "done {ORDER_ID}, esok 11-2"
+      },
+      {
+        "from": "staff",
+        "text": "Noted, I've seen your note. Tomorrow 11am–2pm to Sunway. Thanks Imran. – Lina"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0818",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "hii, sy Ahmad. Order kek coklat {ORDER_ID} patut sampai 2-5 ptg tadi tapi sampai skrg belum dapat lagi"
+      },
+      {
+        "from": "customer",
+        "text": "Parti welcome back adik sy dah nak mula ni, tetamu pun dah sampai 🙏"
+      },
+      {
+        "from": "customer",
+        "text": "Hello, ada org x? risau ni",
+        "gap_minutes": 15
+      },
+      {
+        "from": "staff",
+        "text": "Ahmad, saya minta maaf sangat atas kelewatan ni. Saya baru call rider, dia tersangkut jam teruk dalam KL dan kek awak ada dengan dia sekarang. Anggaran sampai dalam 20 minit. Sepatutnya kami maklumkan awal."
+      },
+      {
+        "from": "customer",
+        "text": "Ok takpe, asalkan sampai. Tolong pesan dia call bila dah sampai bawah ye"
+      },
+      {
+        "from": "staff",
+        "text": "Baik, saya dah pesan. Sekali lagi maaf ye."
+      },
+      {
+        "from": "customer",
+        "text": "Dah sampai, terima kasih. Kek elok je 👍",
+        "gap_minutes": 22
+      }
+    ]
+  },
+  {
+    "id": "cake-t0819",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Salam. nk tukar choc fudge tu jadi durian blh?"
+      },
+      {
+        "from": "staff",
+        "text": "Waalaikumsalam Shahirah, sorry baru reply, mesej semalam tak sempat kami jawab 🙏 Durian takde ye. Boss only makes durian during the main season, June to August, bila kualiti Musang King konsisten, and only as whole cakes. Durian tak masuk mixed box sebab bau dia meresap ke slice lain."
+      },
+      {
+        "from": "staff",
+        "text": "Kalau nak tukar choc, Mango Passion boleh (+RM2 a slice), it's light and not too sweet 😊"
+      },
+      {
+        "from": "customer",
+        "text": "ok takpe, ambik box biasa je"
+      },
+      {
+        "from": "customer",
+        "text": "pickup harini blh?"
+      },
+      {
+        "from": "staff",
+        "text": "Boleh! Order & pay by 2pm, then pickup at our SS2 counter anytime 10am–7pm. WhatsApp us when you sampai, we bring it out 😊"
+      },
+      {
+        "from": "customer",
+        "text": "dah order, {ORDER_ID}"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0820",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Good evening! can i choose my own flavours for the slice box? or is it fixed"
+      },
+      {
+        "from": "customer",
+        "text": "it's for my new boss, his first day is tomorrow and the team wants to welcome him. problem is he doesn't eat chocolate"
+      },
+      {
+        "from": "staff",
+        "text": "Good evening Sharon, sorry for the wait. On the website the box is a fixed mix, but we swap by hand. Any default flavour can be swapped for another default flavour for free, and doubles are fine. Mango Passion is +RM2 a slice and Yam Coconut Crumble +RM1.50."
+      },
+      {
+        "from": "staff",
+        "text": "To do it: order the box, write the swap in Order Notes, and we pack it that way. If there's a surcharge we send a top-up link on WhatsApp."
+      },
+      {
+        "from": "customer",
+        "text": "ok so what should i replace the choc with... red velvet or burnt cheesecake? 🤔"
+      },
+      {
+        "from": "customer",
+        "text": "wait red velvet got chocolate inside or not"
+      },
+      {
+        "from": "staff",
+        "text": "Good question. Red velvet is a soft cocoa sponge with cream cheese frosting, so there's some cocoa in it, but it's not a chocolate cake. If he avoids anything cocoa, the Burnt Basque is the safer pick."
+      },
+      {
+        "from": "customer",
+        "text": "i think he just doesn't like the very chocolatey stuff, like fudge. red velvet should be ok. and it's red so it'll look nice in the photos haha"
+      },
+      {
+        "from": "customer",
+        "text": "ok going with red velvet. should i add drinks?"
+      },
+      {
+        "from": "staff",
+        "text": "Up to you. Kopi Susu is RM11 and Teh Tarik RM10, you can add them at checkout."
+      },
+      {
+        "from": "customer",
+        "text": "ok ordered {ORDER_ID}, added 2 kopi susu and wrote choc → red velvet in the notes. tmr 2-5pm to bangsar"
+      },
+      {
+        "from": "staff",
+        "text": "Got it, note seen. 2 Red Velvet and no Chocolate Fudge, plus 2 Kopi Susu, tomorrow 2pm–5pm. Hope the welcome goes well."
+      }
+    ]
+  },
+  {
+    "id": "cake-t0821",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "can i pick mango instead of the choc fudge in this box?? 🥭 my bff's baby shower coming up, want something more fruity. last time i ordered this box everybody finish in 10 min haha"
+      },
+      {
+        "from": "staff",
+        "text": "Good morning dear, so sorry for the late reply 🙏 So happy to hear you enjoyed the box last time! Yes can 😊 Mango Passion is +RM2 for the slice. Just order the box on the website, write choc → mango in Order Notes, and we'll WhatsApp you a RM2 top-up link."
+      },
+      {
+        "from": "customer",
+        "text": "yay ok! the shower is next tues, can self pickup that day?"
+      },
+      {
+        "from": "staff",
+        "text": "Yes, Tuesday 17 Nov is fine, our SS2 counter is open 10am–7pm. Just choose self-pickup and that date at checkout."
+      },
+      {
+        "from": "customer",
+        "text": "done!! {ORDER_ID}, threw in 2 teh tarik also. notes written"
+      },
+      {
+        "from": "staff",
+        "text": "Received, thank you! The RM2 top-up link is on its way to you now 😊"
+      },
+      {
+        "from": "customer",
+        "text": "paid ✅ see u tues"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0822",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Hi, can send one cupcake box to Kota Damansara within next 2 hours or not? Sorry ah last minute"
+      },
+      {
+        "from": "customer",
+        "text": "My cousin just got promoted, we doing a small surprise at his place tonight. Got kids coming also so cupcakes easier for them lah"
+      },
+      {
+        "from": "staff",
+        "text": "Good morning Pei Shan, so sorry for only replying now, our chat had closed for the night 🙏 Unfortunately it wouldn't have been possible last night. Our last delivery slot is 5pm–8pm, and same-day orders need to be paid by 2pm."
+      },
+      {
+        "from": "staff",
+        "text": "For next time: the Cupcake Box (6) is RM42 and Kota Damansara is in Zone B, delivery RM18. Order and pay by 2pm and we can still do same day if a slot is open 😊"
+      },
+      {
+        "from": "customer",
+        "text": "Ah ok noted, tq for replying. Last night we settled with something else already, next time I order earlier"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0823",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "hii, before I order, is your shop halal? It's for a Muslim friend of mine, don't want to put him in an awkward spot"
+      },
+      {
+        "from": "staff",
+        "text": "Good morning, sorry for the late reply 🙏 To be upfront with you: we're not halal-certified, as we don't have a JAKIM or JAIS certificate. However, we never use pork, lard, alcohol or gelatin, and our ingredients are purchased from halal-certified suppliers. Hope that helps you decide 😊"
+      },
+      {
+        "from": "customer",
+        "text": "Thanks for being straight with me. Asked him, he says it's fine. Just placed the order, {ORDER_ID}, today 11-2 to Setapak"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0824",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "nk order kek pistachio tu utk celebrate team capai KPI, buat kt rmh bff sy ahad ni. tp ada sorg kawan alergi tree nut. kek lain ok x? buat dlm dapur sama ke. 1 lg blh tulis nama atas kek x"
+      },
+      {
+        "from": "staff",
+        "text": "Selamat pagi Nur Ain, maaf lambat balas 🙏\n- Kek pistachio memang ada kacang (pistachio), jadi tak sesuai untuk kawan tu.\n- Kek lain tak ada kacang dalam resepi, dan kami tak guna kacang tanah atau bijan. Tapi semua dibuat dalam dapur yang sama (kek kacang dibuat dalam batch berasingan), jadi kami tak boleh jamin langsung tiada kesan kacang.\n- Untuk tulis nama: Chocolate Message Plaque RM8, maksimum 20 huruf. Ambil kat bahagian 'More' dan taip mesej dalam Order Notes 😊"
+      },
+      {
+        "from": "customer",
+        "text": "ok la mango cheesecake 7 inci je, x payah tulis nama. dh order {ORDER_ID} ahad ptg 5-8 ke klang, tmbh teh tarik ngn party pack"
+      },
+      {
+        "from": "staff",
+        "text": "Terima kasih! Order dah masuk, Ahad 15 Nov 5pm–8pm ke Klang. Semoga meriah party nanti 😊"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0825",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "gd evening can i mix n match the flavours in ur slice box or its fixed one. also can i just bank in to u instead of paying on the website"
+      },
+      {
+        "from": "staff",
+        "text": "Hi, good morning. Apologies, only getting to your message now 🙏 The box online comes fixed, but we can mix and match by hand. Swapping between the 6 default flavours is free, Mango Passion adds RM2 a slice and Yam Coconut Crumble RM1.50. Just order on the website, note your swaps in Order Notes, and we'll drop a top-up link in your WhatsApp if there's a surcharge.\n\nFor payment, sorry, no bank-in. We only take payment at website checkout: FPX, card (Visa/Mastercard), Touch 'n Go eWallet or DuitNow QR."
+      },
+      {
+        "from": "customer",
+        "text": "hmm ok i think lotus to yam then my in laws like orh nee. ordered {ORDER_ID} for sat 2-5 sunway w 2 kopi susu paid fpx notes done pls send the 1.50 link"
+      },
+      {
+        "from": "staff",
+        "text": "Got it! Lotus → Yam noted. The RM1.50 top-up link is going to the WhatsApp number on your order now 😊"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0826",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Assalamualaikum. Lotus Biscoff dalam box ni boleh tukar kepada Mango Passion? Untuk kawan sepejabat yang nak berhenti, dia lebih suka rasa buah."
+      },
+      {
+        "from": "staff",
+        "text": "Waalaikumsalam Ummi, maaf lambat balas, chat kami dah tutup malam tadi 🙏 Boleh tukar. Mango Passion tambah RM2 untuk sekeping tu."
+      },
+      {
+        "from": "staff",
+        "text": "Caranya: order Signature Slice Box di website, tulis 'lotus → mango' dalam Order Notes, lepas tu kami WhatsApp link bayaran tambahan RM2."
+      },
+      {
+        "from": "customer",
+        "text": "Maksudnya kena bayar dua kali, satu di website dan satu lagi melalui link?"
+      },
+      {
+        "from": "staff",
+        "text": "Ya, buat masa ni begitu. Maaf, pilihan tukar perisa belum ada di website lagi."
+      },
+      {
+        "from": "customer",
+        "text": "Saya ingat nak ambil sendiri balik kerja, tapi kalau macam ni agak leceh. Tak apalah, saya fikir dulu. Terima kasih."
+      }
+    ]
+  },
+  {
+    "id": "cake-t0827",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "hey"
+      },
+      {
+        "from": "customer",
+        "text": "quick one about the slice box"
+      },
+      {
+        "from": "customer",
+        "text": "could I switch out the chocolate fudge and the matcha for mango instead? it's for my best friend's baby shower and she gets migraines from chocolate. she's also cutting down on caffeine so matcha's out too"
+      },
+      {
+        "from": "staff",
+        "text": "Good morning Evelyn! Sorry for the late reply, we'd closed for the night 🙏 Yes you can 😊 Mango Passion is +RM2 per slice, so two mango slices = RM4 top-up."
+      },
+      {
+        "from": "staff",
+        "text": "Steps:\n- order the Signature Slice Box on the website\n- in Order Notes write choc → mango, matcha → mango\n- we'll WhatsApp you a RM4 top-up link"
+      },
+      {
+        "from": "customer",
+        "text": "perfect. can I collect it tomorrow? the shower's on saturday"
+      },
+      {
+        "from": "staff",
+        "text": "Sure, Saturday works. Choose self-pickup and Sat 14 Nov at checkout, then come by our SS2 counter anytime between 10am and 7pm 😊"
+      },
+      {
+        "from": "customer",
+        "text": "nice. she's turning 30 next month too so it's kind of a double celebration lol"
+      },
+      {
+        "from": "customer",
+        "text": "ok done, {ORDER_ID}. notes are in"
+      },
+      {
+        "from": "staff",
+        "text": "Received! The RM4 link has been sent to your WhatsApp. See you Saturday 😊"
+      },
+      {
+        "from": "customer",
+        "text": "paid, thank you!"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0828",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "slice box"
+      },
+      {
+        "from": "customer",
+        "text": "1 slice tu besar mana"
+      },
+      {
+        "from": "customer",
+        "text": "cukup x utk family"
+      },
+      {
+        "from": "staff",
+        "text": "Hi, good morning! Sorry for the wait, we just opened 🙏 Each slice is about 110 g, roughly one slice per person. The box is about 24 x 16 x 9 cm, with 6 different flavours."
+      },
+      {
+        "from": "customer",
+        "text": "kami 8 org"
+      },
+      {
+        "from": "customer",
+        "text": "konvo aunty sy"
+      },
+      {
+        "from": "staff",
+        "text": "Congrats to your aunty! 🎓 For 8 people, one box would be 2 slices short. You could add 2 Single Slices (RM11.50 each, under 'More'), or get a 7-inch whole cake, which serves 8–10."
+      },
+      {
+        "from": "customer",
+        "text": "sabtu ni"
+      },
+      {
+        "from": "staff",
+        "text": "For this Saturday the whole cake dah tak sempat, sebab whole cake perlu 2 hari notice (order by 2pm two days before). Slice box and single slices can still do for Saturday 😊"
+      },
+      {
+        "from": "customer",
+        "text": "nmpk cantik x dlm gmbr"
+      },
+      {
+        "from": "staff",
+        "text": "All 6 slices are different flavours and colours, so it looks quite nice when the box is opened. Lots of customers snap a photo before they eat 😊"
+      },
+      {
+        "from": "customer",
+        "text": "ok nnt i fikir dulu"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0829",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Assalamualaikum! Nak order slice box utk housemates, celebrate 1 tahun duduk rumah sewa sama-sama 🎉 Boleh COD tak? Bajet ketat sikit bulan ni hehe"
+      },
+      {
+        "from": "staff",
+        "text": "Waalaikumsalam Imran! Sorry for the wait, we just started for the day 🙏 Sorry, takde cash on delivery. Payment is online at checkout only: FPX, Visa/Mastercard, Touch 'n Go eWallet or DuitNow QR."
+      },
+      {
+        "from": "customer",
+        "text": "Ohh card boleh eh. Ok ok, guna credit card je la, bayar hujung bulan hehe"
+      },
+      {
+        "from": "customer",
+        "text": "Hari ni sempat ke? Bangsar, slot 2-5"
+      },
+      {
+        "from": "staff",
+        "text": "Sempat! Same day boleh as long as you pay by 2pm and the 2pm–5pm slot is still open. Bangsar is Zone A, delivery RM10 😊"
+      },
+      {
+        "from": "customer",
+        "text": "Settle! Dah order {ORDER_ID}, bayar guna card 🥳"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0830",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "can tukar the biscoff slice to mango? my mum not a fan of biscoff. need it today, i self pickup. rushing a bit"
+      },
+      {
+        "from": "staff",
+        "text": "Morning! Sorry for keeping you waiting 🙏 Yes can, mango is +RM2 for that slice. Place the box order online, put 'lotus → mango' in Order Notes, and we'll WhatsApp you the RM2 top-up link. For pickup today, just make sure it's paid by 2pm, then come to our SS2 counter between 10am and 7pm."
+      },
+      {
+        "from": "customer",
+        "text": "ok ordering now"
+      },
+      {
+        "from": "customer",
+        "text": "{ORDER_ID} done, notes in. pls send link fast"
+      },
+      {
+        "from": "staff",
+        "text": "Sent! 😊 When you reach SS2, just WhatsApp us and we'll bring it out to you."
+      },
+      {
+        "from": "customer",
+        "text": "paid. parents 30th anniversary today so cannot be late 😅 tq"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0831",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Hello boss, which of your cakes got nuts ah? Doing my daughter's 9th birthday, one of her classmates is allergic"
+      },
+      {
+        "from": "customer",
+        "text": "Hello? Need to confirm today",
+        "gap_minutes": 11
+      },
+      {
+        "from": "staff",
+        "text": "Hi Clarice, sorry for the wait, it's a busy day 🙏 Only one cake has nuts in the recipe, the Pistachio Kunafa. We don't use peanuts or sesame at all. To be honest though, everything is made in the same kitchen. Nut products are done in a separate batch, but we can't guarantee any cake is 100% free from traces of nuts."
+      },
+      {
+        "from": "customer",
+        "text": "Ok. Burnt cheesecake what's inside?"
+      },
+      {
+        "from": "staff",
+        "text": "The Burnt Basque Cheesecake contains egg, milk and wheat. No nuts in the recipe, with the same shared-kitchen note as above 😊"
+      },
+      {
+        "from": "customer",
+        "text": "Ok her mum says fine as long as no nuts inside. I take the 7 inch with the party pack, self pickup next Tue"
+      },
+      {
+        "from": "customer",
+        "text": "Ordered, {ORDER_ID}"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0832",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "hi sis nk switch choc fudge to mango blh x. jiran sy kata choc too heavy for her. cpt sikit ye nk msk meeting"
+      },
+      {
+        "from": "staff",
+        "text": "Hi dear! Boleh 😊 Mango Passion +RM2. Buat order box tu kat website, letak 'choc → mango' kat Order Notes, nanti kami WhatsApp link top-up RM2."
+      },
+      {
+        "from": "customer",
+        "text": "ok. hntr tue bkt jalil blh"
+      },
+      {
+        "from": "staff",
+        "text": "Boleh, Tuesday 17 Nov ok. Bukit Jalil is Zone B, delivery RM18."
+      },
+      {
+        "from": "customer",
+        "text": "done {ORDER_ID} notes dh tulis, will pay the top up"
+      },
+      {
+        "from": "staff",
+        "text": "Got it! Link RM2 dah hantar ke WhatsApp 😊"
+      },
+      {
+        "from": "customer",
+        "text": "paid tq"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0833",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Good morning. This box can choose my own flavours or fixed? Want to take out the lotus, put mango. My neighbour likes fruity stuff"
+      },
+      {
+        "from": "staff",
+        "text": "Good morning! 😊 The online box is fixed, but we can swap by hand. Mango is RM2 extra for that one slice. Go ahead and order on the website, put lotus → mango in the Order Notes, then we'll send a RM2 top-up link to your WhatsApp."
+      },
+      {
+        "from": "customer",
+        "text": "ok. today 11-2 to klang still can? it's for her parents 30th anniversary lunch"
+      },
+      {
+        "from": "staff",
+        "text": "Yes, still can if it's paid before 2pm. Klang town is Zone B, RM18, and today's 11am–2pm slot still has space 😊"
+      },
+      {
+        "from": "customer",
+        "text": "ordered. {ORDER_ID}"
+      },
+      {
+        "from": "staff",
+        "text": "Thank you! RM2 link sent to your WhatsApp."
+      },
+      {
+        "from": "customer",
+        "text": "paid"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0834",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Hello. May I know whether your bakery holds a halal certificate, or has a halal logo on the packaging? I am considering a cake for my sister's office, to mark the end of their project."
+      },
+      {
+        "from": "staff",
+        "text": "Hello Alya 😊 Thank you for asking. We're not halal-certified; we don't hold a halal certificate from JAKIM or JAIS, so there's no halal logo on our packaging. We don't use any pork, lard, alcohol or gelatin in our products, and our ingredients come from halal-certified suppliers."
+      },
+      {
+        "from": "customer",
+        "text": "Thank you for the clear answer. I will check with my sister whether her colleagues are comfortable with this before I place an order."
+      }
+    ]
+  },
+  {
+    "id": "cake-t0835",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Hello!! Planning my boy's 8th bday party, last time we got your red velvet and everyone loved it 😍 But this year one of his classmates got nut allergy. Then I saw your new pistachio cake, now a bit scared leh, all made in the same kitchen ah?"
+      },
+      {
+        "from": "staff",
+        "text": "Hello Stephanie! So happy you all enjoyed the red velvet 😊 To answer you: yes, one kitchen for everything. The Pistachio Kunafa is the only cake with nuts in it (pistachio), and we bake it in its own batch. No peanuts or sesame are used here. Still, since the kitchen is shared, we can't promise that any cake is totally free of nut traces 🙏"
+      },
+      {
+        "from": "customer",
+        "text": "So the red velvet itself no nuts inside right? Just the kitchen thing"
+      },
+      {
+        "from": "staff",
+        "text": "Correct, the red velvet recipe has no nuts. It contains wheat, egg and milk. The only risk is traces from the shared kitchen."
+      },
+      {
+        "from": "customer",
+        "text": "Ok let me check with the boy's mum how strict she is first, then I come back to you. Thanks ya!"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0836",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Assalamualaikum. Nak tanya, slice box ni boleh pilih perisa sendiri ke? Nak hantar ke pejabat bos, ulang tahun syarikat. Bos saya ni cerewet sikit bab kek 😂"
+      },
+      {
+        "from": "staff",
+        "text": "Waalaikumsalam Encik Aiman, maaf tunggu 🙏 Kat website box tu tetap, tapi kami boleh tukar secara manual. Ganti dengan perisa asal yang lain percuma, ambil dua yang sama pun boleh. Mango Passion tambah RM2 sekeping, Yam Coconut Crumble tambah RM1.50. Order kat website, tulis dalam Order Notes, dan kalau ada caj tambahan kami WhatsApp link top-up."
+      },
+      {
+        "from": "customer",
+        "text": "Oh senang je. Bos suka matcha, jadi saya ganti Lotus dengan Matcha, dua matcha terus. Dah order {ORDER_ID}, hantar ke Ampang petang ni slot 2-5, tambah 2 teh tarik sekali. Dah tulis dalam notes."
+      },
+      {
+        "from": "staff",
+        "text": "Terima kasih Encik Aiman! Nota dah nampak, 2 Matcha Azuki dan tak ada Lotus. Tukar ni tak ada caj tambahan 😊"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0837",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Salam admin. Kek pistachio kunafa tu ada jual sekeping x? Nak rasa dulu, takut beli sebiji budak2 workshop x suka, membazir je"
+      },
+      {
+        "from": "customer",
+        "text": "Lagi satu, cupcake box kalau order skrg sempat hantar hari ni lagi?"
+      },
+      {
+        "from": "staff",
+        "text": "Waalaikumsalam, maaf lambat sikit 🙏 Pistachio Kunafa cuma dijual sebiji 7 inci, RM148. Tak dijual sekeping dan tak boleh masuk slice box. Cupcake Box hari ni masih boleh kalau bayar sebelum 2pm, slot 2pm–5pm dan 5pm–8pm masih ada."
+      },
+      {
+        "from": "customer",
+        "text": "Alaa takde sekeping. Ok la, kalau beli sebiji utk Sabtu ni sempat? Birthday sorang budak workshop"
+      },
+      {
+        "from": "staff",
+        "text": "Maaf, kek sebiji perlu 2 hari notis, maksudnya order sebelum 2pm dua hari sebelum tarikh hantar. Untuk Sabtu dah lepas, tapi Ahad 15 Nov masih sempat kalau order sebelum 2pm hari ni. Pistachio ni kami terima 15 biji sehari je dan selalu habis awal, jadi baik order cepat. Kelana Jaya Zone A, dan dengan promo 11.11, order RM111 ke atas dapat free delivery Zone A 😊"
+      },
+      {
+        "from": "customer",
+        "text": "Ahad pun ok, kami sambut Ahad je la. Cupcake tak jadi, terus ambil kek. Dah order {ORDER_ID}, slot 2-5 Ahad"
+      },
+      {
+        "from": "staff",
+        "text": "Terima kasih! Kek pistachio sampai Ahad 15 Nov, 2pm–5pm. Harap budak-budak workshop suka 😊"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0838",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "hi sis nk tnya kek korg tahan x kalau x masuk fridge, nk bwk balik kampung drive 1.5 jam. first time order, utk baby shower bff"
+      },
+      {
+        "from": "staff",
+        "text": "Hi dear 😊 Our cakes need to be kept in the fridge (0–4°C), and best not to leave them out for more than 2 hours. So a 1.5-hour drive is ok, keep the aircond on and masuk fridge terus bila sampai. Kalau nak yang lebih tahan, Kek Lapis Prune boleh simpan 14 hari in room temperature, dalam bekas kedap udara."
+      },
+      {
+        "from": "customer",
+        "text": "ok noted tq sis"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0839",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Hi dear, already paid for slice box {ORDER_ID}, delivery next Tue. Can change some flavours or not ah? My ah ma don't eat the matcha and biscoff one, paiseh. Change both to pandan can?"
+      },
+      {
+        "from": "staff",
+        "text": "Hi dear 😊 Can, as long as it's at least 2 days before delivery. Yours is Tue 17 Nov so no problem. Both to Pandan Gula Melaka is free since they're all default flavours."
+      },
+      {
+        "from": "customer",
+        "text": "ok good. so no need to pay extra right? got 6 ppl coming, all old folks lol"
+      },
+      {
+        "from": "staff",
+        "text": "No extra charge at all. I've updated {ORDER_ID}: 3 Pandan Gula Melaka, plus Chocolate Fudge, Burnt Basque and Red Velvet 😊"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0840",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Hi admin, can replace the choc fudge in this box with mango? choc too heavy for my bff. need it by sat"
+      },
+      {
+        "from": "staff",
+        "text": "Hi dear! Can 😊 Mango is an extra RM2 for that slice. Just checkout the box as usual, type choc → mango in Order Notes, and we'll send you a separate RM2 payment link on WhatsApp."
+      },
+      {
+        "from": "customer",
+        "text": "aiyo need to pay 2 separate times ah. too leceh lah. nvm just send the normal box, ordered {ORDER_ID} for sat 11-2"
+      },
+      {
+        "from": "staff",
+        "text": "Noted dear, standard box for Saturday 11am–2pm. Thank you 😊"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0841",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Hello kak 😊 baru trima order td, kek lapis cntik sgt 😍"
+      },
+      {
+        "from": "customer",
+        "text": "tp air dpt teh tarik 2 botol, sy order kopi susu 🙈"
+      },
+      {
+        "from": "customer",
+        "text": "[photo: two bottles of Teh Tarik beside the kek lapis box on a dining table]"
+      },
+      {
+        "from": "staff",
+        "text": "Hello Alya! Alamak, maaf sangat 🙏 Betul, tu Teh Tarik, kami tersalah pack. Kami hantar 2 botol Kopi Susu sebagai ganti petang ni, boleh ke slot 2pm–5pm?"
+      },
+      {
+        "from": "customer",
+        "text": "blh2 sy ada kt rmh smpai mlm 👍 cousins dtg kul 8 nnt"
+      },
+      {
+        "from": "staff",
+        "text": "Baik, dah arrange dengan rider, dia sampai dalam slot 2pm–5pm. Sekali lagi maaf ye 🙏"
+      },
+      {
+        "from": "customer",
+        "text": "ok tq kak 🥰"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0842",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Hello. Kalau sy nk durian ganti choc fudge dlm slice box tu, ada x? Jiran sy hantu durian 😅"
+      },
+      {
+        "from": "customer",
+        "text": "Kalau x, mango cheesecake sebiji tu cukup x utk 6 org? Majlis mlm ni pukul 7"
+      },
+      {
+        "from": "staff",
+        "text": "Hello! Maaf, durian takde ye. Boss kami buat kek durian masa musim utama je, Jun hingga Ogos, bila kualiti Musang King konsisten, dan sebiji sahaja. Tak masuk box campur sebab bau durian melekat kat slice lain 🙏"
+      },
+      {
+        "from": "staff",
+        "text": "Mango Passion 7 inci memang cukup untuk 6 orang (dia untuk 8–10 orang), RM128. Tapi kek sebiji perlu notis 2 hari, jadi untuk malam ni tak sempat. Kalau nak hari ni, slice box masih boleh kalau bayar sebelum 2pm."
+      },
+      {
+        "from": "customer",
+        "text": "Alamak durian x de, mango pun x sempat. Takpe la, lain kali je. Tq"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0843",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "hi sis 👋"
+      },
+      {
+        "from": "customer",
+        "text": "nmpk kwn post slice box ni kt ig story, cantik gila 😍"
+      },
+      {
+        "from": "customer",
+        "text": "nk order 20 box utk office event, team hit KPI 🎉 kena order brp hari awal? ada discount x kalau amik byk"
+      },
+      {
+        "from": "staff",
+        "text": "Hi Amirah! Thank you 😊 For 10 boxes and above, we need at least 3 days' notice, and WhatsApp us first macam ni so we can plan the bake. Sorry, takde bulk discount, it's RM62 per box. Mont Kiara is Zone A, so delivery is free for orders of RM150 and above."
+      },
+      {
+        "from": "customer",
+        "text": "alaa no discount 🥲 ok xpe. blh buat quotation? finance nk utk claim"
+      },
+      {
+        "from": "staff",
+        "text": "Boleh! We can issue a quotation or invoice with your company name. E-invoice belum available lagi ye. Just send us the company name, date and preferred slot 😊"
+      },
+      {
+        "from": "customer",
+        "text": "ok nnt sy confirm date dgn boss dulu then sy send details 👍"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0844",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Hi. slice box tu blh ganti choc dgn matcha jadi mango?"
+      },
+      {
+        "from": "customer",
+        "text": "mum dpt migraine kalau mkn coklat"
+      },
+      {
+        "from": "staff",
+        "text": "Hi dear 😊 Boleh! Mango Passion +RM2 per slice, so 2 mango = RM4 extra. Checkout box tu kat website dulu, tulis swap dalam Order Notes, lepas tu kami WhatsApp link RM4 untuk top-up."
+      },
+      {
+        "from": "customer",
+        "text": "so kena bayar 2 kali?"
+      },
+      {
+        "from": "staff",
+        "text": "Ya, for now macam tu. Sorry, the swap option is not on the website yet 🙏"
+      },
+      {
+        "from": "customer",
+        "text": "hmm leceh. nvm la"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0845",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Assalamualaikum. Sy duduk Ipoh. Kek burnt cheesecake ni blh hantar ke Ipoh tak? Brp caj?"
+      },
+      {
+        "from": "customer",
+        "text": "Utk birthday mak mertua, dlm 8 org"
+      },
+      {
+        "from": "staff",
+        "text": "Waalaikumsalam Syafiqah, maaf lambat balas 🙏 Maaf, kami tak hantar ke Ipoh. Kami hantar sekitar PJ, KL dan Lembah Klang sahaja (Zone A RM10, Zone B RM18). Kalau dari luar kawasan, boleh ambil sendiri di kaunter kami di SS2, PJ, atau book Lalamove/Grab sendiri untuk ambil, atas risiko sendiri."
+      },
+      {
+        "from": "staff",
+        "text": "Kalau jadi, Burnt Basque 7 inci (RM118) cukup untuk 8–10 orang 😊 Kek sebiji perlu order 2 hari awal."
+      },
+      {
+        "from": "customer",
+        "text": "Ok. Adik ipar sy kerja kat PJ, nanti sy tanya dia blh tolong ambil ke tak. Nanti sy roger balik"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0846",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Salam kak, nk order burnt cheesecake utk esok blh x? utk majlis kelas anak sy, dlm 10 org.. tp x pasti sempat ke tak"
+      },
+      {
+        "from": "staff",
+        "text": "Waalaikumsalam 😊 Maaf ye, untuk kek sebiji kami perlukan notis 2 hari (order sebelum 2pm, dua hari sebelum tarikh). Esok Sabtu memang tak dapat, Ahad pun dah lepas cut-off 2pm tadi, dan Isnin kami tutup. Jadi tarikh paling awal ialah Selasa 17 Nov. Kalau nak untuk esok, slice box (6 keping) masih boleh."
+      },
+      {
+        "from": "customer",
+        "text": "ohh x sempat la.. majlis esok. 6 keping x cukup. takpe la kak tq"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0847",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "ada sijil halal x? or logo halal"
+      },
+      {
+        "from": "customer",
+        "text": "utk farewell kelas anak sy sabtu, cikgu nk tau"
+      },
+      {
+        "from": "staff",
+        "text": "Hi Encik Rizal 😊 To be honest with you, we're not halal-certified. Kami tak pegang sijil halal dari JAKIM atau JAIS. But we don't use any pork, lard, alcohol or gelatin, and our ingredients come from halal-certified suppliers."
+      },
+      {
+        "from": "customer",
+        "text": "so xde logo la kan"
+      },
+      {
+        "from": "staff",
+        "text": "Betul, tak ada logo halal pada packaging kami 🙏"
+      },
+      {
+        "from": "customer",
+        "text": "sekolah mmg kena ada logo. x dpt la, sorry"
+      },
+      {
+        "from": "staff",
+        "text": "Faham Encik, takpe 🙏 Semoga majlis farewell tu berjalan lancar."
+      }
+    ]
+  },
+  {
+    "id": "cake-t0848",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Assalamualaikum, sy kat Melaka. Kek lapis ni blh hantar ke sini tak? Kalau blh brp caj ye.. nak bg mak sedara, makan2 dgn sepupu"
+      },
+      {
+        "from": "staff",
+        "text": "Waalaikumsalam Siti 😊 Maaf ye, Melaka di luar kawasan hantaran kami. Pilihan yang ada: ambil sendiri di kaunter kami di SS2, PJ, atau tempah Lalamove/Grab sendiri untuk collect, tapi risiko perjalanan tanggung sendiri. Kek lapis tahan 14 hari dalam suhu bilik kalau simpan dalam bekas kedap udara."
+      },
+      {
+        "from": "customer",
+        "text": "hmm jauh la nk ke PJ.. takpe la kak, tq"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0849",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Hi, sy nk order kek pistachio ni utk potluck staf klinik, tp ada sorg staf alergi tree nut. Kek lain selamat x? Dibuat kat dapur sama ke?"
+      },
+      {
+        "from": "staff",
+        "text": "Hi Qistina 😊 Pistachio Kunafa memang mengandungi pistachio, jadi tak sesuai untuk staf yang alergi tu. Kek-kek lain tiada kacang dalam bahan, dan kacang tanah serta bijan langsung tak digunakan di dapur kami. Cuma semua kek dibuat dalam satu dapur, walaupun kek pistachio dibakar berasingan, jadi kami tak berani janji 100% tiada kesan kacang 🙏"
+      },
+      {
+        "from": "customer",
+        "text": "Ok faham, terima kasih sebab jujur. Sy ambil Chocolate Fudge 7 inci la, hantar Jumaat depan 20hb ke PJ. Dah order {ORDER_ID}"
+      },
+      {
+        "from": "staff",
+        "text": "Terima kasih Qistina! Order dah masuk, Jumaat 20 Nov slot 2pm–5pm. Semoga potluck meriah 😊"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0850",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "hii"
+      },
+      {
+        "from": "customer",
+        "text": "slice box blh hntr hr ni x"
+      },
+      {
+        "from": "customer",
+        "text": "subang jaya"
+      },
+      {
+        "from": "customer",
+        "text": "hello?",
+        "gap_minutes": 6
+      },
+      {
+        "from": "staff",
+        "text": "Hi Sofea, maaf tunggu 🙏 Untuk hari ni dah tak sempat. Same-day kena bayar sebelum 2pm, sekarang dah lepas cut-off."
+      },
+      {
+        "from": "customer",
+        "text": "alaa br 4.40 kot"
+      },
+      {
+        "from": "customer",
+        "text": "x blh ke masuk slot 5-8 tu"
+      },
+      {
+        "from": "staff",
+        "text": "Slot 5pm–8pm tu untuk order yang dah bayar sebelum 2pm. Order untuk hari ni dah tutup, maaf sangat. Esok Sabtu boleh, slot 11am–2pm masih ada 😊"
+      },
+      {
+        "from": "customer",
+        "text": "esok x guna dah, mlm ni nk celebrate kwn naik pangkat"
+      },
+      {
+        "from": "customer",
+        "text": "pickup sndiri pun x blh?"
+      },
+      {
+        "from": "staff",
+        "text": "Pickup hari ni pun ikut cut-off 2pm yang sama, maaf ye 🙏 Lain kali order sebelum 2pm, kami boleh siapkan hari yang sama kalau slot masih ada."
+      },
+      {
+        "from": "customer",
+        "text": "hmm ok la xpe"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0851",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "hihi saw ur story 😄 the slice box got any nuts inside ah? my aunty retiring, she's a bit sensitive to nuts"
+      },
+      {
+        "from": "staff",
+        "text": "Hi Eric! 😊 No nuts in any of the slice box recipes. The box has wheat, egg, milk, soy and coconut (that's from the pandan slice). Pistachio Kunafa is our only nut cake and the kitchen bakes it in its own batch, but it's all one kitchen, so we can't promise zero traces of nuts 🙏"
+      },
+      {
+        "from": "customer",
+        "text": "ok noted 👍 actually we got around 15 ppl for her retirement lunch leh, slice box sure not enough haha"
+      },
+      {
+        "from": "customer",
+        "text": "the mango cheesecake which size enough for 15?"
+      },
+      {
+        "from": "staff",
+        "text": "For 15, the 9-inch serves 14–16, that's RM188 (the 7-inch RM128 + RM60). The 7-inch serves 8–10."
+      },
+      {
+        "from": "customer",
+        "text": "hmm but everyone will be super full after lunch one, sure eat small small only 😂 7 inch cut thinner can or not?"
+      },
+      {
+        "from": "staff",
+        "text": "Yes can, if everyone just wants a small piece after a big meal, a 7-inch cut into thinner slices should be ok 😊 Totally your call."
+      },
+      {
+        "from": "customer",
+        "text": "ok 7 inch lah. can write something on it?"
+      },
+      {
+        "from": "staff",
+        "text": "Yes! Add the Chocolate Message Plaque (RM8) from the 'More' section, up to 20 characters, and type the message in Order Notes. There's also a Party Pack (RM6) with candles, a knife, plates and forks 🎉"
+      },
+      {
+        "from": "customer",
+        "text": "'Happy Retirement!' fits right? 😄 ok ordered {ORDER_ID} with plaque n party pack, wed 18th 2-5pm"
+      },
+      {
+        "from": "staff",
+        "text": "Fits perfectly, 17 characters 😊 And since you ordered during our 11.11 deal and it's above RM111, delivery to Bandar Utama is free. Hope your aunty enjoys her retirement! 🥭🎉"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0852",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "gd aftn sis, slice box korg tu, yg choc fudge blh sy tukar ke mango x"
+      },
+      {
+        "from": "customer",
+        "text": "hubby sy gila mango 🥭 nk bwk pg housewarming family dia"
+      },
+      {
+        "from": "staff",
+        "text": "Good afternoon! Sorry tunggu lama sikit 🙏 Boleh, Mango Passion tambah RM2 untuk slice tu. Checkout the slice box as usual, then dalam Order Notes tulis 'choc → mango'. Lepas order masuk, kami send RM2 top-up link through WhatsApp."
+      },
+      {
+        "from": "customer",
+        "text": "hmm kena bayar asing eh.. tp xpe la kot"
+      },
+      {
+        "from": "customer",
+        "text": "1 lg, rumah family dia jauh, drive dlm 1.5 jam. kek ni tahan x luar fridge"
+      },
+      {
+        "from": "staff",
+        "text": "Kek kami kena simpan sejuk, 0–4°C, and jangan biar luar fridge lebih 2 jam. 1.5 jam drive still within that, cuma pastikan aircond kereta on and terus masuk fridge bila sampai rumah family 😊"
+      },
+      {
+        "from": "customer",
+        "text": "ok.. tp kalau jem teruk camne 😅 hmm"
+      },
+      {
+        "from": "staff",
+        "text": "Kalau risau jem, bawa cooler bag dengan ice pack lagi selamat. Or pickup betul-betul sebelum gerak, so the box is out of the fridge for the shortest time."
+      },
+      {
+        "from": "customer",
+        "text": "ok la pickup sabtu SS2 then terus gerak. dah order {ORDER_ID}, notes dh tulis"
+      },
+      {
+        "from": "staff",
+        "text": "Dah terima! RM2 link dah sampai WhatsApp ye 😊 Jumpa Sabtu."
+      },
+      {
+        "from": "customer",
+        "text": "paid 👍"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0853",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Hi sis, sy nk tanya order {ORDER_ID} hari ni slot 5-8 ptg, dah keluar ke? Mak sy dah tunggu, last time dia suka sgt box ni"
+      },
+      {
+        "from": "staff",
+        "text": "Hi Encik 😊 Kejap ye, saya check dengan rider."
+      },
+      {
+        "from": "staff",
+        "text": "Terima kasih tunggu. Order Encik dah keluar, rider ada 2 drop dulu sebelum Subang Jaya. Anggaran sampai dalam pukul 6.30 petang, dia akan call bila dah dekat.",
+        "gap_minutes": 6
+      },
+      {
+        "from": "customer",
+        "text": "Ok baik, terima kasih sis. Nanti sy bgtau mak"
+      },
+      {
+        "from": "customer",
+        "text": "Dah sampai, tq 👍",
+        "gap_minutes": 70
+      }
+    ]
+  },
+  {
+    "id": "cake-t0854",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "Hi, the 11.11 free delivery didn't work for me just now. My cart is RM117, delivering to Bangsar, but checkout still charging RM10 delivery. Am I doing something wrong?"
+      },
+      {
+        "from": "customer",
+        "text": "[screenshot: checkout page, subtotal RM117.00, delivery fee RM10.00, total RM127.00]"
+      },
+      {
+        "from": "customer",
+        "text": "It's kek lapis in the gift box, a cupcake box and one kopi susu. Wanted to bring them when I visit my son's tuition teacher, she just gave birth. Ordered from you before and loved it"
+      },
+      {
+        "from": "staff",
+        "text": "Hi, sorry for the late reply, it's been a heavy week. Thanks for the screenshot. Bangsar is Zone A and your subtotal is above RM111, so the free delivery should have applied. Can you try refreshing the cart and checking out once more?"
+      },
+      {
+        "from": "customer",
+        "text": "Tried 2 times already, still RM10 😕"
+      },
+      {
+        "from": "staff",
+        "text": "Sorry about this, I'll get the checkout looked into. If you go ahead and pay, I'll refund the RM10 delivery to you after. – Lina"
+      },
+      {
+        "from": "customer",
+        "text": "Hmm pay first then wait for refund, quite leceh leh. Nvm la, I'll just bring some fruits for her instead. Thanks for checking"
+      }
+    ]
+  },
+  {
+    "id": "cake-t0855",
+    "messages": [
+      {
+        "from": "customer",
+        "text": "hi sis the pistachio cake shows sold out today ah got any left or not"
+      },
+      {
+        "from": "customer",
+        "text": "saw ur story just now my wife been asking abt it since that food post"
+      },
+      {
+        "from": "staff",
+        "text": "Hi. Sorry, today's 15 are fully booked. We only take 15 Pistachio Kunafa orders a day. Booking opens again tomorrow morning, and lately it's gone by lunchtime, so the earlier the better. – Lina"
+      },
+      {
+        "from": "customer",
+        "text": "aiyo ok. if i order tmr can get by when"
+      },
+      {
+        "from": "staff",
+        "text": "Whole cakes need 2 days' notice, so if you order tomorrow the earliest would be Monday, but we're closed on Mondays. So Tuesday 17 Nov onwards."
+      },
+      {
+        "from": "customer",
+        "text": "hmm tue she working thurs better maybe or sat dunno lah"
+      },
+      {
+        "from": "customer",
+        "text": "can self pickup at ss2 right wanted to send to her office as surprise but scared she not in that day"
+      },
+      {
+        "from": "staff",
+        "text": "Yes, self-pickup at our SS2 counter, Tue–Sun 10am–7pm. Any date from Tuesday is fine, just choose it at checkout. It's RM148 for the whole 7-inch."
+      },
+      {
+        "from": "customer",
+        "text": "ok i try tmr morning then thurs pickup"
+      },
+      {
+        "from": "customer",
+        "text": "managed to get one!! {ORDER_ID} pickup thurs 19th 🙏",
+        "gap_minutes": 900
+      }
+    ]
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "store_id": "clothing",
+  "window": {
+    "start": "2026-11-16",
+    "end": "2026-11-29",
+    "days": 14,
+    "timezone": "Asia/Kuala_Lumpur"
+  },
+  "weeks": [
+    {
+      "week": 1,
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "theme": "Normal trading. Most chats ask which size to buy; some exchanges for wrong sizes."
+    },
+    {
+      "week": 2,
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "theme": "Payday and Black Friday weekend (15% off). Busiest days; more size questions and wrong-size exchanges."
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-11-16",
+      "type": "dataset_start",
+      "title": "Dataset starts (store version v1 live)"
+    },
+    {
+      "date": "2026-11-20",
+      "type": "stock",
+      "title": "Kurung Seri emerald XS back in stock"
+    },
+    {
+      "date": "2026-11-23",
+      "type": "social",
+      "title": "Customers start asking about the Raya 2027 collection",
+      "effect": "A few 'bila Raya collection keluar?' chats (not sold yet)"
+    },
+    {
+      "date": "2026-11-23",
+      "type": "merchant_note",
+      "title": "Raya 2027 collection planned for early 2027 (release date not fixed yet; announced on Instagram)"
+    },
+    {
+      "date": "2026-11-25",
+      "end": "2026-11-30",
+      "type": "payday",
+      "title": "Month-end payday period",
+      "effect": "+10% sessions and orders"
+    },
+    {
+      "date": "2026-11-27",
+      "end": "2026-11-29",
+      "type": "promotion",
+      "title": "Payday x Black Friday: 15% off with code BENANG15",
+      "policy_id": "PROMO-BF-2026",
+      "effect": "+40% orders on 27–29 Nov"
+    },
+    {
+      "date": "2026-11-28",
+      "end": "2026-11-29",
+      "type": "merchant",
+      "title": "Extra chat hours 10:00–18:00 on the sale weekend"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "dataset_end",
+      "title": "Dataset ends"
+    }
+  ],
+  "weekly_rhythm": {
+    "sunday": "No chat replies (except 29 Nov); messages are answered on Monday morning.",
+    "chat_peaks": "12:00–14:00 and 21:00–23:30"
+  }
+}

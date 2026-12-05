@@ -1,0 +1,113 @@
+{
+ "note": "Simulation assumptions for re-running events after a fix goes live: multiply baseline rates in events.json by these factors from the day the fix is live. Assumptions, not measurements.",
+ "option:duo_colour": {
+  "B01": {
+   "add_to_cart_rate": 1.18,
+   "chat_open_rate": 0.55
+  },
+  "orders": "colour requests move from order notes to the option; packing errors from missed notes stop",
+  "exchanges": "wrong_colour_packed exchanges fall to ~0"
+ },
+ "option:legs_fit": {
+  "B02": {
+   "add_to_cart_rate": 1.12,
+   "chat_open_rate": 0.6
+  },
+  "exchanges": "footed_heel_pull exchanges fall by ~70% when footless/stirrup is offered with the size guide"
+ },
+ "option:layer_warmth": {
+  "B03": {
+   "add_to_cart_rate": 1.15,
+   "chat_open_rate": 0.6
+  },
+  "orders": "top-up payment links disappear; fewer cancellations from unpaid top-ups"
+ },
+ "info:warmth_guide": {
+  "B03": {
+   "chat_open_rate": 0.8
+  },
+  "W01": {
+   "chat_open_rate": 0.75,
+   "add_to_cart_rate": 1.05
+  },
+  "returns": "fewer 'not warm enough' complaints"
+ },
+ "info:size_guide": {
+  "B01": {
+   "add_to_cart_rate": 1.08,
+   "chat_open_rate": 0.7
+  },
+  "B02": {
+   "add_to_cart_rate": 1.08,
+   "chat_open_rate": 0.7
+  },
+  "B03": {
+   "add_to_cart_rate": 1.08,
+   "chat_open_rate": 0.7
+  },
+  "W01": {
+   "add_to_cart_rate": 1.08,
+   "chat_open_rate": 0.7
+  },
+  "W04": {
+   "add_to_cart_rate": 1.08,
+   "chat_open_rate": 0.7
+  },
+  "W05": {
+   "add_to_cart_rate": 1.08,
+   "chat_open_rate": 0.7
+  },
+  "W14": {
+   "add_to_cart_rate": 1.08,
+   "chat_open_rate": 0.7
+  }
+ },
+ "faq:delivery_timing": {
+  "site": {
+   "chat_opens": 0.95
+  },
+  "cancellations": "wont_arrive_in_time cancellations fall by ~50% (buyers see the cut-off before paying)"
+ },
+ "info:material": {
+  "W01": {
+   "chat_open_rate": 0.9
+  },
+  "W06": {
+   "chat_open_rate": 0.9
+  }
+ },
+ "info:jacket_specs": {
+  "W14": {
+   "chat_open_rate": 0.75
+  }
+ },
+ "faq:exchange": {
+  "site": {
+   "chat_opens": 0.98
+  }
+ },
+ "faq:hand_warmers": {
+  "W12": {
+   "chat_open_rate": 0.7
+  }
+ },
+ "findability:long_top": {
+  "W03": {
+   "views": 1.8,
+   "add_to_cart_rate": 1.1
+  }
+ },
+ "findability:mens_long_johns": {
+  "W05": {
+   "views": 1.5
+  }
+ },
+ "findability:hand_warmers": {
+  "W12": {
+   "views": 1.3
+  }
+ },
+ "bundle:family_pack": {
+  "orders": "about 30% of family/couple askers buy the bundle instead of separate items; AOV +RM20 on those orders (assumption)"
+ }
+}

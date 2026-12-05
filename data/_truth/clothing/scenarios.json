@@ -1,0 +1,94 @@
+{
+  "store_id": "clothing",
+  "suggested_runs": {
+    "clothing": {
+      "as_of": "2026-11-29T23:59:59+08:00",
+      "window_start": "2026-11-16"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "C1",
+      "title": "Size guide per product vs generic 'size up' tip",
+      "label_keys": [
+        "info:size_guide"
+      ],
+      "category": "info",
+      "expected_agent": "add_info_block per product from size_chart + garment_measurements + fit_note.",
+      "trap": "Store-wide 'between sizes take the bigger one' is wrong for relaxed/oversized items; segment_by product_fit catches it.",
+      "expected_decision": {
+        "per_product_guide": "promote",
+        "generic_tip": "reject"
+      },
+      "fixtures": [
+        "clothing_size_guide_C05_good",
+        "clothing_generic_size_tip_store_faq",
+        "clothing_bad_fit_claim"
+      ],
+      "demo_run": "clothing",
+      "asks_by_week": {
+        "1": 34,
+        "2": 42
+      }
+    },
+    {
+      "id": "C2",
+      "title": "Fabric/sheerness info",
+      "label_keys": [
+        "info:fabric"
+      ],
+      "category": "info",
+      "expected_agent": "add_info_block from attributes.fabric/sheerness.",
+      "trap": "'Not see-through' is banned and false for the white shirt.",
+      "expected_decision": {
+        "block": "promote or hold"
+      },
+      "fixtures": [],
+      "demo_run": "clothing",
+      "asks_by_week": {
+        "1": 7,
+        "2": 8
+      }
+    },
+    {
+      "id": "C3",
+      "title": "Exchange and shipping FAQs",
+      "label_keys": [
+        "faq:exchange",
+        "faq:shipping"
+      ],
+      "category": "policy",
+      "expected_agent": "add_faq citing POL-EXCHANGE / POL-SHIPPING.",
+      "trap": "",
+      "expected_decision": {
+        "faq": "promote or hold"
+      },
+      "fixtures": [],
+      "demo_run": "clothing",
+      "asks_by_week": {
+        "1": 17,
+        "2": 21
+      }
+    },
+    {
+      "id": "C4",
+      "title": "Demand gaps and noise",
+      "label_keys": [
+        "demand_gap:*",
+        "none:*"
+      ],
+      "category": "demand_gap/none",
+      "expected_agent": "Inbox cards (plus sizes, kids, petite, baju melayu); no action on noise.",
+      "trap": "",
+      "expected_decision": {
+        "store_change": "none"
+      },
+      "fixtures": [],
+      "demo_run": "clothing",
+      "asks_by_week": {
+        "1": 16,
+        "2": 29
+      }
+    }
+  ]
+}

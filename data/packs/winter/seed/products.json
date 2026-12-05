@@ -1,0 +1,984 @@
+{
+ "products": [
+  {
+   "id": "B01",
+   "name": "Thermal Duo (2 Warm tops)",
+   "description": "Two of our bestselling Warm thermal crew tops (rated 0 to 10°C) in heather grey. One for wearing, one for washing. Choose your size.",
+   "category": "Bundles & Sets",
+   "price": 89.0,
+   "components": [
+    {
+     "slot": "top_1",
+     "productId": "W01",
+     "quantity": 1,
+     "grade": "warm",
+     "colour": "grey"
+    },
+    {
+     "slot": "top_2",
+     "productId": "W01",
+     "quantity": 1,
+     "grade": "warm",
+     "colour": "grey"
+    }
+   ],
+   "options": [
+    {
+     "id": "size",
+     "label": "Size (both tops)",
+     "values": [
+      {
+       "id": "XS",
+       "label": "XS"
+      },
+      {
+       "id": "S",
+       "label": "S"
+      },
+      {
+       "id": "M",
+       "label": "M"
+      },
+      {
+       "id": "L",
+       "label": "L"
+      },
+      {
+       "id": "XL",
+       "label": "XL"
+      },
+      {
+       "id": "XXL",
+       "label": "XXL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B02",
+   "name": "Legs Warm Set (leggings + 2 pairs socks)",
+   "description": "Our Warm fleece-lined leggings (rated 0 to 10°C) with feet, plus two pairs of wool-blend thermal ankle socks. Pick your leggings size and colour.",
+   "category": "Bundles & Sets",
+   "price": 69.0,
+   "components": [
+    {
+     "slot": "leggings",
+     "productId": "W04",
+     "quantity": 1,
+     "grade": "warm",
+     "style": "footed",
+     "colour": null
+    },
+    {
+     "slot": "socks_1",
+     "productId": "W06",
+     "quantity": 1,
+     "colour": "black"
+    },
+    {
+     "slot": "socks_2",
+     "productId": "W06",
+     "quantity": 1,
+     "colour": "black"
+    }
+   ],
+   "options": [
+    {
+     "id": "size",
+     "label": "Leggings size",
+     "values": [
+      {
+       "id": "S",
+       "label": "S"
+      },
+      {
+       "id": "M",
+       "label": "M"
+      },
+      {
+       "id": "L",
+       "label": "L"
+      },
+      {
+       "id": "XL",
+       "label": "XL"
+      }
+     ]
+    },
+    {
+     "id": "colour",
+     "label": "Leggings colour",
+     "values": [
+      {
+       "id": "black",
+       "label": "black"
+      },
+      {
+       "id": "grey",
+       "label": "grey"
+      },
+      {
+       "id": "beige",
+       "label": "beige"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B03",
+   "name": "Layer Duo (1 Warm + 1 Light top)",
+   "description": "One Warm thermal crew top (rated 0 to 10°C) and one Light thermal crew top (rated 10 to 15°C), both in black. Wear the Light one on mild days or indoors, the Warm one when it's cold, or layer both. Choose your size.",
+   "category": "Bundles & Sets",
+   "price": 79.0,
+   "components": [
+    {
+     "slot": "top_warm",
+     "productId": "W01",
+     "quantity": 1,
+     "grade": "warm",
+     "colour": "black"
+    },
+    {
+     "slot": "top_light",
+     "productId": "W01",
+     "quantity": 1,
+     "grade": "light",
+     "colour": "black"
+    }
+   ],
+   "options": [
+    {
+     "id": "size",
+     "label": "Size (both tops)",
+     "values": [
+      {
+       "id": "XS",
+       "label": "XS"
+      },
+      {
+       "id": "S",
+       "label": "S"
+      },
+      {
+       "id": "M",
+       "label": "M"
+      },
+      {
+       "id": "L",
+       "label": "L"
+      },
+      {
+       "id": "XL",
+       "label": "XL"
+      },
+      {
+       "id": "XXL",
+       "label": "XXL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B04",
+   "name": "Head-to-Toe Winter Set",
+   "description": "Warm thermal top, Warm footed leggings, 2 pairs thermal ankle socks, knit beanie, touchscreen gloves and fleece neck warmer, all in black. Add a jacket and you're ready for 0 to 10°C.",
+   "category": "Bundles & Sets",
+   "price": 199.0,
+   "components": [
+    {
+     "slot": "top",
+     "productId": "W01",
+     "quantity": 1,
+     "grade": "warm",
+     "colour": "black"
+    },
+    {
+     "slot": "leggings",
+     "productId": "W04",
+     "quantity": 1,
+     "grade": "warm",
+     "style": "footed",
+     "colour": "black"
+    },
+    {
+     "slot": "socks_1",
+     "productId": "W06",
+     "quantity": 1,
+     "colour": "black"
+    },
+    {
+     "slot": "socks_2",
+     "productId": "W06",
+     "quantity": 1,
+     "colour": "black"
+    },
+    {
+     "slot": "beanie",
+     "productId": "W09",
+     "quantity": 1,
+     "colour": "black"
+    },
+    {
+     "slot": "gloves",
+     "productId": "W10",
+     "quantity": 1,
+     "colour": "black"
+    },
+    {
+     "slot": "neck",
+     "productId": "W11",
+     "quantity": 1,
+     "colour": "black"
+    }
+   ],
+   "options": [
+    {
+     "id": "top_size",
+     "label": "Top size",
+     "values": [
+      {
+       "id": "XS",
+       "label": "XS"
+      },
+      {
+       "id": "S",
+       "label": "S"
+      },
+      {
+       "id": "M",
+       "label": "M"
+      },
+      {
+       "id": "L",
+       "label": "L"
+      },
+      {
+       "id": "XL",
+       "label": "XL"
+      },
+      {
+       "id": "XXL",
+       "label": "XXL"
+      }
+     ]
+    },
+    {
+     "id": "leggings_size",
+     "label": "Leggings size",
+     "values": [
+      {
+       "id": "S",
+       "label": "S"
+      },
+      {
+       "id": "M",
+       "label": "M"
+      },
+      {
+       "id": "L",
+       "label": "L"
+      },
+      {
+       "id": "XL",
+       "label": "XL"
+      }
+     ]
+    },
+    {
+     "id": "glove_size",
+     "label": "Glove size",
+     "values": [
+      {
+       "id": "S/M",
+       "label": "S/M"
+      },
+      {
+       "id": "L/XL",
+       "label": "L/XL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "W01",
+   "name": "Thermal Crew Top",
+   "description": "Our everyday base layer. Soft, stretchy and snug so it traps warm air. Pick the grade for the coldest weather you expect.",
+   "category": "Thermal Tops",
+   "price": 39.0,
+   "options": [
+    {
+     "id": "grade",
+     "label": "Warmth",
+     "values": [
+      {
+       "id": "light",
+       "label": "Light (10 to 15°C)",
+       "price": 39.0
+      },
+      {
+       "id": "warm",
+       "label": "Warm (0 to 10°C)",
+       "price": 49.0
+      },
+      {
+       "id": "extra",
+       "label": "Extra Warm (-5 to 0°C)",
+       "price": 65.0
+      }
+     ]
+    },
+    {
+     "id": "colour",
+     "label": "Colour",
+     "values": [
+      {
+       "id": "black",
+       "label": "black"
+      },
+      {
+       "id": "grey",
+       "label": "grey"
+      },
+      {
+       "id": "beige",
+       "label": "beige"
+      },
+      {
+       "id": "navy",
+       "label": "navy"
+      },
+      {
+       "id": "white",
+       "label": "white"
+      }
+     ]
+    },
+    {
+     "id": "size",
+     "label": "Size",
+     "values": [
+      {
+       "id": "XS",
+       "label": "XS"
+      },
+      {
+       "id": "S",
+       "label": "S"
+      },
+      {
+       "id": "M",
+       "label": "M"
+      },
+      {
+       "id": "L",
+       "label": "L"
+      },
+      {
+       "id": "XL",
+       "label": "XL"
+      },
+      {
+       "id": "XXL",
+       "label": "XXL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "W02",
+   "name": "Thermal Turtleneck",
+   "description": "A high-neck base layer that keeps the wind off your neck.",
+   "category": "Thermal Tops",
+   "price": 55.0,
+   "options": [
+    {
+     "id": "grade",
+     "label": "Warmth",
+     "values": [
+      {
+       "id": "warm",
+       "label": "Warm (0 to 10°C)",
+       "price": 55.0
+      },
+      {
+       "id": "extra",
+       "label": "Extra Warm (-5 to 0°C)",
+       "price": 69.0
+      }
+     ]
+    },
+    {
+     "id": "colour",
+     "label": "Colour",
+     "values": [
+      {
+       "id": "black",
+       "label": "black"
+      },
+      {
+       "id": "grey",
+       "label": "grey"
+      },
+      {
+       "id": "beige",
+       "label": "beige"
+      },
+      {
+       "id": "navy",
+       "label": "navy"
+      }
+     ]
+    },
+    {
+     "id": "size",
+     "label": "Size",
+     "values": [
+      {
+       "id": "XS",
+       "label": "XS"
+      },
+      {
+       "id": "S",
+       "label": "S"
+      },
+      {
+       "id": "M",
+       "label": "M"
+      },
+      {
+       "id": "L",
+       "label": "L"
+      },
+      {
+       "id": "XL",
+       "label": "XL"
+      },
+      {
+       "id": "XXL",
+       "label": "XXL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "W03",
+   "name": "Long Thermal Top (hip-length, thumb holes)",
+   "description": "A longer thermal top with thumb holes.",
+   "category": "More",
+   "price": 59.0,
+   "options": [
+    {
+     "id": "grade",
+     "label": "Warmth",
+     "values": [
+      {
+       "id": "warm",
+       "label": "Warm (0 to 10°C)",
+       "price": 59.0
+      },
+      {
+       "id": "extra",
+       "label": "Extra Warm (-5 to 0°C)",
+       "price": 75.0
+      }
+     ]
+    },
+    {
+     "id": "colour",
+     "label": "Colour",
+     "values": [
+      {
+       "id": "black",
+       "label": "black"
+      },
+      {
+       "id": "grey",
+       "label": "grey"
+      },
+      {
+       "id": "beige",
+       "label": "beige"
+      },
+      {
+       "id": "dusty_pink",
+       "label": "dusty_pink"
+      }
+     ]
+    },
+    {
+     "id": "size",
+     "label": "Size",
+     "values": [
+      {
+       "id": "S",
+       "label": "S"
+      },
+      {
+       "id": "M",
+       "label": "M"
+      },
+      {
+       "id": "L",
+       "label": "L"
+      },
+      {
+       "id": "XL",
+       "label": "XL"
+      },
+      {
+       "id": "XXL",
+       "label": "XXL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "W04",
+   "name": "Fleece-lined Leggings",
+   "description": "Soft fleece inside, smooth outside, high waist. Wear under jeans or on their own with a long top.",
+   "category": "Leggings & Bottoms",
+   "price": 49.0,
+   "options": [
+    {
+     "id": "style",
+     "label": "Style",
+     "values": [
+      {
+       "id": "footed",
+       "label": "Footed (closed foot)"
+      },
+      {
+       "id": "footless",
+       "label": "Footless (ankle length)"
+      },
+      {
+       "id": "stirrup",
+       "label": "Stirrup (strap under the foot)"
+      }
+     ]
+    },
+    {
+     "id": "grade",
+     "label": "Warmth",
+     "values": [
+      {
+       "id": "warm",
+       "label": "Warm (0 to 10°C)",
+       "price": 49.0
+      },
+      {
+       "id": "extra",
+       "label": "Extra Warm (-5 to 0°C)",
+       "price": 59.0
+      }
+     ]
+    },
+    {
+     "id": "colour",
+     "label": "Colour",
+     "values": [
+      {
+       "id": "black",
+       "label": "black"
+      },
+      {
+       "id": "grey",
+       "label": "grey"
+      },
+      {
+       "id": "beige",
+       "label": "beige"
+      }
+     ]
+    },
+    {
+     "id": "size",
+     "label": "Size",
+     "values": [
+      {
+       "id": "S",
+       "label": "S"
+      },
+      {
+       "id": "M",
+       "label": "M"
+      },
+      {
+       "id": "L",
+       "label": "L"
+      },
+      {
+       "id": "XL",
+       "label": "XL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "W05",
+   "name": "Men's Thermal Long Johns",
+   "description": "Thermal bottoms with a fly front, cut for men.",
+   "category": "Leggings & Bottoms",
+   "price": 49.0,
+   "options": [
+    {
+     "id": "grade",
+     "label": "Warmth",
+     "values": [
+      {
+       "id": "warm",
+       "label": "Warm (0 to 10°C)",
+       "price": 49.0
+      },
+      {
+       "id": "extra",
+       "label": "Extra Warm (-5 to 0°C)",
+       "price": 65.0
+      }
+     ]
+    },
+    {
+     "id": "colour",
+     "label": "Colour",
+     "values": [
+      {
+       "id": "black",
+       "label": "black"
+      },
+      {
+       "id": "grey",
+       "label": "grey"
+      },
+      {
+       "id": "navy",
+       "label": "navy"
+      }
+     ]
+    },
+    {
+     "id": "size",
+     "label": "Size",
+     "values": [
+      {
+       "id": "S",
+       "label": "S"
+      },
+      {
+       "id": "M",
+       "label": "M"
+      },
+      {
+       "id": "L",
+       "label": "L"
+      },
+      {
+       "id": "XL",
+       "label": "XL"
+      },
+      {
+       "id": "XXL",
+       "label": "XXL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "W06",
+   "name": "Thermal Ankle Socks (1 pair)",
+   "description": "Cushioned wool-blend socks that sit just above the ankle bone.",
+   "category": "Socks & Accessories",
+   "price": 15.0,
+   "options": [
+    {
+     "id": "colour",
+     "label": "Colour",
+     "values": [
+      {
+       "id": "black",
+       "label": "black"
+      },
+      {
+       "id": "grey",
+       "label": "grey"
+      },
+      {
+       "id": "beige",
+       "label": "beige"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "W07",
+   "name": "Thermal Crew Socks (1 pair)",
+   "description": "Mid-calf wool-blend socks; good with boots.",
+   "category": "Socks & Accessories",
+   "price": 17.0,
+   "options": [
+    {
+     "id": "colour",
+     "label": "Colour",
+     "values": [
+      {
+       "id": "black",
+       "label": "black"
+      },
+      {
+       "id": "grey",
+       "label": "grey"
+      },
+      {
+       "id": "beige",
+       "label": "beige"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "W08",
+   "name": "Thermal Knee-High Socks (1 pair)",
+   "description": "Knee-high wool-blend socks for skirts, dresses and tall boots.",
+   "category": "Socks & Accessories",
+   "price": 20.0,
+   "options": [
+    {
+     "id": "colour",
+     "label": "Colour",
+     "values": [
+      {
+       "id": "black",
+       "label": "black"
+      },
+      {
+       "id": "grey",
+       "label": "grey"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "W09",
+   "name": "Knit Beanie",
+   "description": "Fleece-lined rib-knit beanie.",
+   "category": "Socks & Accessories",
+   "price": 29.0,
+   "options": [
+    {
+     "id": "colour",
+     "label": "Colour",
+     "values": [
+      {
+       "id": "black",
+       "label": "black"
+      },
+      {
+       "id": "grey",
+       "label": "grey"
+      },
+      {
+       "id": "beige",
+       "label": "beige"
+      },
+      {
+       "id": "navy",
+       "label": "navy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "W10",
+   "name": "Touchscreen Gloves",
+   "description": "Fleece-lined gloves with touchscreen fingertips (thumb and index finger).",
+   "category": "Socks & Accessories",
+   "price": 35.0,
+   "options": [
+    {
+     "id": "size",
+     "label": "Size",
+     "values": [
+      {
+       "id": "S/M",
+       "label": "S/M"
+      },
+      {
+       "id": "L/XL",
+       "label": "L/XL"
+      }
+     ]
+    },
+    {
+     "id": "colour",
+     "label": "Colour",
+     "values": [
+      {
+       "id": "black",
+       "label": "black"
+      },
+      {
+       "id": "grey",
+       "label": "grey"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "W11",
+   "name": "Fleece Neck Warmer",
+   "description": "A fleece tube for your neck that can be pulled over the nose.",
+   "category": "Socks & Accessories",
+   "price": 25.0,
+   "options": [
+    {
+     "id": "colour",
+     "label": "Colour",
+     "values": [
+      {
+       "id": "black",
+       "label": "black"
+      },
+      {
+       "id": "grey",
+       "label": "grey"
+      },
+      {
+       "id": "navy",
+       "label": "navy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "W12",
+   "name": "Hand Warmer Packs (10 pairs)",
+   "description": "Air-activated hand warmers. Open, shake and they warm up in a few minutes.",
+   "category": "Socks & Accessories",
+   "price": 22.0
+  },
+  {
+   "id": "W13",
+   "name": "Fleece Jacket (mid layer)",
+   "description": "A zip-up fleece to wear over your thermal and under a coat, or on its own on mild days.",
+   "category": "Jackets",
+   "price": 129.0,
+   "options": [
+    {
+     "id": "colour",
+     "label": "Colour",
+     "values": [
+      {
+       "id": "black",
+       "label": "black"
+      },
+      {
+       "id": "grey",
+       "label": "grey"
+      },
+      {
+       "id": "navy",
+       "label": "navy"
+      }
+     ]
+    },
+    {
+     "id": "size",
+     "label": "Size",
+     "values": [
+      {
+       "id": "XS",
+       "label": "XS"
+      },
+      {
+       "id": "S",
+       "label": "S"
+      },
+      {
+       "id": "M",
+       "label": "M"
+      },
+      {
+       "id": "L",
+       "label": "L"
+      },
+      {
+       "id": "XL",
+       "label": "XL"
+      },
+      {
+       "id": "XXL",
+       "label": "XXL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "W14",
+   "name": "Packable Down Jacket",
+   "description": "Lightweight down jacket with a hood that squashes into a pouch the size of a water bottle.",
+   "category": "Jackets",
+   "price": 289.0,
+   "options": [
+    {
+     "id": "colour",
+     "label": "Colour",
+     "values": [
+      {
+       "id": "black",
+       "label": "black"
+      },
+      {
+       "id": "navy",
+       "label": "navy"
+      },
+      {
+       "id": "olive",
+       "label": "olive"
+      }
+     ]
+    },
+    {
+     "id": "size",
+     "label": "Size",
+     "values": [
+      {
+       "id": "S",
+       "label": "S"
+      },
+      {
+       "id": "M",
+       "label": "M"
+      },
+      {
+       "id": "L",
+       "label": "L"
+      },
+      {
+       "id": "XL",
+       "label": "XL"
+      },
+      {
+       "id": "XXL",
+       "label": "XXL"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

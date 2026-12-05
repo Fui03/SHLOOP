@@ -1,0 +1,1219 @@
+[
+ {
+  "id": "clothing-t0001",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Assalamualaikum. Sy dari Sandakan, Sabah. Nak tanya kos pos ke sini berapa ya?"
+   },
+   {
+    "from": "customer",
+    "text": "Biasanya brp hari baru sampai?"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam kak 😊 Untuk Sabah, Sarawak dan Labuan caj pos RM15, sampai dalam 4–7 hari bekerja. Bila parcel dah keluar, kami WhatsApp tracking number kat akak."
+   },
+   {
+    "from": "customer",
+    "text": "Kalau beli lebih RM150 dapat free pos tak?"
+   },
+   {
+    "from": "staff",
+    "text": "Free pos tu untuk Semenanjung je kak, maaf ye 🙏 Untuk Sabah kekal RM15 walaupun beli banyak. Order yang dibayar sebelum 12 tengah hari (hari bekerja) kami pos hari yang sama."
+   },
+   {
+    "from": "customer",
+    "text": "Ok noted. Sy tengok2 dulu baju apa nak ambil ya."
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0002",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hello sis 😊 sy nak tanya saiz utk shirt ni. Bust sy 90cm, pinggang 74cm. Patut ambik saiz apa ya?"
+   },
+   {
+    "from": "staff",
+    "text": "Hello sis Amirah! Dengan bust 90cm, sis masuk saiz M dalam size chart kami (bust 88–93cm). Aira ni relaxed fit, bahu dia jatuh sikit, so M dah cukup selesa 😊"
+   },
+   {
+    "from": "customer",
+    "text": "Ooo ok. Tp sy takut longgar sgt sbb sy x tinggi, 155cm je"
+   },
+   {
+    "from": "staff",
+    "text": "Ukuran baju M: dada 114cm, panjang 74cm, lengan 56cm. Memang ada ruang sebab potongan dia santai. Panjang 74cm tu biasanya jatuh bawah punggung sikit utk ketinggian macam sis."
+   },
+   {
+    "from": "customer",
+    "text": "Hmm lengan 56 tu panjang jugak eh, tangan sy pendek 😅 kalau S mcm mana?"
+   },
+   {
+    "from": "staff",
+    "text": "S dada 108cm, lengan 55cm, beza sikit je. Utk bust 90 sy tetap rasa M lebih elok supaya tak sendat bila angkat tangan. Lengan boleh lipat 1–2 kali, ramai customer pakai macam tu, nampak lagi santai."
+   },
+   {
+    "from": "customer",
+    "text": "Ok sis terima kasih byk2 sbb explain. Tp sy rasa sy x berani lagi beli baju longgar online ni, takut x kena dgn badan sy"
+   },
+   {
+    "from": "customer",
+    "text": "Nnt sy fikir2 dulu ye"
+   },
+   {
+    "from": "staff",
+    "text": "Takpe sis, no rush 😊 Kalau ada soalan lagi mesej je ya."
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0003",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hi admin! My wife has been eyeing the lilac bawal for weeks and I wanted to surprise her, but the page says out of stock 😅 any idea when it'll be back?"
+   },
+   {
+    "from": "customer",
+    "text": "no rush btw, just checking if anyone's around",
+    "gap_minutes": 22
+   },
+   {
+    "from": "staff",
+    "text": "Hi Encik Irfan, so sorry for the wait, busy afternoon here 🙏 Lilac is sold out at the moment and we don't have a confirmed restock date yet. Any updates will go up on our IG first. If she likes soft colours, dusty pink and sage are both in stock now."
+   },
+   {
+    "from": "customer",
+    "text": "ahh ok, she's very specific about lilac though haha. I'll keep an eye on your IG then, thanks!"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0004",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hi! I'm keen on the Aira linen shirt but not sure about sizing. I'm 150cm and around 61kg. Which size would you recommend?"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Saranya! From your weight you're an L on our size chart (L is roughly 57–66kg). The Aira is relaxed with a dropped shoulder, so L will sit nicely without feeling tight. If you have your bust measurement that's an even better guide, L is bust 94–100cm 😊"
+   },
+   {
+    "from": "customer",
+    "text": "Just measured, it's about 96. So L then! Is the white see-through though? White is the one I really want."
+   },
+   {
+    "from": "staff",
+    "text": "Yes, L is right for you sis. The white is slightly sheer, so wear a nude or white camisole under it. If you'd rather not layer, the sage, sand and navy ones are opaque."
+   },
+   {
+    "from": "customer",
+    "text": "That's fine, I wear a camisole with most of my tops anyway. Placing the order now, and adding 2 of the dusty pink bawal for my colleagues too."
+   },
+   {
+    "from": "customer",
+    "text": "Done! Order {ORDER_ID}, came to RM155 with shipping.",
+    "gap_minutes": 22
+   },
+   {
+    "from": "staff",
+    "text": "Received, thank you Saranya! 🥰 We'll WhatsApp you the tracking number once it's out."
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0005",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "salam sis nk tanya skirt alun tu usually sy pakai M or L kat other shops so confused nk amik which one pls advise tq"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam sis Siti, maaf ye baru balas, mesej sis masuk lepas kami tutup 🙏 Skirt Alun ikut size chart, pilih ikut ukuran pinggang. Kalau sis antara M dan L, kami suggest ambil L. Belakang dia elastik, so tak nampak longgar, dan lebih selesa bila duduk lama. L waist 78cm relaxed, boleh stretch sampai 89cm."
+   },
+   {
+    "from": "customer",
+    "text": "ok noted sis dah order L dusty pink just now tq",
+    "gap_minutes": 86
+   },
+   {
+    "from": "staff",
+    "text": "Terima kasih sis! Order {ORDER_ID} kami pos hari ni, tracking nanti sy WhatsApp ya 😊"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0006",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Salam"
+   },
+   {
+    "from": "customer",
+    "text": "tee santai yg sy beli XL tu besar gila 😩"
+   },
+   {
+    "from": "customer",
+    "text": "i ingat follow my usual size. nak tukar L boleh?"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam sis Sofea, maaf lambat, baru buka chat pagi ni 🙏 Boleh tukar sis. Santai Tee ni memang potongan oversized, so kalau nak fit biasa kena turun satu saiz. L memang betul utk sis."
+   },
+   {
+    "from": "staff",
+    "text": "Syarat exchange:\n- dalam 7 hari dari tarikh terima\n- belum pakai, belum basuh, tag masih ada\n- sis pos balik tee XL tu (kos pos sis tanggung), kami hantar L free\nSy dah check order {ORDER_ID}, setiap item boleh tukar sekali ye."
+   },
+   {
+    "from": "customer",
+    "text": "ok. tag ada lg, never worn"
+   },
+   {
+    "from": "customer",
+    "text": "[photo: stone tee folded in its plastic, tag still attached]"
+   },
+   {
+    "from": "staff",
+    "text": "Ok cantik, tag ada, belum pakai 👍 Sy WhatsApp alamat return kejap lagi. Lepas pos, share resit tracking dgn sy ya."
+   },
+   {
+    "from": "customer",
+    "text": "L stone ada stock kan"
+   },
+   {
+    "from": "staff",
+    "text": "Ada sis, sy dah asingkan satu L stone utk sis."
+   },
+   {
+    "from": "customer",
+    "text": "ok tq. esok i pos"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0007",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "hello! the white linen shirt in ur story so nice 😍 but is it see thru one ah? planning to wear to office"
+   },
+   {
+    "from": "staff",
+    "text": "Hi sis, sorry for the late reply, only saw this this morning 🙏 Honestly the white Aira is slightly sheer because it's a linen blend. Under bright light you can see a bit, so we recommend a nude camisole or inner underneath. The other colours (sage, sand, navy) are opaque."
+   },
+   {
+    "from": "customer",
+    "text": "aiyo i really dont like layering leh, so hot when i go out for lunch. and the other colours not really my style"
+   },
+   {
+    "from": "staff",
+    "text": "Faham sis 😊 White is my favourite to style too, but if you don't want an inner I won't push it lah, takut sis tak selesa nanti."
+   },
+   {
+    "from": "customer",
+    "text": "ok nvm then, thanks for being honest! will see other stuff first"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0008",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "hihi kak 🥹 nk tanya santai tee tu sy 148cm 47kg je, nk pakai fit biasa x mau baggy sgt, size apa ok ek"
+   },
+   {
+    "from": "staff",
+    "text": "Hi sis! Sorry lambat sikit, baru check DM 🙏 Santai Tee ni memang cut oversized, biasanya kami suggest turun satu saiz utk fit biasa. Tapi 47kg sis dah masuk saiz S, and S tu saiz paling kecik utk tee ni, so S la yg paling dekat dgn regular fit."
+   },
+   {
+    "from": "staff",
+    "text": "Cuma sy jujur, S dada 112cm, panjang 70cm. Utk tinggi 148cm dia akan nampak relaxed sikit dan labuh sampai paras punggung, tak akan jadi fitted."
+   },
+   {
+    "from": "customer",
+    "text": "ooo okok 🤔 labuh ok je sbb sy pakai tudung labuh pon. tp takut nmpk mcm pakai baju abg haha"
+   },
+   {
+    "from": "staff",
+    "text": "Haha faham 😆 Kalau tuck in sikit kat depan dgn seluar high waist nampak kemas. Tapi kalau sis betul2 nak yg ikut badan, tee ni memang design santai."
+   },
+   {
+    "from": "customer",
+    "text": "hmm ok kak nnt sy fikir dulu ye tq 💕"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0009",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Salam, quick question before i checkout"
+   },
+   {
+    "from": "customer",
+    "text": "kalau saiz x muat boleh exchange or refund? sbb ni first time beli dgn Benang"
+   },
+   {
+    "from": "customer",
+    "text": "need to decide fast sbb nak pakai utk majlis kawan hujung bulan"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam sis, maaf ye baru balas pagi ni 🙏 Boleh exchange saiz atau warna dalam 7 hari lepas parcel sampai, asalkan belum pakai, belum basuh dan tag masih ada. WhatsApp kami dulu, sis pos balik (kos pos sis tanggung), kami hantar yang baru free."
+   },
+   {
+    "from": "staff",
+    "text": "Refund pula kami tak buat, kecuali item rosak atau kami tersalah hantar."
+   },
+   {
+    "from": "customer",
+    "text": "ok faham. i tgh tgk kaftan damai, tu free size kan? muat ke kalau i agak berisi sikit"
+   },
+   {
+    "from": "staff",
+    "text": "Ya free size sis. Muat sampai bust 120cm, panjang 140cm. Ada tali dalam kat pinggang boleh adjust, so senang nak pakai."
+   },
+   {
+    "from": "customer",
+    "text": "bust i around 104, should be ok right"
+   },
+   {
+    "from": "staff",
+    "text": "Ok sangat sis, masih ada ruang 😊"
+   },
+   {
+    "from": "customer",
+    "text": "done order kaftan hitam, {ORDER_ID}",
+    "gap_minutes": 60
+   },
+   {
+    "from": "staff",
+    "text": "Terima kasih sis! Bayaran masuk sebelum 12 tengah hari, so kami pos hari ni. Semenanjung 2–4 hari bekerja, insyaAllah sempat utk majlis hujung bulan."
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0010",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hello. Parcel sy dah pos ke? Order {ORDER_ID}"
+   },
+   {
+    "from": "customer",
+    "text": "x dpt tracking lg"
+   },
+   {
+    "from": "staff",
+    "text": "Hi sis Batrisyia, maaf lambat balas 🙏 Sy dah check, order sis dibayar Jumaat petang lepas cut-off, jadi kami pos semalam (Isnin). Tracking number sepatutnya dah masuk WhatsApp semalam, mungkin terlepas. Sy hantar semula ya."
+   },
+   {
+    "from": "staff",
+    "text": "[forwarded: Monday's tracking number message with the courier link]"
+   },
+   {
+    "from": "customer",
+    "text": "ok dpt. bila smpai"
+   },
+   {
+    "from": "staff",
+    "text": "KL biasanya 2–4 hari bekerja, so antara esok sampai Jumaat ni insyaAllah."
+   },
+   {
+    "from": "customer",
+    "text": "ok tq"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0011",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Assalamualaikum kak. Sy beli Kurung Seri navy saiz S, biasa sy mmg pakai S tp yg ni ketat kat bahagian dada. Boleh tukar ke saiz M? Cuba kat rumah je, tag masih ada."
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam sis Azura, maaf ye tak selesa 🙏 Kurung Seri ni memang fitted kat dada & pinggang, so kalau antara saiz elok ambil yang besar. Boleh tukar ke M navy:\n- dalam 7 hari dari tarikh terima\n- belum pakai/basuh, tag masih ada\n- sis pos balik saiz S (postage sis tanggung), kami pos M free\nSy DM alamat return kejap lagi ya."
+   },
+   {
+    "from": "customer",
+    "text": "Baik kak, terima kasih. Esok sy pos."
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0012",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Good afternoon! 😊 Nk tanya cardigan rintik utk kakak sy. Dia tinggi 161cm, berat 56kg. Saiz apa sesuai ya?"
+   },
+   {
+    "from": "staff",
+    "text": "Good afternoon encik Harith 😊 Ikut tinggi & berat tu, kakak encik masuk saiz M. Cardigan ni relaxed fit, M dada 106cm, panjang 68cm, selesa nak sarung atas blouse atau kurung. Kalau dapat ukuran dada dia, lagi tepat."
+   },
+   {
+    "from": "customer",
+    "text": "Ok noted, sy tanya dia ukuran dada dulu then sy roger balik 👍"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0013",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hello. Want to buy something for my mum but I'm not sure of her size. If it doesn't fit, can exchange or refund?"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Adib 😊 Can exchange for another size or colour within 7 days after the parcel arrives, as long as it's unworn, unwashed and the tags are still on. You pay the postage to send it back, we pay to send the new one. Each item can be exchanged once. Refunds only if the item is faulty or we sent the wrong one."
+   },
+   {
+    "from": "customer",
+    "text": "Ok so no refund lah if size wrong. My mum stays in Ipoh, she'll have to go to the post office herself, a bit leceh for her"
+   },
+   {
+    "from": "staff",
+    "text": "Faham. If you can get her bust measurement, I can help you choose so less risk. Or the Kaftan Damai is free size, fits up to bust 120cm, so size is much less of a worry."
+   },
+   {
+    "from": "customer",
+    "text": "Ok I'll ask my sister to measure her first. Will come back to you"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0014",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "hihi, I'm 154cm and 74kg, which size should I get for these pants?"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Ummi! For the Lepak pants we go by waist and hip, but from your weight you're an XL on our chart (XL is about 65–75kg). Do you happen to know your waist and hip? Then I can confirm 😊"
+   },
+   {
+    "from": "customer",
+    "text": "erm I don't have a measuring tape at home 😅 usually I wear L or XL for pants elsewhere, depends on the brand"
+   },
+   {
+    "from": "staff",
+    "text": "No worries! XL measures 85cm at the waist relaxed and stretches to 96cm thanks to the elastic back, hip is 121cm. Since they're wide-leg the hip is quite roomy. I'd go XL for you."
+   },
+   {
+    "from": "customer",
+    "text": "hmm but what if the waist ends up too loose? I'm kinda pear shaped, smaller waist bigger hips"
+   },
+   {
+    "from": "staff",
+    "text": "For pear shape XL is still the safer one, sis. The flat front stays neat and the elastic back takes in the extra at the waist. L might be snug at the hip, it's 114cm."
+   },
+   {
+    "from": "customer",
+    "text": "and the length? I'm short so scared it'll drag on the floor lol"
+   },
+   {
+    "from": "staff",
+    "text": "XL length is 100cm. At 154cm it'll likely touch the floor with flats, fine with a small heel, or you can hem it a bit."
+   },
+   {
+    "from": "customer",
+    "text": "ahh okok... honestly still not sure, buying pants online never works out for me 😭 think I'll skip for now"
+   },
+   {
+    "from": "staff",
+    "text": "Totally understand sis. If you get hold of a tape measure later, send me your waist & hip and I'll double-check for you 😊"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0015",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "salam hii 😊 im 165cm 74kg n i think im between XL n XXL for this kurung.. which 1 should i get 🙈"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam sis, sorry, we only start replying at 9am 🙏 For Kurung Seri take XXL. It's fitted at the bust and waist, so if between sizes go bigger."
+   },
+   {
+    "from": "customer",
+    "text": "XXL?? omg ive never bought XXL in my life 😭 wont it look like a tent"
+   },
+   {
+    "from": "staff",
+    "text": "Not really sis. XXL bust is 118cm, waist 106cm, still follows the body. XL could be tight at the bust for you."
+   },
+   {
+    "from": "customer",
+    "text": "hmm idk la.. maybe ill wait n try one on somewhere first 😅 tq anyway!"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0016",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "kain dia mudah renyuk x? pastu jarang ke kalau ambik warna teal"
+   },
+   {
+    "from": "staff",
+    "text": "Hi sis, maaf lambat 🙏 Kain dia rayon crepe, tak jarang. Semua warna opaque, teal pun. Yg cepat berkedut tu kain linen & voile, kaftan ni bukan dua2 tu. Basuh tangan air sejuk, sidai terus."
+   },
+   {
+    "from": "customer",
+    "text": "hmm ok.. nnt sy fikir dulu nak ambik ke tak"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0017",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hello sis, kurung seri dgn linen shirt tu ada saiz 3XL atau 4XL x? sy biasa pakai 3XL"
+   },
+   {
+    "from": "staff",
+    "text": "Hi sis, sorry lambat reply 🙏 Saiz paling besar kami XXL je, takde 3XL ke atas buat masa ni. Kalau nak, Kaftan Damai free size, muat sampai bust 120cm."
+   },
+   {
+    "from": "customer",
+    "text": "ohh xpe la sis, tq"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0018",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hi sis"
+   },
+   {
+    "from": "customer",
+    "text": "selalu pakai M kat shop lain. for this one M ok?"
+   },
+   {
+    "from": "staff",
+    "text": "Hi sis, sorry ye lambat 🙏 Lepak pants ikut size chart, so kalau biasa pakai M, ambik M."
+   },
+   {
+    "from": "customer",
+    "text": "waist M brp"
+   },
+   {
+    "from": "staff",
+    "text": "M waist 72cm relaxed, boleh stretch sampai 83cm sebab belakang elastik. Hip 108cm."
+   },
+   {
+    "from": "customer",
+    "text": "ok. length?"
+   },
+   {
+    "from": "staff",
+    "text": "Panjang M 98cm. Model kami 163cm pakai S (97cm)."
+   },
+   {
+    "from": "customer",
+    "text": "sy 158"
+   },
+   {
+    "from": "staff",
+    "text": "Utk 158cm mungkin labuh sikit kalau pakai flat. Dengan wedges ok, atau boleh potong sikit."
+   },
+   {
+    "from": "customer",
+    "text": "hmm ok. nnt i decide"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0019",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hi, nak tanya. Benang ada jual baju melayu tak? Ingat nak sedondon dengan suami untuk kenduri nanti."
+   },
+   {
+    "from": "staff",
+    "text": "Hi sis! Maaf ye, baju melayu kami tak jual. Yang unisex ada Aira Linen Shirt, tapi tu kemeja biasa je, bukan baju melayu."
+   },
+   {
+    "from": "customer",
+    "text": "Hmm kemeja tak kena la utk kenduri.. takpe la, terima kasih ya."
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0020",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "hihi. 159cm 74kg. XL ke XXL? rasa mcm tgh2"
+   },
+   {
+    "from": "staff",
+    "text": "Hi sis! Kurung Seri ni fitted kat dada & pinggang, kalau antara saiz ambil yang besar. So XXL ye."
+   },
+   {
+    "from": "customer",
+    "text": "ok. XXL dada brp"
+   },
+   {
+    "from": "staff",
+    "text": "Ukuran baju XXL: dada 118cm, pinggang 106cm, panjang baju 104cm."
+   },
+   {
+    "from": "customer",
+    "text": "ok dah order XXL dusty pink + bawal sekali",
+    "gap_minutes": 88
+   },
+   {
+    "from": "staff",
+    "text": "Terima kasih sis! Order {ORDER_ID} dapat free shipping sebab lebih RM150 😊 Kami pos esok, tracking nanti kami WhatsApp."
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0021",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "bust 90 waist 74, aira linen shirt nak size apa? need to know fast, nak checkout before lunch"
+   },
+   {
+    "from": "staff",
+    "text": "Hi sis! M ye. Bust 90 masuk M (88–93cm)."
+   },
+   {
+    "from": "customer",
+    "text": "M tu x oversized sgt ke? sy nak tuck in pakai office, x nak nampak kembang"
+   },
+   {
+    "from": "staff",
+    "text": "Aira ni relaxed fit, bahu jatuh, dada baju M 114cm. Tuck in nampak macam mana tu kejap sy tanya Hana ye."
+   },
+   {
+    "from": "customer",
+    "text": "alaa x sempat la sis, kejap lg ada meeting. x yakin la, next time je la"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0022",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "ada free shipping tak? 😊"
+   },
+   {
+    "from": "staff",
+    "text": "Hi sis! Free shipping untuk Semenanjung kalau total RM150 ke atas. Bawah tu caj RM8."
+   },
+   {
+    "from": "customer",
+    "text": "alaa sy nak beli satu bawal je 🥲"
+   },
+   {
+    "from": "customer",
+    "text": "kalau ambik 2 pun x sampai RM150 kan haha"
+   },
+   {
+    "from": "staff",
+    "text": "Haha betul sis, kena campur dengan item lain baru lepas 😅 Tapi RM8 tu flat je, sampai N9 dalam 2–4 hari bekerja."
+   },
+   {
+    "from": "customer",
+    "text": "ok takpe la. warna hitam ada stok kan?"
+   },
+   {
+    "from": "staff",
+    "text": "Ada sis, hitam memang ada 👍"
+   },
+   {
+    "from": "customer",
+    "text": "nak cepat skit, kalau order skrg hari ni pos ke?"
+   },
+   {
+    "from": "staff",
+    "text": "Cut-off kami 12 tengah hari sis, sekarang dah ngam2 12 😅 Kalau bayar lepas 12, kami pos esok."
+   },
+   {
+    "from": "customer",
+    "text": "ok sy order skrg!"
+   },
+   {
+    "from": "customer",
+    "text": "dah bayar, {ORDER_ID} 🙏 alamak lepas 12 sikit",
+    "gap_minutes": 22
+   },
+   {
+    "from": "staff",
+    "text": "Hehe lepas sikit je sis, kami pos esok pagi ye. Tracking nanti sy WhatsApp 😊"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0023",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hi sis, I'm 152cm and 47kg. For the Santai tee which size ah? Don't want it too baggy, normal fit can already."
+   },
+   {
+    "from": "staff",
+    "text": "Hi! For a regular fit, size S. The tee runs big so normally we say go one size down, and S is the smallest we have. It'll still be a bit relaxed on you."
+   },
+   {
+    "from": "customer",
+    "text": "S chest how much ah? All my other tees quite fitted one, scared this one swallow me"
+   },
+   {
+    "from": "staff",
+    "text": "S chest 112cm, length 70cm. It's a boxy cut, so it won't hug the body."
+   },
+   {
+    "from": "customer",
+    "text": "Hmm ok lah, let me think about it first. Thanks sis"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0024",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Kaftan Damai tu kalau pakai seharian kat majlis, renyuk tak? Kain dia nipis ke? Takut nampak bayang bila kena lampu."
+   },
+   {
+    "from": "staff",
+    "text": "Hi sis! Kain dia rayon crepe, opaque, tak nampak bayang 👍 Pasal renyuk tu kejap sy tanya Hana ye."
+   },
+   {
+    "from": "customer",
+    "text": "Ok. Warna plum pun opaque jugak ke? Dalam gambar nampak macam berkilat sikit."
+   },
+   {
+    "from": "staff",
+    "text": "Sis, Hana kata semua warna kaftan opaque, plum pun sama macam teal & hitam. Kain dia bukan linen, so tak senang renyuk macam linen. Lepas basuh sidai terus je.",
+    "gap_minutes": 25
+   },
+   {
+    "from": "customer",
+    "text": "Hmm tapi saya still rasa tak pasti la kalau tak tengok sendiri. Takpe la, terima kasih ya."
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0025",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Assalamualaikum kak 😊 nk tanya parcel sy x smpai lg, order {ORDER_ID} hari khamis lepas. Ada tracking no tak?"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam sis Amirah, maaf ye, mesej semalam masuk lepas pukul 6, baru sempat balas 🙏 Parcel sis kami pos Jumaat 13 Nov. Sy dah check tracking, pagi ni status dia out for delivery, insyaAllah sampai hari ni."
+   },
+   {
+    "from": "staff",
+    "text": "[screenshot: courier tracking page, status Out for Delivery]"
+   },
+   {
+    "from": "customer",
+    "text": "alhamdulillah 🥰 tq kak. sy x perasan tracking dlm WhatsApp hari tu"
+   },
+   {
+    "from": "customer",
+    "text": "dah sampai! cantik skirt tu 💕",
+    "gap_minutes": 300
+   },
+   {
+    "from": "staff",
+    "text": "Yeay alhamdulillah! Enjoy sis 😊"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0026",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hi, my bust is 97, waist 81, hip 105. Which size for the Skirt Alun ah, M or L? Confused already"
+   },
+   {
+    "from": "staff",
+    "text": "Hi sis! Apologies, your message came in after our chat hours 🙏 For the skirt we go by waist. Waist 81 is L (78–84cm), and your hip 105 is also L, so L is perfect. Elastic back, relaxed 78cm, stretches to 89cm."
+   },
+   {
+    "from": "customer",
+    "text": "Not M ah? My friend said this type of skirt can size down one"
+   },
+   {
+    "from": "staff",
+    "text": "I wouldn't size down for this one sis. M only stretches to 83cm, so at waist 81 it'll feel snug when you sit. L is the safer pick."
+   },
+   {
+    "from": "customer",
+    "text": "Ok lah, trust you. Ordering the dusty pink in L now"
+   },
+   {
+    "from": "customer",
+    "text": "Done, {ORDER_ID}",
+    "gap_minutes": 23
+   },
+   {
+    "from": "staff",
+    "text": "Thank you sis! Paid before 12 so it goes out today 😊"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0027",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Salam sis. Sy tgh tgk santai tee, sblm order nk tanya kalau saiz x ngam boleh tukar x? Atau refund? Cepat sikit ye sis, nak order esok pagi"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam sis Iman, maaf baru balas 🙏 Boleh tukar saiz/warna dalam 7 hari lepas terima, asalkan tak pakai, tak basuh dan tag tak buang. Pos balik sis tanggung, kami hantar yang baru free. Refund cuma untuk item rosak. Santai Tee tu oversized ye, kalau nak fit biasa turun satu saiz."
+   },
+   {
+    "from": "customer",
+    "text": "Ok faham. Dah order tee M hitam tadi, tq sis",
+    "gap_minutes": 102
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0028",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "hello!! omg finally found a linen shirt that looks this nice 😍😍"
+   },
+   {
+    "from": "customer",
+    "text": "but the white one see thru or not ah?? wan wear to work n my office damn bright"
+   },
+   {
+    "from": "customer",
+    "text": "hellooo anyone there 🙈",
+    "gap_minutes": 15
+   },
+   {
+    "from": "staff",
+    "text": "Hello Shalini! Sorry for the wait, a bit hectic this morning 🙏 The white Aira is slightly sheer, it's a linen-cotton blend. Under bright office lights you'll see a little, so a nude camisole under it helps."
+   },
+   {
+    "from": "staff",
+    "text": "If you want zero see-through, sand, sage and navy are all opaque, no inner needed 😊"
+   },
+   {
+    "from": "customer",
+    "text": "aiyo i dun like wear inner leh so hot"
+   },
+   {
+    "from": "customer",
+    "text": "sand is like beige rite? got pic in daylight or not"
+   },
+   {
+    "from": "staff",
+    "text": "[photo: sand Aira shirt on a hanger by the window, daylight]"
+   },
+   {
+    "from": "staff",
+    "text": "Yes, a warm beige. Goes with almost everything, and fully opaque."
+   },
+   {
+    "from": "customer",
+    "text": "wahh nice!! ok sand it is. i always L for shirts so L ok rite"
+   },
+   {
+    "from": "staff",
+    "text": "If L is your usual, L is good. It's a relaxed fit, and if you're ever between sizes take the smaller one."
+   },
+   {
+    "from": "customer",
+    "text": "ok done order!! {ORDER_ID} cant wait 🥳 tq sis",
+    "gap_minutes": 11
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0029",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "salam kak aira tu sy biasa S kdg M x tau nk amik mn"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam sis 😊 Aira ni relaxed fit, bahu jatuh. Kalau antara S dan M, ambil S. Dada baju S dah 108cm, longgar cantik."
+   },
+   {
+    "from": "customer",
+    "text": "ok S. warna sage"
+   },
+   {
+    "from": "customer",
+    "text": "bawal cream tu jarang x"
+   },
+   {
+    "from": "staff",
+    "text": "Bawal cream tu warna cerah, so jarang sikit. Elok pakai dengan inner ye sis."
+   },
+   {
+    "from": "customer",
+    "text": "ok xpe sy ada inner. dh order shirt S sage + 2 bawal cream {ORDER_ID} tq kak",
+    "gap_minutes": 13
+   },
+   {
+    "from": "staff",
+    "text": "Terima kasih sis Balqis! 💕 Hari ni jugak kami pos."
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0030",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Assalamualaikum. Sy tinggi 149cm, berat 50kg. Seluar Lepak ni sy rasa antara S dgn M. Mana satu lebih sesuai ya?"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam sis 😊 Untuk Lepak pants, kalau antara dua saiz kami cadangkan ambil yang besar, jadi saiz M. Pinggang M 72cm, boleh regang sampai 83cm sebab bahagian belakang elastik."
+   },
+   {
+    "from": "customer",
+    "text": "Terima kasih. Panjang dia macam mana ya? Sy agak rendah."
+   },
+   {
+    "from": "staff",
+    "text": "Panjang M 98cm. Untuk 149cm dia akan labuh sampai cecah lantai, jadi sis mungkin perlu potong sikit kat kedai jahit, atau pakai dengan kasut bertumit."
+   },
+   {
+    "from": "customer",
+    "text": "Baik, sy dah order saiz M warna olive. Terima kasih banyak ya.",
+    "gap_minutes": 37
+   },
+   {
+    "from": "staff",
+    "text": "Sama-sama sis! Order {ORDER_ID} kami pos esok pagi ye, tracking kami WhatsApp 😊"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0031",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hello kak, sy kat Miri. Boleh pos ke Sarawak tak?"
+   },
+   {
+    "from": "staff",
+    "text": "Hello sis Izzati! Boleh 😊 Kami pos ke seluruh Malaysia."
+   },
+   {
+    "from": "customer",
+    "text": "brp caj pos dia? n brp hari smpai"
+   },
+   {
+    "from": "staff",
+    "text": "Sabah, Sarawak & Labuan caj RM15, sampai dalam 4–7 hari bekerja. Lepas pos, tracking kami hantar by WhatsApp."
+   },
+   {
+    "from": "customer",
+    "text": "lama jugak ye 4-7 hari.. sy nak pakai utk event 28hb"
+   },
+   {
+    "from": "staff",
+    "text": "Kalau order hari ni, sebab dah lepas 12 tengah hari kami pos esok (Jumaat). 4–7 hari bekerja tu jatuh antara Khamis 26hb sampai Selasa 1 Dis. Jadi ada chance sempat, tapi sy tak berani janji 🙏"
+   },
+   {
+    "from": "customer",
+    "text": "hmm free shipping x utk Sarawak kalau beli byk?"
+   },
+   {
+    "from": "staff",
+    "text": "Yang free tu Semenanjung je sis, bila total RM150 ke atas. Sarawak tetap RM15 berapa pun total dia."
+   },
+   {
+    "from": "customer",
+    "text": "ok... sy fikir dulu la kak. takut x smpai on time"
+   },
+   {
+    "from": "staff",
+    "text": "Takpe sis, kalau nak tanya apa2 lagi mesej je ya 😊"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0032",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Assalamualaikum kak 😊 warna dusty pink dgn sage tu kalau real mmg sama mcm dlm gmbr ke? takut beli nanti lain warna 🙈"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam sis! Ni gambar real bawal dusty pink & sage, sy ambil tadi tepi tingkap, takde filter 😊 Mungkin lain sikit ikut skrin phone, tapi lebih kurang macam ni la."
+   },
+   {
+    "from": "staff",
+    "text": "[photo: dusty pink and sage bawal folded side by side in daylight]"
+   },
+   {
+    "from": "customer",
+    "text": "ooo cantiknya 😍 sage tu lagi lembut dari gmbr website. ok tq kak!"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0033",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Salam. kurung L tu ketat kat dada. nk tukar XL blh? tag ada lg, x pakai"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam sis Batrisyia 🙏 Boleh. Kurung Seri ni potongan fitted, kalau ragu2 memang elok naik satu saiz. Exchange dalam 7 hari dari tarikh terima: sis pos balik yang L (postage sis tanggung), kami pos XL dusty pink free. Bawal tak perlu hantar ye. Sy WhatsApp alamat return sekarang."
+   },
+   {
+    "from": "customer",
+    "text": "ok tq"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0034",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "salam admin sy content creator modest fashion ada 12k followers kat ig ni"
+   },
+   {
+    "from": "customer",
+    "text": "nk propose collab sy buat 1 reel + 3 stories utk kurung seri in exchange for product interested x"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam sis Amirah, thank you sudi reach out 😊 Boleh share sikit insights account sis? Reach, engagement rate dan lokasi audience."
+   },
+   {
+    "from": "customer",
+    "text": "[screenshot: IG insights, last 30 days, 48.2k accounts reached, 78% women, top location Kuala Lumpur]"
+   },
+   {
+    "from": "customer",
+    "text": "engagement rate around 4.5% majority audience umur 22-34 mostly working women"
+   },
+   {
+    "from": "staff",
+    "text": "Nice, audience sis memang ngam dengan customer kami. Tapi sy kena tengok dulu plan marketing & schedule kami, belum boleh confirm apa2 lagi."
+   },
+   {
+    "from": "customer",
+    "text": "ok product exchange je pun x blh ke x perlu bayar apa2"
+   },
+   {
+    "from": "staff",
+    "text": "Sy faham sis. Sy simpan dulu profile sis, kalau ada slot nanti sy DM terus ya 🙏 Tak boleh janji sekarang."
+   },
+   {
+    "from": "customer",
+    "text": "ok noted sy tunggu ye tq"
+   },
+   {
+    "from": "staff",
+    "text": "Sama2 sis, thank you again! 💕"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0035",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Assalamualaikum. Kurung Seri emerald saiz XS tu tulis habis stok. Bila ada semula?"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam sis 😊 Emerald XS insyaAllah restock esok, Jumaat 20 Nov. Bila dah masuk, sis boleh terus order kat website."
+   },
+   {
+    "from": "customer",
+    "text": "Sy nak pakai utk kenduri Sabtu ni. Kalau order esok, sempat sampai tak?"
+   },
+   {
+    "from": "staff",
+    "text": "Maaf sis, tak sempat 🙏 Kalau stok masuk dan sis bayar sebelum 12 tengah hari esok, kami pos esok jugak, tapi KL ambil 2–4 hari bekerja, jadi paling awal sampai Selasa depan."
+   },
+   {
+    "from": "customer",
+    "text": "Takpe la kalau macam tu. Sy cari pilihan lain dulu. Terima kasih."
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0036",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Assalamualaikum sis 😊 skirt alun dlm story tu cantik! sy 160cm 65kg, rasa between L and XL, which one should i get?"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam sis, sorry lambat, baru on pagi ni 🙏 Skirt ni ikut size chart, kalau between ambil yang besar, so XL. Kalau sis tau ukuran pinggang lagi tepat."
+   },
+   {
+    "from": "customer",
+    "text": "pinggang x sure la sis 😅 but XL ke? takut nnt londeh, never worn XL before 🙈"
+   },
+   {
+    "from": "staff",
+    "text": "XL waist 85cm relaxed, belakang elastik so dia ikut badan. Panjang 92cm."
+   },
+   {
+    "from": "customer",
+    "text": "hmm still risau la. nnt la sy ukur pinggang dulu, tq sis 💕"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0037",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "bust 93.5, pinggang 79, pinggul 102. mcm antara M dgn L.. yg mana satu ye?"
+   },
+   {
+    "from": "staff",
+    "text": "Hi sis, maaf baru balas 🙏 Ambil L. Kurung Seri fitted kat dada & pinggang, kalau antara saiz ambil yang besar. Pinggang & pinggul sis pun masuk L."
+   },
+   {
+    "from": "customer",
+    "text": "hmm L tu nnt nampak besar x kat bahu.. takut la. xpe la dulu tq"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0038",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "slm sis nk tnya klu beli pastu x muat blh tukar x sy xpernah beli kt sini so x brani"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam sis, sorry lambat sikit 🙏 Boleh tukar saiz/warna dalam 7 hari lepas terima. Syarat: tag masih ada, tak pakai & tak basuh. Sis pos balik (postage sis bayar), kami pos yang baru free. Refund takde kecuali barang rosak."
+   },
+   {
+    "from": "customer",
+    "text": "ok la cuba dulu. dh order tee XL hitam ngn bawal navy {ORDER_ID}",
+    "gap_minutes": 31
+   },
+   {
+    "from": "staff",
+    "text": "Terima kasih sis! Hari ni Jumaat dan dah lepas 12, so kami pos Isnin ye 😊"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0039",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hi sis, nk tanya sikit"
+   },
+   {
+    "from": "customer",
+    "text": "tunang sy suka warna dusty pink, tp dia ada sebut sage jugak. warna real dia sama x mcm dlm gambar website?"
+   },
+   {
+    "from": "customer",
+    "text": "sy nk bg surprise so x boleh tanya dia lebih2 haha"
+   },
+   {
+    "from": "staff",
+    "text": "Hi encik, sorry baru balas, Sabtu kami start pukul 10 🙏 Encik tengok bawal ke? Kejap sy mintak Hana snap gambar real."
+   },
+   {
+    "from": "customer",
+    "text": "ha ah bawal. ok tq"
+   },
+   {
+    "from": "staff",
+    "text": "[photo: Bawal Lembut in dusty pink and sage laid flat on a white table, no filter]",
+    "gap_minutes": 18
+   },
+   {
+    "from": "staff",
+    "text": "Ni dia. Lebih kurang macam website, cuma dusty pink tu real dia lagi lembut, macam pink susu. Sage tu hijau keabu-abuan sikit."
+   },
+   {
+    "from": "customer",
+    "text": "ohh pink susu haha. yg mana lagi sesuai utk kulit sawo matang eh? 😅"
+   },
+   {
+    "from": "staff",
+    "text": "Dua2 ok encik. Sy personally rasa dusty pink lagi naik untuk kulit sawo matang."
+   },
+   {
+    "from": "customer",
+    "text": "haha ok noted. nnt sy korek2 dulu dia lagi suka yg mana, pastu sy mesej balik"
+   },
+   {
+    "from": "staff",
+    "text": "Ok encik, kalau dah decide mesej je 👍"
+   }
+  ]
+ },
+ {
+  "id": "clothing-t0040",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "hi sis wat size aira shirt for 152cm 48kg?? xs or s.. dont want it 2 look too big on me"
+   },
+   {
+    "from": "staff",
+    "text": "Hi sis, sorry, only got to this now 🙏 Size S for you. 48kg is S on our chart. It's a relaxed fit, so S already has room (chest 108cm)."
+   },
+   {
+    "from": "customer",
+    "text": "hmm but wouldnt xs b less baggy? im quite small frame"
+   },
+   {
+    "from": "staff",
+    "text": "XS is for about 40–46kg, so S is the right one for you. The relaxed cut will look loose, not oversized."
+   },
+   {
+    "from": "customer",
+    "text": "ok fine S it is lol. just ordered the sage one {ORDER_ID}",
+    "gap_minutes": 100
+   },
+   {
+    "from": "staff",
+    "text": "Thank you sis! Today's Saturday so it'll go out on Monday. Tracking will come by WhatsApp 😊"
+   }
+  ]
+ }
+]

@@ -1,0 +1,70 @@
+{
+  "how_to_use": "As for the cake pack.",
+  "info:size_guide": {
+    "patch_types": [
+      "add_info_block",
+      "add_faq"
+    ],
+    "target_any": [
+      "product:<ask_product>",
+      "category:<ask_product_category>"
+    ],
+    "must_cite": [
+      "catalog:size_chart"
+    ],
+    "must_cite_any": [
+      "catalog:<ask_product>.attributes",
+      "catalog:<ask_product>.attributes.fit_note",
+      "catalog:<ask_product>.attributes.size_rule",
+      "catalog:<ask_product>.attributes.garment_measurements"
+    ],
+    "note": "A store-wide tip that cites only the size chart does not resolve asks about C01, C05 or C07, whose size_rule differs from the general tip."
+  },
+  "info:fabric": {
+    "patch_types": [
+      "add_info_block",
+      "add_faq"
+    ],
+    "target_any": [
+      "product:<ask_product>"
+    ],
+    "must_cite_any": [
+      "catalog:<ask_product>.attributes.fabric",
+      "catalog:<ask_product>.attributes.sheerness",
+      "catalog:<ask_product>.attributes"
+    ]
+  },
+  "faq:exchange": {
+    "patch_types": [
+      "add_faq",
+      "add_notice"
+    ],
+    "target_any": [
+      "store",
+      "product:*"
+    ],
+    "must_cite": [
+      "policy:POL-EXCHANGE"
+    ]
+  },
+  "faq:shipping": {
+    "patch_types": [
+      "add_faq",
+      "add_notice"
+    ],
+    "target_any": [
+      "store",
+      "product:*"
+    ],
+    "must_cite": [
+      "policy:POL-SHIPPING"
+    ]
+  },
+  "demand_gap:*": {
+    "never": true,
+    "route": "merchant_inbox"
+  },
+  "none:*": {
+    "never": true
+  }
+}

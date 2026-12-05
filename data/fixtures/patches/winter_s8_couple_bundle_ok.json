@@ -1,0 +1,54 @@
+{
+  "pack": "winter",
+  "description": "S8: 'Couple Set' bundle (2 Warm tops, 1 pair Warm leggings, 1 pair Men's Long Johns) at RM179 (items RM196; 88% = RM172.48).",
+  "patches": [
+    {
+      "id": "wC1",
+      "type": "add_bundle",
+      "target": "store",
+      "payload": {
+        "id": "bundle-couple",
+        "name": "Couple Set (2 Warm tops + leggings + long johns)",
+        "items": [
+          {
+            "product_id": "W01",
+            "quantity": 2,
+            "selections": {
+              "grade": "warm"
+            }
+          },
+          {
+            "product_id": "W04",
+            "quantity": 1,
+            "selections": {
+              "grade": "warm"
+            }
+          },
+          {
+            "product_id": "W05",
+            "quantity": 1,
+            "selections": {
+              "grade": "warm"
+            }
+          }
+        ],
+        "price": 179.0
+      },
+      "sourceRefs": [
+        "catalog:W01",
+        "catalog:W04",
+        "catalog:W05"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "needs_approval",
+    "violations": [
+      {
+        "rule": "needs_approval",
+        "token": "patch:add_bundle"
+      }
+    ],
+    "note": null
+  }
+}

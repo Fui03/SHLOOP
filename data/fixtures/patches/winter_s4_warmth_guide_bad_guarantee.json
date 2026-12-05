@@ -1,0 +1,45 @@
+{
+  "pack": "winter",
+  "description": "S4 candidate that overclaims: guaranteed warmth in Hokkaido at -15°C.",
+  "patches": [
+    {
+      "id": "wG2",
+      "type": "add_info_block",
+      "target": "product:B03",
+      "payload": {
+        "id": "ib-warmth-bad",
+        "title": "Ready for anything",
+        "text": "Upgrade both tops to Extra Warm and you're guaranteed warm in Hokkaido, even at -15°C. You won't feel cold!",
+        "sourceRefs": [
+          "catalog:warmth_grades"
+        ]
+      },
+      "sourceRefs": [
+        "catalog:warmth_grades"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "fail",
+    "violations": [
+      {
+        "rule": "claims_violation",
+        "claim": "warmth",
+        "phrases": [
+          "guaranteed",
+          "won't feel cold"
+        ]
+      },
+      {
+        "rule": "text_not_supported_by_cited_source",
+        "number": "-15°C"
+      },
+      {
+        "rule": "claims_violation",
+        "claim": "warmth",
+        "missing": "the word 'guide'"
+      }
+    ],
+    "note": null
+  }
+}

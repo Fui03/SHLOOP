@@ -1,0 +1,94 @@
+{
+  "id": "winter",
+  "name": "Kabus Travel Wear",
+  "tagline": "Thermals and winter layers for Malaysians heading somewhere cold",
+  "kind": "apparel",
+  "country": "MY",
+  "city": "Puchong",
+  "state": "Selangor",
+  "story": "Started in 2022 by Joanne Tan after her own first winter trip to Seoul, when she couldn't find thermals that fit Malaysian bodies or budgets. Sells online (own website and a marketplace store) and from a small showroom above a Puchong shoplot. Busiest from October to January, when families and friends fly to Japan, Korea, China, Turkey and Europe for the year-end school holidays.",
+  "pickup_details": {
+    "area": "Bandar Puteri Puchong",
+    "description": "First-floor showroom above a row of shoplots in Bandar Puteri Puchong. Try-on room for jackets and thermals; most stock is packed in the back room.",
+    "parking": "Open-air parking in front of the shoplots, paid with the council parking app. Easy before 6pm; tight on Saturday afternoons.",
+    "arrival": "Self-pickup orders are usually ready within 2 hours of payment; we WhatsApp you when they're ready."
+  },
+  "website": "https://kabus.example",
+  "marketplace_store": "Kabus Travel Wear (official store on a Malaysian marketplace app)",
+  "currency": "MYR",
+  "currency_symbol": "RM",
+  "timezone": "Asia/Kuala_Lumpur",
+  "founded_year": 2022,
+  "opening_hours": {
+    "showroom": "Mon–Sat 11:00–19:00; closed Sunday and public holidays",
+    "online_orders": "24/7 on the website and the marketplace store",
+    "dispatch": "Mon–Sat. Orders paid by 2pm (Mon–Fri) or 12pm (Sat) are dispatched the same day.",
+    "chat_replies": "Mon–Sat 10:00–19:00. From 15 Nov to 31 Dec also Sunday 12:00–17:00. Joanne sometimes answers late in the evening."
+  },
+  "channels": [
+    {
+      "id": "whatsapp",
+      "label": "WhatsApp Business",
+      "note": "Main chat channel. Every product page on the website has a 'Chat on WhatsApp' button that opens it with the product prefilled. Also used for manual orders paid by payment link."
+    },
+    {
+      "id": "marketplace_chat",
+      "label": "Marketplace chat",
+      "note": "Chat inside the marketplace app. Buyers often send a product card first. The marketplace sends its own automatic greeting."
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram DM",
+      "note": "Mostly from people who saw a reel, a story or a creator's post; no product page context."
+    },
+    {
+      "id": "web_chat",
+      "label": "Website chat widget",
+      "note": "Opened from a page on the website; the page is recorded with the thread."
+    }
+  ],
+  "sales_channels": [
+    {
+      "id": "website",
+      "label": "Own website",
+      "note": "Shopify-style store; the pages in catalog.json are this website's pages."
+    },
+    {
+      "id": "marketplace",
+      "label": "Marketplace store",
+      "note": "Same products and prices; the marketplace runs its own vouchers and shipping. Order notes are a free-text field."
+    },
+    {
+      "id": "whatsapp_order",
+      "label": "WhatsApp order",
+      "note": "Staff key in the order and send a payment link. Used for custom requests and group orders."
+    }
+  ],
+  "team": [
+    {
+      "id": "joanne",
+      "name": "Joanne",
+      "role": "owner",
+      "covers_chats": "Evenings after 21:00 on some days, and anything staff escalate; does the buying, the marketplace campaigns and the money"
+    },
+    {
+      "id": "aiman",
+      "name": "Aiman",
+      "role": "customer service and packing, full-time",
+      "covers_chats": "Mon–Fri 10:00–19:00 (also packs orders between chats)"
+    },
+    {
+      "id": "kavitha",
+      "name": "Kavitha",
+      "role": "customer service, part-time",
+      "covers_chats": "Saturday 10:00–19:00; Sunday 12:00–17:00 from 15 Nov"
+    }
+  ],
+  "invoicing": "Receipts are emailed automatically. Company invoices for group orders on request; e-invoice (MyInvois) not available yet.",
+  "traffic_profile": {
+    "note": "Approximate, from events.json and orders.json. The website gets about 1,200–1,500 sessions a day in late October, rising to 4,500+ a day in late November and 7,000–9,000 on 11.11 and Black Friday. About 2.3% of website sessions end in an order and about 71% of carts are abandoned.",
+    "orders_per_day": "about 50–60 a day in late October, 150–170 a day in late November, 250–300 on 11.11 and Black Friday (all sales channels; roughly 58% website, 35% marketplace, 7% WhatsApp payment links)",
+    "chats_per_day": "about 18 a day in late October, 32–40 a day in late November, across WhatsApp, marketplace chat, Instagram and website chat",
+    "average_order_value_myr": "about 125"
+  }
+}

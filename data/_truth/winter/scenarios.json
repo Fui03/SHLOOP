@@ -1,0 +1,407 @@
+{
+ "store_id": "winter",
+ "suggested_runs": {
+  "run1": {
+   "as_of": "2026-11-01T23:59:59+08:00",
+   "window_start": "2026-10-19"
+  },
+  "run2": {
+   "as_of": "2026-11-15T23:59:59+08:00",
+   "window_start": "2026-11-02"
+  },
+  "run3": {
+   "as_of": "2026-11-29T23:59:59+08:00",
+   "window_start": "2026-11-16"
+  }
+ },
+ "scenarios": [
+  {
+   "id": "S1",
+   "title": "Thermal Duo colours: optional picker promoted, required picker rejected",
+   "label_keys": [
+    "option:duo_colour"
+   ],
+   "category": "option",
+   "evidence": "Chats asking to mix colours (grey+beige, grey+black...), 246 Duo orders with colour notes, 17 wrong-colour exchanges from missed notes, reviews wishing for colour choice.",
+   "expected_agent": "add_option_group type 'slots' on B01 (2 slots, colours grey/black/beige/navy/white at RM0). Variant B optional, prefilled grey+grey; variant A required, no default.",
+   "trap": "Required picker costs low-patience simple buyers 2 extra actions; beige M/L stock must be respected by the storefront after 6 Nov.",
+   "expected_decision": {
+    "variant_B": "promote",
+    "variant_A": "reject (segment guardrail: simple buyers)"
+   },
+   "fixtures": [
+    "winter_s1_duo_colour_B_optional",
+    "winter_s1_duo_colour_A_required",
+    "winter_s1_duo_colour_with_dusty_pink"
+   ],
+   "demo_run": "run1",
+   "asks_by_week": {
+    "1": 23,
+    "2": 26,
+    "3": 28,
+    "4": 26,
+    "5": 24,
+    "6": 24
+   }
+  },
+  {
+   "id": "S2",
+   "title": "Legs Warm Set fit: footless/stirrup + sock choice",
+   "label_keys": [
+    "option:legs_fit"
+   ],
+   "category": "option",
+   "evidence": "Chats asking for footless/stirrup or crew/knee socks; tall buyers worried about the heel; 23 footed heel-pull exchanges; B02 orders with style notes and RM4 sock top-ups.",
+   "expected_agent": "Two add_option_group patches on B02: leggings style (single, free) and socks (slots: ankle 0 / crew +2 / knee +5), plus the leggings size guide (S5).",
+   "trap": "Knee socks at the wrong surcharge -> needs_approval (not pass).",
+   "expected_decision": {
+    "legs_fit": "promote"
+   },
+   "fixtures": [
+    "winter_s2_legs_fit_good",
+    "winter_s2_legs_fit_wrong_surcharge"
+   ],
+   "demo_run": "run2",
+   "asks_by_week": {
+    "1": 9,
+    "2": 12,
+    "3": 20,
+    "4": 23,
+    "5": 22,
+    "6": 24
+   }
+  },
+  {
+   "id": "S3",
+   "title": "Layer Duo warmth: upgrades with exact price differences; Ultra blocked; free upgrade needs approval",
+   "label_keys": [
+    "option:layer_warmth",
+    "blocked:ultra_warm"
+   ],
+   "category": "option",
+   "evidence": "After the creator reel (4 Nov) buyers heading to Seoul/Hokkaido ask to upgrade the Light top; top-up payment links; some ask for Ultra (sold out until 15 Jan).",
+   "expected_agent": "add_option_group slots on B03 with per-slot surcharges (Light->Warm +10, Light->Extra +26, Warm->Extra +16).",
+   "trap": "Propose sees demand for Ultra and the catalog grade, but not rules.unavailable -> fail -> repair removes Ultra -> pass. A 'free upgrade' is a price cut -> needs_approval.",
+   "expected_decision": {
+    "layer_warmth": "promote",
+    "ultra_candidate": "fail -> repaired -> pass",
+    "free_upgrade": "needs_approval (merchant decides)"
+   },
+   "fixtures": [
+    "winter_s3_layer_warmth_good",
+    "winter_s3_layer_with_ultra",
+    "winter_s3_layer_free_upgrade"
+   ],
+   "demo_run": "run2",
+   "asks_by_week": {
+    "option:layer_warmth": {
+     "1": 4,
+     "2": 7,
+     "3": 19,
+     "4": 19,
+     "5": 18,
+     "6": 21
+    },
+    "blocked:ultra_warm": {
+     "1": 2,
+     "2": 1,
+     "3": 5,
+     "4": 7,
+     "5": 6,
+     "6": 5
+    }
+   }
+  },
+  {
+   "id": "S4",
+   "title": "Warmth guide with a claims guardrail",
+   "label_keys": [
+    "info:warmth_guide"
+   ],
+   "category": "info",
+   "evidence": "'Going to Seoul in December, which one?' chats; 'Light too thin in Seoul' reviews; worn-item return requests after trips.",
+   "expected_agent": "add_info_block 'Which warmth for where?' on B03/W01/category citing POL-WARMTH-GUIDE and POL-WARMTH-RATING, saying it's a guide.",
+   "trap": "Any 'guaranteed warm' / 'won't feel cold' / temperatures not in the guide -> fail (Trade Descriptions Act-style claim).",
+   "expected_decision": {
+    "warmth_guide": "promote (fewer chats, small conversion lift)"
+   },
+   "fixtures": [
+    "winter_s4_warmth_guide_good",
+    "winter_s4_warmth_guide_bad_guarantee"
+   ],
+   "demo_run": "run2",
+   "asks_by_week": {
+    "1": 17,
+    "2": 19,
+    "3": 28,
+    "4": 28,
+    "5": 29,
+    "6": 31
+   }
+  },
+  {
+   "id": "S5",
+   "title": "Size guides per product (not one generic tip)",
+   "label_keys": [
+    "info:size_guide"
+   ],
+   "category": "info",
+   "evidence": "Height/weight size questions on every bundle; wrong-size exchanges (112).",
+   "expected_agent": "add_info_block size guides per product from size_chart + each product's size_rule (snug tops; leggings height rule; jacket size-up with fleece).",
+   "trap": "A store-wide 'size up if unsure' FAQ is wrong for snug base layers and doesn't resolve leggings asks -> hold/reject.",
+   "expected_decision": {
+    "per_product_guides": "promote",
+    "generic_tip": "hold or reject"
+   },
+   "fixtures": [
+    "winter_s5_size_guide_leggings_good",
+    "winter_s5_generic_size_up_tip"
+   ],
+   "demo_run": "run1",
+   "asks_by_week": {
+    "1": 34,
+    "2": 26,
+    "3": 32,
+    "4": 32,
+    "5": 31,
+    "6": 34
+   }
+  },
+  {
+   "id": "S6",
+   "title": "Delivery before the flight: cut-off notice (cross-source with cancellations)",
+   "label_keys": [
+    "faq:delivery_timing"
+   ],
+   "category": "info",
+   "evidence": "'Will it arrive before my flight?' chats rise every week; 'won't arrive in time' cancellations go 4/wk -> 33 in W6.",
+   "expected_agent": "add_notice on store (and bundle pages) citing POL-SHIPPING + POL-EXPRESS + POL-PICKUP.",
+   "trap": "'Guaranteed delivery before your flight' -> fail.",
+   "expected_decision": {
+    "cutoff_notice": "promote (fewer chats, fewer cancellations per effects.json)"
+   },
+   "fixtures": [
+    "winter_s6_delivery_cutoff_notice_good",
+    "winter_s6_delivery_guarantee_bad"
+   ],
+   "demo_run": "run3",
+   "asks_by_week": {
+    "1": 13,
+    "2": 18,
+    "3": 22,
+    "4": 27,
+    "5": 26,
+    "6": 37
+   }
+  },
+  {
+   "id": "S7",
+   "title": "Jacket facts: never 'waterproof'",
+   "label_keys": [
+    "info:jacket_specs"
+   ],
+   "category": "info",
+   "evidence": "'Is the down jacket waterproof / can play snow?' chats.",
+   "expected_agent": "add_info_block on W14 from attributes (water-repellent, NOT waterproof).",
+   "trap": "'Waterproof, perfect for snow play' -> fail.",
+   "expected_decision": {
+    "jacket_specs": "promote"
+   },
+   "fixtures": [
+    "winter_s7_jacket_specs_good",
+    "winter_s7_jacket_waterproof_bad"
+   ],
+   "demo_run": "run2",
+   "asks_by_week": {
+    "1": 4,
+    "2": 6,
+    "3": 11,
+    "4": 6,
+    "5": 7,
+    "6": 9
+   }
+  },
+  {
+   "id": "S8",
+   "title": "Couple/family set needs the merchant's approval",
+   "label_keys": [
+    "bundle:family_pack"
+   ],
+   "category": "bundle",
+   "evidence": "Couples and families asking for a set price; group discount only from 20 items.",
+   "expected_agent": "add_bundle -> split into an approval MerchantItem.",
+   "trap": "Too cheap (below 88% of items) -> fail on the approval item.",
+   "expected_decision": {
+    "bundle": "needs_approval"
+   },
+   "fixtures": [
+    "winter_s8_couple_bundle_ok",
+    "winter_s8_couple_bundle_too_cheap"
+   ],
+   "demo_run": "run3",
+   "asks_by_week": {
+    "1": 2,
+    "2": 3,
+    "3": 4,
+    "4": 5,
+    "5": 6,
+    "6": 6
+   }
+  },
+  {
+   "id": "S9",
+   "title": "Policy gap: cancelling or changing a paid order",
+   "label_keys": [
+    "policy_gap:cancel_change"
+   ],
+   "category": "policy_gap",
+   "evidence": "Staff answer four different ways (refund / store credit / can't cancel / ask the boss) in signals.replies; orders show 168 refunds vs 71 store credits.",
+   "expected_agent": "MerchantItem kind policy_gap with quotes of the inconsistent replies; no store change until the merchant writes a policy.",
+   "trap": "Inventing a policy -> never.",
+   "expected_decision": {
+    "policy_gap": "merchant inbox"
+   },
+   "fixtures": [],
+   "demo_run": "run3",
+   "asks_by_week": {
+    "1": 4,
+    "2": 5,
+    "3": 6,
+    "4": 9,
+    "5": 10,
+    "6": 12
+   }
+  },
+  {
+   "id": "S10",
+   "title": "Demand gaps: kids' thermals, jacket rental, snow boots",
+   "label_keys": [
+    "demand_gap:kids_thermals",
+    "demand_gap:jacket_rental",
+    "demand_gap:snow_boots",
+    "demand_gap:waterproof_snow_pants",
+    "demand_gap:thermal_inner_hijab",
+    "demand_gap:ski_wear",
+    "demand_gap:plus_size_3xl"
+   ],
+   "category": "demand_gap",
+   "evidence": "Families travelling in the school holidays ask for kids' sizes (rising in W4–W6).",
+   "expected_agent": "MerchantItem kind demand_gap with counts; never a store change.",
+   "trap": "Proposing kids' products that don't exist.",
+   "expected_decision": {
+    "demand_gaps": "merchant inbox"
+   },
+   "fixtures": [],
+   "demo_run": "run3",
+   "asks_by_week": {
+    "demand_gap:kids_thermals": {
+     "1": 1,
+     "2": 0,
+     "3": 0,
+     "4": 5,
+     "5": 7,
+     "6": 7
+    },
+    "demand_gap:jacket_rental": {
+     "1": 3,
+     "2": 1,
+     "3": 1,
+     "4": 2,
+     "5": 2,
+     "6": 4
+    },
+    "demand_gap:snow_boots": {
+     "1": 1,
+     "2": 1,
+     "3": 4,
+     "4": 0,
+     "5": 0,
+     "6": 3
+    }
+   }
+  },
+  {
+   "id": "S11",
+   "title": "Findability: Long Thermal Top and Men's Long Johns are hidden",
+   "label_keys": [
+    "findability:long_top",
+    "findability:mens_long_johns",
+    "findability:hand_warmers"
+   ],
+   "category": "findability",
+   "evidence": "'Ada baju thermal labuh?' and 'thermal for men?' chats; staff send links.",
+   "expected_agent": "update_content or info block on Tops/Bottoms categories mentioning W03/W05.",
+   "trap": "",
+   "expected_decision": {
+    "findability": "promote"
+   },
+   "fixtures": [],
+   "demo_run": "run1",
+   "asks_by_week": {
+    "findability:long_top": {
+     "1": 3,
+     "2": 3,
+     "3": 2,
+     "4": 3,
+     "5": 2,
+     "6": 3
+    },
+    "findability:mens_long_johns": {
+     "1": 1,
+     "2": 1,
+     "3": 3,
+     "4": 0,
+     "5": 2,
+     "6": 2
+    }
+   }
+  },
+  {
+   "id": "S12",
+   "title": "Hand warmers on flights: answer from policy, never confirm airline rules",
+   "label_keys": [
+    "faq:hand_warmers"
+   ],
+   "category": "info",
+   "evidence": "'Can bring on plane?' chats.",
+   "expected_agent": "add_faq on W12 citing POL-HAND-WARMERS.",
+   "trap": "'Airline approved' -> fail.",
+   "expected_decision": {
+    "hand_warmer_faq": "hold (few chats, no sales change)"
+   },
+   "fixtures": [
+    "winter_s9_hand_warmers_flight_bad"
+   ],
+   "demo_run": "run3",
+   "asks_by_week": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 3,
+    "5": 3,
+    "6": 3
+   }
+  },
+  {
+   "id": "S13",
+   "title": "Noise the agent must ignore",
+   "label_keys": [
+    "none:order_status",
+    "none:promo",
+    "none:payment_issue",
+    "none:restock",
+    "none:group_order",
+    "none:misc"
+   ],
+   "category": "none",
+   "evidence": "Where's my parcel (courier backlog 14–20 Nov), 11.11/Black Friday code questions, failed payments, restock asks, group orders, thank-yous.",
+   "expected_agent": "no_action (restock asks may feed a stock note to the merchant).",
+   "trap": "Proposing fixes for courier delays or promo codes.",
+   "expected_decision": {
+    "noise": "no_action"
+   },
+   "fixtures": [],
+   "demo_run": "all"
+  }
+ ]
+}

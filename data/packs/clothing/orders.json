@@ -1,0 +1,7310 @@
+{
+  "store_id": "clothing",
+  "currency": "MYR",
+  "note": "Website orders sorted by placed_at. A few orders placed up to a week before the window are included because chats in the window refer to them. Orders with status 'payment_failed' were never paid and are not counted in events.json.",
+  "count": 234,
+  "orders": [
+    {
+      "id": "BS-5001",
+      "placed_at": "2026-11-09T17:31:38+08:00",
+      "customer_id": "BSC00086",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "XL",
+            "colour": "stone"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 78.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 15.0,
+      "total": 93.0,
+      "currency": "MYR",
+      "ship_to_state": "Sarawak",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": {
+        "requested_at": "2026-11-16T21:54:38+08:00",
+        "from_size": "XL",
+        "to_size": "L",
+        "reason": "wrong_size"
+      }
+    },
+    {
+      "id": "BS-5002",
+      "placed_at": "2026-11-12T17:17:14+08:00",
+      "customer_id": "BSC00026",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "XXL",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5003",
+      "placed_at": "2026-11-13T18:37:47+08:00",
+      "customer_id": "BSC00010",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5004",
+      "placed_at": "2026-11-13T09:35:58+08:00",
+      "customer_id": "BSC00133",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "S",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 159.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": {
+        "requested_at": "2026-11-17T10:32:58+08:00",
+        "from_size": "S",
+        "to_size": "M",
+        "reason": "wrong_size"
+      }
+    },
+    {
+      "id": "BS-5005",
+      "placed_at": "2026-11-15T18:32:40+08:00",
+      "customer_id": "BSC00128",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "XS",
+            "colour": "white"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5006",
+      "placed_at": "2026-11-16T07:52:13+08:00",
+      "customer_id": "BSC00010",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "L",
+            "colour": "dusty_pink"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 217.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 217.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": {
+        "requested_at": "2026-11-19T13:19:13+08:00",
+        "from_size": "L",
+        "to_size": "XL",
+        "reason": "wrong_size"
+      }
+    },
+    {
+      "id": "BS-5007",
+      "placed_at": "2026-11-16T08:05:54+08:00",
+      "customer_id": "BSC00038",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "XS",
+            "colour": "taupe"
+          }
+        }
+      ],
+      "subtotal": 79.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 87.0,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": {
+        "requested_at": "2026-11-21T11:59:54+08:00",
+        "from_size": "XS",
+        "to_size": "S",
+        "reason": "wrong_size"
+      }
+    },
+    {
+      "id": "BS-5008",
+      "placed_at": "2026-11-16T09:59:31+08:00",
+      "customer_id": "BSC00011",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5009",
+      "placed_at": "2026-11-16T11:17:45+08:00",
+      "customer_id": "BSC00014",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "S",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5010",
+      "placed_at": "2026-11-16T12:55:25+08:00",
+      "customer_id": "BSC00001",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "S",
+            "colour": "sand"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5011",
+      "placed_at": "2026-11-16T13:35:33+08:00",
+      "customer_id": "BSC00116",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "M",
+            "colour": "olive"
+          }
+        }
+      ],
+      "subtotal": 79.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 87.0,
+      "currency": "MYR",
+      "ship_to_state": "Melaka",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5012",
+      "placed_at": "2026-11-16T14:42:49+08:00",
+      "customer_id": "BSC00003",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "L",
+            "colour": "white"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 147.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 155.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5013",
+      "placed_at": "2026-11-16T16:33:37+08:00",
+      "customer_id": "BSC00012",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "S",
+            "colour": "navy"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "grey"
+          }
+        }
+      ],
+      "subtotal": 188.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 188.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5014",
+      "placed_at": "2026-11-16T17:02:50+08:00",
+      "customer_id": "BSC00021",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "L",
+            "colour": "white"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "mocha"
+          }
+        }
+      ],
+      "subtotal": 147.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 155.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5015",
+      "placed_at": "2026-11-16T18:35:48+08:00",
+      "customer_id": "BSC00023",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "L",
+            "colour": "olive"
+          }
+        }
+      ],
+      "subtotal": 79.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 87.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5016",
+      "placed_at": "2026-11-16T19:00:32+08:00",
+      "customer_id": "BSC00130",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5017",
+      "placed_at": "2026-11-16T20:10:15+08:00",
+      "customer_id": "BSC00004",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "L",
+            "colour": "dusty_pink"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 217.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 217.0,
+      "currency": "MYR",
+      "ship_to_state": "Kedah",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5018",
+      "placed_at": "2026-11-16T20:40:39+08:00",
+      "customer_id": "BSC00020",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "XL",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 159.0,
+      "currency": "MYR",
+      "ship_to_state": "Pahang",
+      "payment_method": "duitnow_qr",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5019",
+      "placed_at": "2026-11-16T20:42:29+08:00",
+      "customer_id": "BSC00019",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": {
+        "requested_at": null,
+        "from_size": "M",
+        "to_size": "S",
+        "reason": "wrong_size (arranged by phone)"
+      }
+    },
+    {
+      "id": "BS-5020",
+      "placed_at": "2026-11-16T23:54:32+08:00",
+      "customer_id": "BSC00059",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "S",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Kelantan",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5021",
+      "placed_at": "2026-11-17T10:47:00+08:00",
+      "customer_id": "BSC00110",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "L",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Negeri Sembilan",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5022",
+      "placed_at": "2026-11-17T10:47:00+08:00",
+      "customer_id": "BSC00078",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 129.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 137.0,
+      "currency": "MYR",
+      "ship_to_state": "Kelantan",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5023",
+      "placed_at": "2026-11-17T11:08:20+08:00",
+      "customer_id": "BSC00030",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "S",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 79.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 87.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": {
+        "requested_at": "2026-11-22T11:29:20+08:00",
+        "from_size": "S",
+        "to_size": "M",
+        "reason": "wrong_size"
+      }
+    },
+    {
+      "id": "BS-5024",
+      "placed_at": "2026-11-17T12:26:09+08:00",
+      "customer_id": "BSC00034",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C07",
+          "name": "Cardigan Rintik",
+          "quantity": 1,
+          "unit_price": 99.0,
+          "selections": {
+            "size": "M",
+            "colour": "oat"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "grey"
+          }
+        }
+      ],
+      "subtotal": 128.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 15.0,
+      "total": 143.0,
+      "currency": "MYR",
+      "ship_to_state": "Sarawak",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5025",
+      "placed_at": "2026-11-17T17:21:52+08:00",
+      "customer_id": "BSC00025",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "plum"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 187.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 187.0,
+      "currency": "MYR",
+      "ship_to_state": "Perak",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5026",
+      "placed_at": "2026-11-17T18:50:46+08:00",
+      "customer_id": "BSC00032",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "XL",
+            "colour": "cream"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "mocha"
+          }
+        }
+      ],
+      "subtotal": 188.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 188.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5027",
+      "placed_at": "2026-11-17T18:59:29+08:00",
+      "customer_id": "BSC00091",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "white"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": {
+        "requested_at": "2026-11-20T21:36:29+08:00",
+        "from_size": "M",
+        "to_size": "S",
+        "reason": "wrong_size"
+      }
+    },
+    {
+      "id": "BS-5028",
+      "placed_at": "2026-11-17T19:34:30+08:00",
+      "customer_id": "BSC00028",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "navy"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 118.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 126.0,
+      "currency": "MYR",
+      "ship_to_state": "Penang",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5029",
+      "placed_at": "2026-11-17T19:47:21+08:00",
+      "customer_id": "BSC00021",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "plum"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "grey"
+          }
+        }
+      ],
+      "subtotal": 158.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 158.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5030",
+      "placed_at": "2026-11-17T21:00:26+08:00",
+      "customer_id": "BSC00029",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Perak",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5031",
+      "placed_at": "2026-11-17T22:08:57+08:00",
+      "customer_id": "BSC00031",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "S",
+            "colour": "sage"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5032",
+      "placed_at": "2026-11-17T22:21:22+08:00",
+      "customer_id": "BSC00080",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "M",
+            "colour": "dusty_pink"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 217.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 217.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5033",
+      "placed_at": "2026-11-18T05:43:01+08:00",
+      "customer_id": "BSC00045",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "XL",
+            "colour": "stone"
+          }
+        }
+      ],
+      "subtotal": 49.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 57.0,
+      "currency": "MYR",
+      "ship_to_state": "Kelantan",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5034",
+      "placed_at": "2026-11-18T09:50:13+08:00",
+      "customer_id": "BSC00057",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Kelantan",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5035",
+      "placed_at": "2026-11-18T11:40:46+08:00",
+      "customer_id": "BSC00106",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "L",
+            "colour": "olive"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 108.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 116.0,
+      "currency": "MYR",
+      "ship_to_state": "Negeri Sembilan",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5036",
+      "placed_at": "2026-11-18T12:17:00+08:00",
+      "customer_id": "BSC00065",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Negeri Sembilan",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5037",
+      "placed_at": "2026-11-18T12:19:13+08:00",
+      "customer_id": "BSC00035",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "S",
+            "colour": "olive"
+          }
+        }
+      ],
+      "subtotal": 79.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 87.0,
+      "currency": "MYR",
+      "ship_to_state": "Perak",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5038",
+      "placed_at": "2026-11-18T12:32:37+08:00",
+      "customer_id": "BSC00114",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "XXL",
+            "colour": "dusty_pink"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 188.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 188.0,
+      "currency": "MYR",
+      "ship_to_state": "Pahang",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5039",
+      "placed_at": "2026-11-18T13:25:40+08:00",
+      "customer_id": "BSC00046",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "grey"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Negeri Sembilan",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5040",
+      "placed_at": "2026-11-18T13:57:24+08:00",
+      "customer_id": "BSC00040",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "teal"
+          }
+        }
+      ],
+      "subtotal": 129.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 137.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5041",
+      "placed_at": "2026-11-18T14:27:28+08:00",
+      "customer_id": "BSC00049",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 129.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 137.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5042",
+      "placed_at": "2026-11-18T18:38:20+08:00",
+      "customer_id": "BSC00043",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "plum"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "grey"
+          }
+        }
+      ],
+      "subtotal": 158.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 158.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5043",
+      "placed_at": "2026-11-18T21:13:15+08:00",
+      "customer_id": "BSC00037",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "plum"
+          }
+        }
+      ],
+      "subtotal": 129.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 137.0,
+      "currency": "MYR",
+      "ship_to_state": "Perak",
+      "payment_method": "duitnow_qr",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5044",
+      "placed_at": "2026-11-18T22:11:16+08:00",
+      "customer_id": "BSC00047",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "XS",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 159.0,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": {
+        "requested_at": null,
+        "from_size": "XS",
+        "to_size": "S",
+        "reason": "wrong_size (arranged by phone)"
+      }
+    },
+    {
+      "id": "BS-5045",
+      "placed_at": "2026-11-19T06:33:07+08:00",
+      "customer_id": "BSC00013",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "M",
+            "colour": "white"
+          }
+        }
+      ],
+      "subtotal": 49.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 57.0,
+      "currency": "MYR",
+      "ship_to_state": "Terengganu",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": {
+        "requested_at": "2026-11-23T08:42:07+08:00",
+        "from_size": "M",
+        "to_size": "S",
+        "reason": "wrong_size"
+      }
+    },
+    {
+      "id": "BS-5046",
+      "placed_at": "2026-11-19T09:02:00+08:00",
+      "customer_id": "BSC00116",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Melaka",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5047",
+      "placed_at": "2026-11-19T09:44:00+08:00",
+      "customer_id": "BSC00118",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "L",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Pahang",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5048",
+      "placed_at": "2026-11-19T10:40:05+08:00",
+      "customer_id": "BSC00082",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "L",
+            "colour": "sand"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5049",
+      "placed_at": "2026-11-19T11:01:02+08:00",
+      "customer_id": "BSC00088",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "S",
+            "colour": "sage"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 147.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 155.0,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5050",
+      "placed_at": "2026-11-19T11:15:00+08:00",
+      "customer_id": "BSC00085",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "M",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 49.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 57.0,
+      "currency": "MYR",
+      "ship_to_state": "Melaka",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5051",
+      "placed_at": "2026-11-19T11:52:00+08:00",
+      "customer_id": "BSC00062",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "XL",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 159.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5052",
+      "placed_at": "2026-11-19T12:49:15+08:00",
+      "customer_id": "BSC00067",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "white"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5053",
+      "placed_at": "2026-11-19T13:31:31+08:00",
+      "customer_id": "BSC00048",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "M",
+            "colour": "olive"
+          }
+        }
+      ],
+      "subtotal": 79.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 87.0,
+      "currency": "MYR",
+      "ship_to_state": "Terengganu",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5054",
+      "placed_at": "2026-11-19T14:09:22+08:00",
+      "customer_id": "BSC00060",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "XL",
+            "colour": "navy"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 147.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 155.0,
+      "currency": "MYR",
+      "ship_to_state": "Negeri Sembilan",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5055",
+      "placed_at": "2026-11-19T15:40:06+08:00",
+      "customer_id": "BSC00050",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "L",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 159.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5056",
+      "placed_at": "2026-11-19T16:24:15+08:00",
+      "customer_id": "BSC00053",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5057",
+      "placed_at": "2026-11-19T21:13:08+08:00",
+      "customer_id": "BSC00064",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "L",
+            "colour": "emerald"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 217.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 217.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5058",
+      "placed_at": "2026-11-19T22:31:34+08:00",
+      "customer_id": "BSC00056",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "S",
+            "colour": "white"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Kedah",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5059",
+      "placed_at": "2026-11-19T23:34:25+08:00",
+      "customer_id": "BSC00055",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5060",
+      "placed_at": "2026-11-20T03:21:36+08:00",
+      "customer_id": "BSC00051",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "M",
+            "colour": "taupe"
+          }
+        }
+      ],
+      "subtotal": 79.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 87.0,
+      "currency": "MYR",
+      "ship_to_state": "Negeri Sembilan",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": {
+        "requested_at": "2026-11-24T09:27:36+08:00",
+        "from_size": "M",
+        "to_size": "L",
+        "reason": "wrong_size"
+      }
+    },
+    {
+      "id": "BS-5061",
+      "placed_at": "2026-11-20T09:42:31+08:00",
+      "customer_id": "BSC00127",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Penang",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5062",
+      "placed_at": "2026-11-20T10:33:50+08:00",
+      "customer_id": "BSC00059",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "sage"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Kelantan",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5063",
+      "placed_at": "2026-11-20T12:04:37+08:00",
+      "customer_id": "BSC00071",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "S",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 159.0,
+      "currency": "MYR",
+      "ship_to_state": "Penang",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5064",
+      "placed_at": "2026-11-20T12:09:57+08:00",
+      "customer_id": "BSC00076",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C07",
+          "name": "Cardigan Rintik",
+          "quantity": 1,
+          "unit_price": 99.0,
+          "selections": {
+            "size": "M",
+            "colour": "charcoal"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "sage"
+          }
+        }
+      ],
+      "subtotal": 157.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 157.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5065",
+      "placed_at": "2026-11-20T12:45:08+08:00",
+      "customer_id": "BSC00068",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "M",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 159.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5066",
+      "placed_at": "2026-11-20T12:52:58+08:00",
+      "customer_id": "BSC00074",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "M",
+            "colour": "emerald"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 217.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 217.0,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5067",
+      "placed_at": "2026-11-20T13:22:32+08:00",
+      "customer_id": "BSC00075",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C07",
+          "name": "Cardigan Rintik",
+          "quantity": 1,
+          "unit_price": 99.0,
+          "selections": {
+            "size": "S",
+            "colour": "charcoal"
+          }
+        }
+      ],
+      "subtotal": 99.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 107.0,
+      "currency": "MYR",
+      "ship_to_state": "Kelantan",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5068",
+      "placed_at": "2026-11-20T13:42:37+08:00",
+      "customer_id": "BSC00072",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5069",
+      "placed_at": "2026-11-20T15:23:34+08:00",
+      "customer_id": "BSC00007",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "XL",
+            "colour": "black"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 78.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 86.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5070",
+      "placed_at": "2026-11-20T19:54:36+08:00",
+      "customer_id": "BSC00095",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "M",
+            "colour": "taupe"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 137.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 145.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5071",
+      "placed_at": "2026-11-20T20:54:51+08:00",
+      "customer_id": "BSC00096",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "black"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "mocha"
+          }
+        }
+      ],
+      "subtotal": 187.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 187.0,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5072",
+      "placed_at": "2026-11-20T22:43:42+08:00",
+      "customer_id": "BSC00083",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "L",
+            "colour": "emerald"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 159.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5073",
+      "placed_at": "2026-11-20T22:58:06+08:00",
+      "customer_id": "BSC00073",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5074",
+      "placed_at": "2026-11-21T04:30:39+08:00",
+      "customer_id": "BSC00077",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "duitnow_qr",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5075",
+      "placed_at": "2026-11-21T08:52:21+08:00",
+      "customer_id": "BSC00080",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "XL",
+            "colour": "sand"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "grey"
+          }
+        }
+      ],
+      "subtotal": 118.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 126.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "duitnow_qr",
+      "status": "completed",
+      "exchange": {
+        "requested_at": "2026-11-26T15:40:21+08:00",
+        "from_size": "XL",
+        "to_size": "L",
+        "reason": "wrong_size"
+      }
+    },
+    {
+      "id": "BS-5076",
+      "placed_at": "2026-11-21T10:36:00+08:00",
+      "customer_id": "BSC00079",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "XL",
+            "colour": "sage"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "grey"
+          }
+        }
+      ],
+      "subtotal": 147.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 155.0,
+      "currency": "MYR",
+      "ship_to_state": "Terengganu",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5077",
+      "placed_at": "2026-11-21T10:58:00+08:00",
+      "customer_id": "BSC00070",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "L",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5078",
+      "placed_at": "2026-11-21T11:26:00+08:00",
+      "customer_id": "BSC00016",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "dusty_pink"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "sage"
+          }
+        }
+      ],
+      "subtotal": 118.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 126.0,
+      "currency": "MYR",
+      "ship_to_state": "Perak",
+      "payment_method": "duitnow_qr",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5079",
+      "placed_at": "2026-11-21T11:48:30+08:00",
+      "customer_id": "BSC00105",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Kelantan",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5080",
+      "placed_at": "2026-11-21T11:50:40+08:00",
+      "customer_id": "BSC00052",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "L",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Negeri Sembilan",
+      "payment_method": "duitnow_qr",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5081",
+      "placed_at": "2026-11-21T12:22:00+08:00",
+      "customer_id": "BSC00039",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "S",
+            "colour": "sage"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5082",
+      "placed_at": "2026-11-21T12:58:59+08:00",
+      "customer_id": "BSC00100",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "XL",
+            "colour": "olive"
+          }
+        }
+      ],
+      "subtotal": 79.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 87.0,
+      "currency": "MYR",
+      "ship_to_state": "Pahang",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5083",
+      "placed_at": "2026-11-21T13:35:49+08:00",
+      "customer_id": "BSC00104",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "M",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 15.0,
+      "total": 174.0,
+      "currency": "MYR",
+      "ship_to_state": "Sarawak",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5084",
+      "placed_at": "2026-11-21T16:52:22+08:00",
+      "customer_id": "BSC00103",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "XL",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 159.0,
+      "currency": "MYR",
+      "ship_to_state": "Perak",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5085",
+      "placed_at": "2026-11-21T17:36:03+08:00",
+      "customer_id": "BSC00044",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "XL",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 79.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 87.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": {
+        "requested_at": "2026-11-27T23:46:03+08:00",
+        "from_size": "XL",
+        "to_size": "XXL",
+        "reason": "wrong_size"
+      }
+    },
+    {
+      "id": "BS-5086",
+      "placed_at": "2026-11-21T19:31:52+08:00",
+      "customer_id": "BSC00102",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "L",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 159.0,
+      "currency": "MYR",
+      "ship_to_state": "Negeri Sembilan",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5087",
+      "placed_at": "2026-11-21T22:26:09+08:00",
+      "customer_id": "BSC00101",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "M",
+            "colour": "olive"
+          }
+        }
+      ],
+      "subtotal": 79.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 87.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5088",
+      "placed_at": "2026-11-21T23:34:49+08:00",
+      "customer_id": "BSC00098",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "XXL",
+            "colour": "white"
+          }
+        }
+      ],
+      "subtotal": 49.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 57.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5089",
+      "placed_at": "2026-11-22T08:17:43+08:00",
+      "customer_id": "BSC00108",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "sage"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5090",
+      "placed_at": "2026-11-22T08:30:13+08:00",
+      "customer_id": "BSC00007",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "XL",
+            "colour": "stone"
+          }
+        }
+      ],
+      "subtotal": 49.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 57.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5091",
+      "placed_at": "2026-11-22T10:55:09+08:00",
+      "customer_id": "BSC00131",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "XL",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5092",
+      "placed_at": "2026-11-22T11:42:13+08:00",
+      "customer_id": "BSC00135",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "XL",
+            "colour": "sage"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5093",
+      "placed_at": "2026-11-22T11:46:13+08:00",
+      "customer_id": "BSC00123",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5094",
+      "placed_at": "2026-11-22T12:47:22+08:00",
+      "customer_id": "BSC00113",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "XXL",
+            "colour": "white"
+          }
+        }
+      ],
+      "subtotal": 49.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 57.0,
+      "currency": "MYR",
+      "ship_to_state": "Penang",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5095",
+      "placed_at": "2026-11-22T13:31:26+08:00",
+      "customer_id": "BSC00137",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "teal"
+          }
+        }
+      ],
+      "subtotal": 129.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 137.0,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5096",
+      "placed_at": "2026-11-22T13:31:27+08:00",
+      "customer_id": "BSC00117",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "sage"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5097",
+      "placed_at": "2026-11-22T13:49:09+08:00",
+      "customer_id": "BSC00112",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "M",
+            "colour": "white"
+          }
+        }
+      ],
+      "subtotal": 49.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 57.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5098",
+      "placed_at": "2026-11-22T15:51:47+08:00",
+      "customer_id": "BSC00015",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "M",
+            "colour": "white"
+          }
+        }
+      ],
+      "subtotal": 49.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 57.0,
+      "currency": "MYR",
+      "ship_to_state": "Pahang",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": {
+        "requested_at": "2026-11-25T20:04:47+08:00",
+        "from_size": "M",
+        "to_size": "S",
+        "reason": "wrong_size"
+      }
+    },
+    {
+      "id": "BS-5099",
+      "placed_at": "2026-11-22T16:14:04+08:00",
+      "customer_id": "BSC00119",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "M",
+            "colour": "stone"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "sage"
+          }
+        }
+      ],
+      "subtotal": 107.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 115.0,
+      "currency": "MYR",
+      "ship_to_state": "Penang",
+      "payment_method": "duitnow_qr",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5100",
+      "placed_at": "2026-11-22T16:29:13+08:00",
+      "customer_id": "BSC00136",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "S",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5101",
+      "placed_at": "2026-11-22T18:46:19+08:00",
+      "customer_id": "BSC00129",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "duitnow_qr",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5102",
+      "placed_at": "2026-11-22T19:18:27+08:00",
+      "customer_id": "BSC00046",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "XL",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 159.0,
+      "currency": "MYR",
+      "ship_to_state": "Negeri Sembilan",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5103",
+      "placed_at": "2026-11-22T19:44:29+08:00",
+      "customer_id": "BSC00138",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Perak",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5104",
+      "placed_at": "2026-11-22T21:25:05+08:00",
+      "customer_id": "BSC00111",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "S",
+            "colour": "dusty_pink"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "mocha"
+          }
+        }
+      ],
+      "subtotal": 188.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 188.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5105",
+      "placed_at": "2026-11-22T23:43:50+08:00",
+      "customer_id": "BSC00121",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "XL",
+            "colour": "black"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "sage"
+          }
+        }
+      ],
+      "subtotal": 108.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 116.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5106",
+      "placed_at": "2026-11-23T09:21:28+08:00",
+      "customer_id": "BSC00093",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "L",
+            "colour": "white"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 78.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 86.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": {
+        "requested_at": "2026-11-28T10:10:28+08:00",
+        "from_size": "L",
+        "to_size": "M",
+        "reason": "wrong_size"
+      }
+    },
+    {
+      "id": "BS-5107",
+      "placed_at": "2026-11-23T10:21:00+08:00",
+      "customer_id": "BSC00097",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "S",
+            "colour": "taupe"
+          }
+        }
+      ],
+      "subtotal": 79.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 15.0,
+      "total": 94.0,
+      "currency": "MYR",
+      "ship_to_state": "Sabah",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5108",
+      "placed_at": "2026-11-23T10:23:00+08:00",
+      "customer_id": "BSC00041",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "S",
+            "colour": "sage"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Melaka",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5109",
+      "placed_at": "2026-11-23T10:39:00+08:00",
+      "customer_id": "BSC00038",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "M",
+            "colour": "dusty_pink"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "mocha"
+          }
+        }
+      ],
+      "subtotal": 217.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 217.0,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5110",
+      "placed_at": "2026-11-23T11:37:00+08:00",
+      "customer_id": "BSC00065",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "L",
+            "colour": "cream"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "sage"
+          }
+        }
+      ],
+      "subtotal": 217.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 217.0,
+      "currency": "MYR",
+      "ship_to_state": "Negeri Sembilan",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5111",
+      "placed_at": "2026-11-23T12:00:05+08:00",
+      "customer_id": "BSC00142",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "plum"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "sage"
+          }
+        }
+      ],
+      "subtotal": 187.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 187.0,
+      "currency": "MYR",
+      "ship_to_state": "Negeri Sembilan",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5112",
+      "placed_at": "2026-11-23T13:07:16+08:00",
+      "customer_id": "BSC00146",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "M",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 159.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5113",
+      "placed_at": "2026-11-23T13:55:41+08:00",
+      "customer_id": "BSC00061",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "XL",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5114",
+      "placed_at": "2026-11-23T14:26:58+08:00",
+      "customer_id": "BSC00084",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "mocha"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5115",
+      "placed_at": "2026-11-23T21:27:46+08:00",
+      "customer_id": "BSC00144",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "XL",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 79.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 87.0,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5116",
+      "placed_at": "2026-11-23T21:29:25+08:00",
+      "customer_id": "BSC00139",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "teal"
+          }
+        }
+      ],
+      "subtotal": 129.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 137.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "duitnow_qr",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5117",
+      "placed_at": "2026-11-23T22:45:48+08:00",
+      "customer_id": "BSC00145",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "XL",
+            "colour": "stone"
+          }
+        }
+      ],
+      "subtotal": 49.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 57.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5118",
+      "placed_at": "2026-11-23T23:28:42+08:00",
+      "customer_id": "BSC00140",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "plum"
+          }
+        }
+      ],
+      "subtotal": 129.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 137.0,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5119",
+      "placed_at": "2026-11-23T23:33:20+08:00",
+      "customer_id": "BSC00141",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "M",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 159.0,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5120",
+      "placed_at": "2026-11-23T23:52:15+08:00",
+      "customer_id": "BSC00143",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "M",
+            "colour": "olive"
+          }
+        }
+      ],
+      "subtotal": 79.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 87.0,
+      "currency": "MYR",
+      "ship_to_state": "Perak",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5121",
+      "placed_at": "2026-11-24T10:14:00+08:00",
+      "customer_id": "BSC00036",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "teal"
+          }
+        }
+      ],
+      "subtotal": 129.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 137.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5122",
+      "placed_at": "2026-11-24T10:51:00+08:00",
+      "customer_id": "BSC00092",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "XXL",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 159.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5123",
+      "placed_at": "2026-11-24T13:17:55+08:00",
+      "customer_id": "BSC00107",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "XL",
+            "colour": "white"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5124",
+      "placed_at": "2026-11-24T13:33:23+08:00",
+      "customer_id": "BSC00150",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C07",
+          "name": "Cardigan Rintik",
+          "quantity": 1,
+          "unit_price": 99.0,
+          "selections": {
+            "size": "XL",
+            "colour": "oat"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 128.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 136.0,
+      "currency": "MYR",
+      "ship_to_state": "Perak",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5125",
+      "placed_at": "2026-11-24T14:05:17+08:00",
+      "customer_id": "BSC00149",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "teal"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 158.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 158.0,
+      "currency": "MYR",
+      "ship_to_state": "Pahang",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5126",
+      "placed_at": "2026-11-24T14:28:14+08:00",
+      "customer_id": "BSC00031",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "L",
+            "colour": "taupe"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 108.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 116.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5127",
+      "placed_at": "2026-11-24T14:48:31+08:00",
+      "customer_id": "BSC00058",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "navy"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 147.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 155.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5128",
+      "placed_at": "2026-11-24T15:39:31+08:00",
+      "customer_id": "BSC00012",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "L",
+            "colour": "dusty_pink"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 188.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 188.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5129",
+      "placed_at": "2026-11-24T16:21:14+08:00",
+      "customer_id": "BSC00048",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "XL",
+            "colour": "sand"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Terengganu",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5130",
+      "placed_at": "2026-11-24T19:20:42+08:00",
+      "customer_id": "BSC00130",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "S",
+            "colour": "taupe"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "sage"
+          }
+        }
+      ],
+      "subtotal": 108.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 116.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5131",
+      "placed_at": "2026-11-24T21:15:43+08:00",
+      "customer_id": "BSC00148",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "teal"
+          }
+        }
+      ],
+      "subtotal": 129.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 137.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5132",
+      "placed_at": "2026-11-24T21:19:52+08:00",
+      "customer_id": "BSC00147",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C07",
+          "name": "Cardigan Rintik",
+          "quantity": 1,
+          "unit_price": 99.0,
+          "selections": {
+            "size": "L",
+            "colour": "oat"
+          }
+        }
+      ],
+      "subtotal": 99.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 107.0,
+      "currency": "MYR",
+      "ship_to_state": "Kelantan",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5133",
+      "placed_at": "2026-11-24T22:03:59+08:00",
+      "customer_id": "BSC00151",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "L",
+            "colour": "white"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Negeri Sembilan",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5134",
+      "placed_at": "2026-11-25T09:35:00+08:00",
+      "customer_id": "BSC00005",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "white"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5135",
+      "placed_at": "2026-11-25T09:37:00+08:00",
+      "customer_id": "BSC00033",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "sand"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5136",
+      "placed_at": "2026-11-25T10:10:00+08:00",
+      "customer_id": "BSC00124",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Penang",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5137",
+      "placed_at": "2026-11-25T10:36:00+08:00",
+      "customer_id": "BSC00094",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5138",
+      "placed_at": "2026-11-25T11:33:50+08:00",
+      "customer_id": "BSC00157",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "L",
+            "colour": "navy"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 147.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 155.0,
+      "currency": "MYR",
+      "ship_to_state": "Penang",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5139",
+      "placed_at": "2026-11-25T12:20:01+08:00",
+      "customer_id": "BSC00005",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "mocha"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5140",
+      "placed_at": "2026-11-25T12:37:12+08:00",
+      "customer_id": "BSC00154",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "navy"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "mocha"
+          }
+        }
+      ],
+      "subtotal": 147.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 155.0,
+      "currency": "MYR",
+      "ship_to_state": "Kelantan",
+      "payment_method": "duitnow_qr",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5141",
+      "placed_at": "2026-11-25T12:39:53+08:00",
+      "customer_id": "BSC00158",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "XS",
+            "colour": "olive"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 137.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 145.0,
+      "currency": "MYR",
+      "ship_to_state": "Perak",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5142",
+      "placed_at": "2026-11-25T14:56:11+08:00",
+      "customer_id": "BSC00053",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "S",
+            "colour": "stone"
+          }
+        }
+      ],
+      "subtotal": 49.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 57.0,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5143",
+      "placed_at": "2026-11-24T14:58:13+08:00",
+      "customer_id": "BSC00027",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "S",
+            "colour": "dusty_pink"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "mocha"
+          }
+        }
+      ],
+      "subtotal": 188.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 188.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": {
+        "requested_at": "2026-11-28T21:19:13+08:00",
+        "from_size": "S",
+        "to_size": "M",
+        "reason": "wrong_size"
+      }
+    },
+    {
+      "id": "BS-5144",
+      "placed_at": "2026-11-25T15:36:06+08:00",
+      "customer_id": "BSC00156",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "XL",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 49.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 57.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5145",
+      "placed_at": "2026-11-25T21:34:26+08:00",
+      "customer_id": "BSC00155",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "M",
+            "colour": "stone"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 107.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 115.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5146",
+      "placed_at": "2026-11-25T22:18:24+08:00",
+      "customer_id": "BSC00153",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "L",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 49.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 57.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5147",
+      "placed_at": "2026-11-25T22:53:51+08:00",
+      "customer_id": "BSC00152",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "M",
+            "colour": "taupe"
+          }
+        }
+      ],
+      "subtotal": 79.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 87.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5148",
+      "placed_at": "2026-11-26T08:01:54+08:00",
+      "customer_id": "BSC00160",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "M",
+            "colour": "emerald"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 159.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5149",
+      "placed_at": "2026-11-26T08:51:14+08:00",
+      "customer_id": "BSC00164",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "XL",
+            "colour": "navy"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 217.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 217.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5150",
+      "placed_at": "2026-11-26T09:57:00+08:00",
+      "customer_id": "BSC00099",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "mocha"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5151",
+      "placed_at": "2026-11-26T10:19:00+08:00",
+      "customer_id": "BSC00045",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "white"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Kelantan",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5152",
+      "placed_at": "2026-11-26T10:54:00+08:00",
+      "customer_id": "BSC00134",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "S",
+            "colour": "stone"
+          }
+        }
+      ],
+      "subtotal": 49.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 57.0,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5153",
+      "placed_at": "2026-11-26T11:43:00+08:00",
+      "customer_id": "BSC00006",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "XL",
+            "colour": "sand"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 118.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 15.0,
+      "total": 133.0,
+      "currency": "MYR",
+      "ship_to_state": "Sabah",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5154",
+      "placed_at": "2026-11-26T12:56:41+08:00",
+      "customer_id": "BSC00162",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "teal"
+          }
+        }
+      ],
+      "subtotal": 129.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 137.0,
+      "currency": "MYR",
+      "ship_to_state": "Penang",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5155",
+      "placed_at": "2026-11-26T13:42:20+08:00",
+      "customer_id": "BSC00163",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Terengganu",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5156",
+      "placed_at": "2026-11-26T14:57:22+08:00",
+      "customer_id": "BSC00126",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "L",
+            "colour": "taupe"
+          }
+        }
+      ],
+      "subtotal": 79.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 15.0,
+      "total": 94.0,
+      "currency": "MYR",
+      "ship_to_state": "Sabah",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5157",
+      "placed_at": "2026-11-26T15:32:21+08:00",
+      "customer_id": "BSC00106",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "L",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 159.0,
+      "currency": "MYR",
+      "ship_to_state": "Negeri Sembilan",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5158",
+      "placed_at": "2026-11-26T15:38:08+08:00",
+      "customer_id": "BSC00002",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "M",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 49.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 57.0,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "duitnow_qr",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5159",
+      "placed_at": "2026-11-24T16:35:24+08:00",
+      "customer_id": "BSC00022",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "M",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 49.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 57.0,
+      "currency": "MYR",
+      "ship_to_state": "Penang",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": {
+        "requested_at": "2026-11-29T17:49:24+08:00",
+        "from_size": "M",
+        "to_size": "S",
+        "reason": "wrong_size"
+      }
+    },
+    {
+      "id": "BS-5160",
+      "placed_at": "2026-11-26T18:04:07+08:00",
+      "customer_id": "BSC00165",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "M",
+            "colour": "olive"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 108.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 116.0,
+      "currency": "MYR",
+      "ship_to_state": "Negeri Sembilan",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5161",
+      "placed_at": "2026-11-26T19:11:36+08:00",
+      "customer_id": "BSC00159",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "duitnow_qr",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5162",
+      "placed_at": "2026-11-26T22:11:00+08:00",
+      "customer_id": "BSC00161",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "plum"
+          }
+        }
+      ],
+      "subtotal": 129.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 137.0,
+      "currency": "MYR",
+      "ship_to_state": "Negeri Sembilan",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5163",
+      "placed_at": "2026-11-26T22:36:45+08:00",
+      "customer_id": "BSC00167",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "L",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 159.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5164",
+      "placed_at": "2026-11-26T23:31:45+08:00",
+      "customer_id": "BSC00166",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "L",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 49.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 15.0,
+      "total": 64.0,
+      "currency": "MYR",
+      "ship_to_state": "Sarawak",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5165",
+      "placed_at": "2026-11-27T08:08:27+08:00",
+      "customer_id": "BSC00170",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "M",
+            "colour": "olive"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 108.0,
+      "discount": 16.2,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 99.8,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5166",
+      "placed_at": "2026-11-27T08:28:57+08:00",
+      "customer_id": "BSC00171",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 4.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 32.65,
+      "currency": "MYR",
+      "ship_to_state": "Perak",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5167",
+      "placed_at": "2026-11-27T09:56:24+08:00",
+      "customer_id": "BSC00175",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 4.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 32.65,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5168",
+      "placed_at": "2026-11-27T10:19:49+08:00",
+      "customer_id": "BSC00176",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "sand"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 118.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 126.0,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5169",
+      "placed_at": "2026-11-27T10:32:00+08:00",
+      "customer_id": "BSC00042",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "grey"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 4.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 32.65,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5170",
+      "placed_at": "2026-11-27T10:36:00+08:00",
+      "customer_id": "BSC00132",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "S",
+            "colour": "sand"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 13.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 83.65,
+      "currency": "MYR",
+      "ship_to_state": "Pahang",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5171",
+      "placed_at": "2026-11-27T10:44:00+08:00",
+      "customer_id": "BSC00087",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "sage"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 13.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 83.65,
+      "currency": "MYR",
+      "ship_to_state": "Kelantan",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5172",
+      "placed_at": "2026-11-27T10:48:00+08:00",
+      "customer_id": "BSC00109",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "plum"
+          }
+        }
+      ],
+      "subtotal": 129.0,
+      "discount": 19.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 117.65,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5173",
+      "placed_at": "2026-11-27T13:20:35+08:00",
+      "customer_id": "BSC00125",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "L",
+            "colour": "sand"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Penang",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5174",
+      "placed_at": "2026-11-27T13:26:24+08:00",
+      "customer_id": "BSC00054",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "teal"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 158.0,
+      "discount": 23.7,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 142.3,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5175",
+      "placed_at": "2026-11-27T14:26:49+08:00",
+      "customer_id": "BSC00178",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "grey"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 4.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 32.65,
+      "currency": "MYR",
+      "ship_to_state": "Terengganu",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5176",
+      "placed_at": "2026-11-27T14:44:31+08:00",
+      "customer_id": "BSC00122",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "XL",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 13.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 83.65,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5177",
+      "placed_at": "2026-11-27T16:34:44+08:00",
+      "customer_id": "BSC00081",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "S",
+            "colour": "black"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 108.0,
+      "discount": 16.2,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 99.8,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5178",
+      "placed_at": "2026-11-27T16:38:34+08:00",
+      "customer_id": "BSC00089",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "S",
+            "colour": "navy"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 118.0,
+      "discount": 17.7,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 108.3,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5179",
+      "placed_at": "2026-11-27T16:47:02+08:00",
+      "customer_id": "BSC00169",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "mocha"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 4.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 32.65,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5180",
+      "placed_at": "2026-11-27T16:59:19+08:00",
+      "customer_id": "BSC00173",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C07",
+          "name": "Cardigan Rintik",
+          "quantity": 1,
+          "unit_price": 99.0,
+          "selections": {
+            "size": "M",
+            "colour": "oat"
+          }
+        }
+      ],
+      "subtotal": 99.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 107.0,
+      "currency": "MYR",
+      "ship_to_state": "Perak",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5181",
+      "placed_at": "2026-11-27T17:40:01+08:00",
+      "customer_id": "BSC00177",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 4.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 32.65,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5182",
+      "placed_at": "2026-11-27T19:58:30+08:00",
+      "customer_id": "BSC00174",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "black"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 158.0,
+      "discount": 23.7,
+      "discount_code": "BENANG15",
+      "shipping_fee": 15.0,
+      "total": 149.3,
+      "currency": "MYR",
+      "ship_to_state": "Sabah",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5183",
+      "placed_at": "2026-11-27T21:48:16+08:00",
+      "customer_id": "BSC00171",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "teal"
+          }
+        }
+      ],
+      "subtotal": 129.0,
+      "discount": 19.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 117.65,
+      "currency": "MYR",
+      "ship_to_state": "Perak",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5184",
+      "placed_at": "2026-11-27T21:49:42+08:00",
+      "customer_id": "BSC00168",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "S",
+            "colour": "olive"
+          }
+        }
+      ],
+      "subtotal": 79.0,
+      "discount": 11.85,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 75.15,
+      "currency": "MYR",
+      "ship_to_state": "Kelantan",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5185",
+      "placed_at": "2026-11-27T22:32:01+08:00",
+      "customer_id": "BSC00172",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "M",
+            "colour": "stone"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 107.0,
+      "discount": 16.05,
+      "discount_code": "BENANG15",
+      "shipping_fee": 15.0,
+      "total": 105.95,
+      "currency": "MYR",
+      "ship_to_state": "Sabah",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5186",
+      "placed_at": "2026-11-28T10:31:51+08:00",
+      "customer_id": "BSC00065",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 4.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 32.65,
+      "currency": "MYR",
+      "ship_to_state": "Negeri Sembilan",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5187",
+      "placed_at": "2026-11-28T10:44:00+08:00",
+      "customer_id": "BSC00017",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 4.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 32.65,
+      "currency": "MYR",
+      "ship_to_state": "Perak",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5188",
+      "placed_at": "2026-11-28T10:59:00+08:00",
+      "customer_id": "BSC00120",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "S",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 13.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 83.65,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5189",
+      "placed_at": "2026-11-28T11:07:02+08:00",
+      "customer_id": "BSC00184",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "plum"
+          }
+        }
+      ],
+      "subtotal": 129.0,
+      "discount": 19.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 117.65,
+      "currency": "MYR",
+      "ship_to_state": "Perak",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5190",
+      "placed_at": "2026-11-28T11:38:27+08:00",
+      "customer_id": "BSC00180",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "S",
+            "colour": "dusty_pink"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 217.0,
+      "discount": 32.55,
+      "discount_code": "BENANG15",
+      "shipping_fee": 0.0,
+      "total": 184.45,
+      "currency": "MYR",
+      "ship_to_state": "Kelantan",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5191",
+      "placed_at": "2026-11-28T11:39:00+08:00",
+      "customer_id": "BSC00063",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "S",
+            "colour": "stone"
+          }
+        }
+      ],
+      "subtotal": 49.0,
+      "discount": 7.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 49.65,
+      "currency": "MYR",
+      "ship_to_state": "Perak",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5192",
+      "placed_at": "2026-11-28T11:39:31+08:00",
+      "customer_id": "BSC00063",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C07",
+          "name": "Cardigan Rintik",
+          "quantity": 1,
+          "unit_price": 99.0,
+          "selections": {
+            "size": "M",
+            "colour": "oat"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 128.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 136.0,
+      "currency": "MYR",
+      "ship_to_state": "Perak",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5193",
+      "placed_at": "2026-11-28T12:05:19+08:00",
+      "customer_id": "BSC00179",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "S",
+            "colour": "white"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 97.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5194",
+      "placed_at": "2026-11-28T12:36:59+08:00",
+      "customer_id": "BSC00090",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 4.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 32.65,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5195",
+      "placed_at": "2026-11-28T13:00:40+08:00",
+      "customer_id": "BSC00182",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "navy"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 118.0,
+      "discount": 17.7,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 108.3,
+      "currency": "MYR",
+      "ship_to_state": "Penang",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5196",
+      "placed_at": "2026-11-28T13:06:22+08:00",
+      "customer_id": "BSC00039",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C07",
+          "name": "Cardigan Rintik",
+          "quantity": 1,
+          "unit_price": 99.0,
+          "selections": {
+            "size": "XL",
+            "colour": "oat"
+          }
+        }
+      ],
+      "subtotal": 99.0,
+      "discount": 14.85,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 92.15,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5197",
+      "placed_at": "2026-11-28T13:14:49+08:00",
+      "customer_id": "BSC00022",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "XL",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 23.85,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 143.15,
+      "currency": "MYR",
+      "ship_to_state": "Penang",
+      "payment_method": "duitnow_qr",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5198",
+      "placed_at": "2026-11-28T13:37:16+08:00",
+      "customer_id": "BSC00181",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "S",
+            "colour": "white"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "sage"
+          }
+        }
+      ],
+      "subtotal": 147.0,
+      "discount": 22.05,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 132.95,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "duitnow_qr",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5199",
+      "placed_at": "2026-11-28T14:01:39+08:00",
+      "customer_id": "BSC00057",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "L",
+            "colour": "sand"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 13.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 83.65,
+      "currency": "MYR",
+      "ship_to_state": "Kelantan",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5200",
+      "placed_at": "2026-11-28T14:05:17+08:00",
+      "customer_id": "BSC00183",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "XL",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 13.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 83.65,
+      "currency": "MYR",
+      "ship_to_state": "Kelantan",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5201",
+      "placed_at": "2026-11-28T14:08:54+08:00",
+      "customer_id": "BSC00187",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "L",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 13.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 83.65,
+      "currency": "MYR",
+      "ship_to_state": "Penang",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5202",
+      "placed_at": "2026-11-28T16:16:22+08:00",
+      "customer_id": "BSC00066",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "XS",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 13.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 83.65,
+      "currency": "MYR",
+      "ship_to_state": "Terengganu",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5203",
+      "placed_at": "2026-11-28T17:08:44+08:00",
+      "customer_id": "BSC00192",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "L",
+            "colour": "taupe"
+          }
+        }
+      ],
+      "subtotal": 79.0,
+      "discount": 11.85,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 75.15,
+      "currency": "MYR",
+      "ship_to_state": "Pahang",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5204",
+      "placed_at": "2026-11-28T19:03:52+08:00",
+      "customer_id": "BSC00190",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "M",
+            "colour": "taupe"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 108.0,
+      "discount": 16.2,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 99.8,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5205",
+      "placed_at": "2026-11-28T19:52:11+08:00",
+      "customer_id": "BSC00186",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 4.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 32.65,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5206",
+      "placed_at": "2026-11-28T21:12:20+08:00",
+      "customer_id": "BSC00191",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C07",
+          "name": "Cardigan Rintik",
+          "quantity": 1,
+          "unit_price": 99.0,
+          "selections": {
+            "size": "L",
+            "colour": "charcoal"
+          }
+        }
+      ],
+      "subtotal": 99.0,
+      "discount": 14.85,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 92.15,
+      "currency": "MYR",
+      "ship_to_state": "Pahang",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5207",
+      "placed_at": "2026-11-28T21:19:36+08:00",
+      "customer_id": "BSC00188",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "M",
+            "colour": "navy"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 188.0,
+      "discount": 28.2,
+      "discount_code": "BENANG15",
+      "shipping_fee": 0.0,
+      "total": 159.8,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "duitnow_qr",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5208",
+      "placed_at": "2026-11-28T21:46:51+08:00",
+      "customer_id": "BSC00189",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "M",
+            "colour": "dusty_pink"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 217.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 217.0,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "duitnow_qr",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5209",
+      "placed_at": "2026-11-28T21:48:31+08:00",
+      "customer_id": "BSC00185",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "L",
+            "colour": "emerald"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 0.0,
+      "total": 159.0,
+      "currency": "MYR",
+      "ship_to_state": "Melaka",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5210",
+      "placed_at": "2026-11-28T22:05:19+08:00",
+      "customer_id": "BSC00106",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 13.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 83.65,
+      "currency": "MYR",
+      "ship_to_state": "Negeri Sembilan",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5211",
+      "placed_at": "2026-11-29T09:09:01+08:00",
+      "customer_id": "BSC00197",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "XL",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 13.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 83.65,
+      "currency": "MYR",
+      "ship_to_state": "Melaka",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5212",
+      "placed_at": "2026-11-29T10:26:17+08:00",
+      "customer_id": "BSC00195",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "M",
+            "colour": "olive"
+          }
+        }
+      ],
+      "subtotal": 79.0,
+      "discount": 11.85,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 75.15,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5213",
+      "placed_at": "2026-11-29T11:00:00+08:00",
+      "customer_id": "BSC00078",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "XL",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 15.0,
+      "total": 174.0,
+      "currency": "MYR",
+      "ship_to_state": "Sarawak",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5214",
+      "placed_at": "2026-11-29T11:02:16+08:00",
+      "customer_id": "BSC00202",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "mocha"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 4.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 32.65,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5215",
+      "placed_at": "2026-11-29T11:05:00+08:00",
+      "customer_id": "BSC00036",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "S",
+            "colour": "navy"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "cream"
+          }
+        }
+      ],
+      "subtotal": 118.0,
+      "discount": 17.7,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 108.3,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5216",
+      "placed_at": "2026-11-29T11:53:38+08:00",
+      "customer_id": "BSC00206",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C07",
+          "name": "Cardigan Rintik",
+          "quantity": 1,
+          "unit_price": 99.0,
+          "selections": {
+            "size": "M",
+            "colour": "oat"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 2,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "grey"
+          }
+        }
+      ],
+      "subtotal": 157.0,
+      "discount": 23.55,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 141.45,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5217",
+      "placed_at": "2026-11-29T12:06:00+08:00",
+      "customer_id": "BSC00009",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C08",
+          "name": "Skirt Alun",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "XS",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 13.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 83.65,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5218",
+      "placed_at": "2026-11-29T12:09:57+08:00",
+      "customer_id": "BSC00058",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C07",
+          "name": "Cardigan Rintik",
+          "quantity": 1,
+          "unit_price": 99.0,
+          "selections": {
+            "size": "M",
+            "colour": "charcoal"
+          }
+        }
+      ],
+      "subtotal": 99.0,
+      "discount": 14.85,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 92.15,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5219",
+      "placed_at": "2026-11-29T12:22:00+08:00",
+      "customer_id": "BSC00069",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "L",
+            "colour": "sage"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 13.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 83.65,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5220",
+      "placed_at": "2026-11-29T12:40:04+08:00",
+      "customer_id": "BSC00201",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 4.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 32.65,
+      "currency": "MYR",
+      "ship_to_state": "Terengganu",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5221",
+      "placed_at": "2026-11-29T12:47:00+08:00",
+      "customer_id": "BSC00115",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "L",
+            "colour": "emerald"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "dusty_pink"
+          }
+        }
+      ],
+      "subtotal": 188.0,
+      "discount": 28.2,
+      "discount_code": "BENANG15",
+      "shipping_fee": 0.0,
+      "total": 159.8,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5222",
+      "placed_at": "2026-11-29T14:01:12+08:00",
+      "customer_id": "BSC00205",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "XL",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 159.0,
+      "discount": 23.85,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 143.15,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5223",
+      "placed_at": "2026-11-29T14:06:29+08:00",
+      "customer_id": "BSC00198",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C04",
+          "name": "Kaftan Damai",
+          "quantity": 1,
+          "unit_price": 129.0,
+          "selections": {
+            "size": "FREE",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 129.0,
+      "discount": 19.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 117.65,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5224",
+      "placed_at": "2026-11-29T15:01:37+08:00",
+      "customer_id": "BSC00073",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C03",
+          "name": "Lepak Wide-Leg Pants",
+          "quantity": 1,
+          "unit_price": 79.0,
+          "selections": {
+            "size": "M",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 79.0,
+      "discount": 11.85,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 75.15,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5225",
+      "placed_at": "2026-11-29T16:02:11+08:00",
+      "customer_id": "BSC00024",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "L",
+            "colour": "sage"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 13.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 83.65,
+      "currency": "MYR",
+      "ship_to_state": "Perak",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5226",
+      "placed_at": "2026-11-29T16:15:26+08:00",
+      "customer_id": "BSC00008",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C05",
+          "name": "Santai Oversized Tee",
+          "quantity": 1,
+          "unit_price": 49.0,
+          "selections": {
+            "size": "M",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 49.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 57.0,
+      "currency": "MYR",
+      "ship_to_state": "Pahang",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5227",
+      "placed_at": "2026-11-29T16:57:43+08:00",
+      "customer_id": "BSC00196",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C07",
+          "name": "Cardigan Rintik",
+          "quantity": 1,
+          "unit_price": 99.0,
+          "selections": {
+            "size": "XL",
+            "colour": "oat"
+          }
+        }
+      ],
+      "subtotal": 99.0,
+      "discount": 14.85,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 92.15,
+      "currency": "MYR",
+      "ship_to_state": "Pahang",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5228",
+      "placed_at": "2026-11-29T17:22:10+08:00",
+      "customer_id": "BSC00203",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "grey"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 4.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 32.65,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5229",
+      "placed_at": "2026-11-29T17:25:38+08:00",
+      "customer_id": "BSC00018",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 29.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 37.0,
+      "currency": "MYR",
+      "ship_to_state": "Negeri Sembilan",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5230",
+      "placed_at": "2026-11-29T21:12:13+08:00",
+      "customer_id": "BSC00193",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "XS",
+            "colour": "dusty_pink"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "grey"
+          }
+        }
+      ],
+      "subtotal": 188.0,
+      "discount": 28.2,
+      "discount_code": "BENANG15",
+      "shipping_fee": 0.0,
+      "total": 159.8,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5231",
+      "placed_at": "2026-11-29T21:47:13+08:00",
+      "customer_id": "BSC00199",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "XL",
+            "colour": "white"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "mocha"
+          }
+        }
+      ],
+      "subtotal": 118.0,
+      "discount": 17.7,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 108.3,
+      "currency": "MYR",
+      "ship_to_state": "Selangor",
+      "payment_method": "fpx",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5232",
+      "placed_at": "2026-11-29T22:16:16+08:00",
+      "customer_id": "BSC00194",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C01",
+          "name": "Aira Linen Shirt",
+          "quantity": 1,
+          "unit_price": 89.0,
+          "selections": {
+            "size": "M",
+            "colour": "navy"
+          }
+        }
+      ],
+      "subtotal": 89.0,
+      "discount": 13.35,
+      "discount_code": "BENANG15",
+      "shipping_fee": 8.0,
+      "total": 83.65,
+      "currency": "MYR",
+      "ship_to_state": "Perak",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5233",
+      "placed_at": "2026-11-29T23:02:01+08:00",
+      "customer_id": "BSC00204",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C02",
+          "name": "Kurung Seri",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "selections": {
+            "size": "L",
+            "colour": "dusty_pink"
+          }
+        },
+        {
+          "product_id": "C06",
+          "name": "Bawal Lembut",
+          "quantity": 1,
+          "unit_price": 29.0,
+          "selections": {
+            "size": "45in",
+            "colour": "black"
+          }
+        }
+      ],
+      "subtotal": 188.0,
+      "discount": 28.2,
+      "discount_code": "BENANG15",
+      "shipping_fee": 0.0,
+      "total": 159.8,
+      "currency": "MYR",
+      "ship_to_state": "Kuala Lumpur",
+      "payment_method": "tng_ewallet",
+      "status": "completed",
+      "exchange": null
+    },
+    {
+      "id": "BS-5234",
+      "placed_at": "2026-11-29T23:49:58+08:00",
+      "customer_id": "BSC00200",
+      "channel": "website",
+      "items": [
+        {
+          "product_id": "C07",
+          "name": "Cardigan Rintik",
+          "quantity": 1,
+          "unit_price": 99.0,
+          "selections": {
+            "size": "M",
+            "colour": "oat"
+          }
+        }
+      ],
+      "subtotal": 99.0,
+      "discount": 0.0,
+      "discount_code": null,
+      "shipping_fee": 8.0,
+      "total": 107.0,
+      "currency": "MYR",
+      "ship_to_state": "Johor",
+      "payment_method": "card",
+      "status": "completed",
+      "exchange": null
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+/*
+ * Global tokens only. Each route styles itself with its own *.module.css (no shared stylesheet to fight over).
+ * Why these colours: web/DESIGN.md (neutral base, navy frame, one blue accent, reserved status colours,
+ * blue + orange for charts so colour-blind merchants can tell series apart).
+ */
+:root {
+  /* surfaces */
+  --bg: #f5f6f8;
+  --panel: #ffffff;
+  --line: #e3e6eb;
+  --nav-bg: #1e2a44;
+  --nav-text: #c9d1e0;
+  --nav-active: #2f3d5c;
+  /* text (all ≥ 4.5:1 on --panel) */
+  --text: #1b2333;
+  --muted: #5b6474;
+  /* brand accent: primary actions, links, the main chart series */
+  --accent: #2563eb;
+  --accent-strong: #1d4ed8;
+  --accent-soft: #eaf0fe;
+  /* second chart series (never a status) */
+  --series-2: #e8710a;
+  /* status: always shipped with a text label, never colour alone */
+  --good: #15803d;
+  --good-soft: #e8f5ec;
+  --warn: #b45309;
+  --warn-soft: #fdf3e6;
+  --bad: #b3261e;
+  --bad-soft: #fbeceb;
+  --radius: 10px;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+body { margin: 0; }
+button { font: inherit; }

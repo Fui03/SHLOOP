@@ -1,0 +1,41 @@
+{
+  "pack": "cake",
+  "description": "Bundle priced below 90% of its items.",
+  "patches": [
+    {
+      "id": "pB2",
+      "type": "add_bundle",
+      "target": "store",
+      "payload": {
+        "id": "bundle-cheap",
+        "name": "Cheap Set",
+        "items": [
+          {
+            "product_id": "P01",
+            "quantity": 1
+          },
+          {
+            "product_id": "P11",
+            "quantity": 2
+          }
+        ],
+        "price": 70.0
+      },
+      "sourceRefs": [
+        "catalog:P01",
+        "catalog:P11"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "fail",
+    "violations": [
+      {
+        "rule": "bundles.min_price_rule",
+        "price": 70.0,
+        "minimum": 75.6
+      }
+    ],
+    "note": null
+  }
+}

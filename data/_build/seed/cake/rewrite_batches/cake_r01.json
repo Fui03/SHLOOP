@@ -1,0 +1,3750 @@
+[
+ {
+  "thread_id": "cake-t0045",
+  "fine_topic": "swap_request",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0045-m02",
+    "from": "customer",
+    "author": "Batrisyia",
+    "text": "Boleh switch the chocolate slice to mango? Bestie I dah muak chocolate, minggu lepas baru habiskan satu kek haha. Plan nak ambil esok on the way balik kerja"
+   },
+   {
+    "id": "cake-t0045-m03",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Hi Batrisyia! Boleh 😊 Mango +RM2.00. Order box macam biasa, tulis switch tu dalam Order Notes, then we'll WhatsApp you a RM2.00 top-up link. Kaunter SS2 buka sampai 7pm, so lepas kerja boleh je."
+   },
+   {
+    "id": "cake-t0045-m04",
+    "from": "customer",
+    "author": "Batrisyia",
+    "text": "Ok done order KK-24082, pickup Thursday, tambah 2 teh tarik. Dah tulis dalam notes 👍"
+   },
+   {
+    "id": "cake-t0045-m05",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Thank you dear! Link top-up RM2.00 dah hantar, see you tomorrow 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0045-m02",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0069",
+  "fine_topic": "swap_durian",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0069-m01",
+    "from": "customer",
+    "author": "Mummy Raihana",
+    "text": "Hi admin, slice box tu boleh tak tukar satu jadi durian musang king? nk bawak melawat kawan running group yg tgh sakit, semua hantu durian 😆"
+   },
+   {
+    "id": "cake-t0069-m03",
+    "from": "customer",
+    "author": "Mummy Raihana",
+    "text": "satu lg, kek ni tahan brp hari ye"
+   },
+   {
+    "id": "cake-t0069-m04",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Hi dear, maaf baru balas pagi ni 🙏 Durian tak ada buat masa ni. Boss hanya buat durian masa musim utama Jun–Ogos, bila kualiti Musang King konsisten, dan itu pun whole cake sahaja. Durian tak dimasukkan dalam slice box sebab baunya meresap ke slice lain."
+   },
+   {
+    "id": "cake-t0069-m05",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Kalau nak yang ada rasa buah, boleh tukar ke Mango Passion (+RM2.00 satu slice). Untuk simpanan, letak dalam peti sejuk (0–4°C) dan habiskan dalam 3 hari ye 😊"
+   },
+   {
+    "id": "cake-t0069-m06",
+    "from": "customer",
+    "author": "Mummy Raihana",
+    "text": "laa x de ke. diorg nk durian jugak. xpe la nnti la"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0069-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0098",
+  "fine_topic": "bulk_order",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0098-m01",
+    "from": "customer",
+    "author": "@saranya_menon",
+    "text": "Hi dear, good morning. Saw your post on the slice box. I would like to enquire about ordering 20 Signature Slice Boxes for an office event in Bukit Jalil. It is a surprise engagement celebration for a colleague, so it must be delivered to our office. How many days in advance should I order, and is there any discount for this quanitity?"
+   },
+   {
+    "id": "cake-t0098-m02",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Good morning, thank you for your message and sorry for the wait 🙏 For 10 boxes and above we need at least 3 days' notice, and we'll confirm the date with you on WhatsApp first. The box is RM62 each, and sorry dear, we don't offer bulk discounts. Delivery to Bukit Jalil is Zone B, RM18."
+   },
+   {
+    "id": "cake-t0098-m03",
+    "from": "customer",
+    "author": "@saranya_menon",
+    "text": "Noted. Could you prepare a quotation under our company name? Our finance department needs it before approving the purchase."
+   },
+   {
+    "id": "cake-t0098-m04",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Of course 😊 Please send me the company name, the delivery date and the slot you prefer (11am–2pm, 2pm–5pm or 5pm–8pm), and I'll prepare the quotation. Just to note, we can issue a normal invoice or quotation, but e-invoice isn't available yet."
+   },
+   {
+    "id": "cake-t0098-m05",
+    "from": "customer",
+    "author": "@saranya_menon",
+    "text": "Alright. I will get the details from my manager and revert to you by today."
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0098-m03",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t0098-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0110",
+  "fine_topic": "delivery_area",
+  "products": [
+   "P10"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0110-m01",
+    "from": "customer",
+    "author": "Mummy Nurin",
+    "text": "Salam. I duduk Banting, boleh deliver sana tak? Kalau boleh brp delivery fee?"
+   },
+   {
+    "id": "cake-t0110-m02",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Waalaikumsalam dear 😊 Sorry, Banting di luar delivery zone kami. You can self-pickup at our SS2 counter (Tue–Sun, 10am–7pm), or book your own Lalamove/Grab to collect from us, at your own risk 🙏"
+   },
+   {
+    "id": "cake-t0110-m03",
+    "from": "customer",
+    "author": "Mummy Nurin",
+    "text": "Hmm ok. Actually I kerja kat PJ, so boleh je singgah ambik on the way balik. Nak burnt basque cheesecake for tomorrow boleh? Small celebration dengan my in-laws, my project baru habis"
+   },
+   {
+    "id": "cake-t0110-m04",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Untuk whole cakes kami perlukan 2 days' notice, order by 2pm two days before 🙏 Cut-off hari ni dah lepas, so the earliest for the Burnt Basque is Tuesday (Isnin kami tutup). Kalau nak untuk esok, Signature Slice Box boleh pickup esok."
+   },
+   {
+    "id": "cake-t0110-m05",
+    "from": "customer",
+    "author": "Mummy Nurin",
+    "text": "Alamak Tuesday lambat sangat. Slice box pun ok tapi my in-laws memang suka cheesecake... let me ask my husband dulu, nanti I message balik"
+   },
+   {
+    "id": "cake-t0110-m06",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Sure dear, just let us know 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0110-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0175",
+  "fine_topic": "demand_gap",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t0175-m01",
+    "from": "customer",
+    "author": "Zulaikha S.",
+    "text": "Ada jual whole durian cake tak? Musang King ke apa ke 😍 My daughter's class nak buat get-well visit for their teacher, and she specifically request durian"
+   },
+   {
+    "id": "cake-t0175-m02",
+    "from": "staff",
+    "author": "Jess",
+    "text": "hii sorry lambat reply, tadi busy sikit 🙏 durian cake takde sekarang ya. Boss buat durian masa main season Jun–Ogos je, bila Musang King quality konsisten, and whole cake only"
+   },
+   {
+    "id": "cake-t0175-m03",
+    "from": "customer",
+    "author": "Zulaikha S.",
+    "text": "Alaa ok. So apa yang senang nak ambil today? I boleh singgah SS2 lepas habis kerja"
+   },
+   {
+    "id": "cake-t0175-m04",
+    "from": "staff",
+    "author": "Jess",
+    "text": "slice box paling best for sharing, 6 flavours, RM62 😊 boleh pickup hari ni kalau bayar before 2pm"
+   },
+   {
+    "id": "cake-t0175-m05",
+    "from": "customer",
+    "author": "Zulaikha S.",
+    "text": "Ok jadi, ordered KK-24297. Nanti I WhatsApp bila sampai"
+   },
+   {
+    "id": "cake-t0175-m06",
+    "from": "staff",
+    "author": "Jess",
+    "text": "noted! see you 👋"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0175-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0180",
+  "fine_topic": "payment_issue",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t0180-m01",
+    "from": "customer",
+    "author": "Mama Siti",
+    "text": "Hello, sy baru bayar guna FPX untuk kek pandan. Duit dah tolak dari akaun tapi website kata payment failed. Macam mana ni?"
+   },
+   {
+    "id": "cake-t0180-m02",
+    "from": "customer",
+    "author": "Mama Siti",
+    "text": "Hello? Ada orang tak"
+   },
+   {
+    "id": "cake-t0180-m03",
+    "from": "staff",
+    "author": "Jess",
+    "text": "hii maaf lambat balas, ramai customer hari ni 🙏 boleh hantar screenshot dari bank?"
+   },
+   {
+    "id": "cake-t0180-m04",
+    "from": "customer",
+    "author": "Mama Siti",
+    "text": "[screenshot: bank app shows FPX debit RM122.00 successful, but the checkout page says payment unsuccessful]"
+   },
+   {
+    "id": "cake-t0180-m05",
+    "from": "staff",
+    "author": "Jess",
+    "text": "ok nampak, terima kasih. Kat sistem kami order KK-24292 tu status payment failed, so belum confirm lagi. Duit yg tertolak tu biasanya bank akan pulangkan dalam 3–5 hari bekerja. Kalau nak teruskan, boleh cuba bayar semula, slot Ahad 1 Nov 5-8pm masih ada"
+   },
+   {
+    "id": "cake-t0180-m06",
+    "from": "customer",
+    "author": "Mama Siti",
+    "text": "Ok sy cuba lagi. Tapi risau kena tolak dua kali, betul ke duit tu masuk balik?"
+   },
+   {
+    "id": "cake-t0180-m07",
+    "from": "staff",
+    "author": "Jess",
+    "text": "betul, biasanya auto reverse dalam 3–5 hari bekerja. Kalau tak masuk lepas tu, hantar screenshot lagi kat sini, kami tolong check 🙏"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0180-m05",
+    "why": [
+     "refund"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0237",
+  "fine_topic": "bulk_order",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0237-m01",
+    "from": "customer",
+    "author": "Amma Thivya",
+    "text": "hi admin pls advise need 12 slice box for office event nxt wk how many days in advance must order"
+   },
+   {
+    "id": "cake-t0237-m02",
+    "from": "customer",
+    "author": "Amma Thivya",
+    "text": "any discount for bulk"
+   },
+   {
+    "id": "cake-t0237-m03",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Hi dear! For 10 or more boxes we need at least 3 days' notice, and please WhatsApp us first so we can plan the kitchen 😊 Sorry, there's no bulk discount, it's RM62 per box. We can issue a quotation or invoice with your company name if you need it for claims."
+   },
+   {
+    "id": "cake-t0237-m04",
+    "from": "customer",
+    "author": "Amma Thivya",
+    "text": "ok can send quotation 1st need boss approve. company name i send later. can self pickup on my way home frm work also rite"
+   },
+   {
+    "id": "cake-t0237-m05",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Sure, pickup at SS2 is fine (Tue–Sun, 10am–7pm). Just send me the company name, the date and delivery or pickup, and I'll prepare the quotation 😊"
+   },
+   {
+    "id": "cake-t0237-m06",
+    "from": "customer",
+    "author": "Amma Thivya",
+    "text": "ok will revert tq"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0237-m03",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t0237-m04",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t0237-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0274",
+  "fine_topic": "bulk_order",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0274-m01",
+    "from": "customer",
+    "author": "Patrick",
+    "text": "hi need 15 slice box for office thank u gift sun 1 nov deliver kelana jaya 5-8 slot can do invoice w company name n e-invoice got or not"
+   },
+   {
+    "id": "cake-t0274-m02",
+    "from": "staff",
+    "author": "Lina",
+    "text": "Hi Patrick. 15 boxes for Sunday is ok. Orders of 10 boxes or more need 3 days' notice, and Sunday is four days away, so no problem. 15 x RM62 = RM930. Kelana Jaya is Zone A, and delivery there is free from RM150.\n\nWe can issue an invoice or quotation with your company name. E-invoice (MyInvois) isn't available yet, sorry. Please place the order on the website and put the company name in Order Notes. No bulk discount, just so you know. – Lina"
+   },
+   {
+    "id": "cake-t0274-m03",
+    "from": "customer",
+    "author": "Patrick",
+    "text": "ok no einvoice fine ordered KK-24437 co name in notes pls send inv tq"
+   },
+   {
+    "id": "cake-t0274-m04",
+    "from": "staff",
+    "author": "Lina",
+    "text": "Received, 15 boxes for Sunday 1 Nov, 5pm–8pm. I'll send the invoice here by tomorrow. – Lina"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0274-m02",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0275",
+  "fine_topic": "order_status",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t0275-m01",
+    "from": "customer",
+    "author": "Lau Boon Hock",
+    "text": "Hello boss 😅 just received the chocolate cake for KK-24314, one side kinda collapsed"
+   },
+   {
+    "id": "cake-t0275-m02",
+    "from": "customer",
+    "author": "Lau Boon Hock",
+    "text": "[photo: chocolate fudge cake in its box, one side caved in, fudge frosting smeared on the box wall]"
+   },
+   {
+    "id": "cake-t0275-m03",
+    "from": "customer",
+    "author": "Lau Boon Hock",
+    "text": "Was planning to bring it to visit my badminton kaki in hospital tmr 🥲"
+   },
+   {
+    "id": "cake-t0275-m04",
+    "from": "staff",
+    "author": "Lina",
+    "text": "Hi, sorry for the late reply, it's been a busy evening. Thank you for the photo. That's definitely not how it should look, I'm sorry. I can bake you a replacement Chocolate Fudge Cake, but whole cakes need 2 days' notice so the earliest is Saturday 31 Oct, or I can do a partial refund for the cake. Which would you prefer? – Lina"
+   },
+   {
+    "id": "cake-t0275-m05",
+    "from": "customer",
+    "author": "Lau Boon Hock",
+    "text": "Ahh Saturday too late, the visit is tmr 😅 It's ok, I'm sure it still tastes good 😂 I'll just take the partial refund and bring this one, can tidy it up a bit before we go 👍"
+   },
+   {
+    "id": "cake-t0275-m06",
+    "from": "staff",
+    "author": "Lina",
+    "text": "Noted, I'll process a partial refund for the cake. Please send me your bank details here and I'll get it done tomorrow. Sorry again, and hope your friend recovers well."
+   },
+   {
+    "id": "cake-t0275-m07",
+    "from": "customer",
+    "author": "Lau Boon Hock",
+    "text": "Ok will send in a bit. Thanks boss 🙏😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0275-m04",
+    "why": [
+     "refund"
+    ]
+   },
+   {
+    "id": "cake-t0275-m05",
+    "why": [
+     "refund"
+    ]
+   },
+   {
+    "id": "cake-t0275-m06",
+    "why": [
+     "refund"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0287",
+  "fine_topic": "order_status",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t0287-m01",
+    "from": "customer",
+    "author": "Khairul Osman",
+    "text": "Hello, order KK-24274 baru sampai tadi. Side kek tu dah runtuh, cream habis comot"
+   },
+   {
+    "id": "cake-t0287-m02",
+    "from": "customer",
+    "author": "Khairul Osman",
+    "text": "[photo: top view of the box, the chocolate cake leaning to one side with a crack down the middle, frosting stuck to the plastic lid]"
+   },
+   {
+    "id": "cake-t0287-m03",
+    "from": "customer",
+    "author": "Khairul Osman",
+    "text": "Nak bawa melawat colleague kat hospital petang ni, macam ni tak boleh bagi orang 😩"
+   },
+   {
+    "id": "cake-t0287-m04",
+    "from": "customer",
+    "author": "Khairul Osman",
+    "text": "Hello? Agak urgent ni, I need to leave by 3"
+   },
+   {
+    "id": "cake-t0287-m05",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Hi encik Khairul, sorry for the wait, lunchtime is a bit busy 🙏 I'm really sorry about the cake, and thank you for the photo. It shouldn't have reached you in that state. Kami boleh buat replacement Chocolate Fudge Cake, tapi whole cake perlu 2 hari notice, so paling awal Sabtu 31 Okt. Atau kami buat partial refund untuk kek tu. Encik prefer yang mana?"
+   },
+   {
+    "id": "cake-t0287-m06",
+    "from": "customer",
+    "author": "Khairul Osman",
+    "text": "Sabtu tak sempat la, petang ni dah nak pergi. Kalau macam tu better refund je kot"
+   },
+   {
+    "id": "cake-t0287-m07",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Faham encik, replacement memang tak sempat untuk petang ni 🙏 So partial refund is the better option, and you can keep the cake."
+   },
+   {
+    "id": "cake-t0287-m08",
+    "from": "customer",
+    "author": "Khairul Osman",
+    "text": "Ok refund je la. I'll bring the cake anyway, rasa still sedap kot 😅"
+   },
+   {
+    "id": "cake-t0287-m09",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Noted encik. Please send your bank details here, we'll process the partial refund. Sorry again for the trouble 🙏"
+   },
+   {
+    "id": "cake-t0287-m10",
+    "from": "customer",
+    "author": "Khairul Osman",
+    "text": "Ok will send later, rushing now. Thanks"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0287-m01",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t0287-m05",
+    "why": [
+     "refund"
+    ]
+   },
+   {
+    "id": "cake-t0287-m06",
+    "why": [
+     "refund"
+    ]
+   },
+   {
+    "id": "cake-t0287-m07",
+    "why": [
+     "refund"
+    ]
+   },
+   {
+    "id": "cake-t0287-m08",
+    "why": [
+     "refund"
+    ]
+   },
+   {
+    "id": "cake-t0287-m09",
+    "why": [
+     "refund"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0294",
+  "fine_topic": "delivery_area",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0294-m01",
+    "from": "customer",
+    "author": "Carmen",
+    "text": "Hi dear, u all deliver to Rawang ah? How much?"
+   },
+   {
+    "id": "cake-t0294-m02",
+    "from": "customer",
+    "author": "Carmen",
+    "text": "husband just got promoted, wanna surprise him with cake this weekend 🎉"
+   },
+   {
+    "id": "cake-t0294-m03",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Hi dear, congrats to your husband! 🥳 Sorry, Rawang is outside our delivery area 🙏 We deliver only in two zones:\n- Zone A (RM10): PJ, Subang Jaya, USJ, Bangsar, TTDI, Mont Kiara, Sunway etc\n- Zone B (RM18): KL, Kepong, Sungai Buloh, Shah Alam, Puchong etc"
+   },
+   {
+    "id": "cake-t0294-m04",
+    "from": "customer",
+    "author": "Carmen",
+    "text": "alamak. Sungai Buloh quite near Rawang leh, cannot stretch a bit?"
+   },
+   {
+    "id": "cake-t0294-m05",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Sorry dear, our riders only cover the zone areas 🙏 Other options: self-pickup at our SS2 counter, or you can book your own Lalamove or Grab to collect from us, but that's at your own risk."
+   },
+   {
+    "id": "cake-t0294-m06",
+    "from": "customer",
+    "author": "Carmen",
+    "text": "SS2 from Rawang quite far for me la, sure 45 min+ 😅"
+   },
+   {
+    "id": "cake-t0294-m07",
+    "from": "customer",
+    "author": "Carmen",
+    "text": "Lalamove for cake also scary, later the rider brake hard habis"
+   },
+   {
+    "id": "cake-t0294-m08",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Totally understand dear 😅 If you happen to be around PJ or KL on the weekend, pickup is Tue–Sun, 10am–7pm."
+   },
+   {
+    "id": "cake-t0294-m09",
+    "from": "customer",
+    "author": "Carmen",
+    "text": "hmm ok noted, I think first. tq ya"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0294-m07",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0344",
+  "fine_topic": "bulk_order",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0344-m01",
+    "from": "customer",
+    "author": "@hakimismail",
+    "text": "Hello. Nak order 20 slice box utk corporate gift. Blh keluarkan invoice atau quotation atas nama company? E-invoice ada x?"
+   },
+   {
+    "id": "cake-t0344-m02",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Hello, maaf lambat balas 🙏 Boleh! Untuk 10 box ke atas, kena order sekurang-kurangnya 3 hari awal dan WhatsApp kami dulu. Quotation/invoice dengan nama company boleh, cuma e-invoice belum ada lagi. Harga RM62 sebox, tiada diskaun bulk. WhatsApp kami nama company dan tarikh yang diperlukan, nanti saya sediakan quotation 😊"
+   },
+   {
+    "id": "cake-t0344-m03",
+    "from": "customer",
+    "author": "@hakimismail",
+    "text": "Ok. Nnti sy WhatsApp nama company & tarikh. Tq"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0344-m01",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t0344-m02",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0372",
+  "fine_topic": "swap_durian",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0372-m02",
+    "from": "customer",
+    "author": "Sharon 🐱",
+    "text": "Hello, this box can change the choc fudge to durian or not? my in-laws are durian fans"
+   },
+   {
+    "id": "cake-t0372-m04",
+    "from": "customer",
+    "author": "Sharon 🐱",
+    "text": "also whole cake can write name? their open house got abt 12 ppl so might get a big one also"
+   },
+   {
+    "id": "cake-t0372-m05",
+    "from": "staff",
+    "author": "Jess",
+    "text": "hii Sharon, morning! sorry ya only saw this now, chat was off last night 🙏\nDurian not available ya. Boss only makes durian in the main June-Aug season when the Musang King is reliably good, and only as whole cakes. Never in the mixed box because the smell goes into the other slices 😅 Mango Passion (+RM2) is a nice fruity swap if you want\nFor the name: yes! Chocolate Message Plaque RM8 under More, up to 20 characters, type the msg in Order Notes. For 12 ppl the 9 inch serves 14-16"
+   },
+   {
+    "id": "cake-t0372-m06",
+    "from": "customer",
+    "author": "Sharon 🐱",
+    "text": "aiya they only want durian one 😂 nvm then, maybe next year. tq"
+   },
+   {
+    "id": "cake-t0372-m07",
+    "from": "staff",
+    "author": "Jess",
+    "text": "haha understand! sorry ya, see you next season 🙏"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0372-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0406",
+  "fine_topic": "order_status",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t0406-m01",
+    "from": "customer",
+    "author": "Batrisyia",
+    "text": "Hello, nak check status delivery KK-24518 hari ni. Chocolate Fudge 7 inch, slot 2-5pm ke Kota Kemuning. Dah nak dekat 4pm, still takde update lagi."
+   },
+   {
+    "id": "cake-t0406-m02",
+    "from": "staff",
+    "author": "Jess",
+    "text": "hii Batrisyia! dah check dengan rider 🛵 cake you tengah on the way, ETA around 4.20–4.40pm ya. nanti dia call bila dah dekat 📞"
+   },
+   {
+    "id": "cake-t0406-m03",
+    "from": "customer",
+    "author": "Batrisyia",
+    "text": "Ok noted, thanks. Nak bagi boss before dia balik, project baru habis, so ngam-ngam lah timing tu."
+   },
+   {
+    "id": "cake-t0406-m04",
+    "from": "staff",
+    "author": "Jess",
+    "text": "noted! selamat celebrate with your boss 🎉🍫"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0406-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0441",
+  "fine_topic": "same_day",
+  "products": [
+   "P09"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0441-m01",
+    "from": "customer",
+    "author": "@hani_osman.my",
+    "text": "Assalamualaikum! Saya nak tanya, cupcake box 6 biji tu boleh hantar hari ni tak? Running group saya nak celebrate kawan dapat promotion lepas run malam ni 🏃‍♀️🎉"
+   },
+   {
+    "id": "cake-t0441-m02",
+    "from": "customer",
+    "author": "@hani_osman.my",
+    "text": "Kalau tak sempat hantar, saya datang ambil pun boleh. Lepas tu kena drive 40 minit ke tempat run, cupcake tu ok ke dalam kereta?"
+   },
+   {
+    "id": "cake-t0441-m03",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Waalaikumsalam dear, maaf sangat lambat balas 🙏 Semalam hari Isnin, kami tutup setiap Isnin, takde delivery dan takde pickup 😔"
+   },
+   {
+    "id": "cake-t0441-m04",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Kalau masih nak, cupcake box boleh hantar hari ni (same day kalau bayar sebelum 2pm), atau hari lain Selasa sampai Ahad 😊 40 minit dalam kereta ok, letak dalam aircon, cuma jangan biar luar fridge lebih 2 jam ya."
+   },
+   {
+    "id": "cake-t0441-m05",
+    "from": "customer",
+    "author": "@hani_osman.my",
+    "text": "Alamak, tak perasan Isnin tutup 😅 Takpe, semalam hujan, run pun cancel hahaha. Kami buat Rabu malam pulak"
+   },
+   {
+    "id": "cake-t0441-m06",
+    "from": "customer",
+    "author": "@hani_osman.my",
+    "text": "Boleh hantar ke rumah saya kat Sunway Rabu petang? Kira zone mana ye?"
+   },
+   {
+    "id": "cake-t0441-m07",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Boleh dear 😊 Sunway Zone A, caj RM10. Slot Rabu ada 11am–2pm, 2pm–5pm atau 5pm–8pm. Masa tepat tak boleh pilih ya, rider sampai dalam slot tu."
+   },
+   {
+    "id": "cake-t0441-m08",
+    "from": "customer",
+    "author": "@hani_osman.my",
+    "text": "5–8 la, kami jumpa lepas maghrib. Cupcake tu ada flavour apa ye?"
+   },
+   {
+    "id": "cake-t0441-m09",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Dua Chocolate Fudge, dua Red Velvet dan dua Pandan Gula Melaka 😊"
+   },
+   {
+    "id": "cake-t0441-m10",
+    "from": "customer",
+    "author": "@hani_osman.my",
+    "text": "Sedapnya! Ok dah order KK-24721, RM52 dah bayar. Terima kasih kak!"
+   },
+   {
+    "id": "cake-t0441-m11",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Terima kasih dear! Selamat celebrate hari Rabu 🎉"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0441-m05",
+    "why": [
+     "refund"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0452",
+  "fine_topic": "swap_pistachio",
+  "products": [
+   "P02",
+   "P08"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0452-m01",
+    "from": "customer",
+    "author": "@anusha.selvam.my",
+    "text": "Good afternoon. the pistachio kunafa can buy 1 slice ah? wan to try first"
+   },
+   {
+    "id": "cake-t0452-m02",
+    "from": "customer",
+    "author": "@anusha.selvam.my",
+    "text": "if nice then i order whole for my in laws, celebrating my hubby promotion, got like 20 ppl"
+   },
+   {
+    "id": "cake-t0452-m03",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Good afternoon dear 😊 So sorry, the Pistachio Kunafa is only sold as a whole 7-inch cake, RM148. It's not available by the slice and can't go into the slice box either 🙏"
+   },
+   {
+    "id": "cake-t0452-m04",
+    "from": "customer",
+    "author": "@anusha.selvam.my",
+    "text": "aiyo. 148 just to test quite risky leh"
+   },
+   {
+    "id": "cake-t0452-m05",
+    "from": "staff",
+    "author": "Aina",
+    "text": "I understand 🙏 I'll feedback to my boss, a few customers have asked to try a slice first. Just so you know, for 20 people you'd need about two 7-inch cakes, each serves 8 to 10."
+   },
+   {
+    "id": "cake-t0452-m06",
+    "from": "customer",
+    "author": "@anusha.selvam.my",
+    "text": "ok nvm lah, i see first. tq"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0452-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0466",
+  "fine_topic": "storage",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t0466-m01",
+    "from": "customer",
+    "author": "Mira",
+    "text": "kek tu tahan brp hari? kalau hantar selasa depan, blh simpan smpai khamis tak"
+   },
+   {
+    "id": "cake-t0466-m02",
+    "from": "customer",
+    "author": "Mira",
+    "text": "burnt cheesecake"
+   },
+   {
+    "id": "cake-t0466-m03",
+    "from": "staff",
+    "author": "Lina",
+    "text": "Hi Mira. Burnt Basque Cheesecake kena simpan dalam fridge (0–4°C) dan habiskan dalam 3 hari dari tarikh delivery. Jadi kalau hantar Selasa, Khamis masih ok."
+   },
+   {
+    "id": "cake-t0466-m04",
+    "from": "staff",
+    "author": "Lina",
+    "text": "Jangan biar luar fridge lebih 2 jam. Sebelum makan, keluarkan 20 minit dulu, tekstur dia paling sedap macam tu."
+   },
+   {
+    "id": "cake-t0466-m05",
+    "from": "customer",
+    "author": "Mira",
+    "text": "ok. sy nak bawak pi rumah kawan, beraya deepavali. kopi susu pun sama ke tahan 3 hari?"
+   },
+   {
+    "id": "cake-t0466-m06",
+    "from": "staff",
+    "author": "Lina",
+    "text": "Ya, Kopi Susu pun simpan dalam fridge dan minum dalam 3 hari."
+   },
+   {
+    "id": "cake-t0466-m07",
+    "from": "customer",
+    "author": "Mira",
+    "text": "ok settle. dah order KK-24740, hantar selasa slot 11-2"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0466-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0476",
+  "fine_topic": "swap_request",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0476-m01",
+    "from": "customer",
+    "author": "@kenneth.lee_",
+    "text": "Hello, saw ur story just now 😄 kalau nak ganti the chocolate slice with mango, can ke? potluck with my badminton kakis this week, rasa nak something fruity"
+   },
+   {
+    "id": "cake-t0476-m02",
+    "from": "customer",
+    "author": "@kenneth.lee_",
+    "text": "oh and kalau ada lebih, boleh freeze tak kek tu?"
+   },
+   {
+    "id": "cake-t0476-m03",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Hi Kenneth, good morning! Sorry baru reply, chat kami tutup lepas 9 malam 🙏 Boleh ganti choc ke Mango Passion, +RM2 untuk slice tu. Order macam biasa, tulis 'choc → mango' dalam Order Notes, nanti kami WhatsApp link top-up RM2."
+   },
+   {
+    "id": "cake-t0476-m04",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Pasal freeze tu sy tak boleh confirm, kami tak ada guideline untuk freeze 🙏 Yang kami recommend: simpan dalam fridge (0–4°C) dan habiskan dalam 3 hari 😊"
+   },
+   {
+    "id": "cake-t0476-m05",
+    "from": "customer",
+    "author": "@kenneth.lee_",
+    "text": "hmm kena bayar asing lagi ye. eh actually last time diorang sapu semua je, choc pun habis 😂 takpe la, ambil yg original je"
+   },
+   {
+    "id": "cake-t0476-m06",
+    "from": "customer",
+    "author": "@kenneth.lee_",
+    "text": "dah order KK-24759, pickup Jumaat"
+   },
+   {
+    "id": "cake-t0476-m07",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Noted, terima kasih! Jumpa Jumaat, counter buka 10am–7pm 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0476-m04",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t0476-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0484",
+  "fine_topic": "bulk_order",
+  "products": [
+   "P09"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0484-m01",
+    "from": "customer",
+    "author": "Hafiz Aziz",
+    "text": "Salam min 😊 Nak tanya, kalau nak 20 box cupcake untuk majlis makan2 family boleh tak? Adik sy yg organise, nak nampak cantik utk gambar 📸"
+   },
+   {
+    "id": "cake-t0484-m02",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Waalaikumsalam Encik Hafiz, maaf lambat sikit 🙏 Boleh! Untuk 10 box ke atas, kami perlukan order sekurang-kurangnya 3 hari awal. Cupcake Box RM42 sebox (6 biji: 2 chocolate, 2 red velvet, 2 pandan). Harga sama ya, tak ada diskaun bulk."
+   },
+   {
+    "id": "cake-t0484-m03",
+    "from": "customer",
+    "author": "Hafiz Aziz",
+    "text": "Ok noted 👍 Boleh bagi quotation dulu? Nanti sy confirm tarikh dgn adik"
+   },
+   {
+    "id": "cake-t0484-m04",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Boleh, nanti saya sediakan quotation dan hantar kat sini ye. Bagitau tarikh bila dah confirm 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0484-m03",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t0484-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0519",
+  "fine_topic": "allergens",
+  "products": [
+   "P08"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0519-m01",
+    "from": "customer",
+    "author": "@khairul.hassan96",
+    "text": "hello saw ur story pasal kek kunafa tu. nk tanya ada peanut x? mak mertua sy allergic kacang tanah"
+   },
+   {
+    "id": "cake-t0519-m02",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Hello! Takde peanut 😊 Kitchen kami memang tak guna peanut or sesame langsung. But the Pistachio Kunafa does have tree nuts (pistachio), plus wheat, egg, milk and soy."
+   },
+   {
+    "id": "cake-t0519-m03",
+    "from": "customer",
+    "author": "@khairul.hassan96",
+    "text": "pistachio tu kira tree nut la kan, bukan kacang tanah"
+   },
+   {
+    "id": "cake-t0519-m04",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Betul, pistachio is a tree nut, not a peanut. Tapi allergy peanut dengan tree nut tak sama, so better tanya dulu your mother-in-law ok tak dengan pistachio ya 🙏"
+   },
+   {
+    "id": "cake-t0519-m05",
+    "from": "customer",
+    "author": "@khairul.hassan96",
+    "text": "ok jap sy tanya wife sy"
+   },
+   {
+    "id": "cake-t0519-m06",
+    "from": "customer",
+    "author": "@khairul.hassan96",
+    "text": "wife ckp ok, mak dia pernah mkn pistachio xde apa2. nk celebrate project wife sy baru siap, mak mertua pun join. deliver sunway blh?"
+   },
+   {
+    "id": "cake-t0519-m07",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Boleh! Sunway is Zone A, RM10. Just to note, Pistachio Kunafa is limited to 15 cakes a day and hari ni dah sold out, plus it needs 2 days' notice. So order awal for your date ya 😊"
+   },
+   {
+    "id": "cake-t0519-m08",
+    "from": "customer",
+    "author": "@khairul.hassan96",
+    "text": "ok noted. nk hari selasa ptg. sy order esok pagi"
+   },
+   {
+    "id": "cake-t0519-m09",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Ok noted 😊 Esok order awal sikit ya, biasanya habis by lunchtime."
+   },
+   {
+    "id": "cake-t0519-m10",
+    "from": "customer",
+    "author": "@khairul.hassan96",
+    "text": "dah order KK-24857 utk selasa 5-8pm. tq"
+   },
+   {
+    "id": "cake-t0519-m11",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Received, terima kasih! Tue 10 Nov, 5pm–8pm to Sunway 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0519-m07",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t0519-m09",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0522",
+  "fine_topic": "bulk_order",
+  "products": [
+   "P09"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0522-m01",
+    "from": "customer",
+    "author": "Tay Xin Yi",
+    "text": "Hi admin, need 10 cupcake boxes for my cousin's baby's first bday, party at Mont Kiara. can do? bit of a rush, pls reply fast"
+   },
+   {
+    "id": "cake-t0522-m02",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Hi dear! Yes can 😊 For 10 boxes or more we need at least 3 days' notice. 10 x RM42 = RM420, sorry no bulk discount. Mont Kiara is Zone A, delivery free above RM150. Which date is the party? I can send you a quotation."
+   },
+   {
+    "id": "cake-t0522-m03",
+    "from": "customer",
+    "author": "Tay Xin Yi",
+    "text": "Sat 14th. pls send the quote, I'll show my cousin first then confirm"
+   },
+   {
+    "id": "cake-t0522-m04",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Noted, I'll prepare the quotation for 10 Cupcake Boxes on Sat 14 Nov and WhatsApp it to you shortly 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0522-m02",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t0522-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0580",
+  "fine_topic": "storage",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t0580-m01",
+    "from": "customer",
+    "author": "@athirah.noor.my",
+    "text": "Hi sis! Haritu sy order burnt cheesecake utk majlis rumah baru, suami sy suka sgt 😍 Tapi ada lebih separuh lagi ni. Boleh simpan dalam freezer tak?"
+   },
+   {
+    "id": "cake-t0580-m02",
+    "from": "staff",
+    "author": "Lina",
+    "text": "Hi Athirah, terima kasih! Kami sarankan simpan dalam fridge (0–4°C) dan habiskan dalam 3 hari. Kami belum test simpan dalam freezer, jadi tak boleh janji tekstur dia lepas beku. Burnt Basque paling sedap kalau keluarkan 20 minit sebelum makan 😊"
+   },
+   {
+    "id": "cake-t0580-m03",
+    "from": "customer",
+    "author": "@athirah.noor.my",
+    "text": "Ohh ok noted, tq sis! Nampaknya kena habiskan cepat la ni 😂 Suami sy confirm happy"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0580-m02",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t0580-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0599",
+  "fine_topic": "storage",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t0599-m01",
+    "from": "customer",
+    "author": "@sofeaibrahim",
+    "text": "Assalamualaikum sis 😊"
+   },
+   {
+    "id": "cake-t0599-m02",
+    "from": "customer",
+    "author": "@sofeaibrahim",
+    "text": "nak tanya, kalau ada leftover cake boleh freeze tak? Makcik sy buat makan2 retirement kecik petang ni, ada budak2 sekali tapi diorang makan sikit je, takut tak habis 😅"
+   },
+   {
+    "id": "cake-t0599-m03",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Waalaikumsalam! 😊 good question, let me check with the kitchen kejap ya"
+   },
+   {
+    "id": "cake-t0599-m04",
+    "from": "staff",
+    "author": "Jess",
+    "text": "sorry tunggu! kitchen says they can't really advise on freezing, so no guarantee how the texture turns out after thawing 🙏 what we do recommend: keep it in the fridge (0–4°C), finish within 3 days, and don't leave it out more than 2 hours"
+   },
+   {
+    "id": "cake-t0599-m05",
+    "from": "customer",
+    "author": "@sofeaibrahim",
+    "text": "ohh ok noted. so better order kecik sikit la kan, takde la membazir"
+   },
+   {
+    "id": "cake-t0599-m06",
+    "from": "staff",
+    "author": "Jess",
+    "text": "ya, the Signature Slice Box is 6 slices, about 1 slice per person, senang nak control 😊 same-day pickup at SS2 is ok if paid by 2pm"
+   },
+   {
+    "id": "cake-t0599-m07",
+    "from": "customer",
+    "author": "@sofeaibrahim",
+    "text": "ok perfect, I ambik 1 box, pickup petang ni 🙌"
+   },
+   {
+    "id": "cake-t0599-m08",
+    "from": "customer",
+    "author": "@sofeaibrahim",
+    "text": "done! KK-24931 💕"
+   },
+   {
+    "id": "cake-t0599-m09",
+    "from": "staff",
+    "author": "Jess",
+    "text": "received! dah sampai SS2 just WhatsApp kami, we'll pass it to you at the car 🚗"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0599-m02",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0610",
+  "fine_topic": "order_status",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t0610-m01",
+    "from": "customer",
+    "author": "nur.y",
+    "text": "Good afternoon admin 😊 sy baru terima order KK-24888, tapi satu box tu dah penyek 🥲"
+   },
+   {
+    "id": "cake-t0610-m02",
+    "from": "customer",
+    "author": "nur.y",
+    "text": "[photo: slice box opened, red velvet and pandan slices tipped over, cream smeared across the lid]"
+   },
+   {
+    "id": "cake-t0610-m03",
+    "from": "staff",
+    "author": "Jess",
+    "text": "good afternoon! alamak, sorry sangat 🙏 terima kasih hantar gambar. kami boleh hantar 1 slice box ganti, atau buat partial refund utk box tu. mana satu lebih senang?"
+   },
+   {
+    "id": "cake-t0610-m04",
+    "from": "customer",
+    "author": "nur.y",
+    "text": "Majlis first birthday cucu mak sy pukul 7 malam ni 😅 kalau ganti, sempat sampai hari ni?"
+   },
+   {
+    "id": "cake-t0610-m05",
+    "from": "staff",
+    "author": "Jess",
+    "text": "sempat! kami hantar box baru dlm slot 5–8pm hari ni ya, takde caj 🙏 sy minta rider pergi awal dlm slot tu"
+   },
+   {
+    "id": "cake-t0610-m06",
+    "from": "customer",
+    "author": "nur.y",
+    "text": "Ok tq kak, lega sy 🥹💕"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0610-m03",
+    "why": [
+     "refund"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0615",
+  "fine_topic": "order_status",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t0615-m01",
+    "from": "customer",
+    "author": "Azura",
+    "text": "Hello, sy order cupcake box KK-24828, baru sampai tadi"
+   },
+   {
+    "id": "cake-t0615-m02",
+    "from": "customer",
+    "author": "Azura",
+    "text": "tapi bila buka jadi mcm ni 😕"
+   },
+   {
+    "id": "cake-t0615-m03",
+    "from": "customer",
+    "author": "Azura",
+    "text": "[photo: cupcake box open, two cupcakes tipped on their side, frosting squashed against the lid]"
+   },
+   {
+    "id": "cake-t0615-m04",
+    "from": "staff",
+    "author": "Jess",
+    "text": "hi Azura, alamak sorry 🙏 thanks for the photo. nampak macam terbalik masa dalam perjalanan"
+   },
+   {
+    "id": "cake-t0615-m05",
+    "from": "staff",
+    "author": "Jess",
+    "text": "kami boleh bagi 2 pilihan:\n- hantar 1 Signature Slice Box sebagai ganti\n- atau partial refund"
+   },
+   {
+    "id": "cake-t0615-m06",
+    "from": "customer",
+    "author": "Azura",
+    "text": "first time order ni, nak bawak potluck sepupu sy malam ni pukul 8. kalau ganti sempat sampai ke?"
+   },
+   {
+    "id": "cake-t0615-m07",
+    "from": "staff",
+    "author": "Jess",
+    "text": "biasanya same-day tutup pukul 2, tapi sebab ni ganti, sy arrange slice box hantar slot 5–8pm hari ni ke Kota Damansara, takde caj 😊"
+   },
+   {
+    "id": "cake-t0615-m08",
+    "from": "customer",
+    "author": "Azura",
+    "text": "ok boleh la. yg cupcake ni still boleh makan kan? rasa ok je cuma rupa dah hancur"
+   },
+   {
+    "id": "cake-t0615-m09",
+    "from": "staff",
+    "author": "Jess",
+    "text": "boleh makan ya, simpan dalam fridge dulu 🙏 nanti sy update bila rider dah keluar"
+   },
+   {
+    "id": "cake-t0615-m10",
+    "from": "customer",
+    "author": "Azura",
+    "text": "ok tq. harap sampai sebelum 8"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0615-m05",
+    "why": [
+     "refund"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0638",
+  "fine_topic": "swap_durian",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0638-m01",
+    "from": "customer",
+    "author": "Zhi Hao",
+    "text": "hii can make the slice box all 6 durian? my dad durian fanatic one, open house at his place next week"
+   },
+   {
+    "id": "cake-t0638-m03",
+    "from": "customer",
+    "author": "Zhi Hao",
+    "text": "also the red velvet got rum or not? some relatives dont take alcohol"
+   },
+   {
+    "id": "cake-t0638-m04",
+    "from": "customer",
+    "author": "Zhi Hao",
+    "text": "hello? need to decide fast pls"
+   },
+   {
+    "id": "cake-t0638-m05",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Hii Zhi Hao, sorry for the wait, we just opened 🙏\nDurian not available now ya 😅 Boss only makes durian in the main June–Aug season when the Musang King is consistently good, and only as whole cakes. Never in the slice box coz the smell goes into the other slices\nIf your dad likes rich fruity stuff, the mango cheesecake is quite popular!\n\nRed velvet no rum, no alcohol at all 👍 none of our cakes use alcohol"
+   },
+   {
+    "id": "cake-t0638-m06",
+    "from": "customer",
+    "author": "Zhi Hao",
+    "text": "aiya no durian then no point already, he only wants durian. budget also tight this month so skip lah. tq"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0638-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0642",
+  "fine_topic": "bulk_order",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0642-m01",
+    "from": "customer",
+    "author": "@amirah.aziz_",
+    "text": "Kalau nak order 20 kotak Signature Slice Box untuk event office, boleh ke? Kena order berapa hari awal?"
+   },
+   {
+    "id": "cake-t0642-m02",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Hii Amirah! Boleh 😊 Untuk 10 kotak ke atas, kena order sekurang-kurangnya 3 hari awal dan WhatsApp kami dulu supaya dapur boleh plan. Event bila ye?"
+   },
+   {
+    "id": "cake-t0642-m03",
+    "from": "customer",
+    "author": "@amirah.aziz_",
+    "text": "Jumaat ni, 13 Nov. Mak saya baru naik pangkat, dia nak belanja staff dia. Ni first time kami order dari sini"
+   },
+   {
+    "id": "cake-t0642-m04",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Wahh congrats to your mum! 🎉 13 Nov masih sempat. Harga RM62 satu kotak, penghantaran ke Ampang Zone B, RM18 ye"
+   },
+   {
+    "id": "cake-t0642-m05",
+    "from": "customer",
+    "author": "@amirah.aziz_",
+    "text": "Ada diskaun tak kalau ambil banyak? 20 kotak tu banyak jugak, 20 x 62 dah RM1240"
+   },
+   {
+    "id": "cake-t0642-m06",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Sorry dear, kami takde bulk discount, harga boss dah fix 🙏 Tapi kami boleh keluarkan quotation atau invoice dengan nama syarikat kalau office nak claim"
+   },
+   {
+    "id": "cake-t0642-m07",
+    "from": "customer",
+    "author": "@amirah.aziz_",
+    "text": "Oh ok. E-invoice boleh?"
+   },
+   {
+    "id": "cake-t0642-m08",
+    "from": "staff",
+    "author": "Jess",
+    "text": "E-invoice belum ada lagi buat masa ni. Quotation & invoice biasa dengan nama company boleh 👍 Share nama penuh company dan tarikh, nanti saya siapkan quotation"
+   },
+   {
+    "id": "cake-t0642-m09",
+    "from": "customer",
+    "author": "@amirah.aziz_",
+    "text": "Ok nanti saya tanya mak saya dulu nama company dan dia nak claim ke tak. Saya WhatsApp balik ye, terima kasih"
+   },
+   {
+    "id": "cake-t0642-m10",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Sure, takde hal! Nota sikit: esok Isnin kami tutup, reply lambat sikit. Untuk Jumaat, paling lewat confirm hari Selasa ye 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0642-m06",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t0642-m08",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0691",
+  "fine_topic": "halal",
+  "products": [
+   "P08"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0691-m01",
+    "from": "customer",
+    "author": "atikah.h",
+    "text": "hi min"
+   },
+   {
+    "id": "cake-t0691-m02",
+    "from": "customer",
+    "author": "atikah.h",
+    "text": "nk tanya psl kek pistachio ni"
+   },
+   {
+    "id": "cake-t0691-m03",
+    "from": "customer",
+    "author": "atikah.h",
+    "text": "nak order utk majlis habis projek kat office, ramai staff muslim. kek ni halal ke?"
+   },
+   {
+    "id": "cake-t0691-m04",
+    "from": "staff",
+    "author": "Lina",
+    "text": "Hi, maaf lambat sikit. Untuk makluman, kami tidak ada sijil halal daripada JAKIM atau JAIS. Tapi kami tak guna babi, lemak babi (lard), alkohol atau gelatin, dan bahan-bahan kami dibeli dari pembekal yang ada sijil halal."
+   },
+   {
+    "id": "cake-t0691-m05",
+    "from": "customer",
+    "author": "atikah.h",
+    "text": "ohh ok. kena tanya boss sy dulu la ok ke tak, sbb event rasmi syarikat"
+   },
+   {
+    "id": "cake-t0691-m06",
+    "from": "customer",
+    "author": "atikah.h",
+    "text": "kalau lepas nnt sy order, nak yg cantik utk gambar hehe"
+   },
+   {
+    "id": "cake-t0691-m07",
+    "from": "staff",
+    "author": "Lina",
+    "text": "Baik, takde masalah. Kalau jadi, Pistachio Kunafa kena tempah 2 hari awal dan kami buat 15 biji je sehari, jadi order awal ye."
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0691-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0716",
+  "fine_topic": "payment_issue",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t0716-m01",
+    "from": "customer",
+    "author": "Aqil Yusof",
+    "text": "Assalamualaikum. Saya baru bayar guna FPX untuk cupcake box tadi, duit dah ditolak dari akaun tapi website kata payment failed pula. Risau ni, ingat nak bagi jiran untuk game night Jumaat ni. Macam mana ye?"
+   },
+   {
+    "id": "cake-t0716-m02",
+    "from": "customer",
+    "author": "Aqil Yusof",
+    "text": "[screenshot: FPX payment unsuccessful, RM52.00]"
+   },
+   {
+    "id": "cake-t0716-m03",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Waalaikumsalam Encik Aqil, maaf ye lambat sikit 🙏 Terima kasih untuk screenshot. Di pihak kami order KK-25081 masih tunjuk payment failed, jadi bayaran tu tak masuk ke kami. Biasanya bank akan pulangkan duit tu dalam 3–5 hari bekerja. Kalau masih nak cupcake untuk Jumaat, boleh buat order baru guna kad, Touch 'n Go atau DuitNow QR."
+   },
+   {
+    "id": "cake-t0716-m04",
+    "from": "customer",
+    "author": "Aqil Yusof",
+    "text": "Oh macam tu, lega sikit. Nanti saya cuba order semula. Terima kasih ye!"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0716-m03",
+    "why": [
+     "refund"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0726",
+  "fine_topic": "order_status",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t0726-m01",
+    "from": "customer",
+    "author": "Abah Hafiz",
+    "text": "Hi admin. Order KK-24847 baru sampai tadi. Sy order chocolate fudge 7 inci, tapi yg sampai ni bukan coklat"
+   },
+   {
+    "id": "cake-t0726-m02",
+    "from": "customer",
+    "author": "Abah Hafiz",
+    "text": "[photo: opened cake box showing a red velvet cake with white cream cheese frosting, order sticker on the lid says Chocolate Fudge Cake 7in]"
+   },
+   {
+    "id": "cake-t0726-m03",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Hi encik, maaf sangat lambat balas dan maaf atas kesilapan ni 🙏 Betul, yang dihantar tu Red Velvet, bukan Chocolate Fudge. Kami akan ganti dengan Chocolate Fudge 7 inci, tiada caj tambahan. Red velvet tu encik simpan je, tak perlu pulangkan."
+   },
+   {
+    "id": "cake-t0726-m04",
+    "from": "customer",
+    "author": "Abah Hafiz",
+    "text": "ok. bila boleh hantar yg betul? budak2 workshop dah tunggu nak makan, takpe la yg ni dorang makan dulu"
+   },
+   {
+    "id": "cake-t0726-m05",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Kitchen kena bake yang baru, paling awal boleh siap Jumaat 13 Nov. Slot 2pm–5pm ke Bangsar South macam sebelum ni, ok tak?"
+   },
+   {
+    "id": "cake-t0726-m06",
+    "from": "customer",
+    "author": "Abah Hafiz",
+    "text": "ok jumaat 2-5. alamat sama"
+   },
+   {
+    "id": "cake-t0726-m07",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Baik, dah set untuk Jumaat 2pm–5pm 👍 Sekali lagi maaf ye encik."
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0726-m03",
+    "why": [
+     "refund"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0765",
+  "fine_topic": "promo_glitch",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t0765-m01",
+    "from": "customer",
+    "author": "Syahmi",
+    "text": "Salam. 11.11 free delivery tak apply kat checkout. Slice box + cupcake box + 1 teh tarik, hantar Bangsar. Subtotal RM114, dah lepas RM111 kan?"
+   },
+   {
+    "id": "cake-t0765-m02",
+    "from": "customer",
+    "author": "Syahmi",
+    "text": "[screenshot: checkout page, Signature Slice Box RM62.00, Cupcake Box (6) RM42.00, Teh Tarik RM10.00, subtotal RM114.00, delivery fee RM10.00, total RM124.00]"
+   },
+   {
+    "id": "cake-t0765-m03",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Waalaikumsalam Syahmi, sorry for the wait 🙏 Thanks for the screenshot, betul subtotal you dah lepas RM111. Jap ya, I check dengan boss dulu."
+   },
+   {
+    "id": "cake-t0765-m04",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Ok, boss dah approve. You proceed checkout macam biasa dengan RM10 tu, lepas payment masuk kami refund RM10 delivery fee tu balik pada you. Sorry for the trouble 🙏"
+   },
+   {
+    "id": "cake-t0765-m05",
+    "from": "customer",
+    "author": "Syahmi",
+    "text": "Ok. Paid, KK-25159. Sabtu 5-8."
+   },
+   {
+    "id": "cake-t0765-m06",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Received, thank you! Sat 14 Nov, 5pm–8pm to Bangsar. The RM10 refund will be processed shortly 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0765-m04",
+    "why": [
+     "refund"
+    ]
+   },
+   {
+    "id": "cake-t0765-m06",
+    "why": [
+     "refund"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0787",
+  "fine_topic": "bulk_order",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0787-m01",
+    "from": "customer",
+    "author": "@sarah_gomez",
+    "text": "Hi dear! 👋 saw your post, we're planning an event at our Bangsar office next week and would love 10 of the signature slice boxes 🍰 how much notice do you need, and is there any discount for 10? 😊"
+   },
+   {
+    "id": "cake-t0787-m02",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Hi dear, good morning and sorry for the late reply 🙏 For 10 boxes or more we need at least 3 days' notice, and we'll arrange it with you over WhatsApp first. 10 boxes come to RM620. Sorry, we don't offer bulk discounts. Bangsar is in Zone A, so delivery is free for orders of RM150 and above 😊"
+   },
+   {
+    "id": "cake-t0787-m03",
+    "from": "customer",
+    "author": "@sarah_gomez",
+    "text": "ahh no discount 🥲 ok, could you send a quotation with our company name? need it for approval first"
+   },
+   {
+    "id": "cake-t0787-m04",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Yes, we can do a quotation with your company name 😊 Could you WhatsApp us the company name and your preferred date? Just to note, we can't issue e-invoices yet."
+   },
+   {
+    "id": "cake-t0787-m05",
+    "from": "customer",
+    "author": "@sarah_gomez",
+    "text": "great, will whatsapp you once I get the details from our admin ✨"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0787-m03",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t0787-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0808",
+  "fine_topic": "order_status",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t0808-m01",
+    "from": "customer",
+    "author": "Fiona Foo",
+    "text": "hii, just received my pandan gula melaka cake KK-24988"
+   },
+   {
+    "id": "cake-t0808-m02",
+    "from": "customer",
+    "author": "Fiona Foo",
+    "text": "[photo: one side of the pandan cake caved in, gula melaka cream smeared on the box lid]"
+   },
+   {
+    "id": "cake-t0808-m03",
+    "from": "customer",
+    "author": "Fiona Foo",
+    "text": "aiya the side all collapsed, cream smudge everywhere. my in-laws bday dinner tonight leh, how to present like this"
+   },
+   {
+    "id": "cake-t0808-m04",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Hi dear, I'm so sorry 🙏 and sorry for the slow reply too. It definitely shouldn't arrive like this, thank you for the photo."
+   },
+   {
+    "id": "cake-t0808-m05",
+    "from": "staff",
+    "author": "Aina",
+    "text": "We can offer you either a replacement Pandan Gula Melaka cake on the next available date, or a partial refund for this one. Which would you prefer?"
+   },
+   {
+    "id": "cake-t0808-m06",
+    "from": "customer",
+    "author": "Fiona Foo",
+    "text": "replacement can send today? dinner 7pm"
+   },
+   {
+    "id": "cake-t0808-m07",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Let me check with the kitchen, one moment."
+   },
+   {
+    "id": "cake-t0808-m08",
+    "from": "staff",
+    "author": "Aina",
+    "text": "So sorry dear, whole cakes need 2 days' notice and today's 2pm cut-off has passed, so the earliest the kitchen can bake and send a replacement cake is Sunday."
+   },
+   {
+    "id": "cake-t0808-m09",
+    "from": "customer",
+    "author": "Fiona Foo",
+    "text": "sunday no use lah. paiseh but partial refund better, we'll just trim the side and put some fruit on top"
+   },
+   {
+    "id": "cake-t0808-m10",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Totally understand dear. We'll do a partial refund, could you send your bank details here? So sorry again for spoiling the birthday 🙏"
+   },
+   {
+    "id": "cake-t0808-m11",
+    "from": "customer",
+    "author": "Fiona Foo",
+    "text": "ok will send later. thanks for settling fast"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0808-m05",
+    "why": [
+     "refund"
+    ]
+   },
+   {
+    "id": "cake-t0808-m09",
+    "why": [
+     "refund"
+    ]
+   },
+   {
+    "id": "cake-t0808-m10",
+    "why": [
+     "refund"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0837",
+  "fine_topic": "swap_pistachio",
+  "products": [
+   "P02",
+   "P08"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0837-m01",
+    "from": "customer",
+    "author": "amir.i",
+    "text": "Salam admin. Kek pistachio kunafa tu ada jual sekeping x? Nak rasa dulu, takut beli sebiji budak2 workshop x suka, membazir je"
+   },
+   {
+    "id": "cake-t0837-m02",
+    "from": "customer",
+    "author": "amir.i",
+    "text": "Lagi satu, cupcake box kalau order skrg sempat hantar hari ni lagi?"
+   },
+   {
+    "id": "cake-t0837-m03",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Waalaikumsalam, maaf lambat sikit 🙏 Pistachio Kunafa cuma dijual sebiji 7 inci, RM148. Tak dijual sekeping dan tak boleh masuk slice box. Cupcake Box hari ni masih boleh kalau bayar sebelum 2pm, slot 2pm–5pm dan 5pm–8pm masih ada."
+   },
+   {
+    "id": "cake-t0837-m04",
+    "from": "customer",
+    "author": "amir.i",
+    "text": "Alaa takde sekeping. Ok la, kalau beli sebiji utk Sabtu ni sempat? Birthday sorang budak workshop"
+   },
+   {
+    "id": "cake-t0837-m05",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Maaf, kek sebiji perlu 2 hari notis, maksudnya order sebelum 2pm dua hari sebelum tarikh hantar. Untuk Sabtu dah lepas, tapi Ahad 15 Nov masih sempat kalau order sebelum 2pm hari ni. Pistachio ni kami terima 15 biji sehari je dan selalu habis awal, jadi baik order cepat. Kelana Jaya Zone A, dan dengan promo 11.11, order RM111 ke atas dapat free delivery Zone A 😊"
+   },
+   {
+    "id": "cake-t0837-m06",
+    "from": "customer",
+    "author": "amir.i",
+    "text": "Ahad pun ok, kami sambut Ahad je la. Cupcake tak jadi, terus ambil kek. Dah order KK-25286, slot 2-5 Ahad"
+   },
+   {
+    "id": "cake-t0837-m07",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Terima kasih! Kek pistachio sampai Ahad 15 Nov, 2pm–5pm. Harap budak-budak workshop suka 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0837-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0843",
+  "fine_topic": "bulk_order",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0843-m02",
+    "from": "customer",
+    "author": "Amirah",
+    "text": "hi sis 👋"
+   },
+   {
+    "id": "cake-t0843-m03",
+    "from": "customer",
+    "author": "Amirah",
+    "text": "nmpk kwn post slice box ni kt ig story, cantik gila 😍"
+   },
+   {
+    "id": "cake-t0843-m04",
+    "from": "customer",
+    "author": "Amirah",
+    "text": "nk order 20 box utk office event, team hit KPI 🎉 kena order brp hari awal? ada discount x kalau amik byk"
+   },
+   {
+    "id": "cake-t0843-m05",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Hi Amirah! Thank you 😊 For 10 boxes and above, we need at least 3 days' notice, and WhatsApp us first macam ni so we can plan the bake. Sorry, takde bulk discount, it's RM62 per box. Mont Kiara is Zone A, so delivery is free for orders of RM150 and above."
+   },
+   {
+    "id": "cake-t0843-m06",
+    "from": "customer",
+    "author": "Amirah",
+    "text": "alaa no discount 🥲 ok xpe. blh buat quotation? finance nk utk claim"
+   },
+   {
+    "id": "cake-t0843-m07",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Boleh! We can issue a quotation or invoice with your company name. E-invoice belum available lagi ye. Just send us the company name, date and preferred slot 😊"
+   },
+   {
+    "id": "cake-t0843-m08",
+    "from": "customer",
+    "author": "Amirah",
+    "text": "ok nnt sy confirm date dgn boss dulu then sy send details 👍"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0843-m06",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t0843-m07",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0854",
+  "fine_topic": "promo_glitch",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t0854-m01",
+    "from": "customer",
+    "author": "Mama Nadia",
+    "text": "Hi, the 11.11 free delivery didn't work for me just now. My cart is RM117, delivering to Bangsar, but checkout still charging RM10 delivery. Am I doing something wrong?"
+   },
+   {
+    "id": "cake-t0854-m02",
+    "from": "customer",
+    "author": "Mama Nadia",
+    "text": "[screenshot: checkout page, subtotal RM117.00, delivery fee RM10.00, total RM127.00]"
+   },
+   {
+    "id": "cake-t0854-m03",
+    "from": "customer",
+    "author": "Mama Nadia",
+    "text": "It's kek lapis in the gift box, a cupcake box and one kopi susu. Wanted to bring them when I visit my son's tuition teacher, she just gave birth. Ordered from you before and loved it"
+   },
+   {
+    "id": "cake-t0854-m04",
+    "from": "staff",
+    "author": "Lina",
+    "text": "Hi, sorry for the late reply, it's been a heavy week. Thanks for the screenshot. Bangsar is Zone A and your subtotal is above RM111, so the free delivery should have applied. Can you try refreshing the cart and checking out once more?"
+   },
+   {
+    "id": "cake-t0854-m05",
+    "from": "customer",
+    "author": "Mama Nadia",
+    "text": "Tried 2 times already, still RM10 😕"
+   },
+   {
+    "id": "cake-t0854-m06",
+    "from": "staff",
+    "author": "Lina",
+    "text": "Sorry about this, I'll get the checkout looked into. If you go ahead and pay, I'll refund the RM10 delivery to you after. – Lina"
+   },
+   {
+    "id": "cake-t0854-m07",
+    "from": "customer",
+    "author": "Mama Nadia",
+    "text": "Hmm pay first then wait for refund, quite leceh leh. Nvm la, I'll just bring some fruits for her instead. Thanks for checking"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0854-m06",
+    "why": [
+     "refund"
+    ]
+   },
+   {
+    "id": "cake-t0854-m07",
+    "why": [
+     "refund"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0875",
+  "fine_topic": "bulk_order",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t0875-m01",
+    "from": "customer",
+    "author": "yvonne.l",
+    "text": "hihi want to order 20 slice box for office hi tea, how many days b4 need to order ah"
+   },
+   {
+    "id": "cake-t0875-m02",
+    "from": "customer",
+    "author": "yvonne.l",
+    "text": "after big lunch so slices better than whole cake lol. 20 box got discount or not haha"
+   },
+   {
+    "id": "cake-t0875-m03",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Hii sorry for the wait, Sat crazy busy 🙏 For 10 boxes and above, need at least 3 days' notice, and pls WhatsApp us first so we can plan the kitchen 😊"
+   },
+   {
+    "id": "cake-t0875-m04",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Sorry no bulk discount ya 😅 But we can issue a quotation or invoice with ur company name"
+   },
+   {
+    "id": "cake-t0875-m05",
+    "from": "customer",
+    "author": "yvonne.l",
+    "text": "ok can send quotation for 20 box? need my boss approve first. date not fixed yet"
+   },
+   {
+    "id": "cake-t0875-m06",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Ya can! WhatsApp us ur company name and the date once confirmed, we'll prep the quotation 👍 RM62 per box, delivery depends on area"
+   },
+   {
+    "id": "cake-t0875-m07",
+    "from": "customer",
+    "author": "yvonne.l",
+    "text": "ok tq will whatsapp u once boss ok"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0875-m04",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t0875-m05",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t0875-m06",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0939",
+  "fine_topic": "promo_glitch",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t0939-m01",
+    "from": "customer",
+    "author": "Carmen",
+    "text": "hello boss!! wan order slice box + 2 cupcake box for my running kaki's engagement party, abt 15 ppl 🥳 but checkout still charge rm10 delivery leh, bangsar. 11.11 free above rm111 rite?"
+   },
+   {
+    "id": "cake-t0939-m02",
+    "from": "customer",
+    "author": "Carmen",
+    "text": "[screenshot: checkout page, Signature Slice Box x1 + Cupcake Box (6) x2, subtotal RM146.00, delivery fee RM10.00, total RM156.00]"
+   },
+   {
+    "id": "cake-t0939-m03",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Hii! 😊 Thanks for the screenshot, let me check with boss ya, give me a few min 🙏"
+   },
+   {
+    "id": "cake-t0939-m04",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Ok boss says go ahead and checkout first, we'll refund the RM10 delivery fee to you after 😊"
+   },
+   {
+    "id": "cake-t0939-m05",
+    "from": "customer",
+    "author": "Carmen",
+    "text": "yay ok!! paid KK-25438 wed 11-2 🙏"
+   },
+   {
+    "id": "cake-t0939-m06",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Received! Wed 18 Nov 11am–2pm ✅ We'll process the RM10 refund and update you 🙌"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0939-m04",
+    "why": [
+     "refund"
+    ]
+   },
+   {
+    "id": "cake-t0939-m06",
+    "why": [
+     "refund"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t0975",
+  "fine_topic": "delivery_fee",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t0975-m01",
+    "from": "customer",
+    "author": "Khairul Osman",
+    "text": "Hi sis, minggu lepas I order hantar ke Kelana Jaya free delivery je. Now nak order slice box lagi tapi checkout keluar RM10 delivery? 11.11 dah habis ke?"
+   },
+   {
+    "id": "cake-t0975-m03",
+    "from": "customer",
+    "author": "Khairul Osman",
+    "text": "Reply cepat sikit ya, nak settle malam ni"
+   },
+   {
+    "id": "cake-t0975-m04",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Hi, morning! Maaf ya, baru sempat balas 🙏 Ya, 11.11 deal tu (free Zone A delivery for orders RM111 and above) dah habis on 15 Nov. Kelana Jaya is Zone A, so RM10 now, free kalau order RM150 ke atas."
+   },
+   {
+    "id": "cake-t0975-m05",
+    "from": "customer",
+    "author": "Khairul Osman",
+    "text": "Can't waive ke? RM10 for a RM62 box mahal la"
+   },
+   {
+    "id": "cake-t0975-m06",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Sorry dear, boss yang fix rates, I tak boleh waive 🙏 Self-pickup kat SS2 counter takde fee though, Tue–Sun 10am–7pm 😊"
+   },
+   {
+    "id": "cake-t0975-m07",
+    "from": "customer",
+    "author": "Khairul Osman",
+    "text": "Tak sempat nak pergi SS2. RM10 for one box tak berbaloi la, skip dulu"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t0975-m01",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t0975-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1012",
+  "fine_topic": "bulk_order",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t1012-m01",
+    "from": "customer",
+    "author": "Yamini M.",
+    "text": "hii 😊 nk order 20 slice box for corporate gift, utk retirement colleague. nk pickup sabtu ni. boleh buat invoice or quotation dgn company name? e-invoice ada tak?"
+   },
+   {
+    "id": "cake-t1012-m02",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Hi dear 😊 Boleh! We can issue an invoice or quotation with your company name. Sorry, e-invoice (MyInvois) is not available yet 🙏 For 10 boxes and above we need at least 3 days' notice, so Saturday pickup at SS2 is ok. 20 boxes come to RM1240, and there's no bulk discount ya."
+   },
+   {
+    "id": "cake-t1012-m03",
+    "from": "customer",
+    "author": "Yamini M.",
+    "text": "ok noted! dah order KK-25533, pickup sabtu. nnt send invoice ye 🙏"
+   },
+   {
+    "id": "cake-t1012-m04",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Dah terima, thank you dear! Please drop your company name and billing address here and I'll prepare the invoice 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1012-m01",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t1012-m02",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1025",
+  "fine_topic": "promo_glitch",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t1025-m01",
+    "from": "customer",
+    "author": "Mira",
+    "text": "Salam. Masa 11.11 hari tu my cart dah lebih RM111 tapi checkout still charge RM10 delivery to Bangsar. So I tak jadi beli. Nak buat game night with my bff"
+   },
+   {
+    "id": "cake-t1025-m02",
+    "from": "customer",
+    "author": "Mira",
+    "text": "Boleh honour the free delivery now?"
+   },
+   {
+    "id": "cake-t1025-m03",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Waalaikumsalam dear, sorry to hear that 🙏 Deal 11.11 tu free Zone A delivery for orders RM111 and above, 9 to 15 Nov, dan dah habis on the 15th. From 16 Nov the normal RM10 is back (free from RM150 in Zone A). Sorry, I tak boleh waive, boss dah fix the rates."
+   },
+   {
+    "id": "cake-t1025-m04",
+    "from": "customer",
+    "author": "Mira",
+    "text": "Tapi it was the system's problem, not mine"
+   },
+   {
+    "id": "cake-t1025-m05",
+    "from": "staff",
+    "author": "Aina",
+    "text": "I faham dear, sorry for the trouble. I'll let the boss know about the checkout issue supaya kami boleh check 🙏"
+   },
+   {
+    "id": "cake-t1025-m06",
+    "from": "customer",
+    "author": "Mira",
+    "text": "Hmm ok la, never mind"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1025-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1027",
+  "fine_topic": "swap_durian",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t1027-m02",
+    "from": "customer",
+    "author": "Boon Hock",
+    "text": "Can I swap the chocolate fudge in the slice box for durian? 😄 my whole feed is durian season this week, and my neighbour is a huge durian fan, it's his birthday"
+   },
+   {
+    "id": "cake-t1027-m03",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Hi! 😊 So sorry, durian's not available now. We only do it from June to August, the main season, when the Musang King is reliably good, and only as a whole cake. It never goes in the mixed box either, the smell would get into all the other slices 🙏 If you'd like a swap, Mango Passion works (+RM2)."
+   },
+   {
+    "id": "cake-t1027-m04",
+    "from": "customer",
+    "author": "Boon Hock",
+    "text": "aww ok 😅 then how about a cupcake box delivered to sri petaling today, still can?"
+   },
+   {
+    "id": "cake-t1027-m05",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Sorry dear, same-day needs payment by 2pm, so today has passed. Earliest is tomorrow, slots 11am–2pm, 2pm–5pm or 5pm–8pm, and Sri Petaling is RM18 (Zone B)."
+   },
+   {
+    "id": "cake-t1027-m06",
+    "from": "customer",
+    "author": "Boon Hock",
+    "text": "ah tomorrow too late, he wanted it before 3pm today. and no durian also, so nvm. next time then! thanks 👍"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1027-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1070",
+  "fine_topic": "swap_pistachio",
+  "products": [
+   "P01",
+   "P08"
+  ],
+  "messages": [
+   {
+    "id": "cake-t1070-m01",
+    "from": "customer",
+    "author": "Izzati",
+    "text": "Salam! Nak tanya, boleh tak letak 3 slice pistachio kunafa dalam slice box? Replace the chocolate, so 3 pistachio + the rest 😍"
+   },
+   {
+    "id": "cake-t1070-m03",
+    "from": "customer",
+    "author": "Izzati",
+    "text": "Nak bagi cikgu tuition anak saya, saja surprise. She's been so patient with him"
+   },
+   {
+    "id": "cake-t1070-m04",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Waalaikumsalam Izzati, maaf lambat balas 🙏 Sorry ye, Pistachio Kunafa tak dijual by the slice dan tak boleh masuk slice box. Dia whole 7-inch cake only, RM148. I'll feedback to boss though, ramai yang tanya 😊"
+   },
+   {
+    "id": "cake-t1070-m05",
+    "from": "customer",
+    "author": "Izzati",
+    "text": "Alaa. RM148 tu mahal sikit for me this month 😅 takde size kecik?"
+   },
+   {
+    "id": "cake-t1070-m06",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Takde dear, 7-inch sahaja, serves 8–10. Kena order 2 hari awal, and kami buat 15 biji sehari je, selalu habis by lunchtime."
+   },
+   {
+    "id": "cake-t1070-m07",
+    "from": "customer",
+    "author": "Izzati",
+    "text": "Hmm. Tapi rasa nak sangat try. Ok la, sekali sekala. Her class every Friday, boleh hantar next Friday 27th to USJ?"
+   },
+   {
+    "id": "cake-t1070-m08",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Boleh! USJ Zone A, delivery RM10. Free delivery tu from RM150, cake ni RM148 so tak cukup sikit 😅 Fri 27 Nov ada slot 2–5pm."
+   },
+   {
+    "id": "cake-t1070-m09",
+    "from": "customer",
+    "author": "Izzati",
+    "text": "Haha takpe la. Dah order & bayar, KK-25616 🥰"
+   },
+   {
+    "id": "cake-t1070-m10",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Terima kasih! Confirm Pistachio Kunafa, Fri 27 Nov 2–5pm to USJ. Mesti cikgu happy 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1070-m06",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1103",
+  "fine_topic": "delivery_area",
+  "products": [
+   "P08"
+  ],
+  "messages": [
+   {
+    "id": "cake-t1103-m01",
+    "from": "customer",
+    "author": "@clarice_pereira.my",
+    "text": "Hi admin, korang deliver ke Ampang tak? Berapa delivery fee? Nak order pistachio cake tu"
+   },
+   {
+    "id": "cake-t1103-m02",
+    "from": "customer",
+    "author": "@clarice_pereira.my",
+    "text": "hello? tengah rush ni sorry"
+   },
+   {
+    "id": "cake-t1103-m03",
+    "from": "staff",
+    "author": "Lina",
+    "text": "Hi, sorry lambat reply, Friday evening memang busy. Ya, Ampang masuk Zone B kami, delivery fee RM18. Pistachio Kunafa RM148, 7 inch je, dan kena order at least 2 hari awal."
+   },
+   {
+    "id": "cake-t1103-m04",
+    "from": "customer",
+    "author": "@clarice_pereira.my",
+    "text": "ok ok. nak hantar next Friday 27hb, for my son's tuition teacher, dia retire. slot 2-5 boleh?"
+   },
+   {
+    "id": "cake-t1103-m05",
+    "from": "staff",
+    "author": "Lina",
+    "text": "Boleh, Friday 27 Nov slot 2pm–5pm ok. Tapi kami ambil 15 order pistachio je sehari dan selalu habis cepat, so better order awal."
+   },
+   {
+    "id": "cake-t1103-m06",
+    "from": "customer",
+    "author": "@clarice_pereira.my",
+    "text": "dah order KK-25650 pagi ni, paid. tq boss 🙏"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1103-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1111",
+  "fine_topic": "delivery_area",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t1111-m01",
+    "from": "customer",
+    "author": "Alya Yusof",
+    "text": "Hi hi"
+   },
+   {
+    "id": "cake-t1111-m03",
+    "from": "customer",
+    "author": "Alya Yusof",
+    "text": "Saw my friend's IG story, korang punya slice box nampak sedap gila 😍"
+   },
+   {
+    "id": "cake-t1111-m04",
+    "from": "customer",
+    "author": "Alya Yusof",
+    "text": "Boleh deliver ke Putrajaya tak? Berapa charge? Nak belanja my running group, ada member baru habis konvo"
+   },
+   {
+    "id": "cake-t1111-m05",
+    "from": "customer",
+    "author": "Alya Yusof",
+    "text": "Oh and satu lagi, kek korang halal ke?"
+   },
+   {
+    "id": "cake-t1111-m06",
+    "from": "staff",
+    "author": "Jess",
+    "text": "hii good morning! sorry we only got to this now, we were closed last night 🙏"
+   },
+   {
+    "id": "cake-t1111-m07",
+    "from": "staff",
+    "author": "Jess",
+    "text": "sadly Putrajaya is outside our delivery area 😢 riders kami cover Zone A (PJ, Subang etc, RM10) and Zone B (KL, Shah Alam, Puchong etc, RM18) je. you can self-pickup at our SS2 counter, or book your own Lalamove/Grab to collect from us, but that's at your own risk ya"
+   },
+   {
+    "id": "cake-t1111-m08",
+    "from": "staff",
+    "author": "Jess",
+    "text": "pasal halal: we're not halal-certified, we don't hold a halal certificate from JAKIM or JAIS. but there's no pork, lard, alcohol or gelatin in anything, and our ingredients come from halal-certified suppliers 😊"
+   },
+   {
+    "id": "cake-t1111-m09",
+    "from": "customer",
+    "author": "Alya Yusof",
+    "text": "Ok fair enough, thanks for the honest answer. Hmm SS2 tu jauh sikit tapi my sister kerja area PJ. Boleh pickup hari ni?"
+   },
+   {
+    "id": "cake-t1111-m10",
+    "from": "staff",
+    "author": "Jess",
+    "text": "boleh! slice box is same-day if paid by 2pm 😊 counter buka sampai 7pm, just WhatsApp us when she arrives and we bring it out"
+   },
+   {
+    "id": "cake-t1111-m11",
+    "from": "customer",
+    "author": "Alya Yusof",
+    "text": "Ok dah order KK-25667, pickup today. My sister akan ambik petang nanti 🙏"
+   },
+   {
+    "id": "cake-t1111-m12",
+    "from": "staff",
+    "author": "Jess",
+    "text": "noted!! thank you Alya ✨"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1111-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1162",
+  "fine_topic": "bulk_order",
+  "products": [
+   "P09"
+  ],
+  "messages": [
+   {
+    "id": "cake-t1162-m01",
+    "from": "customer",
+    "author": "Firdaus Rahman",
+    "text": "hi need 20 cupcake box for my dad farewell event at his office, can do or not n how much"
+   },
+   {
+    "id": "cake-t1162-m03",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Hii morning! Sorry, saw this late, the shop was already closed 🙏 Ya can! For 10 boxes and above we need at least 3 days' notice, and please arrange it with us here first. Cupcake Box is RM42 each, no bulk discount sorry. We can issue a quotation with the company name 😊"
+   },
+   {
+    "id": "cake-t1162-m04",
+    "from": "customer",
+    "author": "Firdaus Rahman",
+    "text": "ok can send quotation? event date i confirm w my dad first, will send u the company name also"
+   },
+   {
+    "id": "cake-t1162-m05",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Noted! Send us the date + company name and we'll prep the quotation 👍"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1162-m03",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t1162-m04",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t1162-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1180",
+  "fine_topic": "swap_request",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t1180-m02",
+    "from": "customer",
+    "author": "Priya",
+    "text": "hihi, can I get burnt cheesecake instead of the chocolate fudge in this box? My husband finds chocolate too heavy. Also can cash on delivery or not ah? Or maybe the original box also ok, hmm can't decide"
+   },
+   {
+    "id": "cake-t1180-m03",
+    "from": "staff",
+    "author": "Jess",
+    "text": "hii! ya can 😊 order the box as usual and write the swap in Order Notes, we'll pack 2 burnt cheese for you, no extra charge\n\nCOD sorry not available ya, payment is online at checkout only: FPX, card, Touch 'n Go or DuitNow QR"
+   },
+   {
+    "id": "cake-t1180-m04",
+    "from": "customer",
+    "author": "Priya",
+    "text": "Ok ok then I do the swap lah. Ordered with 2 kopi susu, KK-25735. Paid by card 🙏"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1180-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1186",
+  "fine_topic": "swap_pistachio",
+  "products": [
+   "P01",
+   "P08"
+  ],
+  "messages": [
+   {
+    "id": "cake-t1186-m01",
+    "from": "customer",
+    "author": "@atikah_ibrahim",
+    "text": "Assalamualaikum min! sy baru nampak kek pistachio kunafa yg korang post tu, nampak sedap gilaa 😍"
+   },
+   {
+    "id": "cake-t1186-m02",
+    "from": "customer",
+    "author": "@atikah_ibrahim",
+    "text": "nak tanya, dlm slice box boleh tak letak 1 slice pistachio ganti red velvet? nak surprise geng office, hantar terus ke ofis"
+   },
+   {
+    "id": "cake-t1186-m03",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Waalaikumsalam! hehe terima kasih 🥰 tapi sorry ya, pistachio kunafa ni whole cake 7 inci je (RM148). tak jual per slice dan tak boleh masuk slice box 🙏"
+   },
+   {
+    "id": "cake-t1186-m04",
+    "from": "customer",
+    "author": "@atikah_ibrahim",
+    "text": "alaa sayangnya. kenapa tak boleh ek? sepotong je pun"
+   },
+   {
+    "id": "cake-t1186-m05",
+    "from": "staff",
+    "author": "Jess",
+    "text": "boss memang buat dia whole cake je, sehari 15 biji pun selalu habis awal. tapi nanti sy feedback kat boss ya, ramai jugak tanya nak slice 😊"
+   },
+   {
+    "id": "cake-t1186-m06",
+    "from": "customer",
+    "author": "@atikah_ibrahim",
+    "text": "ok takpe la, whole cake tu tak sesuai utk office sy. nnt la kot. tq min!"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1186-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1199",
+  "fine_topic": "demand_gap",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t1199-m01",
+    "from": "customer",
+    "author": "Adib",
+    "text": "Salam. Ada jual kek durian whole tak? Musim durian sekarang, semua orang post."
+   },
+   {
+    "id": "cake-t1199-m03",
+    "from": "staff",
+    "author": "Lina",
+    "text": "Waalaikumsalam. Maaf, baru sempat balas pagi ni. Kek durian kami buat hanya masa musim utama Jun hingga Ogos, bila kualiti Musang King konsisten. Sekarang tak ada. Kalau nak rasa buah, Mango Passion Cheesecake ramai suka."
+   },
+   {
+    "id": "cake-t1199-m04",
+    "from": "customer",
+    "author": "Adib",
+    "text": "Ok. Mango 9 inci berapa? Untuk sambut KPI team, ofis kat Cheras."
+   },
+   {
+    "id": "cake-t1199-m05",
+    "from": "staff",
+    "author": "Lina",
+    "text": "9 inci RM188, untuk 14–16 orang. Delivery ke Cheras RM18 (zon B). Whole cake kena order 2 hari awal, sebelum 2pm."
+   },
+   {
+    "id": "cake-t1199-m06",
+    "from": "customer",
+    "author": "Adib",
+    "text": "Kalau lebih, boleh simpan dalam freezer?"
+   },
+   {
+    "id": "cake-t1199-m07",
+    "from": "staff",
+    "author": "Lina",
+    "text": "Simpan beku tu kami tak boleh sahkan. Yang kami sarankan, simpan dalam peti sejuk (0–4°C) dan habiskan dalam 3 hari."
+   },
+   {
+    "id": "cake-t1199-m08",
+    "from": "customer",
+    "author": "Adib",
+    "text": "Ok. Dah order, hantar Khamis tengah hari. KK-25759"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1199-m07",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1261",
+  "fine_topic": "bulk_order",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t1261-m01",
+    "from": "customer",
+    "author": "Husna",
+    "text": "Good evening I wld like to enquire abt ordering 15 Signature Slice Boxes for my husbands office he is celebrating his birthday next wk n I wish to treat his whole team. this is my first time ordering frm u pls advise how many days in advance is required n whether any discount is given for 15 boxes"
+   },
+   {
+    "id": "cake-t1261-m03",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Good morning Husna, my apologies for only replying now, your message came in after our chat hours 🙏 Thank you for choosing us for your husband's birthday! For 10 boxes and above we need at least 3 days' notice, and we'll confirm the date and slot with you here before you place the order. The Signature Slice Box is RM62 per box. Sorry dear, we don't offer bulk discounts. May I know where the office is, so I can check the delivery zone? 😊"
+   },
+   {
+    "id": "cake-t1261-m04",
+    "from": "customer",
+    "author": "Husna",
+    "text": "Noted tq. Is it possible to issue a quotation under the company name as his manager mentioned the dept may reimburse. Delivery wld be Tue 1 Dec to his office in PJ preferably 11am to 2pm slot"
+   },
+   {
+    "id": "cake-t1261-m05",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Yes dear, we can prepare a quotation with the company name. PJ is in our Zone A, and since the order is above RM150, delivery is free. Tue 1 Dec, 11am–2pm is fine for 15 boxes. Just send me the company name and I'll get the quotation ready for you today 😊"
+   },
+   {
+    "id": "cake-t1261-m06",
+    "from": "customer",
+    "author": "Husna",
+    "text": "Ok I will check the exact company name w his colleague first n revert. will wait for the quotation before proceeding"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1261-m04",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t1261-m05",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t1261-m06",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1274",
+  "fine_topic": "bulk_order",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t1274-m01",
+    "from": "customer",
+    "author": "Liew Zi Qi",
+    "text": "Hi sis need 10 slice box for office event fri 4 dec, office at kelana jaya. how many days b4 must order? 10 box got discount or not"
+   },
+   {
+    "id": "cake-t1274-m02",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Hi Zi Qi 😊 Bulk orders of 10 boxes or more need 3 days' notice, so for Fri 4 Dec please confirm with us by Tue 1 Dec. Sorry dear, we don't give bulk discounts, it's RM62 per box, RM620 for 10. Kelana Jaya is Zone A, and at RM620 the delivery is free."
+   },
+   {
+    "id": "cake-t1274-m03",
+    "from": "customer",
+    "author": "Liew Zi Qi",
+    "text": "aiyo no discount ah. last time i order 2 box only, office ppl all like. ok can give quotation w company name? need submit to finance first"
+   },
+   {
+    "id": "cake-t1274-m04",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Yes can, we can issue a quotation with your company name. Just send me the company name and the delivery slot you want, and I'll prepare it 😊"
+   },
+   {
+    "id": "cake-t1274-m05",
+    "from": "customer",
+    "author": "Liew Zi Qi",
+    "text": "ok wait i get the details from my admin then send u"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1274-m03",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t1274-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1297",
+  "fine_topic": "servings",
+  "products": [
+   "P08"
+  ],
+  "messages": [
+   {
+    "id": "cake-t1297-m01",
+    "from": "customer",
+    "author": "@kah.wai_",
+    "text": "Hello saw ur story the pistachio kunafa damn nice"
+   },
+   {
+    "id": "cake-t1297-m02",
+    "from": "customer",
+    "author": "@kah.wai_",
+    "text": "7 inch can feed how many ppl ah"
+   },
+   {
+    "id": "cake-t1297-m03",
+    "from": "customer",
+    "author": "@kah.wai_",
+    "text": "office farewell for my colleague abt 10 ppl some r muslim staff. halal or not ah need to confirm b4 buy"
+   },
+   {
+    "id": "cake-t1297-m04",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Hello! Sorry, we'd already closed when you messaged last night 🙏 The 7 inch Pistachio Kunafa serves about 8–10 people, RM148, and it's the only size. On halal: we don't hold a halal certificate from JAKIM or JAIS, so we're not certified. But there's no pork, lard, alcohol or gelatin in anything we bake, and all our ingredients come from suppliers with halal certification. Please let your colleagues decide with that info 😊"
+   },
+   {
+    "id": "cake-t1297-m05",
+    "from": "customer",
+    "author": "@kah.wai_",
+    "text": "ok i ask them first"
+   },
+   {
+    "id": "cake-t1297-m06",
+    "from": "customer",
+    "author": "@kah.wai_",
+    "text": "ok they say fine. 10 ppl 7inch enuf rite. we doing his farewell makan on sun, can pickup sun morning?"
+   },
+   {
+    "id": "cake-t1297-m07",
+    "from": "staff",
+    "author": "Aina",
+    "text": "For 10 people the 7 inch is enough if the slices are a little thinner. Sunday 29 Nov pickup is fine, just order by 2pm Friday. We only take 15 Pistachio Kunafa orders a day and it often goes by lunchtime, so better book early 😊"
+   },
+   {
+    "id": "cake-t1297-m08",
+    "from": "customer",
+    "author": "@kah.wai_",
+    "text": "ok i order now, dun want kena sold out"
+   },
+   {
+    "id": "cake-t1297-m09",
+    "from": "customer",
+    "author": "@kah.wai_",
+    "text": "paid KK-25879 pickup sun"
+   },
+   {
+    "id": "cake-t1297-m10",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Received, thank you! Pistachio Kunafa 7 inch, pickup Sun 29 Nov at our SS2 counter, 10am–7pm. WhatsApp us when you arrive and we'll bring it out 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1297-m08",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1308",
+  "fine_topic": "swap_durian",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t1308-m02",
+    "from": "customer",
+    "author": "Aqil Mohd Noor",
+    "text": "hihi boss 1 slice in the box can tukar musang king or not?? my whole feed now durian season haha"
+   },
+   {
+    "id": "cake-t1308-m03",
+    "from": "customer",
+    "author": "Aqil Mohd Noor",
+    "text": "for my son class party.. but kids eat durian or not ah hmm. u got or not"
+   },
+   {
+    "id": "cake-t1308-m04",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Hi 😊 So sorry, durian is not available now 🙏 Our boss only bakes it in the main June–August season, when the Musang King quality is steady, and even then only as whole cakes. We also never put durian in the mixed box, the smell will go into all the other slices. For something fruity the kids may like, Mango Passion is a good swap (+RM2.00 per slice)."
+   },
+   {
+    "id": "cake-t1308-m05",
+    "from": "customer",
+    "author": "Aqil Mohd Noor",
+    "text": "oic.. ok nvm la then. tq"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1308-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1331",
+  "fine_topic": "halal",
+  "products": [
+   "P08"
+  ],
+  "messages": [
+   {
+    "id": "cake-t1331-m01",
+    "from": "customer",
+    "author": "Nadia Osman",
+    "text": "hi admin nk tanya kedai ni ada sijil halal x"
+   },
+   {
+    "id": "cake-t1331-m03",
+    "from": "customer",
+    "author": "Nadia Osman",
+    "text": "nk order utk majlis habis projek kt office, ramai staff muslim, dlm 10 org"
+   },
+   {
+    "id": "cake-t1331-m04",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Hi dear, maaf lambat balas 🙏 Untuk makluman, Kek Kita Bakehouse tidak ada sijil halal; kami tidak memegang sijil halal Malaysia daripada JAKIM atau JAIS. Tapi kami tidak guna babi, lemak babi (lard), alkohol atau gelatin dalam produk kami, dan bahan-bahan kami dibeli daripada pembekal yang ada pensijilan halal."
+   },
+   {
+    "id": "cake-t1331-m05",
+    "from": "customer",
+    "author": "Nadia Osman",
+    "text": "ok so mknya xde sijil la kan.. hmm sy kena tanya bos dulu la, ada yg strict sikit pasal ni"
+   },
+   {
+    "id": "cake-t1331-m06",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Faham dear 😊 Boleh share mesej tadi dengan bos. Apa-apa nanti roger je ya."
+   },
+   {
+    "id": "cake-t1331-m07",
+    "from": "customer",
+    "author": "Nadia Osman",
+    "text": "ok nnti sy update. tq"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1331-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1351",
+  "fine_topic": "same_day",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t1351-m02",
+    "from": "customer",
+    "author": "Husna I.",
+    "text": "gd aftnoon kak nk order slice box ni hantar hr ni blh lg x?? bangsar"
+   },
+   {
+    "id": "cake-t1351-m03",
+    "from": "customer",
+    "author": "Husna I.",
+    "text": "utk farewell kelas anak sy, dulu prnh order sedap sgt tu yg nk order lg"
+   },
+   {
+    "id": "cake-t1351-m04",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Good afternoon dear 😊 Terima kasih order lagi! Maaf ya, untuk same day kena bayar sebelum 2pm, sekarang dah lepas 2pm jadi slot hari ni dah tutup 🙏 Paling awal esok (Sabtu). Bangsar Zone A, caj penghantaran RM10. Slot ada 11am–2pm, 2pm–5pm atau 5pm–8pm."
+   },
+   {
+    "id": "cake-t1351-m05",
+    "from": "customer",
+    "author": "Husna I.",
+    "text": "alamak ok xpe esok 2-5 la. eh kek lapis tu tahan brp hr? kena simpan dlm peti ais ke"
+   },
+   {
+    "id": "cake-t1351-m06",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Kek Lapis Prune tahan 14 hari pada suhu bilik dear, simpan dalam bekas kedap udara, tak perlu masuk peti ais 😊 Slice box pula kena simpan dalam peti ais dan habiskan dalam 3 hari ya."
+   },
+   {
+    "id": "cake-t1351-m07",
+    "from": "customer",
+    "author": "Husna I.",
+    "text": "ok noted. dh order KK-25966 esok 2-5 dh bayar rm72"
+   },
+   {
+    "id": "cake-t1351-m08",
+    "from": "staff",
+    "author": "Aina",
+    "text": "Dah terima, terima kasih dear 🙏 Esok rider sampai antara 2–5pm."
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1351-m06",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1369",
+  "fine_topic": "bulk_order",
+  "products": [
+   "P09"
+  ],
+  "messages": [
+   {
+    "id": "cake-t1369-m02",
+    "from": "customer",
+    "author": "Li Ying",
+    "text": "Need 20 of these cupcake boxes for an event, possible? Its a hi-tea for my kid's tuition teacher and the other parents, mostly older folks so hopefully not too sweet. Any discount for bulk?"
+   },
+   {
+    "id": "cake-t1369-m04",
+    "from": "staff",
+    "author": "Jess",
+    "text": "hii good morning! sorry only replying now, chat was closed last night 🙏 ya can do 20 boxes! for 10 boxes and above we need at least 3 days' notice ✨"
+   },
+   {
+    "id": "cake-t1369-m05",
+    "from": "staff",
+    "author": "Jess",
+    "text": "it's RM42 per box, sorry no bulk discount 🙏 each box has 2 Choc Fudge, 2 Red Velvet, 2 Pandan Gula Melaka. we can't adjust the sweetness tho"
+   },
+   {
+    "id": "cake-t1369-m06",
+    "from": "customer",
+    "author": "Li Ying",
+    "text": "Ok. Can you send a quotation first? The tuition centre is paying so it needs to be under their name. Delivery to Puchong, Sat 5 Dec."
+   },
+   {
+    "id": "cake-t1369-m07",
+    "from": "staff",
+    "author": "Jess",
+    "text": "noted! can do a quotation with the centre's name 👍 Puchong is Zone B, RM18 delivery. just send me the exact name to put on it"
+   },
+   {
+    "id": "cake-t1369-m08",
+    "from": "customer",
+    "author": "Li Ying",
+    "text": "Ok let me get the name from the centre admin and come back to you"
+   },
+   {
+    "id": "cake-t1369-m09",
+    "from": "staff",
+    "author": "Jess",
+    "text": "sure! 🙏 just make sure to confirm by Wed 2 Dec so we have the 3 days"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1369-m06",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t1369-m07",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1371",
+  "fine_topic": "swap_durian",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t1371-m01",
+    "from": "customer",
+    "author": "Liyana Abdullah",
+    "text": "hi admin possible to make 1 of the slices musang king? durian all over my socmed rn haha. its for my grandma's bday"
+   },
+   {
+    "id": "cake-t1371-m03",
+    "from": "customer",
+    "author": "Liyana Abdullah",
+    "text": "or maybe not.. idk if she'd like it as cake. she does love durian tho hmm"
+   },
+   {
+    "id": "cake-t1371-m04",
+    "from": "staff",
+    "author": "Jess",
+    "text": "hii good morning! sorry we only saw this now 🙏 durian not available atm 😅 boss only does durian June–Aug (the main MK season) and only whole cakes. it also never goes in the slice box, the smell will get into the other slices. if you want something fruity, can swap in Mango Passion (+RM2) 🥭"
+   },
+   {
+    "id": "cake-t1371-m05",
+    "from": "customer",
+    "author": "Liyana Abdullah",
+    "text": "hmm mango maybe too sour for her? shes elderly, doesnt like v sweet stuff either"
+   },
+   {
+    "id": "cake-t1371-m06",
+    "from": "staff",
+    "author": "Jess",
+    "text": "mango passion is light & not too sweet 😊 burnt cheesecake is also a safe one for elders"
+   },
+   {
+    "id": "cake-t1371-m07",
+    "from": "customer",
+    "author": "Liyana Abdullah",
+    "text": "ok i think i'll just get her real durian instead lol. thanks tho"
+   },
+   {
+    "id": "cake-t1371-m08",
+    "from": "staff",
+    "author": "Jess",
+    "text": "hahaha fair 😂 happy birthday to your grandma! 🎂"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1371-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1384",
+  "fine_topic": "misc",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t1384-m01",
+    "from": "customer",
+    "author": "@xin_yi",
+    "text": "hii, the cake last weekend sedap gila. First time order, my cell group habiskan semua masa game night 😂"
+   },
+   {
+    "id": "cake-t1384-m02",
+    "from": "staff",
+    "author": "Jess",
+    "text": "hii omg thank you so much!! 🥹 sorry lambat reply ya, happy sangat dengar ni"
+   },
+   {
+    "id": "cake-t1384-m03",
+    "from": "customer",
+    "author": "@xin_yi",
+    "text": "Burnt cheesecake tu. Confirm repeat."
+   },
+   {
+    "id": "cake-t1384-m04",
+    "from": "staff",
+    "author": "Jess",
+    "text": "yay!! that one's our bestseller since 2021 ❤️ see you again!"
+   },
+   {
+    "id": "cake-t1384-m05",
+    "from": "customer",
+    "author": "@xin_yi",
+    "text": "👍"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1384-m01",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1390",
+  "fine_topic": "demand_gap",
+  "products": [],
+  "messages": [
+   {
+    "id": "cake-t1390-m01",
+    "from": "customer",
+    "author": "@kennethfoo",
+    "text": "Hi admin! First time here 👋 do you guys do a whole durian cake? My wife's a huge durian fan and durian season is everywhere now, thinking of getting one for our housewarming next week"
+   },
+   {
+    "id": "cake-t1390-m02",
+    "from": "staff",
+    "author": "Jess",
+    "text": "hii welcome!! 🥰 sorry, durian cake not available now. boss only does whole durian cakes during the main season, June to August, when the MK quality is good 🙏"
+   },
+   {
+    "id": "cake-t1390-m03",
+    "from": "customer",
+    "author": "@kennethfoo",
+    "text": "ah that's a pity. ok noted, maybe next year then 😄"
+   },
+   {
+    "id": "cake-t1390-m04",
+    "from": "staff",
+    "author": "Jess",
+    "text": "hehe yes!! congrats on the new home 🏠"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1390-m02",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1409",
+  "fine_topic": "same_day",
+  "products": [
+   "P07"
+  ],
+  "messages": [
+   {
+    "id": "cake-t1409-m02",
+    "from": "customer",
+    "author": "Hafizah",
+    "text": "Hi, nak order this mango cheesecake for tomorrow boleh?"
+   },
+   {
+    "id": "cake-t1409-m04",
+    "from": "customer",
+    "author": "Hafizah",
+    "text": "husband suka sgt, last time beli dia habiskan sorang 😂 nak bawa balik kampung. btw cake ni halal ke?"
+   },
+   {
+    "id": "cake-t1409-m05",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Hi Hafizah, sorry ya semalam dah offline! 🙏 Whole cake kena order 2 hari awal (by 2pm two days before), so hari ni tak sempat dah 😢 Earliest is Tue 1 Dec since we're closed on Mondays.\n\nPasal halal: we're not halal-certified, we don't hold a halal certificate from JAKIM or JAIS. But we don't use any pork, lard, alcohol or gelatin (the mango cheesecake is set with agar), and our ingredients come from halal-certified suppliers."
+   },
+   {
+    "id": "cake-t1409-m06",
+    "from": "customer",
+    "author": "Hafizah",
+    "text": "Alaa kami balik kampung today. Takpe la, next time. Tq"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1409-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1415",
+  "fine_topic": "bulk_order",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t1415-m02",
+    "from": "customer",
+    "author": "Saranya Subramaniam",
+    "text": "Hello"
+   },
+   {
+    "id": "cake-t1415-m04",
+    "from": "customer",
+    "author": "Saranya Subramaniam",
+    "text": "need 10 of these boxes for an office event"
+   },
+   {
+    "id": "cake-t1415-m05",
+    "from": "customer",
+    "author": "Saranya Subramaniam",
+    "text": "how early must order? any discount for 10?"
+   },
+   {
+    "id": "cake-t1415-m06",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Hello Saranya! Sorry, just saw this this morning 🙏 For 10 boxes and above we need at least 3 days' notice, and a WhatsApp first (like now 😊) so we can plan the kitchen"
+   },
+   {
+    "id": "cake-t1415-m07",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Sorry, no bulk discount ya, it's RM62 per box, so RM620 for 10. Zone A delivery is free for orders RM150 and above"
+   },
+   {
+    "id": "cake-t1415-m08",
+    "from": "customer",
+    "author": "Saranya Subramaniam",
+    "text": "no discount at all?"
+   },
+   {
+    "id": "cake-t1415-m09",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Sorry dear, boss fixed the prices 🙏 We can do an invoice or quotation with your company name though"
+   },
+   {
+    "id": "cake-t1415-m10",
+    "from": "customer",
+    "author": "Saranya Subramaniam",
+    "text": "ok. it's my husband's office. kelana jaya"
+   },
+   {
+    "id": "cake-t1415-m11",
+    "from": "customer",
+    "author": "Saranya Subramaniam",
+    "text": "can e-invoice?"
+   },
+   {
+    "id": "cake-t1415-m12",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Kelana Jaya is Zone A, so delivery is free for this order ✨ E-invoice isn't available yet, sorry, but a normal invoice or quotation with the company name can"
+   },
+   {
+    "id": "cake-t1415-m13",
+    "from": "customer",
+    "author": "Saranya Subramaniam",
+    "text": "ok I check w him and send company name for the quote"
+   },
+   {
+    "id": "cake-t1415-m14",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Noted! Once we have the name we'll send the quotation over 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1415-m09",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t1415-m12",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t1415-m14",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1435",
+  "fine_topic": "bulk_order",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t1435-m01",
+    "from": "customer",
+    "author": "Evelyn Yap",
+    "text": "Hi admin, my office year-end makan is coming up and I've been told to settle dessert lol. Thinking 10 signature slice boxes. How many days in advance must order, and got discount for 10 or not?"
+   },
+   {
+    "id": "cake-t1435-m02",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Hii Evelyn! For bulk (10 boxes or more) we ask for 3 days' notice minimum, plus a heads-up on WhatsApp before you order, which you've just done 😊 Price stays at RM62 a box, so RM620 for 10. Sorry, we don't give bulk discounts"
+   },
+   {
+    "id": "cake-t1435-m03",
+    "from": "customer",
+    "author": "Evelyn Yap",
+    "text": "aiya no discount ah, budget quite tight this round. can issue quotation with company name? need it for claim. office is in Bangsar btw"
+   },
+   {
+    "id": "cake-t1435-m04",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Can, quotation or invoice under your company name no problem 👍 Delivery to Bangsar (Zone A) won't cost anything either, since the order is way above RM150"
+   },
+   {
+    "id": "cake-t1435-m05",
+    "from": "customer",
+    "author": "Evelyn Yap",
+    "text": "ok let me get the exact company name and date from my boss, then you send me the quotation"
+   },
+   {
+    "id": "cake-t1435-m06",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Sure! Just drop the details here when ready ✨"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1435-m03",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t1435-m04",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "cake-t1435-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1439",
+  "fine_topic": "servings",
+  "products": [
+   "P08"
+  ],
+  "messages": [
+   {
+    "id": "cake-t1439-m01",
+    "from": "customer",
+    "author": "@felicia_jaimin",
+    "text": "good afternoon! saw ur pistachio story 😍 how many ppl can the 7 inch feed ah"
+   },
+   {
+    "id": "cake-t1439-m02",
+    "from": "customer",
+    "author": "@felicia_jaimin",
+    "text": "its a farewell for a colleague, she's moving back to her hometown for good. abt 12 of us"
+   },
+   {
+    "id": "cake-t1439-m03",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Good afternoon! Sorry for the slow reply, busy Sunday 🙏 The Pistachio Kunafa only comes in 7 inch, and it serves about 8–10 people (RM148)"
+   },
+   {
+    "id": "cake-t1439-m04",
+    "from": "customer",
+    "author": "@felicia_jaimin",
+    "text": "hmm 12 ppl tho. can cut smaller?"
+   },
+   {
+    "id": "cake-t1439-m05",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Ya, you can cut thinner slices to stretch it, but each piece will be quite small. Some customers add a Signature Slice Box (6 slices, RM62) for extra"
+   },
+   {
+    "id": "cake-t1439-m06",
+    "from": "customer",
+    "author": "@felicia_jaimin",
+    "text": "oo that's an idea but then budget go up quite a lot. 148 + 62 + delivery…"
+   },
+   {
+    "id": "cake-t1439-m07",
+    "from": "customer",
+    "author": "@felicia_jaimin",
+    "text": "sri petaling delivery hw much ya"
+   },
+   {
+    "id": "cake-t1439-m08",
+    "from": "staff",
+    "author": "Jess",
+    "text": "Sri Petaling is Zone B, RM18 ya 😊 Also heads up: pistachio is limited to 15 cakes a day, usually sold out by lunchtime, and needs 2 days' notice, so order early!"
+   },
+   {
+    "id": "cake-t1439-m09",
+    "from": "customer",
+    "author": "@felicia_jaimin",
+    "text": "hmm ok. i check w the others if they ok to chip in more first, then i order. tq!!"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1439-m08",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "cake-t1445",
+  "fine_topic": "swap_request",
+  "products": [
+   "P01"
+  ],
+  "messages": [
+   {
+    "id": "cake-t1445-m02",
+    "from": "customer",
+    "author": "Jun Hao",
+    "text": "can replace the choc fudge with something else ah? my housemates say chocolate too heavy, plus we'll be makan a big lunch before that haha"
+   },
+   {
+    "id": "cake-t1445-m03",
+    "from": "staff",
+    "author": "Jess",
+    "text": "hii ya can!! 😄 any of the other box flavours is a free swap, doubles also ok"
+   },
+   {
+    "id": "cake-t1445-m04",
+    "from": "staff",
+    "author": "Jess",
+    "text": "so u can pick burnt cheese, red velvet, pandan gula melaka, matcha azuki or lotus biscoff 🍰 (mango passion is +RM2, yam coconut +RM1.50)"
+   },
+   {
+    "id": "cake-t1445-m05",
+    "from": "customer",
+    "author": "Jun Hao",
+    "text": "wah nice. ok lotus biscoff lah, that one always habis first in our house lol. but how to choose, website got no option one"
+   },
+   {
+    "id": "cake-t1445-m06",
+    "from": "staff",
+    "author": "Jess",
+    "text": "just checkout the box as normal, then type 'choc → lotus biscoff' in the Order Notes and we'll pack it that way ✨ no extra charge for this one"
+   },
+   {
+    "id": "cake-t1445-m07",
+    "from": "customer",
+    "author": "Jun Hao",
+    "text": "ok steady. let me check with the gang when we celebrating first, project only ends this week. will come back!"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "cake-t1445-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ }
+]

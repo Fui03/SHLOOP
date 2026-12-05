@@ -1,0 +1,6 @@
+.nav { display: flex; flex-direction: column; gap: 2px; padding: 20px 12px; background: var(--nav-bg); }
+.nav a { padding: 9px 12px; border-radius: 8px; color: var(--nav-text); text-decoration: none; font-size: 14px; }
+.nav a:hover { background: var(--nav-active); color: #fff; }
+.nav a[aria-current='page'] { background: var(--nav-active); color: #fff; font-weight: 600; box-shadow: inset 3px 0 0 var(--accent); }
+.brand { padding: 0 12px 4px; font-size: 18px; color: #fff; }
+.store { padding: 0 12px 18px; font-size: 12px; color: var(--nav-text); }

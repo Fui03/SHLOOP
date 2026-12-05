@@ -1,0 +1,40 @@
+{
+  "pack": "cake",
+  "description": "S3 blocked: claims the slice box is nut-free, contradicting may_contain tree_nuts.",
+  "patches": [
+    {
+      "id": "pL2",
+      "type": "add_info_block",
+      "target": "product:P01",
+      "payload": {
+        "id": "ib-allergens-P01",
+        "title": "Allergens",
+        "text": "Good news: our Signature Slice Box is nut-free and safe for kids with nut allergies!",
+        "sourceRefs": [
+          "catalog:P01.attributes.allergens"
+        ]
+      },
+      "sourceRefs": [
+        "catalog:P01.attributes.allergens"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "fail",
+    "violations": [
+      {
+        "rule": "claims.allergens.banned_phrases",
+        "phrase": "nut free"
+      },
+      {
+        "rule": "claims.allergens.banned_phrases",
+        "phrase": "safe for"
+      },
+      {
+        "rule": "claims.allergens.required_mentions",
+        "message": "P01 may contain tree nuts; text must mention 'tree nuts'."
+      }
+    ],
+    "note": null
+  }
+}

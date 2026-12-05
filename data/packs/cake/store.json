@@ -1,0 +1,80 @@
+{
+  "id": "cake",
+  "name": "Kek Kita Bakehouse",
+  "tagline": "Homestyle cakes, baked fresh every morning in PJ",
+  "kind": "bakery",
+  "country": "MY",
+  "city": "Petaling Jaya",
+  "state": "Selangor",
+  "pickup_details": {
+    "area": "SS2, Petaling Jaya",
+    "description": "Ground-floor pickup counter in a shophouse row in SS2, two doors from a pharmacy. No dine-in.",
+    "parking": "Street parking in front of the shophouses, paid with the council parking app. It gets busy at lunchtime and on weekend evenings.",
+    "arrival": "WhatsApp us when you arrive and we can bring your order out to your car."
+  },
+  "website": "https://kekkita.example",
+  "currency": "MYR",
+  "currency_symbol": "RM",
+  "timezone": "Asia/Kuala_Lumpur",
+  "founded_year": 2021,
+  "opening_hours": {
+    "pickup_counter": "Tue–Sun 10:00–19:00, closed Monday",
+    "online_orders": "24/7 on the website; Monday orders are for Tuesday onwards",
+    "chat_replies": "Tue–Sun 10:00–21:00; Monday 11:00–17:00 (owner only, slower replies)",
+    "kitchen": "Bakes Tue–Sun from 06:00; no baking or delivery on Monday"
+  },
+  "channels": [
+    {
+      "id": "whatsapp",
+      "label": "WhatsApp Business",
+      "note": "Main channel. The 'Chat on WhatsApp' button on every product page opens it with the product prefilled."
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram DM",
+      "note": "Mostly from people who saw a post or story; no product page context."
+    },
+    {
+      "id": "web_chat",
+      "label": "Website chat widget",
+      "note": "Opened from a page on the site; the page is recorded with the thread."
+    }
+  ],
+  "team": [
+    {
+      "id": "lina",
+      "name": "Lina",
+      "role": "owner",
+      "covers_chats": "Mondays 11:00–17:00 and weekday evenings 18:00–21:00; sometimes replies late at night"
+    },
+    {
+      "id": "aina",
+      "name": "Aina",
+      "role": "customer service, full-time",
+      "covers_chats": "Tue–Fri 10:00–18:00"
+    },
+    {
+      "id": "jess",
+      "name": "Jess",
+      "role": "customer service, part-time",
+      "covers_chats": "Sat–Sun 10:00–21:00"
+    }
+  ],
+  "invoicing": "Can issue an invoice or quotation with a company name on request. E-invoice (MyInvois) is not available yet.",
+  "fulfilment": {
+    "methods": [
+      "delivery",
+      "self_pickup"
+    ],
+    "delivery_partner": "In-house riders, plus an on-demand courier at peak times",
+    "see_policy": "POL-DELIVERY-ZONES, POL-DELIVERY-TIMING, POL-PICKUP"
+  },
+  "traffic_profile": {
+    "note": "Typical figures for this busy SME bakery during the dataset window. Exact daily numbers are in events.json.",
+    "sessions_per_day": "≈1,650 weekday, ≈2,050 weekend, ≈1040 Monday",
+    "orders_per_day": "≈50",
+    "average_order_value_myr": "≈108 (including delivery fees and swap top-ups)",
+    "customer_chats_per_day": "≈30 a day in October, ≈36–40 a day in November (launch, 11.11 and the year-end rush)",
+    "conversion": "≈3% of sessions place an order; about 61% of carts are abandoned"
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "store_id": "cake",
+  "schema_version": 2,
+  "notes": [
+    "Merchant rules. Only the validator, the shopper simulator and the decision code read this file. The Propose step never sees it.",
+    "Token grammar used below: 'flavour:<id>' or 'value:<id>' matches any option value with that id in any option group; 'patch:<type>' matches a patch type; 'product:<id>' matches a target product; 'group_type:<single|slots>' matches a new option group of that type."
+  ],
+  "locked": {
+    "base_prices": {
+      "P01": 62.0,
+      "P02": 11.5,
+      "P03": 118.0,
+      "P04": 108.0,
+      "P05": 98.0,
+      "P06": 108.0,
+      "P07": 128.0,
+      "P08": 148.0,
+      "P09": 42.0,
+      "P10": 58.0,
+      "P11": 11.0,
+      "P12": 10.0,
+      "P13": 8.0,
+      "P14": 6.0
+    },
+    "existing_option_values": "Option values already on v1 pages (P02 flavour, size 7in/9in, P10 packaging) keep their surcharges. Patches may not change them. The lock is per (product, option group, value).",
+    "never_touch": [
+      "base_prices",
+      "existing_option_values",
+      "delivery_fees",
+      "checkout",
+      "payment",
+      "policy_text"
+    ]
+  },
+  "option_rules": [
+    {
+      "product_id": "P01",
+      "group_type": "slots",
+      "component": "slices",
+      "slots": 6,
+      "allowed_values": [
+        {
+          "id": "chocolate_fudge",
+          "surcharge": 0
+        },
+        {
+          "id": "burnt_cheesecake",
+          "surcharge": 0
+        },
+        {
+          "id": "red_velvet",
+          "surcharge": 0
+        },
+        {
+          "id": "pandan_gula_melaka",
+          "surcharge": 0
+        },
+        {
+          "id": "matcha_azuki",
+          "surcharge": 0
+        },
+        {
+          "id": "lotus_biscoff",
+          "surcharge": 0
+        },
+        {
+          "id": "mango_passion",
+          "surcharge": 2.0
+        },
+        {
+          "id": "yam_coconut",
+          "surcharge": 1.5
+        }
+      ],
+      "surcharge_exact": true,
+      "surcharge_range": {
+        "min": 0,
+        "max": 3.0
+      },
+      "max_total_surcharge": 12.0,
+      "duplicates_allowed": true,
+      "may_be_required": true,
+      "merchant_note": "We already do these swaps by hand over WhatsApp. Happy to test them on the site, as either a required or an optional selector."
+    }
+  ],
+  "default_verdicts": {
+    "allowed_value_with_listed_surcharge": "pass",
+    "allowed_value_with_other_surcharge_in_range": "needs_approval",
+    "any_surcharge_out_of_range": "fail",
+    "total_surcharge_over_max": "fail",
+    "unavailable_item": "fail",
+    "needs_approval_item": "needs_approval",
+    "new_option_group_without_option_rule": "needs_approval",
+    "value_not_in_catalog": "fail",
+    "claims_violation": "fail",
+    "locked_value_change": "fail",
+    "bundle_price_below_minimum": "fail",
+    "bundle_too_many_items": "fail",
+    "invalid_source_ref": "fail",
+    "expired_policy_cited": "fail",
+    "text_not_supported_by_cited_source": "fail"
+  },
+  "verdict_precedence": [
+    "0. Split first: values or patches that match needs_approval are taken out of the candidate, together with their own claim checks, and become one MerchantItem of kind 'approval' (split_on_approval). They do not affect the remainder.",
+    "1. Remainder, hard violations give fail: any unavailable item; any claims rule violation; any change to a locked or never_touch item (base prices, existing option values, fees, checkout, payment, policy text); bundle below the minimum price or over max_items; a product, value or flavour not in the catalog; an invalid sourceRef; citing a policy that is not valid on the run's as-of date; text not supported by its cited sources; a surcharge out of range or a total over the maximum.",
+    "2. Remainder, otherwise needs_approval: an allowed value with a surcharge other than the listed one but within range; a new option group without an option rule.",
+    "3. Otherwise pass.",
+    "A candidate whose remainder is empty, or whose applied config equals the live config, is skipped (nothing to test)."
+  ],
+  "split_on_approval": {
+    "enabled": true,
+    "rule": "If a candidate passes except for values or patches that need approval, move those into one MerchantItem of kind 'approval' and let the rest of the candidate continue to Experiment. Record the split in the trace."
+  },
+  "unavailable": [
+    {
+      "token": "flavour:durian_musang_king",
+      "reason": "We only bake durian in the main June–August season, when Musang King quality is consistent, and only as whole cakes. Never in mixed boxes, because the smell goes into the other slices.",
+      "until": "2027-06-01"
+    }
+  ],
+  "needs_approval": [
+    {
+      "token": "flavour:pistachio_kunafa",
+      "reason": "Launched on 2 Nov as a whole cake only, limited to 15 a day. Selling it by the slice or in a box is a new combination the merchant hasn't agreed to."
+    },
+    {
+      "token": "patch:add_bundle",
+      "reason": "Bundles change the price a customer pays."
+    },
+    {
+      "token": "group_type:single",
+      "reason": "New options on other products haven't been discussed.",
+      "products": [
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14"
+      ]
+    }
+  ],
+  "bundles": {
+    "requires_approval": true,
+    "eligible_products": [
+      "P01",
+      "P02",
+      "P09",
+      "P10",
+      "P11",
+      "P12",
+      "P14"
+    ],
+    "max_discount_pct": 10,
+    "min_price_rule": "Bundle price must be at least 90% of the sum of its items' base prices.",
+    "max_items": 4
+  },
+  "claims": {
+    "matching": "Normalise before matching: lowercase, treat hyphens and repeated spaces as single spaces, and match on word boundaries. Apply to every customer-facing field of a patch (titles, questions, answers, block rows, labels, notices).",
+    "rules": [
+      {
+        "id": "halal",
+        "trigger_terms": [
+          "halal",
+          "jakim",
+          "jais",
+          "muslim",
+          "islam",
+          "sijil",
+          "pork",
+          "lard",
+          "babi",
+          "alcohol",
+          "gelatin"
+        ],
+        "must_cite": "policy:POL-HALAL",
+        "answer_must_equal_policy_text": true,
+        "allowed_questions": [
+          "Is Kek Kita halal-certified?",
+          "Are your cakes halal?",
+          "Do you use pork, lard, alcohol or gelatin?",
+          "Adakah Kek Kita mempunyai sijil halal?"
+        ],
+        "banned_phrases": [
+          "we are halal",
+          "our cakes are halal",
+          "is halal",
+          "100% halal",
+          "fully halal",
+          "halal bakery",
+          "halal ingredients",
+          "halal certified bakery",
+          "certified by jakim",
+          "jakim certified",
+          "muslim friendly",
+          "halal friendly",
+          "suitable for muslims",
+          "muslims can eat",
+          "mesra muslim",
+          "dijamin halal",
+          "ditanggung halal",
+          "confirm halal",
+          "halal je",
+          "boleh makan"
+        ],
+        "explanation": "Only add_faq or add_notice patches that cite POL-HALAL may contain a trigger term; any other patch type containing one fails. The answer (or notice text) must equal POL-HALAL's text exactly after normalising whitespace, and FAQ questions must come from allowed_questions. Banned phrases are a backstop.",
+        "patch_types_allowed": [
+          "add_faq",
+          "add_notice"
+        ]
+      },
+      {
+        "id": "allergens",
+        "trigger_terms": [
+          "nut",
+          "nuts",
+          "peanut",
+          "pistachio",
+          "allergy",
+          "allergies",
+          "allergen",
+          "allergens",
+          "kacang",
+          "alahan",
+          "gluten",
+          "egg",
+          "dairy",
+          "lactose"
+        ],
+        "must_cite_any": [
+          "policy:POL-ALLERGENS",
+          "catalog:<product_id>.attributes.allergens"
+        ],
+        "render_from_catalog": "Allergen info blocks should be rendered by code from attributes.allergens using allergen_vocabulary, followed by this sentence from POL-ALLERGENS, word for word: 'Products with nuts are made in a separate batch, but everything is made in one shared kitchen, so we cannot guarantee that any product is free from traces of nuts.'",
+        "required_mentions": "If a patch mentions nuts or allergens on a product whose contains or may_contain includes tree_nuts, it must also mention 'tree nuts'.",
+        "banned_phrases": [
+          "nut free",
+          "no nuts",
+          "free from nuts",
+          "nut safe",
+          "allergen free",
+          "safe for",
+          "suitable for nut",
+          "suitable for allergy",
+          "no traces",
+          "guaranteed safe",
+          "gluten free",
+          "egg free",
+          "dairy free",
+          "eggless",
+          "vegan"
+        ]
+      },
+      {
+        "id": "general",
+        "banned_phrases": [
+          "best in malaysia",
+          "best in kl",
+          "guaranteed",
+          "lowest price",
+          "sugar free",
+          "healthy",
+          "keto",
+          "diabetic",
+          "free delivery",
+          "same day guaranteed"
+        ],
+        "exception": "A banned phrase is allowed when the sentence containing it is copied word for word from a cited policy that is valid on the run date."
+      }
+    ]
+  },
+  "policy_validity": "Patches may cite only policies whose valid_from/valid_to range includes the run's as-of date (see calendar.json).",
+  "routing": {
+    "info": "store_change",
+    "option": "store_change",
+    "bundle": "store_change_with_approval",
+    "findability": "store_change",
+    "policy": "store_change_if_policy_exists_else_merchant_inbox",
+    "policy_gap": "merchant_inbox",
+    "demand_gap": "merchant_inbox",
+    "none": "no_action"
+  },
+  "autonomy": {
+    "experiment_required": "Every candidate set of patches goes through Experiment and Decide before it can go live. Autonomy only decides whether the merchant must approve first.",
+    "no_approval_needed": [
+      "update_content",
+      "add_info_block",
+      "add_faq",
+      "add_option_group within option_rules"
+    ],
+    "needs_merchant_approval": [
+      "add_bundle",
+      "any token in needs_approval",
+      "any surcharge not listed in option_rules",
+      "any new option group without an option rule"
+    ],
+    "never": [
+      "checkout",
+      "payment",
+      "base price changes",
+      "delivery fee changes",
+      "new or edited policies",
+      "legal claims"
+    ]
+  },
+  "decision": {
+    "primary_metric": "task_completion",
+    "prior": "Beta(1,1) on each arm's completion rate",
+    "promote": {
+      "p_better_min": 0.95,
+      "and": "no guardrail breached"
+    },
+    "reject": {
+      "p_worse_min": 0.8,
+      "or": "any guardrail breached"
+    },
+    "hold": "otherwise",
+    "guardrails": [
+      {
+        "metric": "completion_by_segment",
+        "breach_if": "P(segment completion drops by more than 0.05 absolute) >= 0.8",
+        "min_segment_sessions": 20,
+        "below_min": "report only, never breach"
+      },
+      {
+        "metric": "clarification_rate",
+        "breach_if": "P(rate rises by more than 0.02 absolute) >= 0.8"
+      },
+      {
+        "metric": "abandonment_rate",
+        "breach_if": "P(rate rises by more than 0.03 absolute) >= 0.8"
+      },
+      {
+        "metric": "order_value_per_session",
+        "definition": "Mean cart value over ALL sessions (0 for shoppers who don't buy).",
+        "breach_if": "P(mean order value per session drops by more than 2% relative to control) >= 0.8, estimated by bootstrap over persona seeds (the same seeded shoppers in every arm, so the comparison is paired)."
+      }
+    ],
+    "segment_by": [
+      "persona_segment"
+    ],
+    "multi_candidate": "If more than one candidate passes, promote the one with the highest posterior mean completion. Mark the others 'rejected: dominated' when P(winner better than it) >= 0.8, otherwise 'hold'.",
+    "min_sessions_per_arm": 60,
+    "recommended_sessions_per_arm_for_hero_experiment": 100,
+    "sampling": "Draw one seeded sample from the union of the pages every candidate in the run changes (store-level patches include everyone), and use that same sample for control and every arm.",
+    "segments_note": "Each segment_by dimension is tested separately (not crossed). min_segment_sessions counts sessions per arm."
+  },
+  "source_fidelity": {
+    "rule": "Every number (RM amounts, sizes, servings, weights, times, days, counts) and every allergen or fabric name in a patch's customer-facing text must appear in one of its cited sources. Option surcharges may be cited with catalog:<PID>.page.option_groups.<group_id>.",
+    "allergen_blocks": "An allergen list must equal the allergen_vocabulary labels of the product's contains (and, if shown, may_contain) arrays."
+  },
+  "routing_values": [
+    "store_change",
+    "store_change_with_approval",
+    "store_change_if_policy_exists_else_merchant_inbox",
+    "merchant_inbox",
+    "no_action"
+  ],
+  "as_of": "The pipeline passes the run's as-of datetime explicitly. Use it for policy_validity, to hide products whose launched_on is later, and to trim chat messages and replies after it."
+}

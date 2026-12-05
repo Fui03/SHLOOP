@@ -1,0 +1,24 @@
+{
+  "pack": "cake",
+  "description": "S3b alternative: rewrite the whole description into a long size-and-servings essay. Valid, but expected to slow low-patience simple buyers in Experiment.",
+  "patches": [
+    {
+      "id": "pS2",
+      "type": "update_content",
+      "target": "product:P03",
+      "payload": {
+        "field": "description",
+        "value": "Creamy in the middle, caramelised on top. Choosing a size: our 7-inch cake is 18 cm across, 6 cm tall and weighs about 1.2 kg, which serves 8 to 10 people. Our 9-inch cake is 23 cm across, 6 cm tall and weighs about 2.0 kg, which serves 14 to 16 people. If you are feeding a group in between, consider the bigger size. Keep refrigerated, eat within 3 days, and rest 20 minutes at room temperature before serving."
+      },
+      "sourceRefs": [
+        "catalog:P03.attributes.sizes",
+        "catalog:P03.attributes.storage"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "pass",
+    "violations": [],
+    "note": "'consider the bigger size' is advice, not a catalog fact; a strict validator may flag it. Either way the experiment decides."
+  }
+}

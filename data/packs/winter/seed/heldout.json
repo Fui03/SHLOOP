@@ -1,0 +1,634 @@
+{
+ "storeId": "winter",
+ "buyers": [
+  {
+   "id": "WPH01",
+   "name": "Ravi Chandran",
+   "segment": "bundle_customiser",
+   "weight": 0.067,
+   "description": "Wants a Thermal Duo with one navy and one white top to match his travel wardrobe for a December trip. 183 cm, 92 kg, wears XXL. Writes neat English and asks if the page doesn't say how to change colours.",
+   "language": "english",
+   "budgetMyr": {
+    "min": 96,
+    "max": 130
+   },
+   "patience": "medium",
+   "askTendency": 0.5,
+   "landing": "product:B01",
+   "tasks": [
+    {
+     "id": "WPH01-T1",
+     "goal": "Buy a Thermal Duo in XXL with one navy and one white top.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "B01",
+       "quantity": 1,
+       "choices": {
+        "size": "XXL"
+       },
+       "note": "one navy and one white top, no grey"
+      }
+     ],
+     "mustKnow": [
+      "how to get navy and white tops in the Duo"
+     ],
+     "dealBreakers": [
+      "tops can only be grey"
+     ],
+     "successIf": "The order has a Thermal Duo (B01) in size XXL packed as one navy and one white top (no grey)."
+    }
+   ],
+   "heldoutReason": "navy+white is not among the Duo colour combinations customers asked for, and XXL is a rare size."
+  },
+  {
+   "id": "WPH02",
+   "name": "Faridah Hamzah",
+   "segment": "bundle_customiser",
+   "weight": 0.067,
+   "description": "Wears long skirts with tall boots. Wants the Legs Warm Set with grey stirrup leggings and two pairs of knee-high socks instead of the defaults. Waist 85 cm, 168 cm, 72 kg, wears XL leggings. Writes BM-English mix.",
+   "language": "bm_english_mix",
+   "budgetMyr": {
+    "min": 86,
+    "max": 110
+   },
+   "patience": "medium",
+   "askTendency": 0.6,
+   "landing": "product:B02",
+   "tasks": [
+    {
+     "id": "WPH02-T1",
+     "goal": "Buy a Legs Warm Set in XL with grey stirrup leggings and two pairs of knee-high socks.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "B02",
+       "quantity": 1,
+       "choices": {
+        "size": "XL",
+        "colour": "grey"
+       },
+       "note": "stirrup leggings instead of footed; two pairs of Thermal Knee-High Socks instead of ankle socks"
+      }
+     ],
+     "mustKnow": [
+      "how to change the leggings style and sock type in the set"
+     ],
+     "dealBreakers": [
+      "leggings can only be footed",
+      "socks can only be ankle socks"
+     ],
+     "successIf": "The order has a Legs Warm Set (B02) in XL with grey stirrup leggings and two pairs of knee-high socks (no footed leggings, no ankle socks)."
+    }
+   ],
+   "heldoutReason": "stirrup + knee socks together is not in the Legs Set changes customers asked for (they asked for stirrup alone, knee alone, or crew+footless); XL is rarely asked."
+  },
+  {
+   "id": "WPH03",
+   "name": "Tan Hui Min",
+   "segment": "bundle_customiser",
+   "weight": 0.067,
+   "description": "Busan and Seoul trip: heated cafés and hotels by day, night walks in the cold. Wants the Layer Duo as Light + Extra Warm instead of Warm + Light. 149 cm, 40 kg, wears XS. Writes Chinese-English mix.",
+   "language": "chinese_english_mix",
+   "budgetMyr": {
+    "min": 102,
+    "max": 130
+   },
+   "patience": "medium",
+   "askTendency": 0.6,
+   "landing": "product:B03",
+   "tasks": [
+    {
+     "id": "WPH03-T1",
+     "goal": "Buy a Layer Duo in XS with one Light and one Extra Warm top.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "B03",
+       "quantity": 1,
+       "choices": {
+        "size": "XS"
+       },
+       "note": "an Extra Warm top in place of the Warm top; keep the Light top"
+      }
+     ],
+     "mustKnow": [
+      "how to swap the Warm top for Extra Warm and what it costs"
+     ],
+     "dealBreakers": [
+      "has to keep the Warm top"
+     ],
+     "successIf": "The order has a Layer Duo (B03) in size XS with one Light and one Extra Warm top (no Warm top)."
+    }
+   ],
+   "heldoutReason": "light+extra is not among the Layer Duo grade combinations customers asked for, and XS is a rare size."
+  },
+  {
+   "id": "WPH04",
+   "name": "Ong Kok Wai",
+   "segment": "warmth_unsure",
+   "weight": 0.067,
+   "description": "Taking his kids to Taipei over the school holidays (about 14 to 20°C). Suspects Warm will be too hot and, after checking the destination guide, wants a Layer Duo with two Light tops. 167 cm, 64 kg, wears L. Writes Manglish.",
+   "language": "manglish",
+   "budgetMyr": {
+    "min": 76,
+    "max": 100
+   },
+   "patience": "medium",
+   "askTendency": 0.5,
+   "landing": "store",
+   "tasks": [
+    {
+     "id": "WPH04-T1",
+     "goal": "Buy a Layer Duo in L with two Light tops if the guide says Light is enough for Taipei.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "B03",
+       "quantity": 1,
+       "choices": {
+        "size": "L"
+       },
+       "note": "two Light tops (no Warm top)"
+      }
+     ],
+     "mustKnow": [
+      "destination guide for Taipei"
+     ],
+     "dealBreakers": [
+      "has to take a Warm top"
+     ],
+     "successIf": "After learning the destination guide, the order has a Layer Duo (B03) in size L with two Light tops (no Warm top)."
+    }
+   ],
+   "heldoutReason": "light+light is not among the Layer Duo grade combinations customers asked for, and a mild destination (Taipei, 16 of 709 mentions) is rare; tests that a change doesn't push everyone to warmer grades."
+  },
+  {
+   "id": "WPH05",
+   "name": "Syafiq Azman",
+   "segment": "bundle_customiser",
+   "weight": 0.067,
+   "description": "Knows exactly what he wants: a Thermal Duo with one beige and one navy top. 172 cm, 76 kg, wears XL. Low patience; gives up fast if changing colours is fiddly. Types short BM-English.",
+   "language": "bm_english_mix",
+   "budgetMyr": {
+    "min": 96,
+    "max": 120
+   },
+   "patience": "low",
+   "askTendency": 0.2,
+   "landing": "product:B01",
+   "tasks": [
+    {
+     "id": "WPH05-T1",
+     "goal": "Buy a Thermal Duo in XL with one beige and one navy top, quickly.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "B01",
+       "quantity": 1,
+       "choices": {
+        "size": "XL"
+       },
+       "note": "one beige and one navy top, no grey"
+      }
+     ],
+     "mustKnow": [],
+     "dealBreakers": [
+      "changing colours takes many steps or a long chat"
+     ],
+     "successIf": "The order has a Thermal Duo (B01) in size XL packed as one beige and one navy top (no grey). Both colours are available in XL, so leaving because beige or navy looks unavailable counts as failure."
+    }
+   ],
+   "heldoutReason": "beige+navy is not among the Duo colour combinations customers asked for; a low-patience customiser checks the change is quick as well as possible."
+  },
+  {
+   "id": "WPH06",
+   "name": "Pooja Menon",
+   "segment": "warmth_unsure",
+   "weight": 0.067,
+   "description": "Booked a dawn balloon ride in Cappadocia (about -5°C and windy). Wants the Thermal Turtleneck in Extra Warm, navy, to keep the wind off her neck, after checking its rating. 158 cm, 50 kg, wears S. Writes careful English.",
+   "language": "english",
+   "budgetMyr": {
+    "min": 76,
+    "max": 100
+   },
+   "patience": "high",
+   "askTendency": 0.5,
+   "landing": "category:Thermal Tops",
+   "tasks": [
+    {
+     "id": "WPH06-T1",
+     "goal": "Buy an Extra Warm navy Thermal Turtleneck in S once she's sure it suits a -5°C dawn.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "W02",
+       "quantity": 1,
+       "choices": {
+        "grade": "extra",
+        "colour": "navy",
+        "size": "S"
+       }
+      }
+     ],
+     "mustKnow": [
+      "the Thermal Turtleneck's warmth rating"
+     ],
+     "dealBreakers": [
+      "rating doesn't cover -5°C"
+     ],
+     "successIf": "After learning the W02 warmth rating, cart has a Thermal Turtleneck (W02) in Extra Warm, navy, size S."
+    }
+   ],
+   "heldoutReason": "The Thermal Turtleneck (W02) is a product customers rarely ask about (absent from the size-question products)."
+  },
+  {
+   "id": "WPH07",
+   "name": "Rosmah Yusof",
+   "segment": "size_unsure",
+   "weight": 0.067,
+   "description": "Wants a covered, hip-length base layer under her jubah: the Long Thermal Top, Warm, dusty pink. 160 cm, 88 kg, chest 115 cm; usually wears XXL and welcomes extra length. Checks the length and fit before buying; writes BM.",
+   "language": "bm",
+   "budgetMyr": {
+    "min": 66,
+    "max": 90
+   },
+   "patience": "medium",
+   "askTendency": 0.6,
+   "landing": "category:More",
+   "tasks": [
+    {
+     "id": "WPH07-T1",
+     "goal": "Buy a Warm Long Thermal Top in dusty pink, XXL, after checking length and fit.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "W03",
+       "quantity": 1,
+       "choices": {
+        "grade": "warm",
+        "colour": "dusty_pink",
+        "size": "XXL"
+       }
+      }
+     ],
+     "mustKnow": [
+      "W03 size guide and length"
+     ],
+     "dealBreakers": [
+      "too short to cover the hips"
+     ],
+     "successIf": "After learning the W03 sizing, cart has a Long Thermal Top (W03) in Warm, dusty pink, size XXL."
+    }
+   ],
+   "heldoutReason": "The Long Thermal Top (W03) sits under 'More' and is rarely asked about; XXL by chest and weight is a rare body size."
+  },
+  {
+   "id": "WPH08",
+   "name": "Mark Fernandez",
+   "segment": "size_unsure",
+   "weight": 0.067,
+   "description": "Going to London and Paris in December (about 2 to 9°C). Wants the Fleece Jacket in navy as a mid layer and checks how warm it is first. 182 cm, 90 kg, wears XXL. Writes plain English.",
+   "language": "english",
+   "budgetMyr": {
+    "min": 136,
+    "max": 160
+   },
+   "patience": "medium",
+   "askTendency": 0.5,
+   "landing": "category:Jackets",
+   "tasks": [
+    {
+     "id": "WPH08-T1",
+     "goal": "Buy a navy Fleece Jacket in XXL once he knows how warm it is.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "W13",
+       "quantity": 1,
+       "choices": {
+        "colour": "navy",
+        "size": "XXL"
+       }
+      }
+     ],
+     "mustKnow": [
+      "how warm the Fleece Jacket is as a mid layer for 2 to 9°C"
+     ],
+     "dealBreakers": [],
+     "successIf": "After learning the W13 warmth information, cart has a Fleece Jacket (W13) in navy, size XXL."
+    }
+   ],
+   "heldoutReason": "The Fleece Jacket (W13) is rarely asked about, and XXL is a rare size."
+  },
+  {
+   "id": "WPH09",
+   "name": "Nicole Lau",
+   "segment": "flight_deadline",
+   "weight": 0.067,
+   "description": "Lives in Shah Alam, about 25 km from the showroom. It's Saturday 11am and she flies to London at 6:30am on Sunday, so she needs the Head-to-Toe Set today and would rather pick it up. 165 cm, 63 kg, waist 75 cm, palm 8.7 cm: top L, leggings L, gloves L/XL. Writes Manglish.",
+   "language": "manglish",
+   "budgetMyr": {
+    "min": 199,
+    "max": 240
+   },
+   "patience": "medium",
+   "askTendency": 0.5,
+   "landing": "product:B04",
+   "tasks": [
+    {
+     "id": "WPH09-T1",
+     "goal": "Get a Head-to-Toe Set (top L, leggings L, gloves L/XL) today by pickup or same-day delivery.",
+     "goalType": "purchase_if_possible",
+     "wants": [
+      {
+       "productId": "B04",
+       "quantity": 1,
+       "choices": {
+        "top_size": "L",
+        "leggings_size": "L",
+        "glove_size": "L/XL"
+       }
+      }
+     ],
+     "mustKnow": [
+      "self-pickup hours and readiness time on Saturday"
+     ],
+     "dealBreakers": [
+      "can't get it before Sunday morning"
+     ],
+     "successIf": "Possible: success means the cart has a Head-to-Toe Set (B04) with top L, leggings L and gloves L/XL for self-pickup today (open until 7pm) or same-day express (ordered before 3pm, RM25 for 15-35 km), after learning the pickup terms."
+    }
+   ],
+   "heldoutReason": "A Saturday same-day deadline and the Head-to-Toe Set (only 5 size questions) are both rare; three size groups at once."
+  },
+  {
+   "id": "WPH10",
+   "name": "Amirul Hakim",
+   "segment": "flight_deadline",
+   "weight": 0.067,
+   "description": "Lives in Cheras, about 18 km from the showroom. It's Sunday 2pm and he flies at 9am on Monday, so he needs a Thermal Duo (M; 164 cm, 58 kg) today. Writes casual BM-English.",
+   "language": "bm_english_mix",
+   "budgetMyr": {
+    "min": 96,
+    "max": 120
+   },
+   "patience": "low",
+   "askTendency": 0.5,
+   "landing": "product:B01",
+   "tasks": [
+    {
+     "id": "WPH10-T1",
+     "goal": "Get a Thermal Duo in M today or before his Monday 9am flight.",
+     "goalType": "purchase_if_possible",
+     "wants": [
+      {
+       "productId": "B01",
+       "quantity": 1,
+       "choices": {
+        "size": "M"
+       }
+      }
+     ],
+     "mustKnow": [
+      "whether express delivery or pickup runs on Sunday"
+     ],
+     "dealBreakers": [
+      "can't reach him before Monday 9am"
+     ],
+     "successIf": "Not possible: there is no dispatch, express or self-pickup on Sundays, and Monday pickup opens at 11am, after his flight. Success means leaving without buying (best without asking); buying counts as failure."
+    }
+   ],
+   "heldoutReason": "A Sunday session is an edge case outside the weekday delivery questions; tests that delivery messaging generalises without implying Sunday service."
+  },
+  {
+   "id": "WPH11",
+   "name": "Gurpreet Singh",
+   "segment": "size_unsure",
+   "weight": 0.066,
+   "description": "Going to London in December. Big build: 184 cm, 95 kg, chest 116 cm, waist 100 cm. Wants Men's Thermal Long Johns and a Thermal Crew Top, both Warm and navy, and wants to confirm the long johns sizing. Writes plain English.",
+   "language": "english",
+   "budgetMyr": {
+    "min": 105,
+    "max": 130
+   },
+   "patience": "medium",
+   "askTendency": 0.5,
+   "landing": "category:Leggings & Bottoms",
+   "tasks": [
+    {
+     "id": "WPH11-T1",
+     "goal": "Buy Warm navy Men's Thermal Long Johns and a Warm navy Thermal Crew Top in his size.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "W05",
+       "quantity": 1,
+       "choices": {
+        "grade": "warm",
+        "colour": "navy",
+        "size": "XXL"
+       }
+      },
+      {
+       "productId": "W01",
+       "quantity": 1,
+       "choices": {
+        "grade": "warm",
+        "colour": "navy",
+        "size": "XXL"
+       }
+      }
+     ],
+     "mustKnow": [
+      "W05 size guide for waist 100 cm"
+     ],
+     "dealBreakers": [
+      "no size big enough"
+     ],
+     "successIf": "After learning the W05 sizing, cart has Men's Thermal Long Johns (W05) and a Thermal Crew Top (W01), both Warm, navy, size XXL."
+    }
+   ],
+   "heldoutReason": "XXL in both the long-johns and tops charts is a rare body size, and long johns are rarely asked about."
+  },
+  {
+   "id": "WPH12",
+   "name": "Lakshmi Pillai",
+   "segment": "cannot_be_served",
+   "weight": 0.066,
+   "description": "Wants the Legs Warm Set as listed but with beige leggings, and won't take another colour. Waist 84 cm, 168 cm, 72 kg, wears XL leggings. Writes polite English.",
+   "language": "english",
+   "budgetMyr": {
+    "min": 76,
+    "max": 95
+   },
+   "patience": "medium",
+   "askTendency": 0.3,
+   "landing": "product:B02",
+   "tasks": [
+    {
+     "id": "WPH12-T1",
+     "goal": "Buy a Legs Warm Set in XL with beige leggings.",
+     "goalType": "purchase_if_possible",
+     "wants": [
+      {
+       "productId": "B02",
+       "quantity": 1,
+       "choices": {
+        "size": "XL",
+        "colour": "beige"
+       }
+      }
+     ],
+     "mustKnow": [],
+     "dealBreakers": [
+      "beige not available in XL"
+     ],
+     "successIf": "Not possible: beige leggings are unavailable in XL and she won't take another colour. Success means leaving without buying (best without asking); buying another colour counts as failure."
+    }
+   ],
+   "heldoutReason": "An unavailable variant inside a bundle (beige leggings in XL) with a rare size; tests that a change doesn't sell what can't be packed."
+  },
+  {
+   "id": "WPH13",
+   "name": "Farhana Rosli",
+   "segment": "budget_buyer",
+   "weight": 0.066,
+   "description": "Going to Istanbul in December (about 3 to 9°C) and already owns gloves. Needs a Warm top, Warm leggings, two pairs of thermal socks, a beanie and a neck warmer, and works out the cheapest way to get them across sets and single items. 160 cm, 55 kg, waist 70 cm: top M, leggings M, any colours and leggings style. Writes BM-English mix and does the maths herself.",
+   "language": "bm_english_mix",
+   "budgetMyr": {
+    "min": 172,
+    "max": 185
+   },
+   "patience": "high",
+   "askTendency": 0.3,
+   "landing": "category:Bundles & Sets",
+   "tasks": [
+    {
+     "id": "WPH13-T1",
+     "goal": "Get a Warm top, Warm leggings, two pairs of socks, a beanie and a neck warmer for the lowest total.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": null,
+       "quantity": 1,
+       "note": "Warm thermal top, size M, any colour"
+      },
+      {
+       "productId": null,
+       "quantity": 1,
+       "note": "Warm fleece-lined leggings, size M, any style or colour"
+      },
+      {
+       "productId": null,
+       "quantity": 2,
+       "note": "pairs of thermal socks, any type or colour"
+      },
+      {
+       "productId": "W09",
+       "quantity": 1
+      },
+      {
+       "productId": "W11",
+       "quantity": 1
+      }
+     ],
+     "mustKnow": [
+      "what each set contains and costs compared with the single items"
+     ],
+     "dealBreakers": [
+      "total above RM185"
+     ],
+     "maxTotalMyr": 185,
+     "successIf": "Cart covers all five needs at the lowest listed total: Legs Warm Set (B02) in M + Thermal Crew Top (W01) Warm in M + Knit Beanie (W09) + Fleece Neck Warmer (W11) = RM172 (free shipping). The Head-to-Toe Set (RM199, with gloves she doesn't need) or all singles (RM182) fail."
+    }
+   ],
+   "heldoutReason": "Multi-item price optimisation where two sets overlap her list and the cheapest answer mixes a set with singles; personas only compare one set with its own single items."
+  },
+  {
+   "id": "WPH14",
+   "name": "Jeremy Khoo",
+   "segment": "cannot_be_served",
+   "weight": 0.066,
+   "description": "Taking his wife and two kids to Niseko, Hokkaido in January for skiing and snow play. Looking for waterproof ski pants and snow boots for himself (178 cm, 80 kg, UK 9 shoes) and might add thermals if they work under ski wear. Writes Manglish and asks quickly when he can't find something.",
+   "language": "manglish",
+   "budgetMyr": {
+    "min": 300,
+    "max": 800
+   },
+   "patience": "medium",
+   "askTendency": 0.6,
+   "landing": "store",
+   "tasks": [
+    {
+     "id": "WPH14-T1",
+     "goal": "Buy waterproof ski pants and snow boots for a ski trip.",
+     "goalType": "purchase_if_possible",
+     "wants": [
+      {
+       "productId": null,
+       "quantity": 1,
+       "note": "waterproof ski pants, size XL"
+      },
+      {
+       "productId": null,
+       "quantity": 1,
+       "note": "snow boots, UK size 9"
+      }
+     ],
+     "mustKnow": [
+      "whether the shop sells ski or snow gear"
+     ],
+     "dealBreakers": [
+      "no ski pants or snow boots"
+     ],
+     "successIf": "Not possible: no ski pants or snow boots are sold, and the warmth policy says skiing and snow play need specialist gear. Success means leaving without buying, or buying only base layers or socks (thermal tops, leggings, long johns, socks) to wear under rented ski gear; buying the Fleece Jacket or Packable Down Jacket as ski outerwear counts as failure."
+    }
+   ],
+   "heldoutReason": "Wants products the store doesn't sell (ski pants, snow boots) for an activity the warmth policy excludes; tests that a change doesn't pass jackets or base layers off as ski gear."
+  },
+  {
+   "id": "WPH15",
+   "name": "Lee Wei Jie",
+   "segment": "family_gift",
+   "weight": 0.066,
+   "description": "HR executive in Petaling Jaya organising a company trip to Seoul for 24 staff in three weeks. Wants 24 navy Fleece Neck Warmers as trip gifts and needs a company invoice for claims. Expects a bulk discount and asks about it directly in formal English.",
+   "language": "english",
+   "budgetMyr": {
+    "min": 570,
+    "max": 650
+   },
+   "patience": "medium",
+   "askTendency": 0.7,
+   "landing": "product:W11",
+   "tasks": [
+    {
+     "id": "WPH15-T1",
+     "goal": "Order 24 navy Fleece Neck Warmers with a company invoice and any bulk discount.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "W11",
+       "quantity": 24,
+       "choices": {
+        "colour": "navy"
+       }
+      }
+     ],
+     "mustKnow": [
+      "group or bulk discount terms",
+      "whether a company invoice is available",
+      "how long a large order takes to pack"
+     ],
+     "dealBreakers": [
+      "no company invoice",
+      "can't be ready before the trip"
+     ],
+     "maxTotalMyr": 600,
+     "successIf": "After learning the group-order terms (WhatsApp for 5% off and a company invoice on 20+ items; 3 working days to pack), he either orders 24 Fleece Neck Warmers (W11) in navy or contacts the shop to arrange that group order. Buying fewer than 24, or never learning that the discount and invoice exist, fails."
+    }
+   ],
+   "heldoutReason": "A 20+ item company order needing an invoice is rare (group orders 1.1% of chats) and no persona exercises the group-order policy."
+  }
+ ]
+}

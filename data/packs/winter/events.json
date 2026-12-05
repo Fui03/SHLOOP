@@ -1,0 +1,7445 @@
+{
+ "store_id": "winter",
+ "granularity": "day",
+ "timezone": "Asia/Kuala_Lumpur",
+ "definitions": {
+  "sessions": "Website visits that day.",
+  "product_page_views / views": "Website product page views.",
+  "chat_opens": "Times the website chat widget or 'Chat on WhatsApp' button was opened from that page (whether or not a message was sent).",
+  "add_to_cart": "Website add-to-cart clicks for that product.",
+  "sessions_with_add_to_cart": "Website sessions that added anything to the cart.",
+  "checkouts_started": "Website sessions that reached checkout.",
+  "website_orders": "Paid website and WhatsApp (payment-link) orders by the date placed.",
+  "orders_containing / units_sold": "Website + WhatsApp orders with at least one of that product, and units sold.",
+  "marketplace_orders": "Paid marketplace-store orders (the marketplace's own funnel is not available).",
+  "stock_flags": "Variants that could not be bought, with dates."
+ },
+ "site_daily": [
+  {
+   "date": "2026-10-19",
+   "weekday": "Mon",
+   "sessions": 1148,
+   "product_page_views": 2069,
+   "chat_opens": 50,
+   "sessions_with_add_to_cart": 100,
+   "checkouts_started": 50,
+   "website_orders": 28,
+   "website_revenue_myr": 3298.0,
+   "of_which_whatsapp_orders": 2,
+   "marketplace_orders": 22,
+   "marketplace_revenue_myr": 2607.0
+  },
+  {
+   "date": "2026-10-20",
+   "weekday": "Tue",
+   "sessions": 1353,
+   "product_page_views": 2419,
+   "chat_opens": 58,
+   "sessions_with_add_to_cart": 106,
+   "checkouts_started": 53,
+   "website_orders": 32,
+   "website_revenue_myr": 3805.0,
+   "of_which_whatsapp_orders": 1,
+   "marketplace_orders": 16,
+   "marketplace_revenue_myr": 1638.0
+  },
+  {
+   "date": "2026-10-21",
+   "weekday": "Wed",
+   "sessions": 1392,
+   "product_page_views": 2382,
+   "chat_opens": 61,
+   "sessions_with_add_to_cart": 116,
+   "checkouts_started": 58,
+   "website_orders": 34,
+   "website_revenue_myr": 4314.0,
+   "of_which_whatsapp_orders": 9,
+   "marketplace_orders": 15,
+   "marketplace_revenue_myr": 2060.0
+  },
+  {
+   "date": "2026-10-22",
+   "weekday": "Thu",
+   "sessions": 1899,
+   "product_page_views": 3413,
+   "chat_opens": 80,
+   "sessions_with_add_to_cart": 148,
+   "checkouts_started": 74,
+   "website_orders": 42,
+   "website_revenue_myr": 5453.0,
+   "of_which_whatsapp_orders": 1,
+   "marketplace_orders": 21,
+   "marketplace_revenue_myr": 2850.0
+  },
+  {
+   "date": "2026-10-23",
+   "weekday": "Fri",
+   "sessions": 2174,
+   "product_page_views": 3788,
+   "chat_opens": 83,
+   "sessions_with_add_to_cart": 162,
+   "checkouts_started": 81,
+   "website_orders": 47,
+   "website_revenue_myr": 6349.0,
+   "of_which_whatsapp_orders": 8,
+   "marketplace_orders": 18,
+   "marketplace_revenue_myr": 1692.0
+  },
+  {
+   "date": "2026-10-24",
+   "weekday": "Sat",
+   "sessions": 2242,
+   "product_page_views": 3861,
+   "chat_opens": 84,
+   "sessions_with_add_to_cart": 172,
+   "checkouts_started": 86,
+   "website_orders": 49,
+   "website_revenue_myr": 6452.0,
+   "of_which_whatsapp_orders": 3,
+   "marketplace_orders": 25,
+   "marketplace_revenue_myr": 3258.0
+  },
+  {
+   "date": "2026-10-25",
+   "weekday": "Sun",
+   "sessions": 1959,
+   "product_page_views": 3460,
+   "chat_opens": 82,
+   "sessions_with_add_to_cart": 166,
+   "checkouts_started": 83,
+   "website_orders": 50,
+   "website_revenue_myr": 6008.0,
+   "of_which_whatsapp_orders": 7,
+   "marketplace_orders": 34,
+   "marketplace_revenue_myr": 4424.0
+  },
+  {
+   "date": "2026-10-26",
+   "weekday": "Mon",
+   "sessions": 2087,
+   "product_page_views": 3772,
+   "chat_opens": 87,
+   "sessions_with_add_to_cart": 200,
+   "checkouts_started": 100,
+   "website_orders": 60,
+   "website_revenue_myr": 7844.0,
+   "of_which_whatsapp_orders": 8,
+   "marketplace_orders": 27,
+   "marketplace_revenue_myr": 2945.0
+  },
+  {
+   "date": "2026-10-27",
+   "weekday": "Tue",
+   "sessions": 1909,
+   "product_page_views": 3419,
+   "chat_opens": 76,
+   "sessions_with_add_to_cart": 154,
+   "checkouts_started": 77,
+   "website_orders": 44,
+   "website_revenue_myr": 6132.0,
+   "of_which_whatsapp_orders": 5,
+   "marketplace_orders": 24,
+   "marketplace_revenue_myr": 2234.0
+  },
+  {
+   "date": "2026-10-28",
+   "weekday": "Wed",
+   "sessions": 1738,
+   "product_page_views": 2991,
+   "chat_opens": 72,
+   "sessions_with_add_to_cart": 150,
+   "checkouts_started": 75,
+   "website_orders": 42,
+   "website_revenue_myr": 4973.0,
+   "of_which_whatsapp_orders": 3,
+   "marketplace_orders": 21,
+   "marketplace_revenue_myr": 2562.0
+  },
+  {
+   "date": "2026-10-29",
+   "weekday": "Thu",
+   "sessions": 2249,
+   "product_page_views": 3991,
+   "chat_opens": 92,
+   "sessions_with_add_to_cart": 168,
+   "checkouts_started": 84,
+   "website_orders": 47,
+   "website_revenue_myr": 6469.0,
+   "of_which_whatsapp_orders": 5,
+   "marketplace_orders": 23,
+   "marketplace_revenue_myr": 2194.0
+  },
+  {
+   "date": "2026-10-30",
+   "weekday": "Fri",
+   "sessions": 2312,
+   "product_page_views": 4037,
+   "chat_opens": 90,
+   "sessions_with_add_to_cart": 194,
+   "checkouts_started": 97,
+   "website_orders": 55,
+   "website_revenue_myr": 7510.0,
+   "of_which_whatsapp_orders": 5,
+   "marketplace_orders": 23,
+   "marketplace_revenue_myr": 2390.0
+  },
+  {
+   "date": "2026-10-31",
+   "weekday": "Sat",
+   "sessions": 1942,
+   "product_page_views": 3316,
+   "chat_opens": 70,
+   "sessions_with_add_to_cart": 150,
+   "checkouts_started": 75,
+   "website_orders": 45,
+   "website_revenue_myr": 5923.0,
+   "of_which_whatsapp_orders": 4,
+   "marketplace_orders": 36,
+   "marketplace_revenue_myr": 4439.0
+  },
+  {
+   "date": "2026-11-01",
+   "weekday": "Sun",
+   "sessions": 2378,
+   "product_page_views": 4094,
+   "chat_opens": 85,
+   "sessions_with_add_to_cart": 174,
+   "checkouts_started": 87,
+   "website_orders": 49,
+   "website_revenue_myr": 5621.0,
+   "of_which_whatsapp_orders": 8,
+   "marketplace_orders": 35,
+   "marketplace_revenue_myr": 4626.0
+  },
+  {
+   "date": "2026-11-02",
+   "weekday": "Mon",
+   "sessions": 2122,
+   "product_page_views": 3741,
+   "chat_opens": 88,
+   "sessions_with_add_to_cart": 166,
+   "checkouts_started": 83,
+   "website_orders": 50,
+   "website_revenue_myr": 6753.0,
+   "of_which_whatsapp_orders": 7,
+   "marketplace_orders": 28,
+   "marketplace_revenue_myr": 2908.0
+  },
+  {
+   "date": "2026-11-03",
+   "weekday": "Tue",
+   "sessions": 1871,
+   "product_page_views": 3248,
+   "chat_opens": 77,
+   "sessions_with_add_to_cart": 174,
+   "checkouts_started": 87,
+   "website_orders": 50,
+   "website_revenue_myr": 5644.0,
+   "of_which_whatsapp_orders": 3,
+   "marketplace_orders": 26,
+   "marketplace_revenue_myr": 3512.0
+  },
+  {
+   "date": "2026-11-04",
+   "weekday": "Wed",
+   "sessions": 2671,
+   "product_page_views": 4709,
+   "chat_opens": 114,
+   "sessions_with_add_to_cart": 232,
+   "checkouts_started": 116,
+   "website_orders": 67,
+   "website_revenue_myr": 7613.0,
+   "of_which_whatsapp_orders": 11,
+   "marketplace_orders": 35,
+   "marketplace_revenue_myr": 3987.0
+  },
+  {
+   "date": "2026-11-05",
+   "weekday": "Thu",
+   "sessions": 3675,
+   "product_page_views": 6303,
+   "chat_opens": 148,
+   "sessions_with_add_to_cart": 296,
+   "checkouts_started": 148,
+   "website_orders": 82,
+   "website_revenue_myr": 9767.0,
+   "of_which_whatsapp_orders": 7,
+   "marketplace_orders": 37,
+   "marketplace_revenue_myr": 4503.0
+  },
+  {
+   "date": "2026-11-06",
+   "weekday": "Fri",
+   "sessions": 3213,
+   "product_page_views": 5792,
+   "chat_opens": 140,
+   "sessions_with_add_to_cart": 270,
+   "checkouts_started": 135,
+   "website_orders": 76,
+   "website_revenue_myr": 8747.0,
+   "of_which_whatsapp_orders": 5,
+   "marketplace_orders": 44,
+   "marketplace_revenue_myr": 6271.0
+  },
+  {
+   "date": "2026-11-07",
+   "weekday": "Sat",
+   "sessions": 3608,
+   "product_page_views": 6525,
+   "chat_opens": 148,
+   "sessions_with_add_to_cart": 304,
+   "checkouts_started": 152,
+   "website_orders": 89,
+   "website_revenue_myr": 11019.0,
+   "of_which_whatsapp_orders": 10,
+   "marketplace_orders": 47,
+   "marketplace_revenue_myr": 5480.0
+  },
+  {
+   "date": "2026-11-08",
+   "weekday": "Sun",
+   "sessions": 2831,
+   "product_page_views": 5036,
+   "chat_opens": 114,
+   "sessions_with_add_to_cart": 200,
+   "checkouts_started": 100,
+   "website_orders": 60,
+   "website_revenue_myr": 8005.0,
+   "of_which_whatsapp_orders": 6,
+   "marketplace_orders": 39,
+   "marketplace_revenue_myr": 4183.0
+  },
+  {
+   "date": "2026-11-09",
+   "weekday": "Mon",
+   "sessions": 3201,
+   "product_page_views": 5610,
+   "chat_opens": 124,
+   "sessions_with_add_to_cart": 228,
+   "checkouts_started": 114,
+   "website_orders": 63,
+   "website_revenue_myr": 8117.0,
+   "of_which_whatsapp_orders": 8,
+   "marketplace_orders": 29,
+   "marketplace_revenue_myr": 3364.0
+  },
+  {
+   "date": "2026-11-10",
+   "weekday": "Tue",
+   "sessions": 2745,
+   "product_page_views": 4865,
+   "chat_opens": 124,
+   "sessions_with_add_to_cart": 252,
+   "checkouts_started": 126,
+   "website_orders": 76,
+   "website_revenue_myr": 8504.0,
+   "of_which_whatsapp_orders": 8,
+   "marketplace_orders": 35,
+   "marketplace_revenue_myr": 3756.0
+  },
+  {
+   "date": "2026-11-11",
+   "weekday": "Wed",
+   "sessions": 6984,
+   "product_page_views": 12390,
+   "chat_opens": 303,
+   "sessions_with_add_to_cart": 576,
+   "checkouts_started": 288,
+   "website_orders": 163,
+   "website_revenue_myr": 19348.62,
+   "of_which_whatsapp_orders": 16,
+   "marketplace_orders": 93,
+   "marketplace_revenue_myr": 10328.84
+  },
+  {
+   "date": "2026-11-12",
+   "weekday": "Thu",
+   "sessions": 5004,
+   "product_page_views": 8594,
+   "chat_opens": 192,
+   "sessions_with_add_to_cart": 422,
+   "checkouts_started": 211,
+   "website_orders": 116,
+   "website_revenue_myr": 13840.54,
+   "of_which_whatsapp_orders": 12,
+   "marketplace_orders": 69,
+   "marketplace_revenue_myr": 8227.36
+  },
+  {
+   "date": "2026-11-13",
+   "weekday": "Fri",
+   "sessions": 4110,
+   "product_page_views": 7316,
+   "chat_opens": 162,
+   "sessions_with_add_to_cart": 332,
+   "checkouts_started": 166,
+   "website_orders": 97,
+   "website_revenue_myr": 11722.78,
+   "of_which_whatsapp_orders": 10,
+   "marketplace_orders": 51,
+   "marketplace_revenue_myr": 5563.6
+  },
+  {
+   "date": "2026-11-14",
+   "weekday": "Sat",
+   "sessions": 2556,
+   "product_page_views": 4600,
+   "chat_opens": 104,
+   "sessions_with_add_to_cart": 240,
+   "checkouts_started": 120,
+   "website_orders": 67,
+   "website_revenue_myr": 8578.0,
+   "of_which_whatsapp_orders": 10,
+   "marketplace_orders": 49,
+   "marketplace_revenue_myr": 5246.0
+  },
+  {
+   "date": "2026-11-15",
+   "weekday": "Sun",
+   "sessions": 3943,
+   "product_page_views": 6752,
+   "chat_opens": 156,
+   "sessions_with_add_to_cart": 282,
+   "checkouts_started": 141,
+   "website_orders": 85,
+   "website_revenue_myr": 11531.0,
+   "of_which_whatsapp_orders": 10,
+   "marketplace_orders": 35,
+   "marketplace_revenue_myr": 4739.0
+  },
+  {
+   "date": "2026-11-16",
+   "weekday": "Mon",
+   "sessions": 2827,
+   "product_page_views": 5083,
+   "chat_opens": 120,
+   "sessions_with_add_to_cart": 244,
+   "checkouts_started": 122,
+   "website_orders": 73,
+   "website_revenue_myr": 9258.0,
+   "of_which_whatsapp_orders": 8,
+   "marketplace_orders": 41,
+   "marketplace_revenue_myr": 5044.0
+  },
+  {
+   "date": "2026-11-17",
+   "weekday": "Tue",
+   "sessions": 3345,
+   "product_page_views": 5822,
+   "chat_opens": 126,
+   "sessions_with_add_to_cart": 232,
+   "checkouts_started": 116,
+   "website_orders": 68,
+   "website_revenue_myr": 8896.0,
+   "of_which_whatsapp_orders": 9,
+   "marketplace_orders": 36,
+   "marketplace_revenue_myr": 4750.0
+  },
+  {
+   "date": "2026-11-18",
+   "weekday": "Wed",
+   "sessions": 3840,
+   "product_page_views": 6803,
+   "chat_opens": 153,
+   "sessions_with_add_to_cart": 288,
+   "checkouts_started": 144,
+   "website_orders": 83,
+   "website_revenue_myr": 11302.0,
+   "of_which_whatsapp_orders": 7,
+   "marketplace_orders": 34,
+   "marketplace_revenue_myr": 4947.0
+  },
+  {
+   "date": "2026-11-19",
+   "weekday": "Thu",
+   "sessions": 3165,
+   "product_page_views": 5619,
+   "chat_opens": 126,
+   "sessions_with_add_to_cart": 254,
+   "checkouts_started": 127,
+   "website_orders": 73,
+   "website_revenue_myr": 9395.0,
+   "of_which_whatsapp_orders": 5,
+   "marketplace_orders": 38,
+   "marketplace_revenue_myr": 4917.0
+  },
+  {
+   "date": "2026-11-20",
+   "weekday": "Fri",
+   "sessions": 3514,
+   "product_page_views": 6091,
+   "chat_opens": 128,
+   "sessions_with_add_to_cart": 278,
+   "checkouts_started": 139,
+   "website_orders": 82,
+   "website_revenue_myr": 11248.0,
+   "of_which_whatsapp_orders": 7,
+   "marketplace_orders": 48,
+   "marketplace_revenue_myr": 5467.0
+  },
+  {
+   "date": "2026-11-21",
+   "weekday": "Sat",
+   "sessions": 4171,
+   "product_page_views": 7229,
+   "chat_opens": 165,
+   "sessions_with_add_to_cart": 330,
+   "checkouts_started": 165,
+   "website_orders": 91,
+   "website_revenue_myr": 12836.0,
+   "of_which_whatsapp_orders": 12,
+   "marketplace_orders": 49,
+   "marketplace_revenue_myr": 6349.0
+  },
+  {
+   "date": "2026-11-22",
+   "weekday": "Sun",
+   "sessions": 3863,
+   "product_page_views": 6783,
+   "chat_opens": 164,
+   "sessions_with_add_to_cart": 330,
+   "checkouts_started": 165,
+   "website_orders": 99,
+   "website_revenue_myr": 10881.0,
+   "of_which_whatsapp_orders": 11,
+   "marketplace_orders": 40,
+   "marketplace_revenue_myr": 5011.0
+  },
+  {
+   "date": "2026-11-23",
+   "weekday": "Mon",
+   "sessions": 2543,
+   "product_page_views": 4425,
+   "chat_opens": 104,
+   "sessions_with_add_to_cart": 214,
+   "checkouts_started": 107,
+   "website_orders": 63,
+   "website_revenue_myr": 8233.0,
+   "of_which_whatsapp_orders": 7,
+   "marketplace_orders": 55,
+   "marketplace_revenue_myr": 7105.0
+  },
+  {
+   "date": "2026-11-24",
+   "weekday": "Tue",
+   "sessions": 3720,
+   "product_page_views": 6732,
+   "chat_opens": 152,
+   "sessions_with_add_to_cart": 276,
+   "checkouts_started": 138,
+   "website_orders": 81,
+   "website_revenue_myr": 10865.0,
+   "of_which_whatsapp_orders": 7,
+   "marketplace_orders": 48,
+   "marketplace_revenue_myr": 6076.0
+  },
+  {
+   "date": "2026-11-25",
+   "weekday": "Wed",
+   "sessions": 4521,
+   "product_page_views": 8164,
+   "chat_opens": 183,
+   "sessions_with_add_to_cart": 370,
+   "checkouts_started": 185,
+   "website_orders": 105,
+   "website_revenue_myr": 13969.0,
+   "of_which_whatsapp_orders": 17,
+   "marketplace_orders": 57,
+   "marketplace_revenue_myr": 7408.0
+  },
+  {
+   "date": "2026-11-26",
+   "weekday": "Thu",
+   "sessions": 4685,
+   "product_page_views": 8448,
+   "chat_opens": 182,
+   "sessions_with_add_to_cart": 354,
+   "checkouts_started": 177,
+   "website_orders": 107,
+   "website_revenue_myr": 15000.0,
+   "of_which_whatsapp_orders": 13,
+   "marketplace_orders": 64,
+   "marketplace_revenue_myr": 7915.0
+  },
+  {
+   "date": "2026-11-27",
+   "weekday": "Fri",
+   "sessions": 9148,
+   "product_page_views": 15702,
+   "chat_opens": 346,
+   "sessions_with_add_to_cart": 674,
+   "checkouts_started": 337,
+   "website_orders": 188,
+   "website_revenue_myr": 23816.1,
+   "of_which_whatsapp_orders": 19,
+   "marketplace_orders": 114,
+   "marketplace_revenue_myr": 13676.68
+  },
+  {
+   "date": "2026-11-28",
+   "weekday": "Sat",
+   "sessions": 9020,
+   "product_page_views": 15631,
+   "chat_opens": 358,
+   "sessions_with_add_to_cart": 668,
+   "checkouts_started": 334,
+   "website_orders": 195,
+   "website_revenue_myr": 26989.7,
+   "of_which_whatsapp_orders": 21,
+   "marketplace_orders": 98,
+   "marketplace_revenue_myr": 14004.24
+  },
+  {
+   "date": "2026-11-29",
+   "weekday": "Sun",
+   "sessions": 6284,
+   "product_page_views": 11154,
+   "chat_opens": 253,
+   "sessions_with_add_to_cart": 520,
+   "checkouts_started": 260,
+   "website_orders": 149,
+   "website_revenue_myr": 18960.25,
+   "of_which_whatsapp_orders": 13,
+   "marketplace_orders": 88,
+   "marketplace_revenue_myr": 10613.04
+  }
+ ],
+ "product_daily": [
+  {
+   "date": "2026-10-19",
+   "product_id": "B01",
+   "views": 142,
+   "chat_opens": 5,
+   "add_to_cart": 17,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-19",
+   "product_id": "B02",
+   "views": 166,
+   "chat_opens": 5,
+   "add_to_cart": 17,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-19",
+   "product_id": "B03",
+   "views": 279,
+   "chat_opens": 9,
+   "add_to_cart": 31,
+   "orders_containing": 10,
+   "units_sold": 10
+  },
+  {
+   "date": "2026-10-19",
+   "product_id": "B04",
+   "views": 55,
+   "chat_opens": 2,
+   "add_to_cart": 4,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-19",
+   "product_id": "W01",
+   "views": 105,
+   "chat_opens": 4,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-19",
+   "product_id": "W02",
+   "views": 61,
+   "chat_opens": 1,
+   "add_to_cart": 4,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-10-19",
+   "product_id": "W03",
+   "views": 26,
+   "chat_opens": 2,
+   "add_to_cart": 0,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-10-19",
+   "product_id": "W04",
+   "views": 132,
+   "chat_opens": 4,
+   "add_to_cart": 11,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-19",
+   "product_id": "W05",
+   "views": 51,
+   "chat_opens": 2,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-19",
+   "product_id": "W06",
+   "views": 103,
+   "chat_opens": 2,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-19",
+   "product_id": "W07",
+   "views": 59,
+   "chat_opens": 1,
+   "add_to_cart": 4,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-19",
+   "product_id": "W08",
+   "views": 80,
+   "chat_opens": 1,
+   "add_to_cart": 4,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-19",
+   "product_id": "W09",
+   "views": 206,
+   "chat_opens": 3,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-19",
+   "product_id": "W10",
+   "views": 140,
+   "chat_opens": 2,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-19",
+   "product_id": "W11",
+   "views": 68,
+   "chat_opens": 1,
+   "add_to_cart": 4,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-19",
+   "product_id": "W12",
+   "views": 144,
+   "chat_opens": 2,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-19",
+   "product_id": "W13",
+   "views": 213,
+   "chat_opens": 3,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-19",
+   "product_id": "W14",
+   "views": 39,
+   "chat_opens": 1,
+   "add_to_cart": 0,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-10-20",
+   "product_id": "B01",
+   "views": 59,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-20",
+   "product_id": "B02",
+   "views": 214,
+   "chat_opens": 6,
+   "add_to_cart": 21,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-10-20",
+   "product_id": "B03",
+   "views": 53,
+   "chat_opens": 3,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-20",
+   "product_id": "B04",
+   "views": 133,
+   "chat_opens": 2,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-20",
+   "product_id": "W01",
+   "views": 356,
+   "chat_opens": 14,
+   "add_to_cart": 34,
+   "orders_containing": 10,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-10-20",
+   "product_id": "W02",
+   "views": 39,
+   "chat_opens": 1,
+   "add_to_cart": 0,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-10-20",
+   "product_id": "W03",
+   "views": 124,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-20",
+   "product_id": "W04",
+   "views": 247,
+   "chat_opens": 9,
+   "add_to_cart": 20,
+   "orders_containing": 6,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-10-20",
+   "product_id": "W05",
+   "views": 100,
+   "chat_opens": 1,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-20",
+   "product_id": "W06",
+   "views": 273,
+   "chat_opens": 4,
+   "add_to_cart": 20,
+   "orders_containing": 6,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-10-20",
+   "product_id": "W07",
+   "views": 47,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-20",
+   "product_id": "W08",
+   "views": 65,
+   "chat_opens": 2,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-20",
+   "product_id": "W09",
+   "views": 29,
+   "chat_opens": 1,
+   "add_to_cart": 2,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-10-20",
+   "product_id": "W10",
+   "views": 237,
+   "chat_opens": 4,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-20",
+   "product_id": "W11",
+   "views": 214,
+   "chat_opens": 3,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-10-20",
+   "product_id": "W12",
+   "views": 85,
+   "chat_opens": 1,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-20",
+   "product_id": "W13",
+   "views": 62,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-20",
+   "product_id": "W14",
+   "views": 82,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-21",
+   "product_id": "B01",
+   "views": 207,
+   "chat_opens": 8,
+   "add_to_cart": 25,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-10-21",
+   "product_id": "B02",
+   "views": 165,
+   "chat_opens": 6,
+   "add_to_cart": 15,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-21",
+   "product_id": "B03",
+   "views": 179,
+   "chat_opens": 6,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-21",
+   "product_id": "B04",
+   "views": 30,
+   "chat_opens": 2,
+   "add_to_cart": 2,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-10-21",
+   "product_id": "W01",
+   "views": 325,
+   "chat_opens": 12,
+   "add_to_cart": 29,
+   "orders_containing": 9,
+   "units_sold": 10
+  },
+  {
+   "date": "2026-10-21",
+   "product_id": "W02",
+   "views": 68,
+   "chat_opens": 1,
+   "add_to_cart": 4,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-21",
+   "product_id": "W03",
+   "views": 183,
+   "chat_opens": 3,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-21",
+   "product_id": "W04",
+   "views": 80,
+   "chat_opens": 3,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-21",
+   "product_id": "W05",
+   "views": 51,
+   "chat_opens": 2,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-21",
+   "product_id": "W06",
+   "views": 122,
+   "chat_opens": 2,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-21",
+   "product_id": "W07",
+   "views": 47,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-21",
+   "product_id": "W08",
+   "views": 21,
+   "chat_opens": 1,
+   "add_to_cart": 1,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-10-21",
+   "product_id": "W09",
+   "views": 40,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-21",
+   "product_id": "W10",
+   "views": 132,
+   "chat_opens": 2,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-21",
+   "product_id": "W11",
+   "views": 186,
+   "chat_opens": 3,
+   "add_to_cart": 12,
+   "orders_containing": 4,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-10-21",
+   "product_id": "W12",
+   "views": 143,
+   "chat_opens": 2,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-21",
+   "product_id": "W13",
+   "views": 87,
+   "chat_opens": 1,
+   "add_to_cart": 4,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-21",
+   "product_id": "W14",
+   "views": 316,
+   "chat_opens": 5,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-22",
+   "product_id": "B01",
+   "views": 320,
+   "chat_opens": 10,
+   "add_to_cart": 36,
+   "orders_containing": 10,
+   "units_sold": 10
+  },
+  {
+   "date": "2026-10-22",
+   "product_id": "B02",
+   "views": 121,
+   "chat_opens": 4,
+   "add_to_cart": 12,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-22",
+   "product_id": "B03",
+   "views": 166,
+   "chat_opens": 5,
+   "add_to_cart": 19,
+   "orders_containing": 6,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-10-22",
+   "product_id": "B04",
+   "views": 152,
+   "chat_opens": 2,
+   "add_to_cart": 11,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-22",
+   "product_id": "W01",
+   "views": 404,
+   "chat_opens": 13,
+   "add_to_cart": 39,
+   "orders_containing": 12,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-10-22",
+   "product_id": "W02",
+   "views": 18,
+   "chat_opens": 2,
+   "add_to_cart": 1,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-10-22",
+   "product_id": "W03",
+   "views": 18,
+   "chat_opens": 1,
+   "add_to_cart": 1,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-10-22",
+   "product_id": "W04",
+   "views": 362,
+   "chat_opens": 14,
+   "add_to_cart": 31,
+   "orders_containing": 10,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-10-22",
+   "product_id": "W05",
+   "views": 140,
+   "chat_opens": 2,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-22",
+   "product_id": "W06",
+   "views": 314,
+   "chat_opens": 5,
+   "add_to_cart": 24,
+   "orders_containing": 7,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-10-22",
+   "product_id": "W07",
+   "views": 314,
+   "chat_opens": 4,
+   "add_to_cart": 21,
+   "orders_containing": 6,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-10-22",
+   "product_id": "W08",
+   "views": 185,
+   "chat_opens": 3,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-22",
+   "product_id": "W09",
+   "views": 104,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-22",
+   "product_id": "W10",
+   "views": 207,
+   "chat_opens": 3,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-10-22",
+   "product_id": "W11",
+   "views": 158,
+   "chat_opens": 3,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-22",
+   "product_id": "W12",
+   "views": 201,
+   "chat_opens": 3,
+   "add_to_cart": 18,
+   "orders_containing": 6,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-10-22",
+   "product_id": "W13",
+   "views": 63,
+   "chat_opens": 2,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-22",
+   "product_id": "W14",
+   "views": 166,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-23",
+   "product_id": "B01",
+   "views": 307,
+   "chat_opens": 10,
+   "add_to_cart": 38,
+   "orders_containing": 12,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-10-23",
+   "product_id": "B02",
+   "views": 235,
+   "chat_opens": 8,
+   "add_to_cart": 24,
+   "orders_containing": 8,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-10-23",
+   "product_id": "B03",
+   "views": 128,
+   "chat_opens": 5,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-23",
+   "product_id": "B04",
+   "views": 156,
+   "chat_opens": 3,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-23",
+   "product_id": "W01",
+   "views": 355,
+   "chat_opens": 12,
+   "add_to_cart": 34,
+   "orders_containing": 11,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-10-23",
+   "product_id": "W02",
+   "views": 63,
+   "chat_opens": 1,
+   "add_to_cart": 4,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-23",
+   "product_id": "W03",
+   "views": 21,
+   "chat_opens": 2,
+   "add_to_cart": 1,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-10-23",
+   "product_id": "W04",
+   "views": 207,
+   "chat_opens": 7,
+   "add_to_cart": 15,
+   "orders_containing": 4,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-23",
+   "product_id": "W05",
+   "views": 293,
+   "chat_opens": 4,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-23",
+   "product_id": "W06",
+   "views": 398,
+   "chat_opens": 5,
+   "add_to_cart": 30,
+   "orders_containing": 9,
+   "units_sold": 14
+  },
+  {
+   "date": "2026-10-23",
+   "product_id": "W07",
+   "views": 100,
+   "chat_opens": 1,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-23",
+   "product_id": "W08",
+   "views": 372,
+   "chat_opens": 6,
+   "add_to_cart": 17,
+   "orders_containing": 5,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-10-23",
+   "product_id": "W09",
+   "views": 39,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-23",
+   "product_id": "W10",
+   "views": 157,
+   "chat_opens": 3,
+   "add_to_cart": 12,
+   "orders_containing": 4,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-10-23",
+   "product_id": "W11",
+   "views": 375,
+   "chat_opens": 6,
+   "add_to_cart": 24,
+   "orders_containing": 8,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-10-23",
+   "product_id": "W12",
+   "views": 227,
+   "chat_opens": 4,
+   "add_to_cart": 21,
+   "orders_containing": 6,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-10-23",
+   "product_id": "W13",
+   "views": 127,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-23",
+   "product_id": "W14",
+   "views": 228,
+   "chat_opens": 3,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-24",
+   "product_id": "B01",
+   "views": 222,
+   "chat_opens": 7,
+   "add_to_cart": 25,
+   "orders_containing": 8,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-10-24",
+   "product_id": "B02",
+   "views": 141,
+   "chat_opens": 5,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-24",
+   "product_id": "B03",
+   "views": 112,
+   "chat_opens": 4,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-24",
+   "product_id": "B04",
+   "views": 157,
+   "chat_opens": 3,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-24",
+   "product_id": "W01",
+   "views": 583,
+   "chat_opens": 19,
+   "add_to_cart": 50,
+   "orders_containing": 16,
+   "units_sold": 17
+  },
+  {
+   "date": "2026-10-24",
+   "product_id": "W02",
+   "views": 54,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-24",
+   "product_id": "W03",
+   "views": 15,
+   "chat_opens": 0,
+   "add_to_cart": 0,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-10-24",
+   "product_id": "W04",
+   "views": 280,
+   "chat_opens": 10,
+   "add_to_cart": 22,
+   "orders_containing": 6,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-10-24",
+   "product_id": "W05",
+   "views": 125,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-24",
+   "product_id": "W06",
+   "views": 286,
+   "chat_opens": 4,
+   "add_to_cart": 23,
+   "orders_containing": 7,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-10-24",
+   "product_id": "W07",
+   "views": 93,
+   "chat_opens": 1,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-24",
+   "product_id": "W08",
+   "views": 135,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-24",
+   "product_id": "W09",
+   "views": 268,
+   "chat_opens": 4,
+   "add_to_cart": 18,
+   "orders_containing": 6,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-10-24",
+   "product_id": "W10",
+   "views": 332,
+   "chat_opens": 5,
+   "add_to_cart": 22,
+   "orders_containing": 6,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-10-24",
+   "product_id": "W11",
+   "views": 141,
+   "chat_opens": 2,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-24",
+   "product_id": "W12",
+   "views": 207,
+   "chat_opens": 3,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-10-24",
+   "product_id": "W13",
+   "views": 300,
+   "chat_opens": 5,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-24",
+   "product_id": "W14",
+   "views": 410,
+   "chat_opens": 7,
+   "add_to_cart": 16,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-25",
+   "product_id": "B01",
+   "views": 220,
+   "chat_opens": 9,
+   "add_to_cart": 29,
+   "orders_containing": 9,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-10-25",
+   "product_id": "B02",
+   "views": 265,
+   "chat_opens": 8,
+   "add_to_cart": 28,
+   "orders_containing": 8,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-10-25",
+   "product_id": "B03",
+   "views": 240,
+   "chat_opens": 9,
+   "add_to_cart": 24,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-10-25",
+   "product_id": "B04",
+   "views": 91,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-25",
+   "product_id": "W01",
+   "views": 483,
+   "chat_opens": 16,
+   "add_to_cart": 43,
+   "orders_containing": 14,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-10-25",
+   "product_id": "W02",
+   "views": 120,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-25",
+   "product_id": "W03",
+   "views": 66,
+   "chat_opens": 3,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-25",
+   "product_id": "W04",
+   "views": 211,
+   "chat_opens": 7,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-25",
+   "product_id": "W05",
+   "views": 69,
+   "chat_opens": 1,
+   "add_to_cart": 4,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-25",
+   "product_id": "W06",
+   "views": 264,
+   "chat_opens": 4,
+   "add_to_cart": 21,
+   "orders_containing": 7,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-10-25",
+   "product_id": "W07",
+   "views": 46,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-25",
+   "product_id": "W08",
+   "views": 122,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-25",
+   "product_id": "W09",
+   "views": 192,
+   "chat_opens": 3,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-10-25",
+   "product_id": "W10",
+   "views": 255,
+   "chat_opens": 3,
+   "add_to_cart": 17,
+   "orders_containing": 5,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-10-25",
+   "product_id": "W11",
+   "views": 306,
+   "chat_opens": 5,
+   "add_to_cart": 19,
+   "orders_containing": 6,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-10-25",
+   "product_id": "W12",
+   "views": 79,
+   "chat_opens": 1,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-25",
+   "product_id": "W13",
+   "views": 82,
+   "chat_opens": 1,
+   "add_to_cart": 4,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-10-25",
+   "product_id": "W14",
+   "views": 349,
+   "chat_opens": 5,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-26",
+   "product_id": "B01",
+   "views": 517,
+   "chat_opens": 16,
+   "add_to_cart": 63,
+   "orders_containing": 17,
+   "units_sold": 26
+  },
+  {
+   "date": "2026-10-26",
+   "product_id": "B02",
+   "views": 277,
+   "chat_opens": 9,
+   "add_to_cart": 30,
+   "orders_containing": 9,
+   "units_sold": 18
+  },
+  {
+   "date": "2026-10-26",
+   "product_id": "B03",
+   "views": 206,
+   "chat_opens": 7,
+   "add_to_cart": 22,
+   "orders_containing": 6,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-10-26",
+   "product_id": "B04",
+   "views": 137,
+   "chat_opens": 2,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-26",
+   "product_id": "W01",
+   "views": 320,
+   "chat_opens": 11,
+   "add_to_cart": 28,
+   "orders_containing": 8,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-10-26",
+   "product_id": "W02",
+   "views": 70,
+   "chat_opens": 2,
+   "add_to_cart": 4,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-26",
+   "product_id": "W03",
+   "views": 135,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-26",
+   "product_id": "W04",
+   "views": 316,
+   "chat_opens": 11,
+   "add_to_cart": 25,
+   "orders_containing": 8,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-10-26",
+   "product_id": "W05",
+   "views": 53,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-26",
+   "product_id": "W06",
+   "views": 168,
+   "chat_opens": 3,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-26",
+   "product_id": "W07",
+   "views": 182,
+   "chat_opens": 2,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-26",
+   "product_id": "W08",
+   "views": 155,
+   "chat_opens": 3,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-26",
+   "product_id": "W09",
+   "views": 193,
+   "chat_opens": 3,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-26",
+   "product_id": "W10",
+   "views": 171,
+   "chat_opens": 3,
+   "add_to_cart": 11,
+   "orders_containing": 3,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-26",
+   "product_id": "W11",
+   "views": 222,
+   "chat_opens": 3,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-26",
+   "product_id": "W12",
+   "views": 192,
+   "chat_opens": 3,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-26",
+   "product_id": "W13",
+   "views": 281,
+   "chat_opens": 4,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-26",
+   "product_id": "W14",
+   "views": 177,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-27",
+   "product_id": "B01",
+   "views": 325,
+   "chat_opens": 10,
+   "add_to_cart": 36,
+   "orders_containing": 11,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-10-27",
+   "product_id": "B02",
+   "views": 172,
+   "chat_opens": 7,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-27",
+   "product_id": "B03",
+   "views": 205,
+   "chat_opens": 7,
+   "add_to_cart": 22,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-10-27",
+   "product_id": "B04",
+   "views": 92,
+   "chat_opens": 3,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-27",
+   "product_id": "W01",
+   "views": 186,
+   "chat_opens": 6,
+   "add_to_cart": 17,
+   "orders_containing": 5,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-10-27",
+   "product_id": "W02",
+   "views": 34,
+   "chat_opens": 1,
+   "add_to_cart": 2,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-10-27",
+   "product_id": "W03",
+   "views": 77,
+   "chat_opens": 1,
+   "add_to_cart": 4,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-27",
+   "product_id": "W04",
+   "views": 325,
+   "chat_opens": 12,
+   "add_to_cart": 24,
+   "orders_containing": 8,
+   "units_sold": 10
+  },
+  {
+   "date": "2026-10-27",
+   "product_id": "W05",
+   "views": 230,
+   "chat_opens": 3,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-27",
+   "product_id": "W06",
+   "views": 133,
+   "chat_opens": 2,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-27",
+   "product_id": "W07",
+   "views": 310,
+   "chat_opens": 5,
+   "add_to_cart": 22,
+   "orders_containing": 6,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-10-27",
+   "product_id": "W08",
+   "views": 112,
+   "chat_opens": 1,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-27",
+   "product_id": "W09",
+   "views": 356,
+   "chat_opens": 5,
+   "add_to_cart": 23,
+   "orders_containing": 7,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-10-27",
+   "product_id": "W10",
+   "views": 137,
+   "chat_opens": 2,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-27",
+   "product_id": "W11",
+   "views": 54,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-27",
+   "product_id": "W12",
+   "views": 109,
+   "chat_opens": 2,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-27",
+   "product_id": "W13",
+   "views": 209,
+   "chat_opens": 3,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-27",
+   "product_id": "W14",
+   "views": 353,
+   "chat_opens": 5,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-28",
+   "product_id": "B01",
+   "views": 308,
+   "chat_opens": 9,
+   "add_to_cart": 39,
+   "orders_containing": 12,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-10-28",
+   "product_id": "B02",
+   "views": 33,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-10-28",
+   "product_id": "B03",
+   "views": 282,
+   "chat_opens": 9,
+   "add_to_cart": 28,
+   "orders_containing": 8,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-10-28",
+   "product_id": "B04",
+   "views": 40,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-28",
+   "product_id": "W01",
+   "views": 305,
+   "chat_opens": 10,
+   "add_to_cart": 29,
+   "orders_containing": 8,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-10-28",
+   "product_id": "W02",
+   "views": 61,
+   "chat_opens": 1,
+   "add_to_cart": 4,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-28",
+   "product_id": "W03",
+   "views": 43,
+   "chat_opens": 2,
+   "add_to_cart": 2,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-10-28",
+   "product_id": "W04",
+   "views": 441,
+   "chat_opens": 17,
+   "add_to_cart": 34,
+   "orders_containing": 10,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-10-28",
+   "product_id": "W05",
+   "views": 142,
+   "chat_opens": 2,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-28",
+   "product_id": "W06",
+   "views": 109,
+   "chat_opens": 2,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-28",
+   "product_id": "W07",
+   "views": 99,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-28",
+   "product_id": "W08",
+   "views": 217,
+   "chat_opens": 3,
+   "add_to_cart": 11,
+   "orders_containing": 3,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-28",
+   "product_id": "W09",
+   "views": 84,
+   "chat_opens": 1,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-28",
+   "product_id": "W10",
+   "views": 217,
+   "chat_opens": 3,
+   "add_to_cart": 16,
+   "orders_containing": 5,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-10-28",
+   "product_id": "W11",
+   "views": 203,
+   "chat_opens": 3,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-10-28",
+   "product_id": "W12",
+   "views": 200,
+   "chat_opens": 3,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-10-28",
+   "product_id": "W13",
+   "views": 63,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-28",
+   "product_id": "W14",
+   "views": 144,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-29",
+   "product_id": "B01",
+   "views": 138,
+   "chat_opens": 5,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-29",
+   "product_id": "B02",
+   "views": 178,
+   "chat_opens": 6,
+   "add_to_cart": 19,
+   "orders_containing": 6,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-10-29",
+   "product_id": "B03",
+   "views": 279,
+   "chat_opens": 11,
+   "add_to_cart": 28,
+   "orders_containing": 9,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-10-29",
+   "product_id": "B04",
+   "views": 260,
+   "chat_opens": 4,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-29",
+   "product_id": "W01",
+   "views": 463,
+   "chat_opens": 17,
+   "add_to_cart": 40,
+   "orders_containing": 11,
+   "units_sold": 14
+  },
+  {
+   "date": "2026-10-29",
+   "product_id": "W02",
+   "views": 52,
+   "chat_opens": 2,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-29",
+   "product_id": "W03",
+   "views": 37,
+   "chat_opens": 2,
+   "add_to_cart": 2,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-10-29",
+   "product_id": "W04",
+   "views": 382,
+   "chat_opens": 12,
+   "add_to_cart": 30,
+   "orders_containing": 10,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-10-29",
+   "product_id": "W05",
+   "views": 97,
+   "chat_opens": 1,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-29",
+   "product_id": "W06",
+   "views": 350,
+   "chat_opens": 5,
+   "add_to_cart": 26,
+   "orders_containing": 8,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-10-29",
+   "product_id": "W07",
+   "views": 153,
+   "chat_opens": 2,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-29",
+   "product_id": "W08",
+   "views": 245,
+   "chat_opens": 3,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-10-29",
+   "product_id": "W09",
+   "views": 185,
+   "chat_opens": 3,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-29",
+   "product_id": "W10",
+   "views": 362,
+   "chat_opens": 5,
+   "add_to_cart": 25,
+   "orders_containing": 7,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-10-29",
+   "product_id": "W11",
+   "views": 224,
+   "chat_opens": 4,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-29",
+   "product_id": "W12",
+   "views": 202,
+   "chat_opens": 3,
+   "add_to_cart": 17,
+   "orders_containing": 5,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-10-29",
+   "product_id": "W13",
+   "views": 10,
+   "chat_opens": 1,
+   "add_to_cart": 0,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-10-29",
+   "product_id": "W14",
+   "views": 374,
+   "chat_opens": 6,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-30",
+   "product_id": "B01",
+   "views": 252,
+   "chat_opens": 9,
+   "add_to_cart": 28,
+   "orders_containing": 8,
+   "units_sold": 17
+  },
+  {
+   "date": "2026-10-30",
+   "product_id": "B02",
+   "views": 188,
+   "chat_opens": 6,
+   "add_to_cart": 20,
+   "orders_containing": 6,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-10-30",
+   "product_id": "B03",
+   "views": 128,
+   "chat_opens": 4,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-30",
+   "product_id": "B04",
+   "views": 207,
+   "chat_opens": 3,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-30",
+   "product_id": "W01",
+   "views": 519,
+   "chat_opens": 18,
+   "add_to_cart": 50,
+   "orders_containing": 14,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-10-30",
+   "product_id": "W02",
+   "views": 93,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-30",
+   "product_id": "W03",
+   "views": 137,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-30",
+   "product_id": "W04",
+   "views": 333,
+   "chat_opens": 11,
+   "add_to_cart": 26,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-10-30",
+   "product_id": "W05",
+   "views": 172,
+   "chat_opens": 3,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-30",
+   "product_id": "W06",
+   "views": 341,
+   "chat_opens": 5,
+   "add_to_cart": 25,
+   "orders_containing": 7,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-10-30",
+   "product_id": "W07",
+   "views": 202,
+   "chat_opens": 3,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-30",
+   "product_id": "W08",
+   "views": 87,
+   "chat_opens": 2,
+   "add_to_cart": 4,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-10-30",
+   "product_id": "W09",
+   "views": 318,
+   "chat_opens": 5,
+   "add_to_cart": 22,
+   "orders_containing": 6,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-10-30",
+   "product_id": "W10",
+   "views": 218,
+   "chat_opens": 3,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-30",
+   "product_id": "W11",
+   "views": 349,
+   "chat_opens": 6,
+   "add_to_cart": 19,
+   "orders_containing": 6,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-10-30",
+   "product_id": "W12",
+   "views": 151,
+   "chat_opens": 2,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-30",
+   "product_id": "W13",
+   "views": 119,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-30",
+   "product_id": "W14",
+   "views": 223,
+   "chat_opens": 4,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-31",
+   "product_id": "B01",
+   "views": 276,
+   "chat_opens": 9,
+   "add_to_cart": 36,
+   "orders_containing": 10,
+   "units_sold": 10
+  },
+  {
+   "date": "2026-10-31",
+   "product_id": "B02",
+   "views": 180,
+   "chat_opens": 6,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-31",
+   "product_id": "B03",
+   "views": 65,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-31",
+   "product_id": "B04",
+   "views": 195,
+   "chat_opens": 2,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-31",
+   "product_id": "W01",
+   "views": 350,
+   "chat_opens": 10,
+   "add_to_cart": 34,
+   "orders_containing": 11,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-10-31",
+   "product_id": "W02",
+   "views": 169,
+   "chat_opens": 3,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-10-31",
+   "product_id": "W03",
+   "views": 123,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-31",
+   "product_id": "W04",
+   "views": 222,
+   "chat_opens": 8,
+   "add_to_cart": 17,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-31",
+   "product_id": "W05",
+   "views": 50,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-31",
+   "product_id": "W06",
+   "views": 325,
+   "chat_opens": 5,
+   "add_to_cart": 25,
+   "orders_containing": 7,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-10-31",
+   "product_id": "W07",
+   "views": 108,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-10-31",
+   "product_id": "W08",
+   "views": 146,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-31",
+   "product_id": "W09",
+   "views": 265,
+   "chat_opens": 4,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-10-31",
+   "product_id": "W10",
+   "views": 214,
+   "chat_opens": 3,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-10-31",
+   "product_id": "W11",
+   "views": 96,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-10-31",
+   "product_id": "W12",
+   "views": 168,
+   "chat_opens": 3,
+   "add_to_cart": 16,
+   "orders_containing": 5,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-10-31",
+   "product_id": "W13",
+   "views": 62,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-10-31",
+   "product_id": "W14",
+   "views": 302,
+   "chat_opens": 5,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-01",
+   "product_id": "B01",
+   "views": 73,
+   "chat_opens": 3,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-01",
+   "product_id": "B02",
+   "views": 309,
+   "chat_opens": 10,
+   "add_to_cart": 30,
+   "orders_containing": 10,
+   "units_sold": 10
+  },
+  {
+   "date": "2026-11-01",
+   "product_id": "B03",
+   "views": 118,
+   "chat_opens": 4,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-01",
+   "product_id": "B04",
+   "views": 100,
+   "chat_opens": 1,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-01",
+   "product_id": "W01",
+   "views": 492,
+   "chat_opens": 16,
+   "add_to_cart": 44,
+   "orders_containing": 14,
+   "units_sold": 16
+  },
+  {
+   "date": "2026-11-01",
+   "product_id": "W02",
+   "views": 69,
+   "chat_opens": 1,
+   "add_to_cart": 4,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-01",
+   "product_id": "W03",
+   "views": 165,
+   "chat_opens": 3,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-01",
+   "product_id": "W04",
+   "views": 256,
+   "chat_opens": 8,
+   "add_to_cart": 21,
+   "orders_containing": 6,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-01",
+   "product_id": "W05",
+   "views": 259,
+   "chat_opens": 4,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-01",
+   "product_id": "W06",
+   "views": 396,
+   "chat_opens": 6,
+   "add_to_cart": 33,
+   "orders_containing": 9,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-11-01",
+   "product_id": "W07",
+   "views": 164,
+   "chat_opens": 3,
+   "add_to_cart": 11,
+   "orders_containing": 3,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-01",
+   "product_id": "W08",
+   "views": 391,
+   "chat_opens": 5,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-01",
+   "product_id": "W09",
+   "views": 333,
+   "chat_opens": 5,
+   "add_to_cart": 25,
+   "orders_containing": 7,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-01",
+   "product_id": "W10",
+   "views": 255,
+   "chat_opens": 4,
+   "add_to_cart": 19,
+   "orders_containing": 6,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-01",
+   "product_id": "W11",
+   "views": 184,
+   "chat_opens": 3,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-01",
+   "product_id": "W12",
+   "views": 227,
+   "chat_opens": 4,
+   "add_to_cart": 19,
+   "orders_containing": 6,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-01",
+   "product_id": "W13",
+   "views": 115,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-01",
+   "product_id": "W14",
+   "views": 188,
+   "chat_opens": 3,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-02",
+   "product_id": "B01",
+   "views": 385,
+   "chat_opens": 12,
+   "add_to_cart": 49,
+   "orders_containing": 15,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-11-02",
+   "product_id": "B02",
+   "views": 237,
+   "chat_opens": 7,
+   "add_to_cart": 22,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-02",
+   "product_id": "B03",
+   "views": 246,
+   "chat_opens": 10,
+   "add_to_cart": 26,
+   "orders_containing": 8,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-02",
+   "product_id": "B04",
+   "views": 177,
+   "chat_opens": 3,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-02",
+   "product_id": "W01",
+   "views": 524,
+   "chat_opens": 16,
+   "add_to_cart": 51,
+   "orders_containing": 14,
+   "units_sold": 16
+  },
+  {
+   "date": "2026-11-02",
+   "product_id": "W02",
+   "views": 54,
+   "chat_opens": 2,
+   "add_to_cart": 3,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-11-02",
+   "product_id": "W03",
+   "views": 61,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-02",
+   "product_id": "W04",
+   "views": 163,
+   "chat_opens": 6,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-02",
+   "product_id": "W05",
+   "views": 50,
+   "chat_opens": 2,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-02",
+   "product_id": "W06",
+   "views": 194,
+   "chat_opens": 3,
+   "add_to_cart": 16,
+   "orders_containing": 5,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-02",
+   "product_id": "W07",
+   "views": 130,
+   "chat_opens": 2,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-02",
+   "product_id": "W08",
+   "views": 61,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-02",
+   "product_id": "W09",
+   "views": 130,
+   "chat_opens": 2,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-02",
+   "product_id": "W10",
+   "views": 321,
+   "chat_opens": 4,
+   "add_to_cart": 21,
+   "orders_containing": 6,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-02",
+   "product_id": "W11",
+   "views": 362,
+   "chat_opens": 6,
+   "add_to_cart": 22,
+   "orders_containing": 6,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-02",
+   "product_id": "W12",
+   "views": 272,
+   "chat_opens": 4,
+   "add_to_cart": 25,
+   "orders_containing": 7,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-02",
+   "product_id": "W13",
+   "views": 21,
+   "chat_opens": 1,
+   "add_to_cart": 1,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-11-02",
+   "product_id": "W14",
+   "views": 353,
+   "chat_opens": 6,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-03",
+   "product_id": "B01",
+   "views": 375,
+   "chat_opens": 12,
+   "add_to_cart": 45,
+   "orders_containing": 14,
+   "units_sold": 14
+  },
+  {
+   "date": "2026-11-03",
+   "product_id": "B02",
+   "views": 178,
+   "chat_opens": 7,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-03",
+   "product_id": "B03",
+   "views": 221,
+   "chat_opens": 7,
+   "add_to_cart": 22,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-03",
+   "product_id": "B04",
+   "views": 139,
+   "chat_opens": 2,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-03",
+   "product_id": "W01",
+   "views": 301,
+   "chat_opens": 9,
+   "add_to_cart": 25,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-03",
+   "product_id": "W02",
+   "views": 18,
+   "chat_opens": 0,
+   "add_to_cart": 1,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-11-03",
+   "product_id": "W03",
+   "views": 80,
+   "chat_opens": 1,
+   "add_to_cart": 4,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-03",
+   "product_id": "W04",
+   "views": 358,
+   "chat_opens": 13,
+   "add_to_cart": 26,
+   "orders_containing": 8,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-03",
+   "product_id": "W05",
+   "views": 170,
+   "chat_opens": 2,
+   "add_to_cart": 11,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-03",
+   "product_id": "W06",
+   "views": 114,
+   "chat_opens": 2,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-03",
+   "product_id": "W07",
+   "views": 275,
+   "chat_opens": 4,
+   "add_to_cart": 20,
+   "orders_containing": 6,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-03",
+   "product_id": "W08",
+   "views": 56,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-11-03",
+   "product_id": "W09",
+   "views": 161,
+   "chat_opens": 2,
+   "add_to_cart": 11,
+   "orders_containing": 3,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-03",
+   "product_id": "W10",
+   "views": 309,
+   "chat_opens": 5,
+   "add_to_cart": 20,
+   "orders_containing": 6,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-03",
+   "product_id": "W11",
+   "views": 72,
+   "chat_opens": 2,
+   "add_to_cart": 4,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-03",
+   "product_id": "W12",
+   "views": 152,
+   "chat_opens": 2,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-03",
+   "product_id": "W13",
+   "views": 40,
+   "chat_opens": 2,
+   "add_to_cart": 0,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-11-03",
+   "product_id": "W14",
+   "views": 229,
+   "chat_opens": 4,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-04",
+   "product_id": "B01",
+   "views": 253,
+   "chat_opens": 9,
+   "add_to_cart": 33,
+   "orders_containing": 9,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-04",
+   "product_id": "B02",
+   "views": 240,
+   "chat_opens": 9,
+   "add_to_cart": 22,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-04",
+   "product_id": "B03",
+   "views": 691,
+   "chat_opens": 23,
+   "add_to_cart": 56,
+   "orders_containing": 16,
+   "units_sold": 16
+  },
+  {
+   "date": "2026-11-04",
+   "product_id": "B04",
+   "views": 86,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-04",
+   "product_id": "W01",
+   "views": 556,
+   "chat_opens": 21,
+   "add_to_cart": 54,
+   "orders_containing": 16,
+   "units_sold": 18
+  },
+  {
+   "date": "2026-11-04",
+   "product_id": "W02",
+   "views": 178,
+   "chat_opens": 2,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-04",
+   "product_id": "W03",
+   "views": 122,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-04",
+   "product_id": "W04",
+   "views": 333,
+   "chat_opens": 12,
+   "add_to_cart": 28,
+   "orders_containing": 9,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-04",
+   "product_id": "W05",
+   "views": 129,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-04",
+   "product_id": "W06",
+   "views": 237,
+   "chat_opens": 3,
+   "add_to_cart": 20,
+   "orders_containing": 6,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-04",
+   "product_id": "W07",
+   "views": 437,
+   "chat_opens": 7,
+   "add_to_cart": 32,
+   "orders_containing": 10,
+   "units_sold": 14
+  },
+  {
+   "date": "2026-11-04",
+   "product_id": "W08",
+   "views": 57,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-04",
+   "product_id": "W09",
+   "views": 241,
+   "chat_opens": 3,
+   "add_to_cart": 16,
+   "orders_containing": 5,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-04",
+   "product_id": "W10",
+   "views": 243,
+   "chat_opens": 4,
+   "add_to_cart": 17,
+   "orders_containing": 5,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-04",
+   "product_id": "W11",
+   "views": 174,
+   "chat_opens": 3,
+   "add_to_cart": 11,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-04",
+   "product_id": "W12",
+   "views": 407,
+   "chat_opens": 6,
+   "add_to_cart": 38,
+   "orders_containing": 12,
+   "units_sold": 18
+  },
+  {
+   "date": "2026-11-04",
+   "product_id": "W13",
+   "views": 76,
+   "chat_opens": 1,
+   "add_to_cart": 4,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-04",
+   "product_id": "W14",
+   "views": 249,
+   "chat_opens": 4,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-05",
+   "product_id": "B01",
+   "views": 452,
+   "chat_opens": 17,
+   "add_to_cart": 54,
+   "orders_containing": 16,
+   "units_sold": 16
+  },
+  {
+   "date": "2026-11-05",
+   "product_id": "B02",
+   "views": 394,
+   "chat_opens": 13,
+   "add_to_cart": 40,
+   "orders_containing": 11,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-05",
+   "product_id": "B03",
+   "views": 904,
+   "chat_opens": 32,
+   "add_to_cart": 68,
+   "orders_containing": 21,
+   "units_sold": 21
+  },
+  {
+   "date": "2026-11-05",
+   "product_id": "B04",
+   "views": 45,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-05",
+   "product_id": "W01",
+   "views": 450,
+   "chat_opens": 17,
+   "add_to_cart": 42,
+   "orders_containing": 12,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-11-05",
+   "product_id": "W02",
+   "views": 54,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-05",
+   "product_id": "W03",
+   "views": 58,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-05",
+   "product_id": "W04",
+   "views": 352,
+   "chat_opens": 13,
+   "add_to_cart": 30,
+   "orders_containing": 9,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-05",
+   "product_id": "W05",
+   "views": 156,
+   "chat_opens": 2,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-05",
+   "product_id": "W06",
+   "views": 521,
+   "chat_opens": 9,
+   "add_to_cart": 40,
+   "orders_containing": 13,
+   "units_sold": 17
+  },
+  {
+   "date": "2026-11-05",
+   "product_id": "W07",
+   "views": 711,
+   "chat_opens": 9,
+   "add_to_cart": 45,
+   "orders_containing": 14,
+   "units_sold": 23
+  },
+  {
+   "date": "2026-11-05",
+   "product_id": "W08",
+   "views": 131,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-05",
+   "product_id": "W09",
+   "views": 433,
+   "chat_opens": 6,
+   "add_to_cart": 31,
+   "orders_containing": 10,
+   "units_sold": 14
+  },
+  {
+   "date": "2026-11-05",
+   "product_id": "W10",
+   "views": 604,
+   "chat_opens": 10,
+   "add_to_cart": 40,
+   "orders_containing": 12,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-11-05",
+   "product_id": "W11",
+   "views": 269,
+   "chat_opens": 4,
+   "add_to_cart": 15,
+   "orders_containing": 4,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-05",
+   "product_id": "W12",
+   "views": 172,
+   "chat_opens": 2,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-05",
+   "product_id": "W13",
+   "views": 144,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-05",
+   "product_id": "W14",
+   "views": 453,
+   "chat_opens": 7,
+   "add_to_cart": 18,
+   "orders_containing": 6,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-06",
+   "product_id": "B01",
+   "views": 270,
+   "chat_opens": 11,
+   "add_to_cart": 31,
+   "orders_containing": 10,
+   "units_sold": 10
+  },
+  {
+   "date": "2026-11-06",
+   "product_id": "B02",
+   "views": 235,
+   "chat_opens": 7,
+   "add_to_cart": 22,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-06",
+   "product_id": "B03",
+   "views": 806,
+   "chat_opens": 31,
+   "add_to_cart": 61,
+   "orders_containing": 20,
+   "units_sold": 20
+  },
+  {
+   "date": "2026-11-06",
+   "product_id": "B04",
+   "views": 83,
+   "chat_opens": 1,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-06",
+   "product_id": "W01",
+   "views": 847,
+   "chat_opens": 26,
+   "add_to_cart": 81,
+   "orders_containing": 26,
+   "units_sold": 26
+  },
+  {
+   "date": "2026-11-06",
+   "product_id": "W02",
+   "views": 17,
+   "chat_opens": 0,
+   "add_to_cart": 1,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-11-06",
+   "product_id": "W03",
+   "views": 63,
+   "chat_opens": 2,
+   "add_to_cart": 3,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-11-06",
+   "product_id": "W04",
+   "views": 394,
+   "chat_opens": 13,
+   "add_to_cart": 33,
+   "orders_containing": 9,
+   "units_sold": 10
+  },
+  {
+   "date": "2026-11-06",
+   "product_id": "W05",
+   "views": 52,
+   "chat_opens": 2,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-06",
+   "product_id": "W06",
+   "views": 288,
+   "chat_opens": 4,
+   "add_to_cart": 21,
+   "orders_containing": 6,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-06",
+   "product_id": "W07",
+   "views": 597,
+   "chat_opens": 8,
+   "add_to_cart": 43,
+   "orders_containing": 14,
+   "units_sold": 18
+  },
+  {
+   "date": "2026-11-06",
+   "product_id": "W08",
+   "views": 61,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-11-06",
+   "product_id": "W09",
+   "views": 411,
+   "chat_opens": 6,
+   "add_to_cart": 28,
+   "orders_containing": 9,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-11-06",
+   "product_id": "W10",
+   "views": 583,
+   "chat_opens": 9,
+   "add_to_cart": 43,
+   "orders_containing": 13,
+   "units_sold": 17
+  },
+  {
+   "date": "2026-11-06",
+   "product_id": "W11",
+   "views": 392,
+   "chat_opens": 7,
+   "add_to_cart": 24,
+   "orders_containing": 7,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-06",
+   "product_id": "W12",
+   "views": 266,
+   "chat_opens": 4,
+   "add_to_cart": 26,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-06",
+   "product_id": "W13",
+   "views": 38,
+   "chat_opens": 2,
+   "add_to_cart": 2,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-11-06",
+   "product_id": "W14",
+   "views": 389,
+   "chat_opens": 6,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-07",
+   "product_id": "B01",
+   "views": 257,
+   "chat_opens": 8,
+   "add_to_cart": 28,
+   "orders_containing": 9,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-11-07",
+   "product_id": "B02",
+   "views": 390,
+   "chat_opens": 14,
+   "add_to_cart": 42,
+   "orders_containing": 12,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-11-07",
+   "product_id": "B03",
+   "views": 706,
+   "chat_opens": 28,
+   "add_to_cart": 62,
+   "orders_containing": 18,
+   "units_sold": 18
+  },
+  {
+   "date": "2026-11-07",
+   "product_id": "B04",
+   "views": 312,
+   "chat_opens": 5,
+   "add_to_cart": 20,
+   "orders_containing": 6,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-07",
+   "product_id": "W01",
+   "views": 726,
+   "chat_opens": 22,
+   "add_to_cart": 67,
+   "orders_containing": 21,
+   "units_sold": 24
+  },
+  {
+   "date": "2026-11-07",
+   "product_id": "W02",
+   "views": 50,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-07",
+   "product_id": "W03",
+   "views": 58,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-07",
+   "product_id": "W04",
+   "views": 421,
+   "chat_opens": 13,
+   "add_to_cart": 37,
+   "orders_containing": 12,
+   "units_sold": 13
+  },
+  {
+   "date": "2026-11-07",
+   "product_id": "W05",
+   "views": 336,
+   "chat_opens": 5,
+   "add_to_cart": 20,
+   "orders_containing": 6,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-07",
+   "product_id": "W06",
+   "views": 526,
+   "chat_opens": 8,
+   "add_to_cart": 46,
+   "orders_containing": 15,
+   "units_sold": 18
+  },
+  {
+   "date": "2026-11-07",
+   "product_id": "W07",
+   "views": 319,
+   "chat_opens": 4,
+   "add_to_cart": 22,
+   "orders_containing": 7,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-07",
+   "product_id": "W08",
+   "views": 286,
+   "chat_opens": 5,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-07",
+   "product_id": "W09",
+   "views": 212,
+   "chat_opens": 4,
+   "add_to_cart": 16,
+   "orders_containing": 5,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-07",
+   "product_id": "W10",
+   "views": 346,
+   "chat_opens": 5,
+   "add_to_cart": 25,
+   "orders_containing": 8,
+   "units_sold": 10
+  },
+  {
+   "date": "2026-11-07",
+   "product_id": "W11",
+   "views": 489,
+   "chat_opens": 7,
+   "add_to_cart": 29,
+   "orders_containing": 8,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-07",
+   "product_id": "W12",
+   "views": 473,
+   "chat_opens": 7,
+   "add_to_cart": 43,
+   "orders_containing": 14,
+   "units_sold": 20
+  },
+  {
+   "date": "2026-11-07",
+   "product_id": "W13",
+   "views": 291,
+   "chat_opens": 5,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-07",
+   "product_id": "W14",
+   "views": 327,
+   "chat_opens": 6,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-08",
+   "product_id": "B01",
+   "views": 278,
+   "chat_opens": 10,
+   "add_to_cart": 34,
+   "orders_containing": 10,
+   "units_sold": 10
+  },
+  {
+   "date": "2026-11-08",
+   "product_id": "B02",
+   "views": 232,
+   "chat_opens": 8,
+   "add_to_cart": 25,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-08",
+   "product_id": "B03",
+   "views": 550,
+   "chat_opens": 20,
+   "add_to_cart": 46,
+   "orders_containing": 15,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-11-08",
+   "product_id": "B04",
+   "views": 269,
+   "chat_opens": 4,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-08",
+   "product_id": "W01",
+   "views": 318,
+   "chat_opens": 13,
+   "add_to_cart": 31,
+   "orders_containing": 10,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-08",
+   "product_id": "W02",
+   "views": 162,
+   "chat_opens": 2,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-08",
+   "product_id": "W03",
+   "views": 80,
+   "chat_opens": 2,
+   "add_to_cart": 4,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-08",
+   "product_id": "W04",
+   "views": 343,
+   "chat_opens": 13,
+   "add_to_cart": 28,
+   "orders_containing": 8,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-08",
+   "product_id": "W05",
+   "views": 159,
+   "chat_opens": 2,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-08",
+   "product_id": "W06",
+   "views": 284,
+   "chat_opens": 5,
+   "add_to_cart": 22,
+   "orders_containing": 7,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-08",
+   "product_id": "W07",
+   "views": 251,
+   "chat_opens": 4,
+   "add_to_cart": 17,
+   "orders_containing": 5,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-08",
+   "product_id": "W08",
+   "views": 128,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-08",
+   "product_id": "W09",
+   "views": 182,
+   "chat_opens": 2,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-08",
+   "product_id": "W10",
+   "views": 365,
+   "chat_opens": 6,
+   "add_to_cart": 28,
+   "orders_containing": 9,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-08",
+   "product_id": "W11",
+   "views": 578,
+   "chat_opens": 8,
+   "add_to_cart": 33,
+   "orders_containing": 9,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-11-08",
+   "product_id": "W12",
+   "views": 420,
+   "chat_opens": 6,
+   "add_to_cart": 36,
+   "orders_containing": 11,
+   "units_sold": 16
+  },
+  {
+   "date": "2026-11-08",
+   "product_id": "W13",
+   "views": 88,
+   "chat_opens": 2,
+   "add_to_cart": 4,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-11-08",
+   "product_id": "W14",
+   "views": 349,
+   "chat_opens": 5,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-09",
+   "product_id": "B01",
+   "views": 239,
+   "chat_opens": 9,
+   "add_to_cart": 30,
+   "orders_containing": 9,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-09",
+   "product_id": "B02",
+   "views": 282,
+   "chat_opens": 9,
+   "add_to_cart": 30,
+   "orders_containing": 10,
+   "units_sold": 10
+  },
+  {
+   "date": "2026-11-09",
+   "product_id": "B03",
+   "views": 814,
+   "chat_opens": 25,
+   "add_to_cart": 61,
+   "orders_containing": 17,
+   "units_sold": 17
+  },
+  {
+   "date": "2026-11-09",
+   "product_id": "B04",
+   "views": 93,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-09",
+   "product_id": "W01",
+   "views": 356,
+   "chat_opens": 14,
+   "add_to_cart": 35,
+   "orders_containing": 10,
+   "units_sold": 10
+  },
+  {
+   "date": "2026-11-09",
+   "product_id": "W02",
+   "views": 73,
+   "chat_opens": 1,
+   "add_to_cart": 4,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-09",
+   "product_id": "W03",
+   "views": 274,
+   "chat_opens": 4,
+   "add_to_cart": 15,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-09",
+   "product_id": "W04",
+   "views": 367,
+   "chat_opens": 12,
+   "add_to_cart": 31,
+   "orders_containing": 9,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-09",
+   "product_id": "W05",
+   "views": 123,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-09",
+   "product_id": "W06",
+   "views": 467,
+   "chat_opens": 8,
+   "add_to_cart": 36,
+   "orders_containing": 10,
+   "units_sold": 13
+  },
+  {
+   "date": "2026-11-09",
+   "product_id": "W07",
+   "views": 248,
+   "chat_opens": 4,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-09",
+   "product_id": "W08",
+   "views": 129,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-09",
+   "product_id": "W09",
+   "views": 297,
+   "chat_opens": 4,
+   "add_to_cart": 20,
+   "orders_containing": 6,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-09",
+   "product_id": "W10",
+   "views": 337,
+   "chat_opens": 5,
+   "add_to_cart": 25,
+   "orders_containing": 7,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-09",
+   "product_id": "W11",
+   "views": 463,
+   "chat_opens": 7,
+   "add_to_cart": 29,
+   "orders_containing": 8,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-09",
+   "product_id": "W12",
+   "views": 378,
+   "chat_opens": 5,
+   "add_to_cart": 31,
+   "orders_containing": 10,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-09",
+   "product_id": "W13",
+   "views": 286,
+   "chat_opens": 4,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-09",
+   "product_id": "W14",
+   "views": 384,
+   "chat_opens": 7,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-10",
+   "product_id": "B01",
+   "views": 477,
+   "chat_opens": 17,
+   "add_to_cart": 57,
+   "orders_containing": 18,
+   "units_sold": 18
+  },
+  {
+   "date": "2026-11-10",
+   "product_id": "B02",
+   "views": 326,
+   "chat_opens": 10,
+   "add_to_cart": 30,
+   "orders_containing": 9,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-10",
+   "product_id": "B03",
+   "views": 677,
+   "chat_opens": 22,
+   "add_to_cart": 58,
+   "orders_containing": 19,
+   "units_sold": 19
+  },
+  {
+   "date": "2026-11-10",
+   "product_id": "B04",
+   "views": 191,
+   "chat_opens": 3,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-10",
+   "product_id": "W01",
+   "views": 687,
+   "chat_opens": 23,
+   "add_to_cart": 57,
+   "orders_containing": 16,
+   "units_sold": 17
+  },
+  {
+   "date": "2026-11-10",
+   "product_id": "W02",
+   "views": 49,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-10",
+   "product_id": "W03",
+   "views": 41,
+   "chat_opens": 2,
+   "add_to_cart": 2,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-11-10",
+   "product_id": "W04",
+   "views": 468,
+   "chat_opens": 17,
+   "add_to_cart": 40,
+   "orders_containing": 12,
+   "units_sold": 13
+  },
+  {
+   "date": "2026-11-10",
+   "product_id": "W05",
+   "views": 51,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-10",
+   "product_id": "W06",
+   "views": 249,
+   "chat_opens": 4,
+   "add_to_cart": 20,
+   "orders_containing": 6,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-10",
+   "product_id": "W07",
+   "views": 200,
+   "chat_opens": 3,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-10",
+   "product_id": "W08",
+   "views": 209,
+   "chat_opens": 3,
+   "add_to_cart": 11,
+   "orders_containing": 3,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-10",
+   "product_id": "W09",
+   "views": 214,
+   "chat_opens": 3,
+   "add_to_cart": 15,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-10",
+   "product_id": "W10",
+   "views": 89,
+   "chat_opens": 1,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-10",
+   "product_id": "W11",
+   "views": 368,
+   "chat_opens": 5,
+   "add_to_cart": 24,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-10",
+   "product_id": "W12",
+   "views": 174,
+   "chat_opens": 3,
+   "add_to_cart": 15,
+   "orders_containing": 4,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-10",
+   "product_id": "W13",
+   "views": 134,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-10",
+   "product_id": "W14",
+   "views": 261,
+   "chat_opens": 4,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-11",
+   "product_id": "B01",
+   "views": 1081,
+   "chat_opens": 43,
+   "add_to_cart": 117,
+   "orders_containing": 34,
+   "units_sold": 34
+  },
+  {
+   "date": "2026-11-11",
+   "product_id": "B02",
+   "views": 884,
+   "chat_opens": 28,
+   "add_to_cart": 85,
+   "orders_containing": 26,
+   "units_sold": 26
+  },
+  {
+   "date": "2026-11-11",
+   "product_id": "B03",
+   "views": 1872,
+   "chat_opens": 69,
+   "add_to_cart": 139,
+   "orders_containing": 42,
+   "units_sold": 42
+  },
+  {
+   "date": "2026-11-11",
+   "product_id": "B04",
+   "views": 243,
+   "chat_opens": 3,
+   "add_to_cart": 17,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-11",
+   "product_id": "W01",
+   "views": 1190,
+   "chat_opens": 38,
+   "add_to_cart": 99,
+   "orders_containing": 27,
+   "units_sold": 29
+  },
+  {
+   "date": "2026-11-11",
+   "product_id": "W02",
+   "views": 51,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-11",
+   "product_id": "W03",
+   "views": 41,
+   "chat_opens": 1,
+   "add_to_cart": 2,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-11-11",
+   "product_id": "W04",
+   "views": 749,
+   "chat_opens": 28,
+   "add_to_cart": 65,
+   "orders_containing": 20,
+   "units_sold": 22
+  },
+  {
+   "date": "2026-11-11",
+   "product_id": "W05",
+   "views": 208,
+   "chat_opens": 3,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-11",
+   "product_id": "W06",
+   "views": 872,
+   "chat_opens": 13,
+   "add_to_cart": 72,
+   "orders_containing": 21,
+   "units_sold": 23
+  },
+  {
+   "date": "2026-11-11",
+   "product_id": "W07",
+   "views": 641,
+   "chat_opens": 10,
+   "add_to_cart": 41,
+   "orders_containing": 12,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-11-11",
+   "product_id": "W08",
+   "views": 297,
+   "chat_opens": 4,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-11",
+   "product_id": "W09",
+   "views": 644,
+   "chat_opens": 11,
+   "add_to_cart": 49,
+   "orders_containing": 16,
+   "units_sold": 22
+  },
+  {
+   "date": "2026-11-11",
+   "product_id": "W10",
+   "views": 667,
+   "chat_opens": 9,
+   "add_to_cart": 48,
+   "orders_containing": 14,
+   "units_sold": 18
+  },
+  {
+   "date": "2026-11-11",
+   "product_id": "W11",
+   "views": 678,
+   "chat_opens": 10,
+   "add_to_cart": 39,
+   "orders_containing": 12,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-11-11",
+   "product_id": "W12",
+   "views": 701,
+   "chat_opens": 10,
+   "add_to_cart": 60,
+   "orders_containing": 19,
+   "units_sold": 26
+  },
+  {
+   "date": "2026-11-11",
+   "product_id": "W13",
+   "views": 345,
+   "chat_opens": 5,
+   "add_to_cart": 16,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-11",
+   "product_id": "W14",
+   "views": 1226,
+   "chat_opens": 17,
+   "add_to_cart": 50,
+   "orders_containing": 14,
+   "units_sold": 14
+  },
+  {
+   "date": "2026-11-12",
+   "product_id": "B01",
+   "views": 683,
+   "chat_opens": 26,
+   "add_to_cart": 83,
+   "orders_containing": 24,
+   "units_sold": 24
+  },
+  {
+   "date": "2026-11-12",
+   "product_id": "B02",
+   "views": 350,
+   "chat_opens": 13,
+   "add_to_cart": 33,
+   "orders_containing": 10,
+   "units_sold": 10
+  },
+  {
+   "date": "2026-11-12",
+   "product_id": "B03",
+   "views": 834,
+   "chat_opens": 27,
+   "add_to_cart": 97,
+   "orders_containing": 28,
+   "units_sold": 28
+  },
+  {
+   "date": "2026-11-12",
+   "product_id": "B04",
+   "views": 908,
+   "chat_opens": 12,
+   "add_to_cart": 59,
+   "orders_containing": 16,
+   "units_sold": 16
+  },
+  {
+   "date": "2026-11-12",
+   "product_id": "W01",
+   "views": 783,
+   "chat_opens": 31,
+   "add_to_cart": 75,
+   "orders_containing": 23,
+   "units_sold": 24
+  },
+  {
+   "date": "2026-11-12",
+   "product_id": "W02",
+   "views": 187,
+   "chat_opens": 2,
+   "add_to_cart": 12,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-12",
+   "product_id": "W03",
+   "views": 59,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-12",
+   "product_id": "W04",
+   "views": 516,
+   "chat_opens": 16,
+   "add_to_cart": 44,
+   "orders_containing": 12,
+   "units_sold": 13
+  },
+  {
+   "date": "2026-11-12",
+   "product_id": "W05",
+   "views": 127,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-12",
+   "product_id": "W06",
+   "views": 1045,
+   "chat_opens": 14,
+   "add_to_cart": 85,
+   "orders_containing": 25,
+   "units_sold": 31
+  },
+  {
+   "date": "2026-11-12",
+   "product_id": "W07",
+   "views": 339,
+   "chat_opens": 6,
+   "add_to_cart": 24,
+   "orders_containing": 7,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-12",
+   "product_id": "W08",
+   "views": 141,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-12",
+   "product_id": "W09",
+   "views": 708,
+   "chat_opens": 10,
+   "add_to_cart": 51,
+   "orders_containing": 14,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-11-12",
+   "product_id": "W10",
+   "views": 436,
+   "chat_opens": 7,
+   "add_to_cart": 29,
+   "orders_containing": 8,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-12",
+   "product_id": "W11",
+   "views": 548,
+   "chat_opens": 9,
+   "add_to_cart": 31,
+   "orders_containing": 10,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-12",
+   "product_id": "W12",
+   "views": 373,
+   "chat_opens": 6,
+   "add_to_cart": 31,
+   "orders_containing": 10,
+   "units_sold": 13
+  },
+  {
+   "date": "2026-11-12",
+   "product_id": "W13",
+   "views": 137,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-12",
+   "product_id": "W14",
+   "views": 420,
+   "chat_opens": 6,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-13",
+   "product_id": "B01",
+   "views": 505,
+   "chat_opens": 16,
+   "add_to_cart": 58,
+   "orders_containing": 17,
+   "units_sold": 17
+  },
+  {
+   "date": "2026-11-13",
+   "product_id": "B02",
+   "views": 358,
+   "chat_opens": 11,
+   "add_to_cart": 39,
+   "orders_containing": 11,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-13",
+   "product_id": "B03",
+   "views": 373,
+   "chat_opens": 15,
+   "add_to_cart": 45,
+   "orders_containing": 14,
+   "units_sold": 14
+  },
+  {
+   "date": "2026-11-13",
+   "product_id": "B04",
+   "views": 507,
+   "chat_opens": 9,
+   "add_to_cart": 34,
+   "orders_containing": 10,
+   "units_sold": 10
+  },
+  {
+   "date": "2026-11-13",
+   "product_id": "W01",
+   "views": 790,
+   "chat_opens": 27,
+   "add_to_cart": 76,
+   "orders_containing": 23,
+   "units_sold": 25
+  },
+  {
+   "date": "2026-11-13",
+   "product_id": "W02",
+   "views": 173,
+   "chat_opens": 3,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-13",
+   "product_id": "W03",
+   "views": 130,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-13",
+   "product_id": "W04",
+   "views": 656,
+   "chat_opens": 24,
+   "add_to_cart": 53,
+   "orders_containing": 17,
+   "units_sold": 19
+  },
+  {
+   "date": "2026-11-13",
+   "product_id": "W05",
+   "views": 265,
+   "chat_opens": 4,
+   "add_to_cart": 17,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-13",
+   "product_id": "W06",
+   "views": 596,
+   "chat_opens": 9,
+   "add_to_cart": 51,
+   "orders_containing": 16,
+   "units_sold": 21
+  },
+  {
+   "date": "2026-11-13",
+   "product_id": "W07",
+   "views": 573,
+   "chat_opens": 7,
+   "add_to_cart": 39,
+   "orders_containing": 12,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-11-13",
+   "product_id": "W08",
+   "views": 150,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-13",
+   "product_id": "W09",
+   "views": 480,
+   "chat_opens": 6,
+   "add_to_cart": 32,
+   "orders_containing": 9,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-11-13",
+   "product_id": "W10",
+   "views": 556,
+   "chat_opens": 8,
+   "add_to_cart": 40,
+   "orders_containing": 13,
+   "units_sold": 16
+  },
+  {
+   "date": "2026-11-13",
+   "product_id": "W11",
+   "views": 156,
+   "chat_opens": 2,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-13",
+   "product_id": "W12",
+   "views": 349,
+   "chat_opens": 6,
+   "add_to_cart": 30,
+   "orders_containing": 10,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-13",
+   "product_id": "W13",
+   "views": 206,
+   "chat_opens": 3,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-13",
+   "product_id": "W14",
+   "views": 493,
+   "chat_opens": 8,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-14",
+   "product_id": "B01",
+   "views": 197,
+   "chat_opens": 6,
+   "add_to_cart": 24,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-14",
+   "product_id": "B02",
+   "views": 302,
+   "chat_opens": 9,
+   "add_to_cart": 33,
+   "orders_containing": 10,
+   "units_sold": 10
+  },
+  {
+   "date": "2026-11-14",
+   "product_id": "B03",
+   "views": 227,
+   "chat_opens": 8,
+   "add_to_cart": 25,
+   "orders_containing": 8,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-14",
+   "product_id": "B04",
+   "views": 313,
+   "chat_opens": 4,
+   "add_to_cart": 23,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-14",
+   "product_id": "W01",
+   "views": 511,
+   "chat_opens": 19,
+   "add_to_cart": 46,
+   "orders_containing": 15,
+   "units_sold": 17
+  },
+  {
+   "date": "2026-11-14",
+   "product_id": "W02",
+   "views": 48,
+   "chat_opens": 2,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-14",
+   "product_id": "W03",
+   "views": 110,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-14",
+   "product_id": "W04",
+   "views": 441,
+   "chat_opens": 14,
+   "add_to_cart": 34,
+   "orders_containing": 10,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-14",
+   "product_id": "W05",
+   "views": 91,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-14",
+   "product_id": "W06",
+   "views": 305,
+   "chat_opens": 5,
+   "add_to_cart": 26,
+   "orders_containing": 8,
+   "units_sold": 13
+  },
+  {
+   "date": "2026-11-14",
+   "product_id": "W07",
+   "views": 319,
+   "chat_opens": 5,
+   "add_to_cart": 21,
+   "orders_containing": 6,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-14",
+   "product_id": "W08",
+   "views": 192,
+   "chat_opens": 3,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-14",
+   "product_id": "W09",
+   "views": 246,
+   "chat_opens": 4,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-14",
+   "product_id": "W10",
+   "views": 188,
+   "chat_opens": 3,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-14",
+   "product_id": "W11",
+   "views": 92,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-14",
+   "product_id": "W12",
+   "views": 235,
+   "chat_opens": 3,
+   "add_to_cart": 21,
+   "orders_containing": 6,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-14",
+   "product_id": "W13",
+   "views": 341,
+   "chat_opens": 6,
+   "add_to_cart": 16,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-14",
+   "product_id": "W14",
+   "views": 442,
+   "chat_opens": 7,
+   "add_to_cart": 16,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-15",
+   "product_id": "B01",
+   "views": 623,
+   "chat_opens": 23,
+   "add_to_cart": 69,
+   "orders_containing": 19,
+   "units_sold": 19
+  },
+  {
+   "date": "2026-11-15",
+   "product_id": "B02",
+   "views": 354,
+   "chat_opens": 13,
+   "add_to_cart": 36,
+   "orders_containing": 10,
+   "units_sold": 10
+  },
+  {
+   "date": "2026-11-15",
+   "product_id": "B03",
+   "views": 338,
+   "chat_opens": 11,
+   "add_to_cart": 36,
+   "orders_containing": 12,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-11-15",
+   "product_id": "B04",
+   "views": 370,
+   "chat_opens": 6,
+   "add_to_cart": 24,
+   "orders_containing": 8,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-15",
+   "product_id": "W01",
+   "views": 593,
+   "chat_opens": 22,
+   "add_to_cart": 56,
+   "orders_containing": 17,
+   "units_sold": 18
+  },
+  {
+   "date": "2026-11-15",
+   "product_id": "W02",
+   "views": 274,
+   "chat_opens": 4,
+   "add_to_cart": 17,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-15",
+   "product_id": "W03",
+   "views": 207,
+   "chat_opens": 3,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-15",
+   "product_id": "W04",
+   "views": 527,
+   "chat_opens": 20,
+   "add_to_cart": 41,
+   "orders_containing": 13,
+   "units_sold": 16
+  },
+  {
+   "date": "2026-11-15",
+   "product_id": "W05",
+   "views": 272,
+   "chat_opens": 4,
+   "add_to_cart": 17,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-15",
+   "product_id": "W06",
+   "views": 733,
+   "chat_opens": 13,
+   "add_to_cart": 58,
+   "orders_containing": 17,
+   "units_sold": 21
+  },
+  {
+   "date": "2026-11-15",
+   "product_id": "W07",
+   "views": 458,
+   "chat_opens": 8,
+   "add_to_cart": 31,
+   "orders_containing": 9,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-11-15",
+   "product_id": "W08",
+   "views": 66,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-15",
+   "product_id": "W09",
+   "views": 349,
+   "chat_opens": 5,
+   "add_to_cart": 22,
+   "orders_containing": 7,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-11-15",
+   "product_id": "W10",
+   "views": 195,
+   "chat_opens": 3,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-15",
+   "product_id": "W11",
+   "views": 343,
+   "chat_opens": 5,
+   "add_to_cart": 19,
+   "orders_containing": 6,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-15",
+   "product_id": "W12",
+   "views": 380,
+   "chat_opens": 5,
+   "add_to_cart": 31,
+   "orders_containing": 9,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-11-15",
+   "product_id": "W13",
+   "views": 124,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-15",
+   "product_id": "W14",
+   "views": 546,
+   "chat_opens": 8,
+   "add_to_cart": 22,
+   "orders_containing": 6,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-16",
+   "product_id": "B01",
+   "views": 488,
+   "chat_opens": 15,
+   "add_to_cart": 56,
+   "orders_containing": 16,
+   "units_sold": 16
+  },
+  {
+   "date": "2026-11-16",
+   "product_id": "B02",
+   "views": 387,
+   "chat_opens": 12,
+   "add_to_cart": 35,
+   "orders_containing": 10,
+   "units_sold": 10
+  },
+  {
+   "date": "2026-11-16",
+   "product_id": "B03",
+   "views": 282,
+   "chat_opens": 11,
+   "add_to_cart": 32,
+   "orders_containing": 10,
+   "units_sold": 10
+  },
+  {
+   "date": "2026-11-16",
+   "product_id": "B04",
+   "views": 326,
+   "chat_opens": 5,
+   "add_to_cart": 25,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-16",
+   "product_id": "W01",
+   "views": 601,
+   "chat_opens": 19,
+   "add_to_cart": 59,
+   "orders_containing": 19,
+   "units_sold": 20
+  },
+  {
+   "date": "2026-11-16",
+   "product_id": "W02",
+   "views": 54,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-16",
+   "product_id": "W03",
+   "views": 21,
+   "chat_opens": 3,
+   "add_to_cart": 1,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-11-16",
+   "product_id": "W04",
+   "views": 531,
+   "chat_opens": 18,
+   "add_to_cart": 39,
+   "orders_containing": 11,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-11-16",
+   "product_id": "W05",
+   "views": 183,
+   "chat_opens": 3,
+   "add_to_cart": 11,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-16",
+   "product_id": "W06",
+   "views": 410,
+   "chat_opens": 7,
+   "add_to_cart": 36,
+   "orders_containing": 10,
+   "units_sold": 13
+  },
+  {
+   "date": "2026-11-16",
+   "product_id": "W07",
+   "views": 135,
+   "chat_opens": 2,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-16",
+   "product_id": "W08",
+   "views": 198,
+   "chat_opens": 3,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-16",
+   "product_id": "W09",
+   "views": 262,
+   "chat_opens": 3,
+   "add_to_cart": 20,
+   "orders_containing": 6,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-16",
+   "product_id": "W10",
+   "views": 290,
+   "chat_opens": 4,
+   "add_to_cart": 20,
+   "orders_containing": 6,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-16",
+   "product_id": "W11",
+   "views": 47,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-11-16",
+   "product_id": "W12",
+   "views": 426,
+   "chat_opens": 6,
+   "add_to_cart": 38,
+   "orders_containing": 11,
+   "units_sold": 14
+  },
+  {
+   "date": "2026-11-16",
+   "product_id": "W13",
+   "views": 144,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-16",
+   "product_id": "W14",
+   "views": 298,
+   "chat_opens": 5,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-17",
+   "product_id": "B01",
+   "views": 448,
+   "chat_opens": 14,
+   "add_to_cart": 49,
+   "orders_containing": 14,
+   "units_sold": 14
+  },
+  {
+   "date": "2026-11-17",
+   "product_id": "B02",
+   "views": 259,
+   "chat_opens": 10,
+   "add_to_cart": 28,
+   "orders_containing": 8,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-17",
+   "product_id": "B03",
+   "views": 296,
+   "chat_opens": 11,
+   "add_to_cart": 35,
+   "orders_containing": 11,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-17",
+   "product_id": "B04",
+   "views": 306,
+   "chat_opens": 5,
+   "add_to_cart": 20,
+   "orders_containing": 6,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-17",
+   "product_id": "W01",
+   "views": 580,
+   "chat_opens": 21,
+   "add_to_cart": 49,
+   "orders_containing": 14,
+   "units_sold": 16
+  },
+  {
+   "date": "2026-11-17",
+   "product_id": "W02",
+   "views": 101,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-17",
+   "product_id": "W03",
+   "views": 80,
+   "chat_opens": 1,
+   "add_to_cart": 4,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-17",
+   "product_id": "W04",
+   "views": 266,
+   "chat_opens": 10,
+   "add_to_cart": 21,
+   "orders_containing": 7,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-17",
+   "product_id": "W05",
+   "views": 270,
+   "chat_opens": 4,
+   "add_to_cart": 16,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-17",
+   "product_id": "W06",
+   "views": 534,
+   "chat_opens": 7,
+   "add_to_cart": 43,
+   "orders_containing": 12,
+   "units_sold": 17
+  },
+  {
+   "date": "2026-11-17",
+   "product_id": "W07",
+   "views": 359,
+   "chat_opens": 6,
+   "add_to_cart": 24,
+   "orders_containing": 7,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-17",
+   "product_id": "W08",
+   "views": 200,
+   "chat_opens": 3,
+   "add_to_cart": 11,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-17",
+   "product_id": "W09",
+   "views": 466,
+   "chat_opens": 6,
+   "add_to_cart": 34,
+   "orders_containing": 10,
+   "units_sold": 13
+  },
+  {
+   "date": "2026-11-17",
+   "product_id": "W10",
+   "views": 554,
+   "chat_opens": 8,
+   "add_to_cart": 35,
+   "orders_containing": 11,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-11-17",
+   "product_id": "W11",
+   "views": 454,
+   "chat_opens": 8,
+   "add_to_cart": 26,
+   "orders_containing": 7,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-17",
+   "product_id": "W12",
+   "views": 207,
+   "chat_opens": 3,
+   "add_to_cart": 17,
+   "orders_containing": 5,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-17",
+   "product_id": "W13",
+   "views": 198,
+   "chat_opens": 3,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-17",
+   "product_id": "W14",
+   "views": 244,
+   "chat_opens": 4,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-18",
+   "product_id": "B01",
+   "views": 467,
+   "chat_opens": 17,
+   "add_to_cart": 53,
+   "orders_containing": 17,
+   "units_sold": 17
+  },
+  {
+   "date": "2026-11-18",
+   "product_id": "B02",
+   "views": 482,
+   "chat_opens": 19,
+   "add_to_cart": 48,
+   "orders_containing": 13,
+   "units_sold": 13
+  },
+  {
+   "date": "2026-11-18",
+   "product_id": "B03",
+   "views": 137,
+   "chat_opens": 5,
+   "add_to_cart": 16,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-18",
+   "product_id": "B04",
+   "views": 607,
+   "chat_opens": 10,
+   "add_to_cart": 46,
+   "orders_containing": 15,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-11-18",
+   "product_id": "W01",
+   "views": 614,
+   "chat_opens": 22,
+   "add_to_cart": 58,
+   "orders_containing": 16,
+   "units_sold": 17
+  },
+  {
+   "date": "2026-11-18",
+   "product_id": "W02",
+   "views": 74,
+   "chat_opens": 1,
+   "add_to_cart": 4,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-11-18",
+   "product_id": "W03",
+   "views": 57,
+   "chat_opens": 2,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-18",
+   "product_id": "W04",
+   "views": 613,
+   "chat_opens": 22,
+   "add_to_cart": 45,
+   "orders_containing": 13,
+   "units_sold": 14
+  },
+  {
+   "date": "2026-11-18",
+   "product_id": "W05",
+   "views": 299,
+   "chat_opens": 5,
+   "add_to_cart": 17,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-18",
+   "product_id": "W06",
+   "views": 502,
+   "chat_opens": 7,
+   "add_to_cart": 43,
+   "orders_containing": 13,
+   "units_sold": 17
+  },
+  {
+   "date": "2026-11-18",
+   "product_id": "W07",
+   "views": 419,
+   "chat_opens": 6,
+   "add_to_cart": 32,
+   "orders_containing": 10,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-18",
+   "product_id": "W08",
+   "views": 82,
+   "chat_opens": 2,
+   "add_to_cart": 4,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-18",
+   "product_id": "W09",
+   "views": 234,
+   "chat_opens": 4,
+   "add_to_cart": 17,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-18",
+   "product_id": "W10",
+   "views": 827,
+   "chat_opens": 12,
+   "add_to_cart": 59,
+   "orders_containing": 17,
+   "units_sold": 25
+  },
+  {
+   "date": "2026-11-18",
+   "product_id": "W11",
+   "views": 634,
+   "chat_opens": 9,
+   "add_to_cart": 39,
+   "orders_containing": 11,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-11-18",
+   "product_id": "W12",
+   "views": 387,
+   "chat_opens": 5,
+   "add_to_cart": 32,
+   "orders_containing": 10,
+   "units_sold": 13
+  },
+  {
+   "date": "2026-11-18",
+   "product_id": "W13",
+   "views": 64,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-18",
+   "product_id": "W14",
+   "views": 304,
+   "chat_opens": 4,
+   "add_to_cart": 11,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-19",
+   "product_id": "B01",
+   "views": 225,
+   "chat_opens": 9,
+   "add_to_cart": 29,
+   "orders_containing": 9,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-19",
+   "product_id": "B02",
+   "views": 377,
+   "chat_opens": 14,
+   "add_to_cart": 38,
+   "orders_containing": 12,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-11-19",
+   "product_id": "B03",
+   "views": 233,
+   "chat_opens": 9,
+   "add_to_cart": 26,
+   "orders_containing": 8,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-19",
+   "product_id": "B04",
+   "views": 310,
+   "chat_opens": 5,
+   "add_to_cart": 23,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-19",
+   "product_id": "W01",
+   "views": 438,
+   "chat_opens": 15,
+   "add_to_cart": 38,
+   "orders_containing": 11,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-19",
+   "product_id": "W02",
+   "views": 168,
+   "chat_opens": 2,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-19",
+   "product_id": "W03",
+   "views": 127,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-19",
+   "product_id": "W04",
+   "views": 570,
+   "chat_opens": 22,
+   "add_to_cart": 48,
+   "orders_containing": 14,
+   "units_sold": 14
+  },
+  {
+   "date": "2026-11-19",
+   "product_id": "W05",
+   "views": 185,
+   "chat_opens": 3,
+   "add_to_cart": 12,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-19",
+   "product_id": "W06",
+   "views": 541,
+   "chat_opens": 8,
+   "add_to_cart": 45,
+   "orders_containing": 14,
+   "units_sold": 22
+  },
+  {
+   "date": "2026-11-19",
+   "product_id": "W07",
+   "views": 231,
+   "chat_opens": 3,
+   "add_to_cart": 15,
+   "orders_containing": 4,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-19",
+   "product_id": "W08",
+   "views": 55,
+   "chat_opens": 2,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-19",
+   "product_id": "W09",
+   "views": 250,
+   "chat_opens": 4,
+   "add_to_cart": 17,
+   "orders_containing": 5,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-19",
+   "product_id": "W10",
+   "views": 573,
+   "chat_opens": 9,
+   "add_to_cart": 38,
+   "orders_containing": 12,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-11-19",
+   "product_id": "W11",
+   "views": 168,
+   "chat_opens": 2,
+   "add_to_cart": 11,
+   "orders_containing": 3,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-19",
+   "product_id": "W12",
+   "views": 561,
+   "chat_opens": 8,
+   "add_to_cart": 49,
+   "orders_containing": 15,
+   "units_sold": 16
+  },
+  {
+   "date": "2026-11-19",
+   "product_id": "W13",
+   "views": 66,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-19",
+   "product_id": "W14",
+   "views": 541,
+   "chat_opens": 8,
+   "add_to_cart": 20,
+   "orders_containing": 6,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-20",
+   "product_id": "B01",
+   "views": 366,
+   "chat_opens": 12,
+   "add_to_cart": 48,
+   "orders_containing": 14,
+   "units_sold": 14
+  },
+  {
+   "date": "2026-11-20",
+   "product_id": "B02",
+   "views": 305,
+   "chat_opens": 9,
+   "add_to_cart": 28,
+   "orders_containing": 8,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-20",
+   "product_id": "B03",
+   "views": 236,
+   "chat_opens": 7,
+   "add_to_cart": 27,
+   "orders_containing": 9,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-20",
+   "product_id": "B04",
+   "views": 452,
+   "chat_opens": 6,
+   "add_to_cart": 33,
+   "orders_containing": 10,
+   "units_sold": 10
+  },
+  {
+   "date": "2026-11-20",
+   "product_id": "W01",
+   "views": 556,
+   "chat_opens": 17,
+   "add_to_cart": 46,
+   "orders_containing": 15,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-11-20",
+   "product_id": "W02",
+   "views": 53,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-20",
+   "product_id": "W03",
+   "views": 234,
+   "chat_opens": 4,
+   "add_to_cart": 12,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-20",
+   "product_id": "W04",
+   "views": 491,
+   "chat_opens": 20,
+   "add_to_cart": 38,
+   "orders_containing": 12,
+   "units_sold": 13
+  },
+  {
+   "date": "2026-11-20",
+   "product_id": "W05",
+   "views": 173,
+   "chat_opens": 2,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-20",
+   "product_id": "W06",
+   "views": 523,
+   "chat_opens": 9,
+   "add_to_cart": 46,
+   "orders_containing": 13,
+   "units_sold": 17
+  },
+  {
+   "date": "2026-11-20",
+   "product_id": "W07",
+   "views": 171,
+   "chat_opens": 3,
+   "add_to_cart": 11,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-20",
+   "product_id": "W08",
+   "views": 182,
+   "chat_opens": 3,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-20",
+   "product_id": "W09",
+   "views": 498,
+   "chat_opens": 8,
+   "add_to_cart": 36,
+   "orders_containing": 11,
+   "units_sold": 14
+  },
+  {
+   "date": "2026-11-20",
+   "product_id": "W10",
+   "views": 442,
+   "chat_opens": 6,
+   "add_to_cart": 31,
+   "orders_containing": 9,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-20",
+   "product_id": "W11",
+   "views": 202,
+   "chat_opens": 3,
+   "add_to_cart": 12,
+   "orders_containing": 4,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-20",
+   "product_id": "W12",
+   "views": 349,
+   "chat_opens": 5,
+   "add_to_cart": 30,
+   "orders_containing": 9,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-11-20",
+   "product_id": "W13",
+   "views": 87,
+   "chat_opens": 2,
+   "add_to_cart": 4,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-20",
+   "product_id": "W14",
+   "views": 771,
+   "chat_opens": 11,
+   "add_to_cart": 33,
+   "orders_containing": 9,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-21",
+   "product_id": "B01",
+   "views": 587,
+   "chat_opens": 22,
+   "add_to_cart": 66,
+   "orders_containing": 18,
+   "units_sold": 18
+  },
+  {
+   "date": "2026-11-21",
+   "product_id": "B02",
+   "views": 281,
+   "chat_opens": 9,
+   "add_to_cart": 27,
+   "orders_containing": 9,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-21",
+   "product_id": "B03",
+   "views": 499,
+   "chat_opens": 18,
+   "add_to_cart": 50,
+   "orders_containing": 15,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-11-21",
+   "product_id": "B04",
+   "views": 401,
+   "chat_opens": 6,
+   "add_to_cart": 30,
+   "orders_containing": 9,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-21",
+   "product_id": "W01",
+   "views": 758,
+   "chat_opens": 28,
+   "add_to_cart": 71,
+   "orders_containing": 21,
+   "units_sold": 23
+  },
+  {
+   "date": "2026-11-21",
+   "product_id": "W02",
+   "views": 156,
+   "chat_opens": 2,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-21",
+   "product_id": "W03",
+   "views": 149,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-21",
+   "product_id": "W04",
+   "views": 604,
+   "chat_opens": 20,
+   "add_to_cart": 51,
+   "orders_containing": 16,
+   "units_sold": 17
+  },
+  {
+   "date": "2026-11-21",
+   "product_id": "W05",
+   "views": 52,
+   "chat_opens": 1,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-21",
+   "product_id": "W06",
+   "views": 610,
+   "chat_opens": 10,
+   "add_to_cart": 53,
+   "orders_containing": 15,
+   "units_sold": 22
+  },
+  {
+   "date": "2026-11-21",
+   "product_id": "W07",
+   "views": 253,
+   "chat_opens": 3,
+   "add_to_cart": 16,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-21",
+   "product_id": "W08",
+   "views": 238,
+   "chat_opens": 4,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-21",
+   "product_id": "W09",
+   "views": 264,
+   "chat_opens": 4,
+   "add_to_cart": 19,
+   "orders_containing": 6,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-21",
+   "product_id": "W10",
+   "views": 640,
+   "chat_opens": 10,
+   "add_to_cart": 42,
+   "orders_containing": 13,
+   "units_sold": 19
+  },
+  {
+   "date": "2026-11-21",
+   "product_id": "W11",
+   "views": 338,
+   "chat_opens": 5,
+   "add_to_cart": 22,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-21",
+   "product_id": "W12",
+   "views": 533,
+   "chat_opens": 8,
+   "add_to_cart": 50,
+   "orders_containing": 15,
+   "units_sold": 21
+  },
+  {
+   "date": "2026-11-21",
+   "product_id": "W13",
+   "views": 184,
+   "chat_opens": 2,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-21",
+   "product_id": "W14",
+   "views": 682,
+   "chat_opens": 11,
+   "add_to_cart": 25,
+   "orders_containing": 8,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-22",
+   "product_id": "B01",
+   "views": 532,
+   "chat_opens": 20,
+   "add_to_cart": 69,
+   "orders_containing": 20,
+   "units_sold": 20
+  },
+  {
+   "date": "2026-11-22",
+   "product_id": "B02",
+   "views": 656,
+   "chat_opens": 23,
+   "add_to_cart": 68,
+   "orders_containing": 20,
+   "units_sold": 20
+  },
+  {
+   "date": "2026-11-22",
+   "product_id": "B03",
+   "views": 359,
+   "chat_opens": 14,
+   "add_to_cart": 42,
+   "orders_containing": 13,
+   "units_sold": 13
+  },
+  {
+   "date": "2026-11-22",
+   "product_id": "B04",
+   "views": 131,
+   "chat_opens": 2,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-22",
+   "product_id": "W01",
+   "views": 779,
+   "chat_opens": 30,
+   "add_to_cart": 69,
+   "orders_containing": 20,
+   "units_sold": 20
+  },
+  {
+   "date": "2026-11-22",
+   "product_id": "W02",
+   "views": 73,
+   "chat_opens": 1,
+   "add_to_cart": 4,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-11-22",
+   "product_id": "W03",
+   "views": 344,
+   "chat_opens": 5,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-22",
+   "product_id": "W04",
+   "views": 485,
+   "chat_opens": 16,
+   "add_to_cart": 40,
+   "orders_containing": 13,
+   "units_sold": 14
+  },
+  {
+   "date": "2026-11-22",
+   "product_id": "W05",
+   "views": 157,
+   "chat_opens": 2,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-22",
+   "product_id": "W06",
+   "views": 737,
+   "chat_opens": 12,
+   "add_to_cart": 55,
+   "orders_containing": 18,
+   "units_sold": 25
+  },
+  {
+   "date": "2026-11-22",
+   "product_id": "W07",
+   "views": 183,
+   "chat_opens": 3,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-22",
+   "product_id": "W08",
+   "views": 145,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-22",
+   "product_id": "W09",
+   "views": 445,
+   "chat_opens": 7,
+   "add_to_cart": 31,
+   "orders_containing": 9,
+   "units_sold": 14
+  },
+  {
+   "date": "2026-11-22",
+   "product_id": "W10",
+   "views": 668,
+   "chat_opens": 10,
+   "add_to_cart": 48,
+   "orders_containing": 15,
+   "units_sold": 21
+  },
+  {
+   "date": "2026-11-22",
+   "product_id": "W11",
+   "views": 356,
+   "chat_opens": 6,
+   "add_to_cart": 23,
+   "orders_containing": 7,
+   "units_sold": 10
+  },
+  {
+   "date": "2026-11-22",
+   "product_id": "W12",
+   "views": 362,
+   "chat_opens": 5,
+   "add_to_cart": 31,
+   "orders_containing": 10,
+   "units_sold": 14
+  },
+  {
+   "date": "2026-11-22",
+   "product_id": "W13",
+   "views": 192,
+   "chat_opens": 3,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-22",
+   "product_id": "W14",
+   "views": 179,
+   "chat_opens": 3,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-23",
+   "product_id": "B01",
+   "views": 361,
+   "chat_opens": 11,
+   "add_to_cart": 47,
+   "orders_containing": 13,
+   "units_sold": 13
+  },
+  {
+   "date": "2026-11-23",
+   "product_id": "B02",
+   "views": 217,
+   "chat_opens": 8,
+   "add_to_cart": 20,
+   "orders_containing": 6,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-23",
+   "product_id": "B03",
+   "views": 125,
+   "chat_opens": 5,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-23",
+   "product_id": "B04",
+   "views": 475,
+   "chat_opens": 7,
+   "add_to_cart": 32,
+   "orders_containing": 9,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-23",
+   "product_id": "W01",
+   "views": 640,
+   "chat_opens": 23,
+   "add_to_cart": 52,
+   "orders_containing": 16,
+   "units_sold": 18
+  },
+  {
+   "date": "2026-11-23",
+   "product_id": "W02",
+   "views": 172,
+   "chat_opens": 3,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-23",
+   "product_id": "W03",
+   "views": 22,
+   "chat_opens": 2,
+   "add_to_cart": 1,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-11-23",
+   "product_id": "W04",
+   "views": 299,
+   "chat_opens": 11,
+   "add_to_cart": 22,
+   "orders_containing": 6,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-23",
+   "product_id": "W05",
+   "views": 117,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-23",
+   "product_id": "W06",
+   "views": 122,
+   "chat_opens": 2,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-23",
+   "product_id": "W07",
+   "views": 85,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-23",
+   "product_id": "W08",
+   "views": 123,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-23",
+   "product_id": "W09",
+   "views": 365,
+   "chat_opens": 5,
+   "add_to_cart": 24,
+   "orders_containing": 7,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-23",
+   "product_id": "W10",
+   "views": 145,
+   "chat_opens": 2,
+   "add_to_cart": 11,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-23",
+   "product_id": "W11",
+   "views": 220,
+   "chat_opens": 3,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-23",
+   "product_id": "W12",
+   "views": 441,
+   "chat_opens": 7,
+   "add_to_cart": 38,
+   "orders_containing": 11,
+   "units_sold": 17
+  },
+  {
+   "date": "2026-11-23",
+   "product_id": "W13",
+   "views": 60,
+   "chat_opens": 2,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-23",
+   "product_id": "W14",
+   "views": 436,
+   "chat_opens": 7,
+   "add_to_cart": 16,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-24",
+   "product_id": "B01",
+   "views": 516,
+   "chat_opens": 21,
+   "add_to_cart": 57,
+   "orders_containing": 18,
+   "units_sold": 18
+  },
+  {
+   "date": "2026-11-24",
+   "product_id": "B02",
+   "views": 222,
+   "chat_opens": 7,
+   "add_to_cart": 21,
+   "orders_containing": 6,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-24",
+   "product_id": "B03",
+   "views": 302,
+   "chat_opens": 11,
+   "add_to_cart": 36,
+   "orders_containing": 11,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-24",
+   "product_id": "B04",
+   "views": 213,
+   "chat_opens": 3,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-24",
+   "product_id": "W01",
+   "views": 745,
+   "chat_opens": 24,
+   "add_to_cart": 65,
+   "orders_containing": 18,
+   "units_sold": 20
+  },
+  {
+   "date": "2026-11-24",
+   "product_id": "W02",
+   "views": 46,
+   "chat_opens": 2,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-24",
+   "product_id": "W03",
+   "views": 55,
+   "chat_opens": 2,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-24",
+   "product_id": "W04",
+   "views": 521,
+   "chat_opens": 20,
+   "add_to_cart": 45,
+   "orders_containing": 13,
+   "units_sold": 13
+  },
+  {
+   "date": "2026-11-24",
+   "product_id": "W05",
+   "views": 148,
+   "chat_opens": 2,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-24",
+   "product_id": "W06",
+   "views": 893,
+   "chat_opens": 12,
+   "add_to_cart": 66,
+   "orders_containing": 19,
+   "units_sold": 25
+  },
+  {
+   "date": "2026-11-24",
+   "product_id": "W07",
+   "views": 187,
+   "chat_opens": 2,
+   "add_to_cart": 14,
+   "orders_containing": 4,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-24",
+   "product_id": "W08",
+   "views": 148,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-24",
+   "product_id": "W09",
+   "views": 384,
+   "chat_opens": 5,
+   "add_to_cart": 28,
+   "orders_containing": 9,
+   "units_sold": 14
+  },
+  {
+   "date": "2026-11-24",
+   "product_id": "W10",
+   "views": 574,
+   "chat_opens": 9,
+   "add_to_cart": 40,
+   "orders_containing": 13,
+   "units_sold": 18
+  },
+  {
+   "date": "2026-11-24",
+   "product_id": "W11",
+   "views": 519,
+   "chat_opens": 8,
+   "add_to_cart": 29,
+   "orders_containing": 9,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-24",
+   "product_id": "W12",
+   "views": 393,
+   "chat_opens": 7,
+   "add_to_cart": 34,
+   "orders_containing": 10,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-24",
+   "product_id": "W13",
+   "views": 58,
+   "chat_opens": 2,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-24",
+   "product_id": "W14",
+   "views": 808,
+   "chat_opens": 13,
+   "add_to_cart": 32,
+   "orders_containing": 9,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-25",
+   "product_id": "B01",
+   "views": 625,
+   "chat_opens": 24,
+   "add_to_cart": 69,
+   "orders_containing": 22,
+   "units_sold": 22
+  },
+  {
+   "date": "2026-11-25",
+   "product_id": "B02",
+   "views": 532,
+   "chat_opens": 20,
+   "add_to_cart": 55,
+   "orders_containing": 17,
+   "units_sold": 17
+  },
+  {
+   "date": "2026-11-25",
+   "product_id": "B03",
+   "views": 204,
+   "chat_opens": 7,
+   "add_to_cart": 21,
+   "orders_containing": 6,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-25",
+   "product_id": "B04",
+   "views": 399,
+   "chat_opens": 7,
+   "add_to_cart": 30,
+   "orders_containing": 9,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-25",
+   "product_id": "W01",
+   "views": 844,
+   "chat_opens": 31,
+   "add_to_cart": 71,
+   "orders_containing": 21,
+   "units_sold": 25
+  },
+  {
+   "date": "2026-11-25",
+   "product_id": "W02",
+   "views": 291,
+   "chat_opens": 5,
+   "add_to_cart": 19,
+   "orders_containing": 6,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-25",
+   "product_id": "W03",
+   "views": 249,
+   "chat_opens": 4,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-25",
+   "product_id": "W04",
+   "views": 425,
+   "chat_opens": 13,
+   "add_to_cart": 34,
+   "orders_containing": 11,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-25",
+   "product_id": "W05",
+   "views": 199,
+   "chat_opens": 3,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-25",
+   "product_id": "W06",
+   "views": 778,
+   "chat_opens": 11,
+   "add_to_cart": 59,
+   "orders_containing": 18,
+   "units_sold": 27
+  },
+  {
+   "date": "2026-11-25",
+   "product_id": "W07",
+   "views": 628,
+   "chat_opens": 9,
+   "add_to_cart": 43,
+   "orders_containing": 13,
+   "units_sold": 14
+  },
+  {
+   "date": "2026-11-25",
+   "product_id": "W08",
+   "views": 219,
+   "chat_opens": 3,
+   "add_to_cart": 10,
+   "orders_containing": 3,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-25",
+   "product_id": "W09",
+   "views": 490,
+   "chat_opens": 8,
+   "add_to_cart": 34,
+   "orders_containing": 11,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-11-25",
+   "product_id": "W10",
+   "views": 755,
+   "chat_opens": 13,
+   "add_to_cart": 48,
+   "orders_containing": 15,
+   "units_sold": 18
+  },
+  {
+   "date": "2026-11-25",
+   "product_id": "W11",
+   "views": 244,
+   "chat_opens": 4,
+   "add_to_cart": 15,
+   "orders_containing": 5,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-25",
+   "product_id": "W12",
+   "views": 380,
+   "chat_opens": 7,
+   "add_to_cart": 35,
+   "orders_containing": 10,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-11-25",
+   "product_id": "W13",
+   "views": 228,
+   "chat_opens": 3,
+   "add_to_cart": 11,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-25",
+   "product_id": "W14",
+   "views": 674,
+   "chat_opens": 11,
+   "add_to_cart": 27,
+   "orders_containing": 9,
+   "units_sold": 9
+  },
+  {
+   "date": "2026-11-26",
+   "product_id": "B01",
+   "views": 534,
+   "chat_opens": 19,
+   "add_to_cart": 63,
+   "orders_containing": 19,
+   "units_sold": 19
+  },
+  {
+   "date": "2026-11-26",
+   "product_id": "B02",
+   "views": 327,
+   "chat_opens": 10,
+   "add_to_cart": 35,
+   "orders_containing": 11,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-26",
+   "product_id": "B03",
+   "views": 422,
+   "chat_opens": 16,
+   "add_to_cart": 45,
+   "orders_containing": 13,
+   "units_sold": 13
+  },
+  {
+   "date": "2026-11-26",
+   "product_id": "B04",
+   "views": 545,
+   "chat_opens": 9,
+   "add_to_cart": 38,
+   "orders_containing": 11,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-26",
+   "product_id": "W01",
+   "views": 830,
+   "chat_opens": 30,
+   "add_to_cart": 69,
+   "orders_containing": 21,
+   "units_sold": 23
+  },
+  {
+   "date": "2026-11-26",
+   "product_id": "W02",
+   "views": 34,
+   "chat_opens": 2,
+   "add_to_cart": 2,
+   "orders_containing": 0,
+   "units_sold": 0
+  },
+  {
+   "date": "2026-11-26",
+   "product_id": "W03",
+   "views": 260,
+   "chat_opens": 4,
+   "add_to_cart": 13,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-26",
+   "product_id": "W04",
+   "views": 540,
+   "chat_opens": 17,
+   "add_to_cart": 46,
+   "orders_containing": 15,
+   "units_sold": 19
+  },
+  {
+   "date": "2026-11-26",
+   "product_id": "W05",
+   "views": 157,
+   "chat_opens": 3,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 3
+  },
+  {
+   "date": "2026-11-26",
+   "product_id": "W06",
+   "views": 347,
+   "chat_opens": 5,
+   "add_to_cart": 26,
+   "orders_containing": 8,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-26",
+   "product_id": "W07",
+   "views": 721,
+   "chat_opens": 11,
+   "add_to_cart": 47,
+   "orders_containing": 14,
+   "units_sold": 19
+  },
+  {
+   "date": "2026-11-26",
+   "product_id": "W08",
+   "views": 193,
+   "chat_opens": 3,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-26",
+   "product_id": "W09",
+   "views": 345,
+   "chat_opens": 5,
+   "add_to_cart": 25,
+   "orders_containing": 8,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-26",
+   "product_id": "W10",
+   "views": 884,
+   "chat_opens": 12,
+   "add_to_cart": 61,
+   "orders_containing": 19,
+   "units_sold": 23
+  },
+  {
+   "date": "2026-11-26",
+   "product_id": "W11",
+   "views": 665,
+   "chat_opens": 10,
+   "add_to_cart": 37,
+   "orders_containing": 10,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-26",
+   "product_id": "W12",
+   "views": 489,
+   "chat_opens": 6,
+   "add_to_cart": 47,
+   "orders_containing": 15,
+   "units_sold": 20
+  },
+  {
+   "date": "2026-11-26",
+   "product_id": "W13",
+   "views": 113,
+   "chat_opens": 2,
+   "add_to_cart": 6,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-26",
+   "product_id": "W14",
+   "views": 1042,
+   "chat_opens": 18,
+   "add_to_cart": 44,
+   "orders_containing": 12,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-11-27",
+   "product_id": "B01",
+   "views": 881,
+   "chat_opens": 32,
+   "add_to_cart": 101,
+   "orders_containing": 32,
+   "units_sold": 32
+  },
+  {
+   "date": "2026-11-27",
+   "product_id": "B02",
+   "views": 721,
+   "chat_opens": 24,
+   "add_to_cart": 71,
+   "orders_containing": 21,
+   "units_sold": 21
+  },
+  {
+   "date": "2026-11-27",
+   "product_id": "B03",
+   "views": 787,
+   "chat_opens": 28,
+   "add_to_cart": 95,
+   "orders_containing": 28,
+   "units_sold": 28
+  },
+  {
+   "date": "2026-11-27",
+   "product_id": "B04",
+   "views": 718,
+   "chat_opens": 10,
+   "add_to_cart": 48,
+   "orders_containing": 14,
+   "units_sold": 14
+  },
+  {
+   "date": "2026-11-27",
+   "product_id": "W01",
+   "views": 1753,
+   "chat_opens": 61,
+   "add_to_cart": 148,
+   "orders_containing": 44,
+   "units_sold": 47
+  },
+  {
+   "date": "2026-11-27",
+   "product_id": "W02",
+   "views": 208,
+   "chat_opens": 3,
+   "add_to_cart": 12,
+   "orders_containing": 4,
+   "units_sold": 4
+  },
+  {
+   "date": "2026-11-27",
+   "product_id": "W03",
+   "views": 471,
+   "chat_opens": 8,
+   "add_to_cart": 24,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-27",
+   "product_id": "W04",
+   "views": 1453,
+   "chat_opens": 52,
+   "add_to_cart": 111,
+   "orders_containing": 31,
+   "units_sold": 38
+  },
+  {
+   "date": "2026-11-27",
+   "product_id": "W05",
+   "views": 471,
+   "chat_opens": 7,
+   "add_to_cart": 28,
+   "orders_containing": 8,
+   "units_sold": 8
+  },
+  {
+   "date": "2026-11-27",
+   "product_id": "W06",
+   "views": 1552,
+   "chat_opens": 22,
+   "add_to_cart": 112,
+   "orders_containing": 33,
+   "units_sold": 38
+  },
+  {
+   "date": "2026-11-27",
+   "product_id": "W07",
+   "views": 667,
+   "chat_opens": 11,
+   "add_to_cart": 47,
+   "orders_containing": 14,
+   "units_sold": 18
+  },
+  {
+   "date": "2026-11-27",
+   "product_id": "W08",
+   "views": 361,
+   "chat_opens": 5,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-27",
+   "product_id": "W09",
+   "views": 1146,
+   "chat_opens": 20,
+   "add_to_cart": 74,
+   "orders_containing": 23,
+   "units_sold": 28
+  },
+  {
+   "date": "2026-11-27",
+   "product_id": "W10",
+   "views": 966,
+   "chat_opens": 15,
+   "add_to_cart": 64,
+   "orders_containing": 20,
+   "units_sold": 29
+  },
+  {
+   "date": "2026-11-27",
+   "product_id": "W11",
+   "views": 1131,
+   "chat_opens": 15,
+   "add_to_cart": 68,
+   "orders_containing": 19,
+   "units_sold": 30
+  },
+  {
+   "date": "2026-11-27",
+   "product_id": "W12",
+   "views": 712,
+   "chat_opens": 10,
+   "add_to_cart": 69,
+   "orders_containing": 19,
+   "units_sold": 27
+  },
+  {
+   "date": "2026-11-27",
+   "product_id": "W13",
+   "views": 689,
+   "chat_opens": 10,
+   "add_to_cart": 35,
+   "orders_containing": 11,
+   "units_sold": 11
+  },
+  {
+   "date": "2026-11-27",
+   "product_id": "W14",
+   "views": 1015,
+   "chat_opens": 13,
+   "add_to_cart": 39,
+   "orders_containing": 12,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-11-28",
+   "product_id": "B01",
+   "views": 1044,
+   "chat_opens": 40,
+   "add_to_cart": 122,
+   "orders_containing": 38,
+   "units_sold": 38
+  },
+  {
+   "date": "2026-11-28",
+   "product_id": "B02",
+   "views": 826,
+   "chat_opens": 33,
+   "add_to_cart": 90,
+   "orders_containing": 28,
+   "units_sold": 28
+  },
+  {
+   "date": "2026-11-28",
+   "product_id": "B03",
+   "views": 535,
+   "chat_opens": 19,
+   "add_to_cart": 64,
+   "orders_containing": 19,
+   "units_sold": 19
+  },
+  {
+   "date": "2026-11-28",
+   "product_id": "B04",
+   "views": 583,
+   "chat_opens": 10,
+   "add_to_cart": 41,
+   "orders_containing": 13,
+   "units_sold": 13
+  },
+  {
+   "date": "2026-11-28",
+   "product_id": "W01",
+   "views": 1850,
+   "chat_opens": 71,
+   "add_to_cart": 152,
+   "orders_containing": 42,
+   "units_sold": 50
+  },
+  {
+   "date": "2026-11-28",
+   "product_id": "W02",
+   "views": 290,
+   "chat_opens": 4,
+   "add_to_cart": 18,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-28",
+   "product_id": "W03",
+   "views": 139,
+   "chat_opens": 2,
+   "add_to_cart": 7,
+   "orders_containing": 2,
+   "units_sold": 2
+  },
+  {
+   "date": "2026-11-28",
+   "product_id": "W04",
+   "views": 1203,
+   "chat_opens": 45,
+   "add_to_cart": 99,
+   "orders_containing": 27,
+   "units_sold": 33
+  },
+  {
+   "date": "2026-11-28",
+   "product_id": "W05",
+   "views": 253,
+   "chat_opens": 4,
+   "add_to_cart": 16,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-28",
+   "product_id": "W06",
+   "views": 1365,
+   "chat_opens": 21,
+   "add_to_cart": 107,
+   "orders_containing": 32,
+   "units_sold": 36
+  },
+  {
+   "date": "2026-11-28",
+   "product_id": "W07",
+   "views": 604,
+   "chat_opens": 10,
+   "add_to_cart": 40,
+   "orders_containing": 12,
+   "units_sold": 17
+  },
+  {
+   "date": "2026-11-28",
+   "product_id": "W08",
+   "views": 187,
+   "chat_opens": 3,
+   "add_to_cart": 9,
+   "orders_containing": 3,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-28",
+   "product_id": "W09",
+   "views": 1239,
+   "chat_opens": 18,
+   "add_to_cart": 95,
+   "orders_containing": 26,
+   "units_sold": 35
+  },
+  {
+   "date": "2026-11-28",
+   "product_id": "W10",
+   "views": 888,
+   "chat_opens": 12,
+   "add_to_cart": 65,
+   "orders_containing": 18,
+   "units_sold": 22
+  },
+  {
+   "date": "2026-11-28",
+   "product_id": "W11",
+   "views": 552,
+   "chat_opens": 8,
+   "add_to_cart": 33,
+   "orders_containing": 11,
+   "units_sold": 16
+  },
+  {
+   "date": "2026-11-28",
+   "product_id": "W12",
+   "views": 671,
+   "chat_opens": 11,
+   "add_to_cart": 66,
+   "orders_containing": 20,
+   "units_sold": 25
+  },
+  {
+   "date": "2026-11-28",
+   "product_id": "W13",
+   "views": 839,
+   "chat_opens": 13,
+   "add_to_cart": 42,
+   "orders_containing": 12,
+   "units_sold": 12
+  },
+  {
+   "date": "2026-11-28",
+   "product_id": "W14",
+   "views": 2563,
+   "chat_opens": 34,
+   "add_to_cart": 94,
+   "orders_containing": 26,
+   "units_sold": 26
+  },
+  {
+   "date": "2026-11-29",
+   "product_id": "B01",
+   "views": 817,
+   "chat_opens": 27,
+   "add_to_cart": 91,
+   "orders_containing": 30,
+   "units_sold": 30
+  },
+  {
+   "date": "2026-11-29",
+   "product_id": "B02",
+   "views": 751,
+   "chat_opens": 29,
+   "add_to_cart": 72,
+   "orders_containing": 21,
+   "units_sold": 21
+  },
+  {
+   "date": "2026-11-29",
+   "product_id": "B03",
+   "views": 504,
+   "chat_opens": 19,
+   "add_to_cart": 54,
+   "orders_containing": 15,
+   "units_sold": 15
+  },
+  {
+   "date": "2026-11-29",
+   "product_id": "B04",
+   "views": 746,
+   "chat_opens": 10,
+   "add_to_cart": 51,
+   "orders_containing": 16,
+   "units_sold": 16
+  },
+  {
+   "date": "2026-11-29",
+   "product_id": "W01",
+   "views": 916,
+   "chat_opens": 37,
+   "add_to_cart": 84,
+   "orders_containing": 26,
+   "units_sold": 28
+  },
+  {
+   "date": "2026-11-29",
+   "product_id": "W02",
+   "views": 303,
+   "chat_opens": 4,
+   "add_to_cart": 17,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-29",
+   "product_id": "W03",
+   "views": 59,
+   "chat_opens": 2,
+   "add_to_cart": 3,
+   "orders_containing": 1,
+   "units_sold": 1
+  },
+  {
+   "date": "2026-11-29",
+   "product_id": "W04",
+   "views": 967,
+   "chat_opens": 37,
+   "add_to_cart": 80,
+   "orders_containing": 23,
+   "units_sold": 25
+  },
+  {
+   "date": "2026-11-29",
+   "product_id": "W05",
+   "views": 362,
+   "chat_opens": 6,
+   "add_to_cart": 21,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-29",
+   "product_id": "W06",
+   "views": 777,
+   "chat_opens": 10,
+   "add_to_cart": 58,
+   "orders_containing": 19,
+   "units_sold": 22
+  },
+  {
+   "date": "2026-11-29",
+   "product_id": "W07",
+   "views": 265,
+   "chat_opens": 4,
+   "add_to_cart": 17,
+   "orders_containing": 5,
+   "units_sold": 5
+  },
+  {
+   "date": "2026-11-29",
+   "product_id": "W08",
+   "views": 311,
+   "chat_opens": 4,
+   "add_to_cart": 17,
+   "orders_containing": 5,
+   "units_sold": 6
+  },
+  {
+   "date": "2026-11-29",
+   "product_id": "W09",
+   "views": 536,
+   "chat_opens": 8,
+   "add_to_cart": 39,
+   "orders_containing": 11,
+   "units_sold": 13
+  },
+  {
+   "date": "2026-11-29",
+   "product_id": "W10",
+   "views": 972,
+   "chat_opens": 15,
+   "add_to_cart": 64,
+   "orders_containing": 20,
+   "units_sold": 23
+  },
+  {
+   "date": "2026-11-29",
+   "product_id": "W11",
+   "views": 787,
+   "chat_opens": 12,
+   "add_to_cart": 51,
+   "orders_containing": 16,
+   "units_sold": 19
+  },
+  {
+   "date": "2026-11-29",
+   "product_id": "W12",
+   "views": 736,
+   "chat_opens": 9,
+   "add_to_cart": 62,
+   "orders_containing": 19,
+   "units_sold": 22
+  },
+  {
+   "date": "2026-11-29",
+   "product_id": "W13",
+   "views": 419,
+   "chat_opens": 5,
+   "add_to_cart": 22,
+   "orders_containing": 7,
+   "units_sold": 7
+  },
+  {
+   "date": "2026-11-29",
+   "product_id": "W14",
+   "views": 926,
+   "chat_opens": 15,
+   "add_to_cart": 40,
+   "orders_containing": 13,
+   "units_sold": 13
+  }
+ ],
+ "stock_flags": [
+  {
+   "product_id": "W01",
+   "variant": "grade:ultra",
+   "unavailable_from": "2026-10-10",
+   "restock_expected": "2027-01-15"
+  },
+  {
+   "product_id": "W01",
+   "variant": "colour:beige+size:M",
+   "unavailable_from": "2026-11-06",
+   "restock_expected": "2026-12-10"
+  },
+  {
+   "product_id": "W01",
+   "variant": "colour:beige+size:L",
+   "unavailable_from": "2026-11-06",
+   "restock_expected": "2026-12-10"
+  },
+  {
+   "product_id": "W04",
+   "variant": "colour:beige+size:XL",
+   "unavailable_from": "2026-10-01",
+   "restock_expected": null
+  },
+  {
+   "product_id": "W14",
+   "variant": "colour:olive+size:S",
+   "unavailable_from": "2026-11-20",
+   "restock_expected": null
+  }
+ ]
+}

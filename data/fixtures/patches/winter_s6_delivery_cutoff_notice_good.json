@@ -1,0 +1,29 @@
+{
+  "pack": "winter",
+  "description": "S6: store notice with the dispatch cut-off, delivery times and same-day express, from POL-SHIPPING and POL-EXPRESS.",
+  "patches": [
+    {
+      "id": "wD1",
+      "type": "add_notice",
+      "target": "store",
+      "payload": {
+        "id": "nt-flight",
+        "text": "Flying soon? Orders paid by 2pm (Mon–Fri) or 12pm (Sat) ship the same day. West Malaysia usually 1–3 working days, Sabah/Sarawak 3–6. Klang Valley: same-day express if you order by 3pm Mon–Sat (RM15 within 15 km, RM25 for 15–35 km), or free pickup in Puchong.",
+        "sourceRefs": [
+          "policy:POL-SHIPPING",
+          "policy:POL-EXPRESS",
+          "policy:POL-PICKUP"
+        ]
+      },
+      "sourceRefs": [
+        "policy:POL-SHIPPING",
+        "policy:POL-EXPRESS"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "pass",
+    "violations": [],
+    "note": null
+  }
+}

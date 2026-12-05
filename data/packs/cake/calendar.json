@@ -1,0 +1,161 @@
+{
+  "store_id": "cake",
+  "window": {
+    "start": "2026-10-19",
+    "end": "2026-11-29",
+    "days": 42,
+    "timezone": "Asia/Kuala_Lumpur"
+  },
+  "weeks": [
+    {
+      "week": 1,
+      "start": "2026-10-19",
+      "end": "2026-10-25",
+      "theme": "Normal trading. Slice-swap requests dominate the chats."
+    },
+    {
+      "week": 2,
+      "start": "2026-10-26",
+      "end": "2026-11-01",
+      "theme": "Month-end payday and early Deepavali gifting. Halloween weekend."
+    },
+    {
+      "week": 3,
+      "start": "2026-11-02",
+      "end": "2026-11-08",
+      "theme": "Pistachio Kunafa Cake launches. Nut and allergen questions spike. Deepavali on Sunday."
+    },
+    {
+      "week": 4,
+      "start": "2026-11-09",
+      "end": "2026-11-15",
+      "theme": "11.11 free-delivery deal. Highest order volume. Combo and bundle questions."
+    },
+    {
+      "week": 5,
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "theme": "After 11.11: delivery-fee complaints, order changes and cancellations. Year-end durian season trends on social media."
+    },
+    {
+      "week": 6,
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "theme": "Christmas pre-orders open. Black Friday and payday weekend. Log cake requests."
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-10-19",
+      "type": "dataset_start",
+      "title": "Dataset starts (store version v1 live)"
+    },
+    {
+      "date": "2026-10-23",
+      "end": "2026-10-31",
+      "type": "payday",
+      "title": "Month-end payday period",
+      "effect": "+8% sessions and orders"
+    },
+    {
+      "date": "2026-10-26",
+      "type": "merchant",
+      "title": "Festive open-house gift push on Instagram (kek lapis gift box)",
+      "effect": "Kek lapis views up 2–3x until 7 Nov"
+    },
+    {
+      "date": "2026-10-31",
+      "type": "holiday_minor",
+      "title": "Halloween (Saturday)",
+      "effect": "Small bump in cupcake orders"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "product_launch",
+      "title": "Pistachio Kunafa Cake launch (P08)",
+      "detail": "Announced on Instagram on Monday 2 Nov at 8pm. Orders open straight away. Because it was after the 2pm cut-off and whole cakes need 2 days' notice, the first cakes go out on Thursday 5 Nov. Only 15 can be ordered per day, and the day's 15 sold out on launch night. Launch-night chats were answered on Tuesday morning.",
+      "effect": "+15% sessions for 2 weeks; heavy views on P08; many nut and allergen questions"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "stock",
+      "title": "Pistachio Kunafa sells out on launch night",
+      "effect": "The 15-orders-a-day limit is reached on launch night, every day of launch week and on peak days after (see events.json sold_out_at)"
+    },
+    {
+      "date": "2026-11-08",
+      "type": "public_holiday",
+      "title": "Deepavali (Sunday)",
+      "detail": "Shop open as usual."
+    },
+    {
+      "date": "2026-11-09",
+      "type": "public_holiday",
+      "title": "Deepavali holiday in lieu (Monday, Selangor and KL)",
+      "detail": "Shop closed as on every Monday."
+    },
+    {
+      "date": "2026-11-09",
+      "end": "2026-11-15",
+      "type": "promotion",
+      "title": "11.11 deal: free Zone A delivery for orders of RM111 and above",
+      "policy_id": "PROMO-1111",
+      "effect": "+30% orders on 9–11 Nov, +15% for the rest of the week; bigger baskets"
+    },
+    {
+      "date": "2026-11-11",
+      "type": "sales_day",
+      "title": "11.11 (Wednesday)",
+      "effect": "Peak day of the dataset"
+    },
+    {
+      "date": "2026-11-13",
+      "type": "social",
+      "title": "Food influencer posts the Pistachio Kunafa Cake",
+      "effect": "Second spike of P08 views and sold-out chats on 13–15 Nov"
+    },
+    {
+      "date": "2026-11-16",
+      "type": "promotion_end",
+      "title": "11.11 deal ends; normal delivery fees back",
+      "effect": "Delivery-fee complaints and slightly higher checkout drop-off on 16–22 Nov"
+    },
+    {
+      "date": "2026-11-16",
+      "type": "social",
+      "title": "Year-end durian season starts trending on social media",
+      "effect": "More durian requests in weeks 5–6"
+    },
+    {
+      "date": "2026-11-23",
+      "type": "merchant",
+      "title": "Christmas and year-end pre-orders open",
+      "policy_id": "POL-YEAR-END-2026",
+      "effect": "Questions about Christmas dates and log cakes (not sold)"
+    },
+    {
+      "date": "2026-11-25",
+      "end": "2026-11-30",
+      "type": "payday",
+      "title": "Month-end payday period",
+      "effect": "+8% sessions and orders"
+    },
+    {
+      "date": "2026-11-27",
+      "type": "sales_day",
+      "title": "Black Friday",
+      "effect": "+10% sessions, no store promotion"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "dataset_end",
+      "title": "Dataset ends"
+    }
+  ],
+  "weekly_rhythm": {
+    "monday": "Shop closed (no baking, delivery or pickup). Online orders and chats continue at a lower rate; Lina replies 11:00–17:00.",
+    "weekend": "About 20–25% more sessions than a weekday; Jess replies to chats.",
+    "weekday_evenings": "Lina covers chats 18:00–21:00 after Aina's shift.",
+    "chat_peaks": "12:00–14:00 and 20:00–23:00"
+  }
+}

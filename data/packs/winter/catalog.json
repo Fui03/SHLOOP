@@ -1,0 +1,1589 @@
+{
+  "store_id": "winter",
+  "currency": "MYR",
+  "notes": [
+    "Prices are in RM, before shipping. The same products and prices are listed on the website and the marketplace store.",
+    "`page` is the current (v1) website page. `attributes` hold facts the shop knows that the page may not show yet.",
+    "Warmth grades are the shop's own ratings (see warmth_grades and policy POL-WARMTH-RATING): a guide, not a guarantee.",
+    "Bundles (B01–B04) have fixed contents (`components.slots`). On the v1 pages buyers can only pick sizes (and the leggings colour in B02); anything else has to be asked in chat or typed into the order notes."
+  ],
+  "warmth_grades": {
+    "light": {
+      "label": "Light",
+      "rated_for": "10 to 15°C",
+      "min_c": 10,
+      "max_c": 15,
+      "fabric": "thin brushed jersey, 92% polyester 8% spandex, 150 gsm"
+    },
+    "warm": {
+      "label": "Warm",
+      "rated_for": "0 to 10°C",
+      "min_c": 0,
+      "max_c": 10,
+      "fabric": "brushed fleece-back jersey, 88% polyester 12% spandex, 220 gsm"
+    },
+    "extra": {
+      "label": "Extra Warm",
+      "rated_for": "-5 to 0°C",
+      "min_c": -5,
+      "max_c": 0,
+      "fabric": "double-brushed jersey with merino, 70% polyester 20% merino wool 10% spandex, 280 gsm"
+    },
+    "ultra": {
+      "label": "Ultra Warm",
+      "rated_for": "-10 to -5°C",
+      "min_c": -10,
+      "max_c": -5,
+      "fabric": "thick double-knit with merino, 60% polyester 30% merino wool 10% spandex, 340 gsm"
+    }
+  },
+  "colours": {
+    "black": "Black",
+    "grey": "Grey (heather)",
+    "beige": "Oat Beige",
+    "navy": "Navy",
+    "white": "White",
+    "dusty_pink": "Dusty Pink",
+    "olive": "Olive"
+  },
+  "size_chart": {
+    "unit": "cm / kg",
+    "note": "Body measurements. Thermals are cut snug (a base layer should touch the skin). Unisex sizing for tops; leggings are women's sizing; long johns are men's sizing. If your height and weight point to different sizes, go by weight for tops and long johns, and by waist (or weight, if you don't know your waist) for leggings; then apply the product's size_rule.",
+    "tops_unisex": {
+      "XS": {
+        "chest": "78-84",
+        "height": "148-156",
+        "weight_kg": "38-45"
+      },
+      "S": {
+        "chest": "84-90",
+        "height": "152-162",
+        "weight_kg": "45-53"
+      },
+      "M": {
+        "chest": "90-97",
+        "height": "158-168",
+        "weight_kg": "53-62"
+      },
+      "L": {
+        "chest": "97-104",
+        "height": "164-174",
+        "weight_kg": "62-72"
+      },
+      "XL": {
+        "chest": "104-112",
+        "height": "170-180",
+        "weight_kg": "72-84"
+      },
+      "XXL": {
+        "chest": "112-120",
+        "height": "175-186",
+        "weight_kg": "84-96"
+      }
+    },
+    "leggings_women": {
+      "S": {
+        "waist": "60-68",
+        "height": "148-158",
+        "weight_kg": "40-50"
+      },
+      "M": {
+        "waist": "66-74",
+        "height": "155-165",
+        "weight_kg": "48-58"
+      },
+      "L": {
+        "waist": "72-82",
+        "height": "160-170",
+        "weight_kg": "56-68"
+      },
+      "XL": {
+        "waist": "80-92",
+        "height": "163-173",
+        "weight_kg": "66-80"
+      }
+    },
+    "long_johns_men": {
+      "S": {
+        "waist": "68-76",
+        "height": "160-168",
+        "weight_kg": "52-62"
+      },
+      "M": {
+        "waist": "74-82",
+        "height": "165-173",
+        "weight_kg": "60-70"
+      },
+      "L": {
+        "waist": "80-90",
+        "height": "170-178",
+        "weight_kg": "68-80"
+      },
+      "XL": {
+        "waist": "88-98",
+        "height": "174-182",
+        "weight_kg": "78-90"
+      },
+      "XXL": {
+        "waist": "96-108",
+        "height": "176-186",
+        "weight_kg": "88-102"
+      }
+    },
+    "gloves": {
+      "S/M": "palm width under 8.5 cm",
+      "L/XL": "palm width 8.5 cm and above"
+    },
+    "socks": "Free size, fits EU 36–43 (UK 3–9)"
+  },
+  "categories": [
+    {
+      "id": "bundles",
+      "label": "Bundles & Sets",
+      "nav_position": 1,
+      "page": {
+        "description": "Our best-value sets for first-time winter travellers.",
+        "info_blocks": [],
+        "notices": []
+      }
+    },
+    {
+      "id": "tops",
+      "label": "Thermal Tops",
+      "nav_position": 2,
+      "page": {
+        "description": "Base layers in four warmth grades.",
+        "info_blocks": [],
+        "notices": []
+      }
+    },
+    {
+      "id": "bottoms",
+      "label": "Leggings & Bottoms",
+      "nav_position": 3,
+      "page": {
+        "description": "Fleece-lined leggings and long johns.",
+        "info_blocks": [],
+        "notices": []
+      }
+    },
+    {
+      "id": "outerwear",
+      "label": "Jackets",
+      "nav_position": 4,
+      "page": {
+        "description": "Mid layers and packable down.",
+        "info_blocks": [],
+        "notices": []
+      }
+    },
+    {
+      "id": "accessories",
+      "label": "Socks & Accessories",
+      "nav_position": 5,
+      "page": {
+        "description": "Socks, beanies, gloves, neck warmers and hand warmers.",
+        "info_blocks": [],
+        "notices": []
+      }
+    },
+    {
+      "id": "more",
+      "label": "More",
+      "nav_position": 6,
+      "page": {
+        "description": "Other styles.",
+        "info_blocks": [],
+        "notices": []
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "B01",
+      "slug": "thermal-duo",
+      "name": "Thermal Duo (2 Warm tops)",
+      "category": "bundles",
+      "base_price": 89.0,
+      "status": "active",
+      "hero": true,
+      "page": {
+        "title": "Thermal Duo — 2 Warm Thermal Tops",
+        "subtitle": "Save RM9 · Grey + Grey",
+        "description": "Two of our bestselling Warm thermal crew tops (rated 0 to 10°C) in heather grey. One for wearing, one for washing. Choose your size.",
+        "option_groups": [
+          {
+            "id": "size",
+            "label": "Size (both tops)",
+            "type": "single",
+            "required": true,
+            "default": null,
+            "values": [
+              {
+                "id": "XS"
+              },
+              {
+                "id": "S"
+              },
+              {
+                "id": "M"
+              },
+              {
+                "id": "L"
+              },
+              {
+                "id": "XL"
+              },
+              {
+                "id": "XXL"
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "components": {
+        "kind": "slots",
+        "label": "Tops",
+        "count": 2,
+        "slots": [
+          {
+            "slot": "top_1",
+            "product_id": "W01",
+            "grade": "warm",
+            "colour": "grey"
+          },
+          {
+            "slot": "top_2",
+            "product_id": "W01",
+            "grade": "warm",
+            "colour": "grey"
+          }
+        ],
+        "item_total_if_bought_separately": 98.0
+      },
+      "attributes": {
+        "fit": "snug base layer",
+        "size_rule": "W01",
+        "why_grey": "Grey hides wear and shows less lint; we buy it in bulk, which is why the Duo is priced lower."
+      },
+      "stock": {
+        "note": "Packed from W01 stock (grey, Warm)."
+      }
+    },
+    {
+      "id": "B02",
+      "slug": "legs-warm-set",
+      "name": "Legs Warm Set (leggings + 2 pairs socks)",
+      "category": "bundles",
+      "base_price": 69.0,
+      "status": "active",
+      "hero": true,
+      "page": {
+        "title": "Legs Warm Set",
+        "subtitle": "Fleece-lined footed leggings + 2 pairs thermal ankle socks · Save RM10",
+        "description": "Our Warm fleece-lined leggings (rated 0 to 10°C) with feet, plus two pairs of wool-blend thermal ankle socks. Pick your leggings size and colour.",
+        "option_groups": [
+          {
+            "id": "size",
+            "label": "Leggings size",
+            "type": "single",
+            "required": true,
+            "default": null,
+            "values": [
+              {
+                "id": "S"
+              },
+              {
+                "id": "M"
+              },
+              {
+                "id": "L"
+              },
+              {
+                "id": "XL"
+              }
+            ]
+          },
+          {
+            "id": "colour",
+            "label": "Leggings colour",
+            "type": "single",
+            "required": true,
+            "default": "black",
+            "values": [
+              {
+                "id": "black"
+              },
+              {
+                "id": "grey"
+              },
+              {
+                "id": "beige"
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "components": {
+        "kind": "slots",
+        "label": "Set",
+        "count": 3,
+        "slots": [
+          {
+            "slot": "leggings",
+            "product_id": "W04",
+            "grade": "warm",
+            "style": "footed",
+            "colour": "<chosen>"
+          },
+          {
+            "slot": "socks_1",
+            "product_id": "W06",
+            "colour": "black"
+          },
+          {
+            "slot": "socks_2",
+            "product_id": "W06",
+            "colour": "black"
+          }
+        ],
+        "item_total_if_bought_separately": 79.0
+      },
+      "attributes": {
+        "fit": "leggings: high-waist, snug; footed (closed foot)",
+        "size_rule": "W04",
+        "footed_note": "Footed leggings have a closed foot. Buyers taller than about 168 cm sometimes find the foot pulls at the heel; footless and stirrup versions exist as single items (W04)."
+      },
+      "stock": {
+        "note": "Packed from W04 and W06 stock."
+      }
+    },
+    {
+      "id": "B03",
+      "slug": "layer-duo",
+      "name": "Layer Duo (1 Warm + 1 Light top)",
+      "category": "bundles",
+      "base_price": 79.0,
+      "status": "active",
+      "hero": true,
+      "page": {
+        "title": "Layer Duo — Warm + Light",
+        "subtitle": "One for cold days, one for mild days · Save RM9",
+        "description": "One Warm thermal crew top (rated 0 to 10°C) and one Light thermal crew top (rated 10 to 15°C), both in black. Wear the Light one on mild days or indoors, the Warm one when it's cold, or layer both. Choose your size.",
+        "option_groups": [
+          {
+            "id": "size",
+            "label": "Size (both tops)",
+            "type": "single",
+            "required": true,
+            "default": null,
+            "values": [
+              {
+                "id": "XS"
+              },
+              {
+                "id": "S"
+              },
+              {
+                "id": "M"
+              },
+              {
+                "id": "L"
+              },
+              {
+                "id": "XL"
+              },
+              {
+                "id": "XXL"
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "components": {
+        "kind": "slots",
+        "label": "Tops",
+        "count": 2,
+        "slots": [
+          {
+            "slot": "top_warm",
+            "product_id": "W01",
+            "grade": "warm",
+            "colour": "black"
+          },
+          {
+            "slot": "top_light",
+            "product_id": "W01",
+            "grade": "light",
+            "colour": "black"
+          }
+        ],
+        "item_total_if_bought_separately": 88.0
+      },
+      "attributes": {
+        "fit": "snug base layer",
+        "size_rule": "W01"
+      },
+      "stock": {
+        "note": "Packed from W01 stock."
+      }
+    },
+    {
+      "id": "B04",
+      "slug": "head-to-toe-set",
+      "name": "Head-to-Toe Winter Set",
+      "category": "bundles",
+      "base_price": 199.0,
+      "status": "active",
+      "hero": false,
+      "page": {
+        "title": "Head-to-Toe Winter Set",
+        "subtitle": "Everything under your jacket · Save RM18",
+        "description": "Warm thermal top, Warm footed leggings, 2 pairs thermal ankle socks, knit beanie, touchscreen gloves and fleece neck warmer, all in black. Add a jacket and you're ready for 0 to 10°C.",
+        "option_groups": [
+          {
+            "id": "top_size",
+            "label": "Top size",
+            "type": "single",
+            "required": true,
+            "default": null,
+            "values": [
+              {
+                "id": "XS"
+              },
+              {
+                "id": "S"
+              },
+              {
+                "id": "M"
+              },
+              {
+                "id": "L"
+              },
+              {
+                "id": "XL"
+              },
+              {
+                "id": "XXL"
+              }
+            ]
+          },
+          {
+            "id": "leggings_size",
+            "label": "Leggings size",
+            "type": "single",
+            "required": true,
+            "default": null,
+            "values": [
+              {
+                "id": "S"
+              },
+              {
+                "id": "M"
+              },
+              {
+                "id": "L"
+              },
+              {
+                "id": "XL"
+              }
+            ]
+          },
+          {
+            "id": "glove_size",
+            "label": "Glove size",
+            "type": "single",
+            "required": true,
+            "default": "S/M",
+            "values": [
+              {
+                "id": "S/M"
+              },
+              {
+                "id": "L/XL"
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "components": {
+        "kind": "slots",
+        "label": "Set",
+        "count": 7,
+        "slots": [
+          {
+            "slot": "top",
+            "product_id": "W01",
+            "grade": "warm",
+            "colour": "black"
+          },
+          {
+            "slot": "leggings",
+            "product_id": "W04",
+            "grade": "warm",
+            "style": "footed",
+            "colour": "black"
+          },
+          {
+            "slot": "socks_1",
+            "product_id": "W06",
+            "colour": "black"
+          },
+          {
+            "slot": "socks_2",
+            "product_id": "W06",
+            "colour": "black"
+          },
+          {
+            "slot": "beanie",
+            "product_id": "W09",
+            "colour": "black"
+          },
+          {
+            "slot": "gloves",
+            "product_id": "W10",
+            "colour": "black"
+          },
+          {
+            "slot": "neck",
+            "product_id": "W11",
+            "colour": "black"
+          }
+        ],
+        "item_total_if_bought_separately": 217.0
+      },
+      "attributes": {
+        "note": "Leggings are women's sizing; men usually buy the top plus Men's Long Johns (W05) instead."
+      },
+      "stock": {
+        "note": "Packed from single-item stock."
+      }
+    },
+    {
+      "id": "W01",
+      "slug": "thermal-crew-top",
+      "name": "Thermal Crew Top",
+      "category": "tops",
+      "base_price": 39.0,
+      "status": "active",
+      "hero": true,
+      "page": {
+        "title": "Thermal Crew Top",
+        "subtitle": "From RM39 · 4 warmth grades",
+        "description": "Our everyday base layer. Soft, stretchy and snug so it traps warm air. Pick the grade for the coldest weather you expect.",
+        "option_groups": [
+          {
+            "id": "grade",
+            "label": "Warmth",
+            "type": "single",
+            "required": true,
+            "default": "warm",
+            "values": [
+              {
+                "id": "light",
+                "label": "Light (10 to 15°C)",
+                "price": 39.0
+              },
+              {
+                "id": "warm",
+                "label": "Warm (0 to 10°C)",
+                "price": 49.0
+              },
+              {
+                "id": "extra",
+                "label": "Extra Warm (-5 to 0°C)",
+                "price": 65.0
+              },
+              {
+                "id": "ultra",
+                "label": "Ultra Warm (-10 to -5°C)",
+                "price": 79.0,
+                "sold_out": true
+              }
+            ]
+          },
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "default": "black",
+            "values": [
+              {
+                "id": "black"
+              },
+              {
+                "id": "grey"
+              },
+              {
+                "id": "beige"
+              },
+              {
+                "id": "navy"
+              },
+              {
+                "id": "white"
+              }
+            ]
+          },
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "default": null,
+            "values": [
+              {
+                "id": "XS"
+              },
+              {
+                "id": "S"
+              },
+              {
+                "id": "M"
+              },
+              {
+                "id": "L"
+              },
+              {
+                "id": "XL"
+              },
+              {
+                "id": "XXL"
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "grade_prices": {
+          "light": 39.0,
+          "warm": 49.0,
+          "extra": 65.0,
+          "ultra": 79.0
+        },
+        "fit": "snug, body-hugging; hem sits at the hip",
+        "size_rule": {
+          "default": "your usual size for a snug fit",
+          "between_sizes": "take the bigger size if you want to wear it as a top on its own, the smaller one for a base layer",
+          "chart": "tops_unisex"
+        },
+        "garment_length_cm": {
+          "XS": 62,
+          "S": 65,
+          "M": 68,
+          "L": 71,
+          "XL": 73,
+          "XXL": 75
+        },
+        "care": "Machine wash cold, inside out. No tumble dryer, no ironing.",
+        "wool": "Extra and Ultra grades contain merino wool; Light and Warm have no wool.",
+        "indoor_note": "Warm and above can feel hot in heated trains, malls and hotels; most travellers wear Light or Warm under a jacket and remove the jacket indoors."
+      },
+      "stock": {
+        "unavailable_tokens": [
+          "grade:ultra",
+          "colour:beige+size:M",
+          "colour:beige+size:L"
+        ],
+        "unavailable_from": {
+          "grade:ultra": "2026-10-10",
+          "colour:beige+size:M": "2026-11-06",
+          "colour:beige+size:L": "2026-11-06"
+        },
+        "restock": {
+          "grade:ultra": "2027-01-15",
+          "colour:beige+size:M": "2026-12-10",
+          "colour:beige+size:L": "2026-12-10"
+        }
+      }
+    },
+    {
+      "id": "W02",
+      "slug": "thermal-turtleneck",
+      "name": "Thermal Turtleneck",
+      "category": "tops",
+      "base_price": 55.0,
+      "status": "active",
+      "hero": false,
+      "page": {
+        "title": "Thermal Turtleneck",
+        "subtitle": "From RM55",
+        "description": "A high-neck base layer that keeps the wind off your neck.",
+        "option_groups": [
+          {
+            "id": "grade",
+            "label": "Warmth",
+            "type": "single",
+            "required": true,
+            "default": "warm",
+            "values": [
+              {
+                "id": "warm",
+                "label": "Warm (0 to 10°C)",
+                "price": 55.0
+              },
+              {
+                "id": "extra",
+                "label": "Extra Warm (-5 to 0°C)",
+                "price": 69.0
+              }
+            ]
+          },
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "default": "black",
+            "values": [
+              {
+                "id": "black"
+              },
+              {
+                "id": "grey"
+              },
+              {
+                "id": "beige"
+              },
+              {
+                "id": "navy"
+              }
+            ]
+          },
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "default": null,
+            "values": [
+              {
+                "id": "XS"
+              },
+              {
+                "id": "S"
+              },
+              {
+                "id": "M"
+              },
+              {
+                "id": "L"
+              },
+              {
+                "id": "XL"
+              },
+              {
+                "id": "XXL"
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "grade_prices": {
+          "warm": 55.0,
+          "extra": 69.0
+        },
+        "fit": "snug",
+        "size_rule": {
+          "default": "as W01",
+          "chart": "tops_unisex"
+        },
+        "care": "Machine wash cold. No tumble dryer.",
+        "wool": "Extra grade contains merino wool."
+      },
+      "stock": {}
+    },
+    {
+      "id": "W03",
+      "slug": "long-thermal-top",
+      "name": "Long Thermal Top (hip-length, thumb holes)",
+      "category": "more",
+      "base_price": 59.0,
+      "status": "active",
+      "hero": false,
+      "page": {
+        "title": "Long Thermal Top",
+        "subtitle": "From RM59",
+        "description": "A longer thermal top with thumb holes.",
+        "option_groups": [
+          {
+            "id": "grade",
+            "label": "Warmth",
+            "type": "single",
+            "required": true,
+            "default": "warm",
+            "values": [
+              {
+                "id": "warm",
+                "label": "Warm (0 to 10°C)",
+                "price": 59.0
+              },
+              {
+                "id": "extra",
+                "label": "Extra Warm (-5 to 0°C)",
+                "price": 75.0
+              }
+            ]
+          },
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "default": "black",
+            "values": [
+              {
+                "id": "black"
+              },
+              {
+                "id": "grey"
+              },
+              {
+                "id": "beige"
+              },
+              {
+                "id": "dusty_pink"
+              }
+            ]
+          },
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "default": null,
+            "values": [
+              {
+                "id": "S"
+              },
+              {
+                "id": "M"
+              },
+              {
+                "id": "L"
+              },
+              {
+                "id": "XL"
+              },
+              {
+                "id": "XXL"
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "grade_prices": {
+          "warm": 59.0,
+          "extra": 75.0
+        },
+        "length": "covers the hips (about 10 cm longer than W01); loose enough at the hips for a long-top look; long sleeves with thumb holes",
+        "modest_wear_note": "Popular with customers who want a covered, hip-length base layer, e.g. under a jubah or long cardigan.",
+        "size_rule": {
+          "default": "as W01",
+          "chart": "tops_unisex"
+        },
+        "garment_length_cm": {
+          "S": 75,
+          "M": 78,
+          "L": 81,
+          "XL": 83,
+          "XXL": 85
+        },
+        "care": "Machine wash cold."
+      },
+      "stock": {}
+    },
+    {
+      "id": "W04",
+      "slug": "fleece-lined-leggings",
+      "name": "Fleece-lined Leggings",
+      "category": "bottoms",
+      "base_price": 49.0,
+      "status": "active",
+      "hero": true,
+      "page": {
+        "title": "Fleece-lined Leggings",
+        "subtitle": "From RM49 · footed, footless or stirrup",
+        "description": "Soft fleece inside, smooth outside, high waist. Wear under jeans or on their own with a long top.",
+        "option_groups": [
+          {
+            "id": "style",
+            "label": "Style",
+            "type": "single",
+            "required": true,
+            "default": "footed",
+            "values": [
+              {
+                "id": "footed",
+                "label": "Footed (closed foot)"
+              },
+              {
+                "id": "footless",
+                "label": "Footless (ankle length)"
+              },
+              {
+                "id": "stirrup",
+                "label": "Stirrup (strap under the foot)"
+              }
+            ]
+          },
+          {
+            "id": "grade",
+            "label": "Warmth",
+            "type": "single",
+            "required": true,
+            "default": "warm",
+            "values": [
+              {
+                "id": "warm",
+                "label": "Warm (0 to 10°C)",
+                "price": 49.0
+              },
+              {
+                "id": "extra",
+                "label": "Extra Warm (-5 to 0°C)",
+                "price": 59.0
+              }
+            ]
+          },
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "default": "black",
+            "values": [
+              {
+                "id": "black"
+              },
+              {
+                "id": "grey"
+              },
+              {
+                "id": "beige"
+              }
+            ]
+          },
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "default": null,
+            "values": [
+              {
+                "id": "S"
+              },
+              {
+                "id": "M"
+              },
+              {
+                "id": "L"
+              },
+              {
+                "id": "XL"
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "grade_prices": {
+          "warm": 49.0,
+          "extra": 59.0
+        },
+        "style_price_difference": 0,
+        "fit": "high-waist, snug",
+        "size_rule": {
+          "default": "by waist, then check height",
+          "between_sizes": "take the bigger size",
+          "height_note": "Footed style: if you are taller than the height range for your size, take the next size up or choose footless/stirrup, otherwise the foot pulls at the heel.",
+          "chart": "leggings_women"
+        },
+        "inseam_cm": {
+          "S": 68,
+          "M": 70,
+          "L": 72,
+          "XL": 73
+        },
+        "care": "Machine wash cold. No tumble dryer.",
+        "style_notes": {
+          "footed": "warmest; wear thin socks over them",
+          "footless": "ends at the ankle; wear your own socks; easiest with boots",
+          "stirrup": "strap under the arch keeps them from riding up; wear socks over the strap"
+        }
+      },
+      "stock": {
+        "unavailable_tokens": [
+          "colour:beige+size:XL"
+        ],
+        "unavailable_from": {
+          "colour:beige+size:XL": "2026-10-01"
+        },
+        "restock": {}
+      }
+    },
+    {
+      "id": "W05",
+      "slug": "mens-thermal-long-johns",
+      "name": "Men's Thermal Long Johns",
+      "category": "bottoms",
+      "base_price": 49.0,
+      "status": "active",
+      "hero": false,
+      "page": {
+        "title": "Men's Thermal Long Johns",
+        "subtitle": "From RM49",
+        "description": "Thermal bottoms with a fly front, cut for men.",
+        "option_groups": [
+          {
+            "id": "grade",
+            "label": "Warmth",
+            "type": "single",
+            "required": true,
+            "default": "warm",
+            "values": [
+              {
+                "id": "warm",
+                "label": "Warm (0 to 10°C)",
+                "price": 49.0
+              },
+              {
+                "id": "extra",
+                "label": "Extra Warm (-5 to 0°C)",
+                "price": 65.0
+              }
+            ]
+          },
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "default": "black",
+            "values": [
+              {
+                "id": "black"
+              },
+              {
+                "id": "grey"
+              },
+              {
+                "id": "navy"
+              }
+            ]
+          },
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "default": null,
+            "values": [
+              {
+                "id": "S"
+              },
+              {
+                "id": "M"
+              },
+              {
+                "id": "L"
+              },
+              {
+                "id": "XL"
+              },
+              {
+                "id": "XXL"
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "grade_prices": {
+          "warm": 49.0,
+          "extra": 65.0
+        },
+        "fit": "snug, fly front, ankle cuffs",
+        "size_rule": {
+          "default": "by waist",
+          "chart": "long_johns_men"
+        },
+        "care": "Machine wash cold.",
+        "wool": "Extra grade contains merino wool."
+      },
+      "stock": {}
+    },
+    {
+      "id": "W06",
+      "slug": "thermal-ankle-socks",
+      "name": "Thermal Ankle Socks (1 pair)",
+      "category": "accessories",
+      "base_price": 15.0,
+      "status": "active",
+      "hero": false,
+      "page": {
+        "title": "Thermal Ankle Socks",
+        "subtitle": "RM15 a pair",
+        "description": "Cushioned wool-blend socks that sit just above the ankle bone.",
+        "option_groups": [
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "default": "black",
+            "values": [
+              {
+                "id": "black"
+              },
+              {
+                "id": "grey"
+              },
+              {
+                "id": "beige"
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "material": "40% merino wool, 45% acrylic, 13% nylon, 2% spandex",
+        "size": "free size, EU 36–43",
+        "height": "ankle (just above the ankle bone)",
+        "care": "Machine wash cold, inside out."
+      },
+      "stock": {}
+    },
+    {
+      "id": "W07",
+      "slug": "thermal-crew-socks",
+      "name": "Thermal Crew Socks (1 pair)",
+      "category": "accessories",
+      "base_price": 17.0,
+      "status": "active",
+      "hero": false,
+      "page": {
+        "title": "Thermal Crew Socks",
+        "subtitle": "RM17 a pair",
+        "description": "Mid-calf wool-blend socks; good with boots.",
+        "option_groups": [
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "default": "black",
+            "values": [
+              {
+                "id": "black"
+              },
+              {
+                "id": "grey"
+              },
+              {
+                "id": "beige"
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "material": "40% merino wool, 45% acrylic, 13% nylon, 2% spandex",
+        "size": "free size, EU 36–43",
+        "height": "mid-calf",
+        "care": "Machine wash cold, inside out."
+      },
+      "stock": {}
+    },
+    {
+      "id": "W08",
+      "slug": "thermal-knee-socks",
+      "name": "Thermal Knee-High Socks (1 pair)",
+      "category": "accessories",
+      "base_price": 20.0,
+      "status": "active",
+      "hero": false,
+      "page": {
+        "title": "Thermal Knee-High Socks",
+        "subtitle": "RM20 a pair",
+        "description": "Knee-high wool-blend socks for skirts, dresses and tall boots.",
+        "option_groups": [
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "default": "black",
+            "values": [
+              {
+                "id": "black"
+              },
+              {
+                "id": "grey"
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "material": "35% merino wool, 50% acrylic, 13% nylon, 2% spandex",
+        "size": "free size, EU 36–42",
+        "height": "knee-high",
+        "care": "Machine wash cold, inside out."
+      },
+      "stock": {}
+    },
+    {
+      "id": "W09",
+      "slug": "knit-beanie",
+      "name": "Knit Beanie",
+      "category": "accessories",
+      "base_price": 29.0,
+      "status": "active",
+      "hero": false,
+      "page": {
+        "title": "Knit Beanie",
+        "subtitle": "RM29",
+        "description": "Fleece-lined rib-knit beanie.",
+        "option_groups": [
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "default": "black",
+            "values": [
+              {
+                "id": "black"
+              },
+              {
+                "id": "grey"
+              },
+              {
+                "id": "beige"
+              },
+              {
+                "id": "navy"
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "material": "100% acrylic, fleece lining",
+        "size": "one size, stretchy"
+      },
+      "stock": {}
+    },
+    {
+      "id": "W10",
+      "slug": "touchscreen-gloves",
+      "name": "Touchscreen Gloves",
+      "category": "accessories",
+      "base_price": 35.0,
+      "status": "active",
+      "hero": false,
+      "page": {
+        "title": "Touchscreen Gloves",
+        "subtitle": "RM35",
+        "description": "Fleece-lined gloves with touchscreen fingertips (thumb and index finger).",
+        "option_groups": [
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "default": null,
+            "values": [
+              {
+                "id": "S/M"
+              },
+              {
+                "id": "L/XL"
+              }
+            ]
+          },
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "default": "black",
+            "values": [
+              {
+                "id": "black"
+              },
+              {
+                "id": "grey"
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "material": "polyester shell, fleece lining",
+        "water": "not waterproof; not for snow play",
+        "touchscreen": "thumb and index fingertips"
+      },
+      "stock": {}
+    },
+    {
+      "id": "W11",
+      "slug": "fleece-neck-warmer",
+      "name": "Fleece Neck Warmer",
+      "category": "accessories",
+      "base_price": 25.0,
+      "status": "active",
+      "hero": false,
+      "page": {
+        "title": "Fleece Neck Warmer",
+        "subtitle": "RM25",
+        "description": "A fleece tube for your neck that can be pulled over the nose.",
+        "option_groups": [
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "default": "black",
+            "values": [
+              {
+                "id": "black"
+              },
+              {
+                "id": "grey"
+              },
+              {
+                "id": "navy"
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "material": "100% polyester fleece"
+      },
+      "stock": {}
+    },
+    {
+      "id": "W12",
+      "slug": "hand-warmer-packs",
+      "name": "Hand Warmer Packs (10 pairs)",
+      "category": "accessories",
+      "base_price": 22.0,
+      "status": "active",
+      "hero": false,
+      "page": {
+        "title": "Hand Warmer Packs",
+        "subtitle": "RM22 for 10 pairs",
+        "description": "Air-activated hand warmers. Open, shake and they warm up in a few minutes.",
+        "option_groups": [],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "contents": "iron powder, water, activated carbon, vermiculite, salt",
+        "lasts": "up to 8 hours",
+        "single_use": true,
+        "travel": "See policy POL-HAND-WARMERS: airline rules differ; we can't confirm any airline's rules."
+      },
+      "stock": {}
+    },
+    {
+      "id": "W13",
+      "slug": "fleece-jacket",
+      "name": "Fleece Jacket (mid layer)",
+      "category": "outerwear",
+      "base_price": 129.0,
+      "status": "active",
+      "hero": false,
+      "page": {
+        "title": "Fleece Jacket",
+        "subtitle": "RM129 · mid layer",
+        "description": "A zip-up fleece to wear over your thermal and under a coat, or on its own on mild days.",
+        "option_groups": [
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "default": "black",
+            "values": [
+              {
+                "id": "black"
+              },
+              {
+                "id": "grey"
+              },
+              {
+                "id": "navy"
+              }
+            ]
+          },
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "default": null,
+            "values": [
+              {
+                "id": "XS"
+              },
+              {
+                "id": "S"
+              },
+              {
+                "id": "M"
+              },
+              {
+                "id": "L"
+              },
+              {
+                "id": "XL"
+              },
+              {
+                "id": "XXL"
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "rated_for": "0 to 10°C over a thermal; on its own about 10 to 15°C",
+        "material": "100% polyester fleece, 300 gsm",
+        "water": "not water-resistant",
+        "fit": "regular; room for a thermal underneath",
+        "size_rule": {
+          "default": "your usual size",
+          "chart": "tops_unisex"
+        }
+      },
+      "stock": {}
+    },
+    {
+      "id": "W14",
+      "slug": "packable-down-jacket",
+      "name": "Packable Down Jacket",
+      "category": "outerwear",
+      "base_price": 289.0,
+      "status": "active",
+      "hero": false,
+      "page": {
+        "title": "Packable Down Jacket",
+        "subtitle": "RM289 · packs into its own pouch",
+        "description": "Lightweight down jacket with a hood that squashes into a pouch the size of a water bottle.",
+        "option_groups": [
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "default": "black",
+            "values": [
+              {
+                "id": "black"
+              },
+              {
+                "id": "navy"
+              },
+              {
+                "id": "olive"
+              }
+            ]
+          },
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "default": null,
+            "values": [
+              {
+                "id": "S"
+              },
+              {
+                "id": "M"
+              },
+              {
+                "id": "L"
+              },
+              {
+                "id": "XL"
+              },
+              {
+                "id": "XXL"
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "rated_for": "-5 to 0°C with a Warm thermal underneath",
+        "fill": "80% duck down, 20% feather, 650 fill power",
+        "water": "water-repellent shell: light rain and dry snow; NOT waterproof; not for skiing or snow play",
+        "wind": "wind-resistant shell",
+        "fit": "regular; size up if you will wear a fleece underneath",
+        "size_rule": {
+          "default": "your usual size; size up for a fleece underneath",
+          "chart": "tops_unisex"
+        },
+        "weight_g": 420
+      },
+      "stock": {
+        "unavailable_tokens": [
+          "colour:olive+size:S"
+        ],
+        "unavailable_from": {
+          "colour:olive+size:S": "2026-11-20"
+        },
+        "restock": {}
+      }
+    }
+  ],
+  "store_page": {
+    "title": "Kabus Travel Wear",
+    "description": "Thermals, leggings, socks and packable jackets for Malaysians travelling somewhere cold. Ships nationwide from Puchong; same-day express in the Klang Valley.",
+    "faq": [],
+    "info_blocks": [],
+    "notices": []
+  }
+}

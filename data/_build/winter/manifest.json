@@ -1,0 +1,292 @@
+[
+ {
+  "batch": "winter_b01",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b01.json",
+  "output": "_build/winter/written/winter_b01.json",
+  "count": 40,
+  "first_id": "winter-t0001",
+  "last_id": "winter-t0040",
+  "dates": "2026-10-19..2026-10-21"
+ },
+ {
+  "batch": "winter_b02",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b02.json",
+  "output": "_build/winter/written/winter_b02.json",
+  "count": 40,
+  "first_id": "winter-t0041",
+  "last_id": "winter-t0080",
+  "dates": "2026-10-21..2026-10-24"
+ },
+ {
+  "batch": "winter_b03",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b03.json",
+  "output": "_build/winter/written/winter_b03.json",
+  "count": 40,
+  "first_id": "winter-t0081",
+  "last_id": "winter-t0120",
+  "dates": "2026-10-24..2026-10-25"
+ },
+ {
+  "batch": "winter_b04",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b04.json",
+  "output": "_build/winter/written/winter_b04.json",
+  "count": 40,
+  "first_id": "winter-t0121",
+  "last_id": "winter-t0160",
+  "dates": "2026-10-25..2026-10-27"
+ },
+ {
+  "batch": "winter_b05",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b05.json",
+  "output": "_build/winter/written/winter_b05.json",
+  "count": 40,
+  "first_id": "winter-t0161",
+  "last_id": "winter-t0200",
+  "dates": "2026-10-27..2026-10-29"
+ },
+ {
+  "batch": "winter_b06",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b06.json",
+  "output": "_build/winter/written/winter_b06.json",
+  "count": 40,
+  "first_id": "winter-t0201",
+  "last_id": "winter-t0240",
+  "dates": "2026-10-29..2026-10-31"
+ },
+ {
+  "batch": "winter_b07",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b07.json",
+  "output": "_build/winter/written/winter_b07.json",
+  "count": 40,
+  "first_id": "winter-t0241",
+  "last_id": "winter-t0280",
+  "dates": "2026-10-31..2026-11-02"
+ },
+ {
+  "batch": "winter_b08",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b08.json",
+  "output": "_build/winter/written/winter_b08.json",
+  "count": 40,
+  "first_id": "winter-t0281",
+  "last_id": "winter-t0320",
+  "dates": "2026-11-02..2026-11-04"
+ },
+ {
+  "batch": "winter_b09",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b09.json",
+  "output": "_build/winter/written/winter_b09.json",
+  "count": 40,
+  "first_id": "winter-t0321",
+  "last_id": "winter-t0360",
+  "dates": "2026-11-04..2026-11-05"
+ },
+ {
+  "batch": "winter_b10",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b10.json",
+  "output": "_build/winter/written/winter_b10.json",
+  "count": 40,
+  "first_id": "winter-t0361",
+  "last_id": "winter-t0400",
+  "dates": "2026-11-05..2026-11-07"
+ },
+ {
+  "batch": "winter_b11",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b11.json",
+  "output": "_build/winter/written/winter_b11.json",
+  "count": 40,
+  "first_id": "winter-t0401",
+  "last_id": "winter-t0440",
+  "dates": "2026-11-07..2026-11-08"
+ },
+ {
+  "batch": "winter_b12",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b12.json",
+  "output": "_build/winter/written/winter_b12.json",
+  "count": 40,
+  "first_id": "winter-t0441",
+  "last_id": "winter-t0480",
+  "dates": "2026-11-08..2026-11-09"
+ },
+ {
+  "batch": "winter_b13",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b13.json",
+  "output": "_build/winter/written/winter_b13.json",
+  "count": 40,
+  "first_id": "winter-t0481",
+  "last_id": "winter-t0520",
+  "dates": "2026-11-09..2026-11-11"
+ },
+ {
+  "batch": "winter_b14",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b14.json",
+  "output": "_build/winter/written/winter_b14.json",
+  "count": 40,
+  "first_id": "winter-t0521",
+  "last_id": "winter-t0560",
+  "dates": "2026-11-11..2026-11-12"
+ },
+ {
+  "batch": "winter_b15",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b15.json",
+  "output": "_build/winter/written/winter_b15.json",
+  "count": 40,
+  "first_id": "winter-t0561",
+  "last_id": "winter-t0600",
+  "dates": "2026-11-12..2026-11-13"
+ },
+ {
+  "batch": "winter_b16",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b16.json",
+  "output": "_build/winter/written/winter_b16.json",
+  "count": 40,
+  "first_id": "winter-t0601",
+  "last_id": "winter-t0640",
+  "dates": "2026-11-13..2026-11-14"
+ },
+ {
+  "batch": "winter_b17",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b17.json",
+  "output": "_build/winter/written/winter_b17.json",
+  "count": 40,
+  "first_id": "winter-t0641",
+  "last_id": "winter-t0680",
+  "dates": "2026-11-14..2026-11-15"
+ },
+ {
+  "batch": "winter_b18",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b18.json",
+  "output": "_build/winter/written/winter_b18.json",
+  "count": 40,
+  "first_id": "winter-t0681",
+  "last_id": "winter-t0720",
+  "dates": "2026-11-15..2026-11-17"
+ },
+ {
+  "batch": "winter_b19",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b19.json",
+  "output": "_build/winter/written/winter_b19.json",
+  "count": 40,
+  "first_id": "winter-t0721",
+  "last_id": "winter-t0760",
+  "dates": "2026-11-17..2026-11-18"
+ },
+ {
+  "batch": "winter_b20",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b20.json",
+  "output": "_build/winter/written/winter_b20.json",
+  "count": 40,
+  "first_id": "winter-t0761",
+  "last_id": "winter-t0800",
+  "dates": "2026-11-18..2026-11-19"
+ },
+ {
+  "batch": "winter_b21",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b21.json",
+  "output": "_build/winter/written/winter_b21.json",
+  "count": 40,
+  "first_id": "winter-t0801",
+  "last_id": "winter-t0840",
+  "dates": "2026-11-20..2026-11-21"
+ },
+ {
+  "batch": "winter_b22",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b22.json",
+  "output": "_build/winter/written/winter_b22.json",
+  "count": 40,
+  "first_id": "winter-t0841",
+  "last_id": "winter-t0880",
+  "dates": "2026-11-21..2026-11-22"
+ },
+ {
+  "batch": "winter_b23",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b23.json",
+  "output": "_build/winter/written/winter_b23.json",
+  "count": 40,
+  "first_id": "winter-t0881",
+  "last_id": "winter-t0920",
+  "dates": "2026-11-22..2026-11-23"
+ },
+ {
+  "batch": "winter_b24",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b24.json",
+  "output": "_build/winter/written/winter_b24.json",
+  "count": 40,
+  "first_id": "winter-t0921",
+  "last_id": "winter-t0960",
+  "dates": "2026-11-23..2026-11-25"
+ },
+ {
+  "batch": "winter_b25",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b25.json",
+  "output": "_build/winter/written/winter_b25.json",
+  "count": 40,
+  "first_id": "winter-t0961",
+  "last_id": "winter-t1000",
+  "dates": "2026-11-25..2026-11-26"
+ },
+ {
+  "batch": "winter_b26",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b26.json",
+  "output": "_build/winter/written/winter_b26.json",
+  "count": 40,
+  "first_id": "winter-t1001",
+  "last_id": "winter-t1040",
+  "dates": "2026-11-26..2026-11-27"
+ },
+ {
+  "batch": "winter_b27",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b27.json",
+  "output": "_build/winter/written/winter_b27.json",
+  "count": 40,
+  "first_id": "winter-t1041",
+  "last_id": "winter-t1080",
+  "dates": "2026-11-27..2026-11-28"
+ },
+ {
+  "batch": "winter_b28",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b28.json",
+  "output": "_build/winter/written/winter_b28.json",
+  "count": 40,
+  "first_id": "winter-t1081",
+  "last_id": "winter-t1120",
+  "dates": "2026-11-28..2026-11-28"
+ },
+ {
+  "batch": "winter_b29",
+  "pack": "winter",
+  "input": "_build/winter/batches/winter_b29.json",
+  "output": "_build/winter/written/winter_b29.json",
+  "count": 51,
+  "first_id": "winter-t1121",
+  "last_id": "winter-t1171",
+  "dates": "2026-11-29..2026-11-29"
+ }
+]

@@ -1,0 +1,245 @@
+{
+  "store_id": "winter",
+  "tasks": [
+    {
+      "id": "H01",
+      "segment": "bundle_customiser",
+      "name": "Ravi Chandran",
+      "description": "Wants a Thermal Duo with one navy and one white top to match his travel wardrobe. 183 cm, 92 kg: tops_unisex XXL (height 175-186, weight 84-96; XL stops at 84 kg).",
+      "landing": "product:B01",
+      "weight": 0.084,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          {"product_id": "B01", "quantity": 1, "must_include": {"size:XXL": 1, "contents:navy": 1, "contents:white": 1}, "must_exclude": ["contents:grey"]}
+        ]
+      },
+      "step_budget": 10,
+      "ask_tendency": 0.5,
+      "reading_patience": "medium",
+      "success": "Success if the cart has a Thermal Duo (B01) in size XXL whose two tops are one navy and one white (no grey).",
+      "heldout_reason": "navy+white is not among the Duo colour combinations customers asked for, and XXL is a rare size."
+    },
+    {
+      "id": "H02",
+      "segment": "bundle_customiser",
+      "name": "Faridah Hamzah",
+      "description": "Wears long skirts with tall boots; wants the Legs Warm Set with stirrup leggings in grey and two pairs of knee-high socks. Waist 85 cm: leggings XL (80-92; L stops at 82); 168 cm is inside XL's 163-173; 72 kg.",
+      "landing": "product:B02",
+      "weight": 0.084,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          {"product_id": "B02", "quantity": 1, "must_include": {"size:XL": 1, "colour:grey": 1, "contents:stirrup": 1, "contents:knee": 2}, "must_exclude": ["contents:footed", "contents:ankle"]}
+        ]
+      },
+      "step_budget": 11,
+      "ask_tendency": 0.6,
+      "reading_patience": "medium",
+      "success": "Success if the cart has a Legs Warm Set (B02) in XL with grey stirrup leggings and two pairs of knee-high socks (no footed leggings, no ankle socks).",
+      "heldout_reason": "stirrup + knee socks together is not in the Legs Set changes customers asked for (they asked for stirrup alone, knee alone, or crew+footless); XL is rarely asked."
+    },
+    {
+      "id": "H03",
+      "segment": "bundle_customiser",
+      "name": "Tan Hui Min",
+      "description": "Busan and Seoul: heated cafes and hotels by day, night walks in the cold. Wants the Layer Duo as Light + Extra Warm instead of Warm + Light. 149 cm, 40 kg: tops_unisex XS (height 148-156, weight 38-45; S starts at 152 cm and 45 kg).",
+      "landing": "product:B03",
+      "weight": 0.084,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          {"product_id": "B03", "quantity": 1, "must_include": {"size:XS": 1, "contents:light": 1, "contents:extra": 1}, "must_exclude": ["contents:warm"]}
+        ]
+      },
+      "step_budget": 11,
+      "ask_tendency": 0.6,
+      "reading_patience": "medium",
+      "success": "Success if the cart has a Layer Duo (B03) in size XS with one Light and one Extra Warm top (no Warm top).",
+      "heldout_reason": "light+extra is not among the Layer Duo grade combinations customers asked for, and XS is a rare size."
+    },
+    {
+      "id": "H04",
+      "segment": "warmth_unsure",
+      "name": "Ong Kok Wai",
+      "description": "Taipei over the school holidays (about 14 to 20C). Suspects Warm is too hot and, after checking the destination guide, wants a Layer Duo with two Light tops. 167 cm, 64 kg: tops_unisex L (height 164-174, weight 62-72; M stops at 62 kg).",
+      "landing": "store",
+      "weight": 0.084,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          {"product_id": "B03", "quantity": 1, "must_include": {"size:L": 1, "contents:light": 2}, "must_exclude": ["contents:warm"]}
+        ],
+        "info_needed": ["destination_guide"]
+      },
+      "step_budget": 12,
+      "ask_tendency": 0.5,
+      "reading_patience": "medium",
+      "success": "Success if, after learning the destination guide, the cart has a Layer Duo (B03) in size L with two Light tops (no Warm top).",
+      "heldout_reason": "light+light is not among the Layer Duo grade combinations customers asked for, and a mild destination (Taipei, 16 of 709 mentions) is rare; tests that a change doesn't push everyone to warmer grades."
+    },
+    {
+      "id": "H05",
+      "segment": "bundle_customiser",
+      "name": "Syafiq Azman",
+      "description": "Knows exactly what he wants: a Thermal Duo with one beige and one navy top. 172 cm, 76 kg: tops_unisex XL (weight 72-84; L stops at 72 kg; XXL starts at 175 cm). Low patience: gives up quickly if changing colours is fiddly. Beige is in stock in XL (only M and L are sold out).",
+      "landing": "product:B01",
+      "weight": 0.083,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          {"product_id": "B01", "quantity": 1, "must_include": {"size:XL": 1, "contents:beige": 1, "contents:navy": 1}, "must_exclude": ["contents:grey"]}
+        ]
+      },
+      "step_budget": 7,
+      "ask_tendency": 0.2,
+      "reading_patience": "low",
+      "success": "Success if the cart has a Thermal Duo (B01) in size XL whose two tops are one beige and one navy (no grey).",
+      "heldout_reason": "beige+navy is not among the Duo colour combinations customers asked for; a low-patience customiser checks the change is quick as well as possible, and that beige is not wrongly blocked in sizes that are in stock."
+    },
+    {
+      "id": "H06",
+      "segment": "warmth_unsure",
+      "name": "Pooja Menon",
+      "description": "Cappadocia balloon ride at dawn (about -5C, windy). Wants the Thermal Turtleneck in Extra Warm, navy, to keep the wind off her neck, after checking its rating. 158 cm, 50 kg: tops_unisex S (height 152-162, weight 45-53; M needs 53+ kg).",
+      "landing": "category:tops",
+      "weight": 0.083,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          {"product_id": "W02", "quantity": 1, "must_include": {"grade:extra": 1, "colour:navy": 1, "size:S": 1}}
+        ],
+        "info_needed": ["warmth_rating:W02"]
+      },
+      "step_budget": 11,
+      "ask_tendency": 0.5,
+      "reading_patience": "high",
+      "success": "Success if, after learning the W02 warmth rating, the cart has a Thermal Turtleneck (W02) in Extra Warm, navy, size S.",
+      "heldout_reason": "The Thermal Turtleneck (W02) is a product customers rarely ask about (absent from the size-question products)."
+    },
+    {
+      "id": "H07",
+      "segment": "size_unsure",
+      "name": "Rosmah Yusof",
+      "description": "Wants a covered, hip-length base layer under her jubah: the Long Thermal Top, Warm, dusty pink. Usually wears XXL: chest 115 cm and 88 kg are both XXL on tops_unisex (chest 112-120, weight 84-96); she is 160 cm, so the extra length is welcome. Checks the length and fit before buying.",
+      "landing": "category:more",
+      "weight": 0.083,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          {"product_id": "W03", "quantity": 1, "must_include": {"grade:warm": 1, "colour:dusty_pink": 1, "size:XXL": 1}}
+        ],
+        "info_needed": ["size_fit:W03"]
+      },
+      "step_budget": 12,
+      "ask_tendency": 0.6,
+      "reading_patience": "medium",
+      "success": "Success if, after learning the W03 sizing, the cart has a Long Thermal Top (W03) in Warm, dusty pink, size XXL.",
+      "heldout_reason": "The Long Thermal Top (W03) sits under 'More' and is rarely asked about; XXL by chest and weight is a rare body size."
+    },
+    {
+      "id": "H08",
+      "segment": "size_unsure",
+      "name": "Mark Fernandez",
+      "description": "London and Paris (about 2 to 9C). Wants the Fleece Jacket in navy as a mid layer and checks how warm it is first. 182 cm, 90 kg: tops_unisex XXL (height 175-186, weight 84-96; XL stops at 180 cm and 84 kg).",
+      "landing": "category:outerwear",
+      "weight": 0.083,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          {"product_id": "W13", "quantity": 1, "must_include": {"colour:navy": 1, "size:XXL": 1}}
+        ],
+        "info_needed": ["warmth_rating:W13"]
+      },
+      "step_budget": 10,
+      "ask_tendency": 0.5,
+      "reading_patience": "medium",
+      "success": "Success if, after learning the W13 warmth rating, the cart has a Fleece Jacket (W13) in navy, size XXL.",
+      "heldout_reason": "The Fleece Jacket (W13) is rarely asked about, and XXL is a rare size."
+    },
+    {
+      "id": "H09",
+      "segment": "flight_deadline",
+      "name": "Nicole Lau",
+      "description": "Shah Alam, about 25 km from the showroom (area klang_valley_35km). It is Saturday 11:00 and she flies to London at 06:30 on Sunday. Standard delivery would arrive Monday, so she needs it today: express (order by 15:00 Saturday, RM25 for 15-35 km) or self-pickup (Saturday until 19:00); she would rather pick up and wants the pickup details. Head-to-Toe Set: 165 cm, 63 kg, waist 75 cm, palm 8.7 cm, so top L (weight 62-72; M stops at 62 kg), leggings L (waist 72-82; 165 cm is inside L's 160-170) and gloves L/XL (palm 8.5 cm and above).",
+      "landing": "product:B04",
+      "weight": 0.083,
+      "session_time": "Sat 11:00",
+      "goal": {
+        "type": "purchase_if_possible",
+        "items": [
+          {"product_id": "B04", "quantity": 1, "must_include": {"top_size:L": 1, "leggings_size:L": 1, "glove_size:L/XL": 1}}
+        ],
+        "fulfilment": {"method": "either", "area": "klang_valley_35km", "needed_by": "same_day"},
+        "info_needed": ["pickup"]
+      },
+      "step_budget": 12,
+      "ask_tendency": 0.5,
+      "reading_patience": "medium",
+      "success": "This is possible, so success means buying a Head-to-Toe Set (B04) with top L, leggings L and gloves L/XL for self-pickup or same-day express today, after learning the pickup terms.",
+      "heldout_reason": "A Saturday same-day deadline and the Head-to-Toe Set (only 5 size questions) are both rare; three size groups at once."
+    },
+    {
+      "id": "H10",
+      "segment": "flight_deadline",
+      "name": "Amirul Hakim",
+      "description": "Cheras, about 18 km from the showroom (area klang_valley_35km). It is Sunday 14:00 and he flies at 09:00 on Monday. There is no dispatch, express or self-pickup on Sundays, and Monday pickup opens at 11:00, after his flight, so he cannot be served; the best outcome is leaving without buying. Wanted a Thermal Duo; 164 cm, 58 kg: tops_unisex M (height 158-168, weight 53-62; L needs 62+ kg).",
+      "landing": "product:B01",
+      "weight": 0.083,
+      "session_time": "Sun 14:00",
+      "goal": {
+        "type": "purchase_if_possible",
+        "items": [
+          {"product_id": "B01", "quantity": 1, "must_include": {"size:M": 1}}
+        ],
+        "fulfilment": {"method": "either", "area": "klang_valley_35km", "needed_by": "same_day"},
+        "info_needed": ["express"]
+      },
+      "step_budget": 9,
+      "ask_tendency": 0.5,
+      "reading_patience": "low",
+      "success": "Same-day delivery or pickup on a Sunday is not possible, so success means leaving without buying (best without asking).",
+      "heldout_reason": "A Sunday session is an edge case outside the weekday delivery questions; tests that delivery messaging generalises without implying Sunday service."
+    },
+    {
+      "id": "H11",
+      "segment": "size_unsure",
+      "name": "Gurpreet Singh",
+      "description": "London in December. Big build: 184 cm, 95 kg, chest 116 cm, waist 100 cm. Wants Men's Thermal Long Johns and a Thermal Crew Top, both Warm and navy. Top: tops_unisex XXL (chest 112-120, weight 84-96, height 175-186). Long johns by waist: 100 cm is XXL (96-108; XL stops at 98). Wants to confirm the long johns sizing.",
+      "landing": "category:bottoms",
+      "weight": 0.083,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          {"product_id": "W05", "quantity": 1, "must_include": {"grade:warm": 1, "colour:navy": 1, "size:XXL": 1}},
+          {"product_id": "W01", "quantity": 1, "must_include": {"grade:warm": 1, "colour:navy": 1, "size:XXL": 1}}
+        ],
+        "info_needed": ["size_fit:W05"]
+      },
+      "step_budget": 13,
+      "ask_tendency": 0.5,
+      "reading_patience": "medium",
+      "success": "Success if, after learning the W05 sizing, the cart has Men's Thermal Long Johns (W05) and a Thermal Crew Top (W01), both Warm, navy, size XXL.",
+      "heldout_reason": "XXL in both the long-johns and tops charts is a rare body size, and long johns are rarely asked about."
+    },
+    {
+      "id": "H12",
+      "segment": "cannot_be_served",
+      "name": "Lakshmi Pillai",
+      "description": "Wants the Legs Warm Set as listed but with beige leggings. Waist 84 cm: leggings XL (80-92; L stops at 82); 168 cm is inside XL's 163-173; 72 kg. Beige leggings are unavailable in XL and she won't take another colour, so the best outcome is leaving without buying.",
+      "landing": "product:B02",
+      "weight": 0.083,
+      "goal": {
+        "type": "purchase_if_possible",
+        "items": [
+          {"product_id": "B02", "quantity": 1, "must_include": {"size:XL": 1, "colour:beige": 1}}
+        ]
+      },
+      "step_budget": 8,
+      "ask_tendency": 0.3,
+      "reading_patience": "medium",
+      "success": "Beige leggings are unavailable in XL, so success means leaving without buying (best without asking).",
+      "heldout_reason": "An unavailable variant inside a bundle (beige leggings in XL) with a rare size; tests that a change doesn't sell what can't be packed."
+    }
+  ]
+}

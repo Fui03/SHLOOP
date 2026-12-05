@@ -1,0 +1,10 @@
+{
+  "note": "Buyer types for the simulator. Each buyer draws its own numbers from these [min, max] ranges. Tune these to match real traffic; never add per-arm logic. budgetFactor × the price of what they want = budget, unless fixedBudget is set. partialValue (default 1): when a basket has only part of what they want, each item is worth that share of its value, so set-minded buyers may leave rather than buy half.",
+  "types": {
+    "window_shopper":    { "share": 0.55, "curiosity": [0.05, 0.25], "wantsTwo": 0.0, "budgetFactor": [0.8, 1.2], "valueMarkup": [0.0, 0.1], "askPropensity": [0.0, 0.02], "doubtTolerance": [0.0, 0.2], "checkoutRate": [0.05, 0.15], "bundleBonus": [0, 0] },
+    "simple_buyer":      { "share": 0.15, "curiosity": [0.6, 0.9], "wantsTwo": 0.1, "budgetFactor": [1.2, 2.0], "valueMarkup": [0.2, 0.5], "askPropensity": [0.05, 0.15], "doubtTolerance": [0.6, 0.9], "checkoutRate": [0.7, 0.9], "bundleBonus": [0, 3] },
+    "budget_buyer":      { "share": 0.08, "curiosity": [0.5, 0.8], "wantsTwo": 0.9, "fixedBudget": [60, 75], "valueMarkup": [0.1, 0.3], "askPropensity": [0.2, 0.4], "doubtTolerance": [0.3, 0.6], "checkoutRate": [0.6, 0.8], "bundleBonus": [2, 5], "partialValue": [0.4, 0.8] },
+    "bundle_customiser": { "share": 0.07, "curiosity": [0.7, 0.9], "wantsTwo": 0.5, "budgetFactor": [1.3, 1.8], "valueMarkup": [0.2, 0.4], "askPropensity": [0.5, 0.7], "doubtTolerance": [0.1, 0.3], "checkoutRate": [0.7, 0.9], "bundleBonus": [3, 6], "partialValue": [0.6, 0.9] },
+    "unsure_buyer":      { "share": 0.15, "curiosity": [0.6, 0.9], "wantsTwo": 0.2, "budgetFactor": [1.2, 1.8], "valueMarkup": [0.2, 0.4], "askPropensity": [0.5, 0.7], "doubtTolerance": [0.2, 0.4], "checkoutRate": [0.6, 0.8], "bundleBonus": [0, 3] }
+  }
+}

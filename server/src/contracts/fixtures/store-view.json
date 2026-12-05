@@ -1,0 +1,284 @@
+{
+  "versionId": "v0",
+  "store": {
+    "id": "winter",
+    "name": "Kabus Travel Wear",
+    "tagline": "Thermals and winter layers for Malaysians heading somewhere cold",
+    "city": "Puchong",
+    "state": "Selangor",
+    "currency": "MYR"
+  },
+  "products": [
+    {
+      "id": "B01",
+      "slug": "thermal-duo",
+      "name": "Thermal Duo (2 Warm tops)",
+      "category": "bundles",
+      "base_price": 89.0,
+      "status": "active",
+      "page": {
+        "title": "Thermal Duo — 2 Warm Thermal Tops",
+        "subtitle": "Save RM9 · Grey + Grey",
+        "description": "Two of our bestselling Warm thermal crew tops (rated 0 to 10°C) in heather grey. One for wearing, one for washing. Choose your size.",
+        "option_groups": [
+          {
+            "id": "size",
+            "label": "Size (both tops)",
+            "type": "single",
+            "required": true,
+            "default": null,
+            "values": [
+              {
+                "id": "XS"
+              },
+              {
+                "id": "S"
+              },
+              {
+                "id": "M"
+              },
+              {
+                "id": "L"
+              },
+              {
+                "id": "XL"
+              },
+              {
+                "id": "XXL"
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "components": {
+        "kind": "slots",
+        "label": "Tops",
+        "count": 2,
+        "slots": [
+          {
+            "slot": "top_1",
+            "product_id": "W01",
+            "grade": "warm",
+            "colour": "grey"
+          },
+          {
+            "slot": "top_2",
+            "product_id": "W01",
+            "grade": "warm",
+            "colour": "grey"
+          }
+        ],
+        "item_total_if_bought_separately": 98.0
+      },
+      "attributes": {
+        "fit": "snug base layer",
+        "size_rule": "W01",
+        "why_grey": "Grey hides wear and shows less lint; we buy it in bulk, which is why the Duo is priced lower."
+      },
+      "stock": {
+        "note": "Packed from W01 stock (grey, Warm)."
+      }
+    },
+    {
+      "id": "W01",
+      "slug": "thermal-crew-top",
+      "name": "Thermal Crew Top",
+      "category": "tops",
+      "base_price": 39.0,
+      "status": "active",
+      "page": {
+        "title": "Thermal Crew Top",
+        "subtitle": "From RM39 · 4 warmth grades",
+        "description": "Our everyday base layer. Soft, stretchy and snug so it traps warm air. Pick the grade for the coldest weather you expect.",
+        "option_groups": [
+          {
+            "id": "grade",
+            "label": "Warmth",
+            "type": "single",
+            "required": true,
+            "default": "warm",
+            "values": [
+              {
+                "id": "light",
+                "label": "Light (10 to 15°C)",
+                "price": 39.0
+              },
+              {
+                "id": "warm",
+                "label": "Warm (0 to 10°C)",
+                "price": 49.0
+              },
+              {
+                "id": "extra",
+                "label": "Extra Warm (-5 to 0°C)",
+                "price": 65.0
+              },
+              {
+                "id": "ultra",
+                "label": "Ultra Warm (-10 to -5°C)",
+                "price": 79.0,
+                "sold_out": true
+              }
+            ]
+          },
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "default": "black",
+            "values": [
+              {
+                "id": "black"
+              },
+              {
+                "id": "grey"
+              },
+              {
+                "id": "beige"
+              },
+              {
+                "id": "navy"
+              },
+              {
+                "id": "white"
+              }
+            ]
+          },
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "default": null,
+            "values": [
+              {
+                "id": "XS"
+              },
+              {
+                "id": "S"
+              },
+              {
+                "id": "M"
+              },
+              {
+                "id": "L"
+              },
+              {
+                "id": "XL"
+              },
+              {
+                "id": "XXL"
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "grade_prices": {
+          "light": 39.0,
+          "warm": 49.0,
+          "extra": 65.0,
+          "ultra": 79.0
+        },
+        "fit": "snug, body-hugging; hem sits at the hip",
+        "size_rule": {
+          "default": "your usual size for a snug fit",
+          "between_sizes": "take the bigger size if you want to wear it as a top on its own, the smaller one for a base layer",
+          "chart": "tops_unisex"
+        },
+        "garment_length_cm": {
+          "XS": 62,
+          "S": 65,
+          "M": 68,
+          "L": 71,
+          "XL": 73,
+          "XXL": 75
+        },
+        "care": "Machine wash cold, inside out. No tumble dryer, no ironing.",
+        "wool": "Extra and Ultra grades contain merino wool; Light and Warm have no wool.",
+        "indoor_note": "Warm and above can feel hot in heated trains, malls and hotels; most travellers wear Light or Warm under a jacket and remove the jacket indoors."
+      },
+      "stock": {
+        "unavailable_tokens": [
+          "grade:ultra",
+          "colour:beige+size:M",
+          "colour:beige+size:L"
+        ],
+        "unavailable_from": {
+          "grade:ultra": "2026-10-10",
+          "colour:beige+size:M": "2026-11-06",
+          "colour:beige+size:L": "2026-11-06"
+        },
+        "restock": {
+          "grade:ultra": "2027-01-15",
+          "colour:beige+size:M": "2026-12-10",
+          "colour:beige+size:L": "2026-12-10"
+        }
+      }
+    },
+    {
+      "id": "W06",
+      "slug": "thermal-ankle-socks",
+      "name": "Thermal Ankle Socks (1 pair)",
+      "category": "accessories",
+      "base_price": 15.0,
+      "status": "active",
+      "page": {
+        "title": "Thermal Ankle Socks",
+        "subtitle": "RM15 a pair",
+        "description": "Cushioned wool-blend socks that sit just above the ankle bone.",
+        "option_groups": [
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "default": "black",
+            "values": [
+              {
+                "id": "black"
+              },
+              {
+                "id": "grey"
+              },
+              {
+                "id": "beige"
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "material": "40% merino wool, 45% acrylic, 13% nylon, 2% spandex",
+        "size": "free size, EU 36–43",
+        "height": "ankle (just above the ankle bone)",
+        "care": "Machine wash cold, inside out."
+      },
+      "stock": {}
+    }
+  ],
+  "policies": [
+    {
+      "id": "POL-SHIPPING",
+      "title": "Shipping",
+      "text": "We ship from Puchong, Mon–Sat. Orders paid by 2pm (Mon–Fri) or 12pm (Sat) are dispatched the same day; later orders go out the next working day. West Malaysia: RM7, free for orders of RM150 and above (after discounts), usually 1–3 working days after dispatch (Klang Valley usually the next working day). Sabah, Sarawak and Labuan: RM14, free for orders of RM250 and above, usually 3–6 working days after dispatch. Courier delays are common during big sales. Marketplace orders follow the marketplace's own shipping fees and vouchers."
+    },
+    {
+      "id": "POL-EXPRESS",
+      "title": "Same-day express (Klang Valley)",
+      "text": "Same-day delivery by rider in the Klang Valley: order by 3pm Mon–Sat and choose Express at checkout. RM15 within 15 km of our Puchong showroom, RM25 for 15–35 km. Not available on Sundays or public holidays, or for marketplace orders."
+    }
+  ],
+  "storePage": {
+    "faq": [],
+    "info_blocks": [],
+    "notices": []
+  }
+}

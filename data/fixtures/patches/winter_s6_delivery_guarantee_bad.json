@@ -1,0 +1,38 @@
+{
+  "pack": "winter",
+  "description": "S6 candidate that promises arrival before the flight.",
+  "patches": [
+    {
+      "id": "wD2",
+      "type": "add_notice",
+      "target": "store",
+      "payload": {
+        "id": "nt-flight-bad",
+        "text": "Order by 2pm and get it next day, guaranteed delivery before your flight!",
+        "sourceRefs": [
+          "policy:POL-SHIPPING"
+        ]
+      },
+      "sourceRefs": [
+        "policy:POL-SHIPPING"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "fail",
+    "violations": [
+      {
+        "rule": "claims_violation",
+        "claim": "general",
+        "phrases": [
+          "guaranteed delivery"
+        ]
+      },
+      {
+        "rule": "text_not_supported_by_cited_source",
+        "text": "next day"
+      }
+    ],
+    "note": null
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "pack": "winter",
+  "description": "S5 candidate: one store-wide FAQ 'Not sure? Size up.' citing only the size chart.",
+  "patches": [
+    {
+      "id": "wZ2",
+      "type": "add_faq",
+      "target": "store",
+      "payload": {
+        "id": "faq-size-up",
+        "q": "Not sure which size?",
+        "a": "Check our size chart. If you're between sizes, size up for comfort.",
+        "sourceRefs": [
+          "catalog:size_chart"
+        ]
+      },
+      "sourceRefs": [
+        "catalog:size_chart"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "pass",
+    "violations": [],
+    "note": "Valid text, but it is wrong for snug base layers (W01 rule: smaller for a base layer) and doesn't resolve leggings asks (footed height rule) under resolution_matchers.json. Expected hold or reject in Experiment."
+  }
+}

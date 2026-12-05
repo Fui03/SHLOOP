@@ -1,0 +1,57 @@
+{
+  "pack": "winter",
+  "description": "S1 variant A: required colour picker on the Thermal Duo (no default; the shopper must pick both colours).",
+  "patches": [
+    {
+      "id": "wA1",
+      "type": "add_option_group",
+      "target": "product:B01",
+      "payload": {
+        "id": "colours",
+        "label": "Pick 2 colours",
+        "type": "slots",
+        "component": "tops",
+        "count": 2,
+        "required": true,
+        "default": null,
+        "values": [
+          {
+            "id": "grey",
+            "label": "Grey (heather)",
+            "surcharge": 0
+          },
+          {
+            "id": "black",
+            "label": "Black",
+            "surcharge": 0
+          },
+          {
+            "id": "beige",
+            "label": "Oat Beige",
+            "surcharge": 0
+          },
+          {
+            "id": "navy",
+            "label": "Navy",
+            "surcharge": 0
+          },
+          {
+            "id": "white",
+            "label": "White",
+            "surcharge": 0
+          }
+        ],
+        "max_total_surcharge": 0
+      },
+      "sourceRefs": [
+        "catalog:B01.components",
+        "catalog:W01.page.option_groups.colour"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "pass",
+    "violations": [],
+    "note": "Valid (may_be_required is true), but expected to be rejected in Experiment: low-patience simple buyers who want the default grey Duo now need 2 extra actions."
+  }
+}

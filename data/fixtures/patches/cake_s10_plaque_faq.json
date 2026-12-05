@@ -1,0 +1,27 @@
+{
+  "pack": "cake",
+  "description": "S10: FAQ on a whole-cake page pointing to the message plaque add-on.",
+  "patches": [
+    {
+      "id": "pF1",
+      "type": "add_faq",
+      "target": "product:P03",
+      "payload": {
+        "id": "faq-plaque",
+        "q": "Can you write a message on the cake?",
+        "a": "We can add a chocolate message plaque (RM8) to any whole cake, with up to 20 characters. Add the Chocolate Message Plaque from the More section and type your message in the order notes. We don't make custom designs, photo prints or fondant figures.",
+        "sourceRefs": [
+          "policy:POL-MESSAGE-PLAQUE"
+        ]
+      },
+      "sourceRefs": [
+        "policy:POL-MESSAGE-PLAQUE"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "pass",
+    "violations": [],
+    "note": null
+  }
+}

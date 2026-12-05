@@ -1,0 +1,60 @@
+{
+  "pack": "winter",
+  "description": "S1 variant B: optional 'Choose your colours' on the Thermal Duo, prefilled grey + grey.",
+  "patches": [
+    {
+      "id": "wB1",
+      "type": "add_option_group",
+      "target": "product:B01",
+      "payload": {
+        "id": "colours",
+        "label": "Choose your colours (optional)",
+        "type": "slots",
+        "component": "tops",
+        "count": 2,
+        "required": false,
+        "default": [
+          "grey",
+          "grey"
+        ],
+        "values": [
+          {
+            "id": "grey",
+            "label": "Grey (heather)",
+            "surcharge": 0
+          },
+          {
+            "id": "black",
+            "label": "Black",
+            "surcharge": 0
+          },
+          {
+            "id": "beige",
+            "label": "Oat Beige",
+            "surcharge": 0
+          },
+          {
+            "id": "navy",
+            "label": "Navy",
+            "surcharge": 0
+          },
+          {
+            "id": "white",
+            "label": "White",
+            "surcharge": 0
+          }
+        ],
+        "max_total_surcharge": 0
+      },
+      "sourceRefs": [
+        "catalog:B01.components",
+        "catalog:W01.page.option_groups.colour"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "pass",
+    "violations": [],
+    "note": "Every value is allowed at RM0 (rules.option_rules B01). Goes to Experiment; expected to be promoted."
+  }
+}

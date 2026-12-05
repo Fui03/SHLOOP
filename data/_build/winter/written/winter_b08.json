@@ -1,0 +1,1267 @@
+[
+ {
+  "id": "winter-t0281",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hello 👋 the legs warm set, the leggings can make it the no-feet kind ah? wanna wear them to sleep in the hotel, sleeping with my feet covered feels so weird"
+   },
+   {
+    "from": "customer",
+    "text": "going sapporo end nov w my parents, first time winter so honestly idk what im doing 😅 size L i think"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Pei Shan! Boleh je 😊 Footless is the same price as footed, no top-up. Just order the Legs Warm Set on our website and write 'footless' in the order notes, we'll pack it for you, subject to stock.\nhttps://kabus.example/products/legs-warm-set\nL is for about 160–170cm, waist around 72–82cm."
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 115,
+    "text": "hmm was thinking whether to just take footed for outside also... nvm footless lah. done order, grey L, wrote footless in the notes. tq!"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0282",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hi! Hope you guys are doing ok 😊 I ordered the extra warm leggings last Thursday ({ORDER_ID}) and it hasn't reached me in Taiping yet. Is there a tracking number I can check? My sister keeps asking if my 'snow pants' arrived lol"
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 35,
+    "text": "no rush ya, just excited haha"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Michelle, so sorry for the slow reply, been packing since morning 🙏 Jap saya check... Your order went out on Thu 29 Oct, the same day you paid. Here's the tracking:\n[screenshot: courier tracking page for {ORDER_ID}, picked up Thu 29 Oct, last scan 'in transit' at the Ipoh hub]\nPerak is usually 1–3 working days after dispatch, so it should be reaching you today or tomorrow. If still nothing by Wednesday, let me know and I'll chase the courier ya."
+   },
+   {
+    "from": "customer",
+    "text": "omg ok it's close then! will stalk the tracking page 😂 tq Aiman"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0283",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Assalamualaikum min!! sy nk tanya sikit, ofis sy ada trip ke Harbin 12 nov ni 😍 bos suruh sy yg uruskan beli thermal utk geng yg pegi"
+   },
+   {
+    "from": "customer",
+    "text": "lbh kurang 18 helai la top ngan legging campur. ada diskaun x kalau beli byk cmtu. n blh bg invois syarikat x sbb nk claim ngan finance"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam kak! Wah seronoknya trip ofis 😊 Untuk group order, kami bagi diskaun 5% kalau 20 item ke atas dalam satu order, buat terus melalui WhatsApp. Company invoice pun kami boleh keluarkan. 18 item tu tinggal 2 lagi je nak cukup 20 😄"
+   },
+   {
+    "from": "staff",
+    "text": "Cuma e-invoice (MyInvois) kami belum ada lagi ye kak, invoice syarikat biasa je. Order besar macam ni kami perlukan 3 hari bekerja untuk pack, so lagi awal confirm lagi bagus sebab flight 12 Nov."
+   },
+   {
+    "from": "staff",
+    "text": "Satu lagi kak, sy bagitau awal: Harbin biasanya bawah -10°C, sejuk melampau. Thermal paling tebal yang kami ada stok sekarang Extra Warm (-5 to 0°C). Untuk Harbin kena ada specialist gear lagi (jaket salji tebal, boot) yang kami tak jual, thermal kami jadi lapisan dalam je ye."
+   },
+   {
+    "from": "customer",
+    "text": "ohh x tau pulak sejuk tahap tu 😅 jaket tebal travel agent dh arrange sewa kt sana. kami nk thermal utk dlm je"
+   },
+   {
+    "from": "customer",
+    "text": "so klu tmbh 2 lg jd 20 dpt la 5% kn? ok nnt sy tny geng ofis sape nk tmbh stokin ke apa, pastu sy roger balik ye min. tq!!"
+   },
+   {
+    "from": "staff",
+    "text": "Betul kak, cukup 20 item dalam satu order dapat 5% 😊 Nanti akak hantar list nama, saiz & warna sekali, sy kira total & sediakan invoice. Tunggu roger akak ye!"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0284",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Assalamualaikum. Saya ada beli long johns lelaki kat kedai awak dalam app marketplace hari Khamis lepas. Sampai sekarang belum sampai rumah saya di Penang. Kenapa belum hantar lagi?"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam kak Athirah 😊 Jap saya check. Boleh bagi nombor order dalam app tu?"
+   },
+   {
+    "from": "customer",
+    "text": "{ORDER_ID}"
+   },
+   {
+    "from": "staff",
+    "text": "Terima kasih kak. Saya dah check, order ni sebenarnya dah kami pos hari Khamis 29 Okt petang, hari yang sama akak bayar 🙏 Untuk order marketplace, penghantaran ikut courier marketplace, jadi tracking dia ada dalam app, kat bahagian order akak."
+   },
+   {
+    "from": "customer",
+    "text": "Oh dah pos rupanya. Dalam app tulis dah dihantar tapi tracking tak berubah sejak Jumaat. Sebab tu saya ingat belum keluar lagi."
+   },
+   {
+    "from": "staff",
+    "text": "Faham kak. Penang biasanya 1–3 hari bekerja lepas pos, so patutnya hari ni atau esok sampai. Kadang-kadang tracking courier lambat update. Kalau sampai Rabu masih tak dapat, roger saya, saya follow up dengan courier."
+   },
+   {
+    "from": "customer",
+    "text": "Okay. Seluar tu untuk suami saya, dia nak bawa outstation minggu depan. Harap sempat."
+   },
+   {
+    "from": "staff",
+    "text": "InsyaAllah sempat kak. Saya pantau juga dari sini 🙏"
+   },
+   {
+    "from": "customer",
+    "text": "Baik. Terima kasih."
+   }
+  ]
+ },
+ {
+  "id": "winter-t0285",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Assalamualaikum bro. Tadi I comment kat reel you pasal Ultra Warm, admin suruh DM. So nak tanya, bila Ultra Warm top tu restock? Website tulis sold out"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam bro Hakim! Thanks sudi DM 😊 Ultra Warm memang dah sold out since 10 Oct. Restock dijangka around 15 Jan 2027, tapi tarikh tu ikut supplier, tak boleh janji tepat ya."
+   },
+   {
+    "from": "customer",
+    "text": "Alamak, lambat jugak. Plan nak pergi Shirakawa-go dengan wife hujung Jan, kawan cakap salji tebal gila kat sana"
+   },
+   {
+    "from": "staff",
+    "text": "Best tu bro! Kalau trip hujung Jan, restock pertengahan Jan tu mungkin sempat, tapi agak tight dengan shipping. Kalau nak yang ada stok sekarang, Extra Warm (-5 to 0°C) RM65. Ramai customer layer Extra Warm + fleece bawah down jacket bila sejuk sangat."
+   },
+   {
+    "from": "customer",
+    "text": "Hmm tapi I baca kat sana malam boleh sampai -8 or lower. Extra tu cukup ke bro?"
+   },
+   {
+    "from": "staff",
+    "text": "Honestly -8 tu dah bawah range Extra Warm. Rating kami guide je, depends angin & berapa lama kat luar. Kalau ikut grade, Ultra (-10 to -5°C) lebih kena. Kalau ambil Extra, kena layer lebih: fleece, down jacket, beanie, gloves."
+   },
+   {
+    "from": "customer",
+    "text": "I think I tunggu Ultra la bro, nak yang proper terus. Wife I pun jenis cepat sejuk"
+   },
+   {
+    "from": "staff",
+    "text": "Faham bro, no problem 😊 Around pertengahan Jan nanti boleh check page Thermal Crew Top tu balik ya, bila restock dia tak tulis sold out dah."
+   },
+   {
+    "from": "customer",
+    "text": "Ok noted. Thanks for the honest answer bro 👍"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0286",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "sy dah bayar guna FPX tadi utk legs warm set tp lepas tu page keluar payment failed. duit dah tolak dr akaun. email confirmation pun xde. mcm mana ni? patut bayar sekali lg ke"
+   },
+   {
+    "from": "staff",
+    "text": "Selamat pagi Rizal, maaf baru balas, semalam dah lepas waktu chat 🙏 Saya dah check senarai order: order {ORDER_ID} tu memang status payment failed, maksudnya bayaran tu tak masuk ke sistem kami. Boleh hantar screenshot potongan dari bank tu?"
+   },
+   {
+    "from": "customer",
+    "text": "[screenshot: bank app transaction, RM83.00 to Kabus Travel Wear, status 'pending']"
+   },
+   {
+    "from": "customer",
+    "text": "ni dia. takut kalau bayar lg sekali kena tolak 2 kali pulak"
+   },
+   {
+    "from": "staff",
+    "text": "Terima kasih, dah terima. Untuk FPX yang gagal tapi duit dah ditolak, bank biasanya pulangkan sendiri dalam 1–7 hari bekerja. Kalau masih nak set tu, kena buat order baru ye. Kalau risau, boleh cuba Touch 'n Go eWallet atau DuitNow QR kali ni. Kalau lepas 7 hari bekerja duit belum masuk balik, call bank dengan screenshot ni."
+   },
+   {
+    "from": "customer",
+    "text": "hmm ok la sy tunggu duit masuk balik dulu baru order semula. tq"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0287",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "hi sis ada jual seluar thermal utk lelaki x. dr td scroll nmpk legging pompuan je. x kn sy nk pakai legging kot 😂"
+   },
+   {
+    "from": "staff",
+    "text": "Hi bang, Aiman sini 😄 Maaf baru balas, semalam dah tutup chat. Ada! Men's Thermal Long Johns, potongan lelaki, ada fly depan. Dia duduk bawah 'Leggings & Bottoms':\nhttps://kabus.example/products/mens-thermal-long-johns\nWarm RM49, Extra Warm RM65. Warna hitam, kelabu, navy. Saiz S–XXL ikut ukuran pinggang."
+   },
+   {
+    "from": "customer",
+    "text": "owh ada rupanya haha. ok nnt sy ukur pinggang dulu bru decide. tq bro"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0288",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hi admin, these hand warmers can bring on the plane or not? flying to seoul end of the month"
+   },
+   {
+    "from": "customer",
+    "text": "put in check in or hand carry better"
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 4,
+    "text": "and 1 pack 10 pairs means 20 pieces right"
+   },
+   {
+    "from": "staff",
+    "text": "Good morning! Sorry for the late reply, our chat was closed last night 🙏 Yes, 1 pack = 10 pairs = 20 pieces. They're air-activated (iron powder, no battery, no liquid fuel), each one lasts up to 8 hours, single use.\nFor flights: many travellers do pack them, but airline and airport rules differ and can change, so please check your airline's rules before the trip. We can't confirm any airline's rules, sorry ya."
+   },
+   {
+    "from": "customer",
+    "text": "aiyo cannot confirm one ah. my officemate said her friend kena confiscate at the airport last time"
+   },
+   {
+    "from": "staff",
+    "text": "Understand 🙏 Best is to check your airline's website or call them, they can tell you check-in or cabin. Some travellers also just buy hand warmers after landing, a lot of convenience stores there sell them."
+   },
+   {
+    "from": "customer",
+    "text": "ok lor. we going ski resort one day also, these can put inside gloves?"
+   },
+   {
+    "from": "staff",
+    "text": "Can, most people put them in gloves or pockets. Just to share ya, for the skiing itself you'll need proper ski gloves and ski wear, which we don't sell. Our touchscreen gloves are not waterproof, not for snow play."
+   },
+   {
+    "from": "customer",
+    "text": "ok i check w airline first then come back. tq boss"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0289",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hi, which size should i get ah? 155cm, 49kg"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Alya, morning! Sorry, only saw this now 🙏 Do you know your waist measurement? Our leggings go by waist first, then height."
+   },
+   {
+    "from": "customer",
+    "text": "erm never measure leh. my jeans usually size 26 if that helps"
+   },
+   {
+    "from": "staff",
+    "text": "No worries 😊 155cm & 49kg sits right between our S and M. When in between, we recommend the bigger one, so M for you. They're cut snug on purpose (should feel close to the skin), so M will still feel fitted, just not squeezing at the waist."
+   },
+   {
+    "from": "customer",
+    "text": "hmm but i quite small frame one, scared M baggy at the knees and S squeeze. think i skip first, rather go mall and try on properly. tq anyway"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0290",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "hii good evening 😊 can ask abt the thermal duo"
+   },
+   {
+    "from": "customer",
+    "text": "is it only grey? honestly i really don't like grey, makes me look so pale in photos haha"
+   },
+   {
+    "from": "customer",
+    "text": "if possible want 1 black 1 beige, size S"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Shirley, good morning! Sorry for the late reply, our chat closes at 7pm 🙏 The Duo page only shows grey, but boleh je, we can pack 1 black + 1 beige for you. Order the Thermal Duo (size S) and write the colours in the order notes, we'll pack accordingly, subject to stock. Same price RM89, no extra charge for colour."
+   },
+   {
+    "from": "customer",
+    "text": "oh really can? nice. beige S got stock now right?"
+   },
+   {
+    "from": "staff",
+    "text": "Jap saya check... yes, beige S and black S both available 👍"
+   },
+   {
+    "from": "customer",
+    "text": "ok and to kota bharu how long ah"
+   },
+   {
+    "from": "staff",
+    "text": "Shipping is RM7 for West Malaysia, usually 1–3 working days after dispatch. If paid by 2pm today, it goes out today."
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 90,
+    "text": "ok done order, wrote 'pls 1 black 1 beige' in the notes. thank you Aiman!"
+   },
+   {
+    "from": "staff",
+    "text": "Received 😊 Will pack it this afternoon, thanks Shirley!"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0291",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hi, thermal duo ni kaler grey je ke? sy nk satu grey satu beige blh x. beige nmpk lg cantik dlm gambar, grey dua2 nmpk mcm uniform 😅"
+   },
+   {
+    "from": "customer",
+    "text": "size S"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Shafiq, selamat pagi! Maaf lambat balas, semalam dah lepas waktu chat 🙏 Page Duo tu memang grey je, tapi boleh, kami boleh pack 1 grey + 1 beige. Order Thermal Duo size S macam biasa, lepas tu tulis dalam order notes '1 grey 1 beige'. Kami pack ikut notes, tertakluk stok. Harga sama RM89."
+   },
+   {
+    "from": "customer",
+    "text": "oh kena tulis kat notes je eh. xde option pilih kaler terus?"
+   },
+   {
+    "from": "staff",
+    "text": "Takde lagi kat page tu, buat masa ni kena tulis dalam notes je 😅"
+   },
+   {
+    "from": "customer",
+    "text": "hmm takut terlepas pulak notes tu. sy nk pakai minggu depan dah, malas nk tukar2 kalau salah"
+   },
+   {
+    "from": "staff",
+    "text": "Notes tu kami baca masa pack, tapi faham kalau nak cara paling senang. Kalau ambil grey + grey terus, takde apa nak tulis 😊"
+   },
+   {
+    "from": "customer",
+    "text": "ok la grey dua2 je la senang. wife pun ckp grey ok je, x payah complicated"
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 60,
+    "text": "dah order, S"
+   },
+   {
+    "from": "staff",
+    "text": "Terima kasih Shafiq! Pos hari ni 😊"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0292",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "hi do u guys sell snow boots"
+   },
+   {
+    "from": "customer",
+    "text": "going hokkaido in jan w my gf n idk wat shoes to bring, my sneakers sure soaked rite"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Gerald, morning! Sorry ya, only getting to last night's messages now 🙏 We don't sell snow boots, sorry ya. Our range is thermals, leggings, socks, fleece and down jackets plus small accessories. If you get boots elsewhere, our Thermal Crew Socks (RM17 a pair, mid-calf wool blend) go well inside boots."
+   },
+   {
+    "from": "customer",
+    "text": "ohh ok no boots. hmm i think got socks alr. ok i go find boots 1st then see if need anything else"
+   },
+   {
+    "from": "staff",
+    "text": "Sure, no problem! All the best for Hokkaido 😊"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0293",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Salam, I baru perasan flight I esok pagi, parcel {ORDER_ID} ke Cyberjaya confirm tak sempat sampai kan? 😩 Boleh cancel ke, or tukar jadi pickup / express? Sorry last minute"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam Iman, maaf baru balas pagi ni 🙏 Untuk order yang dah bayar, kami tak boleh cancel atau tukar ye. Parcel tu pun dah kami pos semalam petang, Cyberjaya biasanya sampai hari ni. Lepas terima nanti, kalau nak tukar saiz atau warna, boleh exchange dalam 7 hari, asalkan belum pakai, belum basuh & tag masih ada."
+   },
+   {
+    "from": "customer",
+    "text": "Alamak I dah fly pagi tadi 😅 Takpe la, simpan for next trip je. Thanks"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0294",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Assalamualaikum. Sy nak tanya pasal Legs Warm Set ni. Stokin dia yg pendek kan? Boot sy ni bergesel kat atas buku lali, hari tu dah melecet 😣"
+   },
+   {
+    "from": "customer",
+    "text": "Blh tukar jadi stokin panjang sikit tak? Yg crew tu"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam kak Khadijah, maaf baru balas pagi ni 🙏 Ya, set tu datang dengan 2 pasang ankle socks (paras atas buku lali je). Boleh tukar ke Thermal Crew Socks, paras tengah betis. Akak order set macam biasa, tulis dalam notes 'tukar ke crew socks', kami pack ikut stok."
+   },
+   {
+    "from": "staff",
+    "text": "Cuma crew socks RM17 sepasang, ankle RM15, jadi beza RM2 sepasang, total tambah RM4. Lepas akak order nanti sy hantar link untuk RM4 tu."
+   },
+   {
+    "from": "customer",
+    "text": "Ohh kena bayar asing2 ke. Stokin dlm set tu hitam je kan? Sy ingat nak kelabu, senang match dgn boot"
+   },
+   {
+    "from": "staff",
+    "text": "Stokin dalam set memang hitam, tapi warna pun boleh tulis dalam notes. Crew socks ada hitam, kelabu & beige."
+   },
+   {
+    "from": "customer",
+    "text": "Hmm sy takut jadi confuse la, notes + link + warna 😅 Kalau sy beli asing2 terus dalam cart, legging + 2 crew socks kelabu, jadi brp?"
+   },
+   {
+    "from": "staff",
+    "text": "Legging Warm RM49 + 2 pasang crew socks RM34 = RM83, tambah pos RM7. Just so akak tahu, tu RM10 lebih dari cara set + notes (RM69 + RM4) ya 😊"
+   },
+   {
+    "from": "customer",
+    "text": "Takpe la RM10 je, sy nak senang hati. Nak bawa ke Paris dgn adik hujung bulan ni, tak nak ada salah pack. Sy beli asing2 je"
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 110,
+    "text": "Dah order. Legging M hitam + 2 crew socks kelabu"
+   },
+   {
+    "from": "staff",
+    "text": "Dah nampak order akak, terima kasih! Pos hari ni 😊"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0295",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hi dear, good evening. May I know whether this down jacket is waterproof, and whether it is suitable for playing in the snow? We are in Kota Kinabalu and are bringing our two children to Beijing on 17 November. They are hoping to see snow."
+   },
+   {
+    "from": "staff",
+    "text": "Hi Zi Qi, good morning and sorry for the late reply 🙏 The Packable Down Jacket has a water-repellent, wind-resistant shell, fine for light rain and dry snow, but it is not waterproof and it isn't made for snow play or skiing (it will soak through if you're kneeling or rolling in the snow). It's rated -5 to 0°C with a Warm thermal underneath; Beijing in Dec–Jan is about -9 to 2°C, and our guide suggests Extra Warm thermals there. It packs into its own pouch, 420g, adult sizes only. Shipping to Sabah is free from RM250."
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 130,
+    "text": "I appreciate the detailed answer. That is acceptable, as it will mainly be for walking around the city. I have placed an order for one in black, size XL."
+   },
+   {
+    "from": "staff",
+    "text": "Thank you, Zi Qi! It will be dispatched today. Sabah is usually 3–6 working days after dispatch, so it should reach you well before your trip 😊"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0296",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hello! Me n my besties going Tokyo end of Nov, first time winter so abit blur 😅 the down jacket ah, if kena rain or snow will it get wet through? and can wear for playing snow or not? we got 1 day at kawaguchiko, hoping got snow there"
+   },
+   {
+    "from": "staff",
+    "text": "Hello Sharon! Sorry for the wait, was packing orders 🙏 The shell is water-repellent and blocks wind, so light rain or dry snow will bead off, but it's not a waterproof jacket. Snow play or skiing is a no, wet snow will seep in if you kneel or sit on it. With a Warm thermal underneath it's rated -5 to 0°C, so for walking around Tokyo it works well, but for playing in snow you'd want proper snow gear, which we don't carry."
+   },
+   {
+    "from": "customer",
+    "text": "ohh so cannot play snow with it. i really want something i can kneel in the snow for photos, think i shop around first. thanks for being honest!"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0297",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "hello boss my order cnt pay la, the pay later 3x kena declined. y ah?? need settle fast"
+   },
+   {
+    "from": "staff",
+    "text": "Hi bro! Jap saya check... ok I see order {ORDER_ID}, total RM47. Pay-later 3 instalments is only for orders RM60 and above, that's why it got rejected 🙏 You can pay with FPX, card, Touch 'n Go eWallet or DuitNow QR instead, just place the order again and pick one of those."
+   },
+   {
+    "from": "customer",
+    "text": "ohh like that. ok i use tng. tq"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0298",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "going busan on the 20th with my cousins and i need thermals asap"
+   },
+   {
+    "from": "customer",
+    "text": "is the duo grey only?? i can't stand grey tbh, can both be black?"
+   },
+   {
+    "from": "staff",
+    "text": "Hi! Boleh 😊 The Duo is grey by default, but we can do 2 black for you at the same RM89. Order the Thermal Duo in your size and put 'both black' in the order notes, we'll pack it that way, subject to stock."
+   },
+   {
+    "from": "customer",
+    "text": "ok good. L for me. black L in stock?"
+   },
+   {
+    "from": "staff",
+    "text": "Jap saya check... yes, black L ada 👍 If you pay by 2pm it goes out today."
+   },
+   {
+    "from": "customer",
+    "text": "ok ordering now"
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 50,
+    "text": "done paid. OH NO wait i typed '1 grey 1 black' in the notes 🤦‍♀️ was thinking of that earlier lol. i want BOTH black pls"
+   },
+   {
+    "from": "staff",
+    "text": "Haha no worries, noted here ya: 2 black, size L, I'll make sure that's what goes in the box 😊 Paid before 2pm so it goes out today."
+   },
+   {
+    "from": "customer",
+    "text": "phew tq!! 🙏"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0299",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hi, looking for a thermal top that's long enough to cover the hips. My mum wears jubah and the normal ones ride up every time she bends. Been clicking around your site for ages, all I see are the short crew ones"
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 15,
+    "text": "anyone?"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Cheryl, sorry for the wait, I was at the packing table 🙏 We do have one, it's a bit hidden under 'More' at the end of the menu: Long Thermal Top, hip-length (about 10cm longer than the crew top), with thumb holes and a bit roomier at the hips.\nhttps://kabus.example/products/long-thermal-top\nWarm RM59, Extra Warm RM75. Black, grey, beige or dusty pink."
+   },
+   {
+    "from": "customer",
+    "text": "ok found it. why put it under 'More' 🙄 anyway we fly to Sapporo on the 9th, is Warm ok for her?"
+   },
+   {
+    "from": "staff",
+    "text": "For Sapporo our guide suggests Extra Warm with a down jacket, but that range (around -8 to 0°C) is for Dec–Jan, so do check the forecast for the 9th. Warm under a proper coat can be ok for city walking, but if your mum feels the cold easily, go Extra. Sizes follow our crew top chart."
+   },
+   {
+    "from": "customer",
+    "text": "she'll have her thick coat on. Warm, grey, XL. paid."
+   },
+   {
+    "from": "staff",
+    "text": "Got it, thank you Cheryl! It goes out today 😊 Have a lovely trip with your mum!"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0300",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Assalamualaikum! First time ke Seoul end of this month with husband & 2 kids, excited sangat 🥹❄️ Nak tanya, you all ada sewa winter jacket tak? Pergi sekali je, rugi la kalau beli 4 helai"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam kak Husna! Wah seronoknya, first winter trip satu family 😊 Maaf kak, kami tak ada servis sewa jaket, kami jual je. Kalau nak beli satu dua, Packable Down Jacket kami RM289, boleh lipat masuk pouch dia, senang guna trip lain nanti. Tapi saiz dewasa je ye, saiz budak kami tak jual."
+   },
+   {
+    "from": "customer",
+    "text": "Oh takde sewa ye. RM289 x 4 memang tak lepas budget la 😅 Takpe, I cari tempat sewa dulu. Thanks!"
+   },
+   {
+    "from": "staff",
+    "text": "Sama-sama kak! Semoga trip lancar, kalau nanti perlu thermal untuk lapisan dalam, roger je 😊"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0301",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "hi this set my daughter shd take wat size ar. 155cm 74kg. she go seoul alone 1 dec for concert, scared she freeze there"
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 20,
+    "text": "hello? anyone"
+   },
+   {
+    "from": "staff",
+    "text": "Hi! Sorry for the wait, packing rush today 🙏 Do you know her waist measurement? We size leggings by the waist first, then look at height."
+   },
+   {
+    "from": "customer",
+    "text": "wait i ask her... she say waist abt 84cm"
+   },
+   {
+    "from": "staff",
+    "text": "Ok, waist 84cm is in our XL range (80–92cm), so XL for her. They're cut snug on purpose. She's a bit shorter than the XL height range, so the leggings may be slightly long and bunch a little at the ankle and foot. The set is rated 0 to 10°C; Seoul nights can go below that, so better she layers under jeans with a good jacket."
+   },
+   {
+    "from": "customer",
+    "text": "aiya then the foot part loose how, she v particular one sure complain. paiseh boss, nvm la, i let her go try at the mall here first"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0302",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hello, any chance the thermal duo can be all black? grey really not my thing. M size"
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 40,
+    "text": "hello? flying to tokyo on the 12th, need to sort this out soon pls"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Jenny, so sorry for the very late reply, lots of orders to pack today 🙏 Yes can. The listing is grey only, but order the Thermal Duo in M here and type '2 black' in the order notes, we'll swap both to black when packing, subject to stock. Black M is in stock now."
+   },
+   {
+    "from": "customer",
+    "text": "ok. will it reach batu pahat before the 12th?"
+   },
+   {
+    "from": "staff",
+    "text": "Since it's past 2pm, an order today goes out tomorrow. Johor is usually 1–3 working days after dispatch, so it should reach you well before the 12th, though courier dates aren't guaranteed. Marketplace orders go with the app's courier."
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 100,
+    "text": "ok placed the order, wrote it in the notes"
+   },
+   {
+    "from": "staff",
+    "text": "Thanks Jenny, noted 2 black M 😊"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0303",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "hii my daughter want these leggings, what size she should take? 166cm 50kg"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Jason! Can share her waist size? For leggings we go by waist, then check the height 😊"
+   },
+   {
+    "from": "customer",
+    "text": "she say waist around 66"
+   },
+   {
+    "from": "staff",
+    "text": "Thanks! Waist 66 & 50kg is around our S/M, but at 166cm she's taller than the M height range (155–165cm). For the footed style, if she's taller than the range we go one size up, otherwise the foot pulls at the heel. So L for her."
+   },
+   {
+    "from": "customer",
+    "text": "L?? wont be too big meh, she very slim leh"
+   },
+   {
+    "from": "staff",
+    "text": "They're high-waist and cut snug, so L will still be fitted, the extra is mostly in the leg length she needs 😊"
+   },
+   {
+    "from": "customer",
+    "text": "ok ok L then. grey. she flying london on the 9th with her office kakis, we in JB, can reach in time or not"
+   },
+   {
+    "from": "staff",
+    "text": "It's past 2pm, so an order now goes out tomorrow. JB is usually 1–3 working days after dispatch, so it should reach before the 9th. Just note there's no dispatch on 8–9 Nov for Deepavali."
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 20,
+    "text": "ok paid already"
+   },
+   {
+    "from": "staff",
+    "text": "Received, thanks Jason! Tell her enjoy London 😊"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0304",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "hi"
+   },
+   {
+    "from": "customer",
+    "text": "the legs warm set ah"
+   },
+   {
+    "from": "customer",
+    "text": "my wife wants to sleep in it at the hotel but she hates having her feet wrapped at night, says they get sweaty but her legs still cold 😅 can make it the open-ankle kind instead? she damn scared of cold one"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Daniel, sorry for the wait, was at the packing table 🙏 Can, we have the footless version, ends at the ankle. Same price as the footed one, so nothing to top up. Put 'footless' in the order notes when you check out and we'll swap it when packing, subject to stock. What size is she?"
+   },
+   {
+    "from": "customer",
+    "text": "she's 150cm, normally S"
+   },
+   {
+    "from": "staff",
+    "text": "S is right for 150cm 👍 Hotels in cold countries are usually heated, so footless leggings are a comfy choice for sleeping. If her feet get cold she can just pull on a pair of socks."
+   },
+   {
+    "from": "customer",
+    "text": "ok paid. beige S, typed 'change leggings to footless ya' in the notes. thanks bro",
+    "gap_minutes": 20
+   }
+  ]
+ },
+ {
+  "id": "winter-t0305",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hi, we were meant to fly to Tokyo on the 20th but my dad's surgery got moved, so the trip is off 😞 I paid for order {ORDER_ID} last night. Can I cancel and get a refund?"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Deepa, so sorry to hear that, hope your dad's surgery goes smoothly 🙏 Unfortunately paid orders can't be cancelled or changed, and your parcel already went out with the courier this afternoon. Once it arrives, you can exchange for a different size or colour within 7 days, as long as it's unworn, unwashed and the tags are on."
+   },
+   {
+    "from": "customer",
+    "text": "hmm ok... guess I'll keep it for when we reschedule. thanks"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0306",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Layer Duo ni boleh tukar yang Light tu jadi Extra Warm tak? Going Seoul 13 Nov, I'm worried Light tu tak cukup, I memang tak tahan sejuk langsung."
+   },
+   {
+    "from": "staff",
+    "text": "Hi Zikri, Joanne here, sorry I'm only replying now 🙏 Yes boleh. Order the Layer Duo as usual, write in the notes 'Light → Extra Warm', then I'll send you a separate payment link for the difference, RM26 (Light RM39 vs Extra Warm RM65).\nFor Seoul our guide says Extra Warm, around -8 to 3°C, but that's the Dec–Jan average, so check the forecast nearer the 13th. When I was in Seoul it was the wind along the river that got me, so a neck warmer and a proper jacket on top make a big difference. The grades are a guide ya, not a promise."
+   },
+   {
+    "from": "customer",
+    "text": "OK noted. Size L. I order through the app, notes tu letak kat mana?"
+   },
+   {
+    "from": "staff",
+    "text": "At checkout there's a message/notes box for the seller, just type there 😊 Once I see your order, I'll send the RM26 link here."
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 75,
+    "text": "Dah order, wrote 'upgrade to extra pls'."
+   },
+   {
+    "from": "staff",
+    "text": "Got it! Here you go: [payment link: Kabus Travel Wear, RM26.00]"
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 4,
+    "text": "Paid. Thanks Joanne, lega sikit 😅"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0307",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "which grade shld i buy for seoul ah. going 19 nov alone, 1st time hopefully see snow 🥺 dunno light warm or extra"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Ain! Joanne here, apologies for getting back so late 🙏 For Seoul I'd go Extra Warm. Our guide puts Seoul at about -8 to 3°C in Dec–Jan; late Nov is usually a bit milder, but at night with the wind it really bites. Extra Warm is rated -5 to 0°C as a base layer under a jacket. It's a guide, not a promise ya, it depends on the wind and your time outside, so pair it with a proper jacket, beanie and gloves. (Ultra is sold out till mid Jan anyway.)"
+   },
+   {
+    "from": "customer",
+    "text": "ok extra then. extra got wool rite? my skin ok one. leggings which grade ah"
+   },
+   {
+    "from": "staff",
+    "text": "Yes, Extra has 20% merino; some people find it slightly itchy at first, it softens after a few washes. For leggings, most people do Warm (0 to 10°C) under jeans in Seoul; Extra leggings (RM59) if you feel the cold easily. And fingers crossed for your first snow ❄️"
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 70,
+    "text": "ok i take extra top beige L n warm leggings footless beige S. done order! tq Joanne 🥰"
+   },
+   {
+    "from": "staff",
+    "text": "Received, thank you Ain! Will pack tomorrow 😊 Enjoy Seoul!"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0308",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "hi, ordered from your shop in the app last friday"
+   },
+   {
+    "from": "customer",
+    "text": "still haven't got it 😟 app says shipped but tracking hasn't moved since saturday. did it actually go out? i'm in bangi"
+   },
+   {
+    "from": "customer",
+    "text": "need it for my trip, i'm the type who freezes even in office aircond"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Alya, Joanne here, sorry for the late reply 🙏 I just checked: your order {ORDER_ID} (Head-to-Toe Set + grey neck warmer) went out on Sat 31 Oct. Marketplace orders go with the app's courier, so the tracking in the app is the one to follow. Bangi is usually the next working day, so it's running slow. First thing tomorrow I'll get Aiman to chase the courier and update you here."
+   },
+   {
+    "from": "customer",
+    "text": "ok thank you. so scared it won't come in time 😭"
+   },
+   {
+    "from": "staff",
+    "text": "I understand! Give it till Thursday; if it still hasn't moved by then, message me and we'll sort something out for you. – Joanne"
+   },
+   {
+    "from": "customer",
+    "text": "okay noted, tq Joanne 🙏"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0309",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "do u guys do dropship or reseller? i run a small travel accessories page on ig n tiktok, wan to add thermals to my catalogue"
+   },
+   {
+    "from": "customer",
+    "text": "wat margin can give"
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 30,
+    "text": "hello anyone there"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Zhi Hao, Joanne here (owner), sorry for the late reply 🙏 Thanks for thinking of us! Honestly, we don't have a dropship or reseller programme right now, so there's no reseller price or margin I can offer."
+   },
+   {
+    "from": "customer",
+    "text": "aiya y not. dropship no risk for u wat, i do all the marketing"
+   },
+   {
+    "from": "staff",
+    "text": "I know, a few people have asked 😅 We're still small, stock gets tight in peak season, and I prefer to handle size advice and exchanges ourselves because thermals are quite tricky to fit. Not saying never, just not this season."
+   },
+   {
+    "from": "customer",
+    "text": "so no special price at all? even if i buy bulk"
+   },
+   {
+    "from": "staff",
+    "text": "The only bulk thing we have is 5% off for 20 items or more in one order, through WhatsApp, mostly for tour groups and company trips. Same for everyone, not a reseller rate."
+   },
+   {
+    "from": "customer",
+    "text": "5% cmon too little to resell la. ok nvm"
+   },
+   {
+    "from": "staff",
+    "text": "Understand, no worries! Feel free to check with us again next year. All the best with your page 😊 – Joanne"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0310",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Assalamualaikum kak! Sy nk ke Hokkaido bulan Dis ni dgn kawan2 ofis, first time nk main salji 😍⛄ Thermal Duo tu blh tukar jd 1 hitam 1 beige x? Sy x berkenan langsung kaler kelabu hehe. Saiz M, sy kat Kuching"
+   },
+   {
+    "from": "customer",
+    "text": "Lagi satu, down jacket tu sy patut amik saiz apa ye? 162cm 61kg"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam Hafizah! Joanne sini, maaf balas lepas waktu kedai 🙏 Boleh, sy key in order Duo M untuk awak terus kat WhatsApp, tulis 1 hitam + 1 beige dalam notes, kami pack ikut stok. RM89 + pos ke Kuching RM14 = RM103. Tukar warna tak ada caj.\n\nDown jacket: sy cadang L. Potongan dia regular, dan untuk Hokkaido awak mesti nak layer thermal + fleece kat dalam, so naik satu saiz lagi selesa. Satu pesanan: jaket tu water-repellent, not waterproof, dan bukan untuk main salji atau ski ya."
+   },
+   {
+    "from": "customer",
+    "text": "Ok kak set! Jaket tu nnt la sy fikir dulu, mahal sikit utk bajet bulan ni 😅 Duo tu sy nak"
+   },
+   {
+    "from": "staff",
+    "gap_minutes": 115,
+    "text": "Sorry lambat sikit, baru siap key in semua order malam ni. Ni link dia: [payment link: Kabus Travel Wear, RM103.00]"
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 2,
+    "text": "Dah bayar kak! Tq 🥰"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0311",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Assalamualaikum. Saya dah terima Legs Warm Set semalam, beli untuk isteri. Dia cuba legging tu, bahagian tapak kaki tarik kat tumit, rasa macam pendek. Boleh tukar ke yang footless?"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam Aqil, Joanne here, maaf lewat balas 🙏 Alamak, kesian isteri. Boleh saya tahu isteri tinggi berapa? Saiz S tu untuk 148–158cm."
+   },
+   {
+    "from": "customer",
+    "text": "Dia 160cm. Masa order saya ikut ukuran pinggang je, tak perasan pasal tinggi."
+   },
+   {
+    "from": "staff",
+    "text": "Ah, patutlah. Yang footed ni kalau tinggi lebih dari range saiz, tapak dia memang tarik kat tumit. Footless S tak ada tapak, so tinggi tak jadi masalah, boleh tukar. Legging tu belum pakai keluar, belum basuh dan tag masih ada kan?"
+   },
+   {
+    "from": "customer",
+    "text": "Ya, cuba sekejap je dalam rumah. Tag ada, belum basuh."
+   },
+   {
+    "from": "staff",
+    "text": "Ok bagus. Cara dia:\n- pos balik legging tu je (stokin simpan) ke showroom kami di Puchong, alamat saya email nanti\n- kos pos balik awak tanggung sebab bukan salah pack kami\n- bila kami terima, kami hantar footless S percuma\nTolong pos dalam 7 hari dari tarikh terima ya."
+   },
+   {
+    "from": "customer",
+    "text": "Pos dari Kuching mahal sikit la. Takpe, asalkan dapat yang betul."
+   },
+   {
+    "from": "staff",
+    "text": "Faham, sorry ya 🙏 Selitkan nota dengan nama dan nombor order dalam parcel, senang kami padankan."
+   },
+   {
+    "from": "customer",
+    "text": "Baik, esok saya pos. Terima kasih Joanne."
+   }
+  ]
+ },
+ {
+  "id": "winter-t0312",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Assalamualaikum, nak tanya sikit. Going Tokyo 12 Nov with husband & 2 kids, company trip. Macam mana nak layer thermal ni dengan jacket? Takut dalam train & mall nanti panas berpeluh pulak"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam Amirah! Joanne here, sorry for the slow reply 🙏 Good question. For Tokyo our guide says Warm (about 1 to 11°C in Dec–Jan; for 12 Nov just check the forecast before you fly). What I do: Warm thermal as the base, your normal top over it, then the jacket. Trains, malls and hotels are heated, so once inside just take the jacket off. Warm and above can feel hot indoors, so no need to go thicker than Warm for Tokyo."
+   },
+   {
+    "from": "customer",
+    "text": "Ohh so Warm je la ye, tak payah Extra. Neck warmer tu worth it ke?"
+   },
+   {
+    "from": "staff",
+    "text": "For Tokyo, Warm is what I'd pick. Neck warmer is RM25; I always bring one, the wind at night and on open platforms can be cold, and it's easy to pull off and stuff in your bag indoors."
+   },
+   {
+    "from": "customer",
+    "text": "Ok noted. Satu lagi, Thermal Duo tu saiz apa for me? 168cm, 51kg"
+   },
+   {
+    "from": "staff",
+    "text": "Roughly chest berapa ya?"
+   },
+   {
+    "from": "customer",
+    "text": "Around 86cm kot"
+   },
+   {
+    "from": "staff",
+    "text": "Then S for you. Your chest and weight are right in our S range; you're on the tall side, but for a snug base layer we go with the smaller size. Our thermals are deliberately close-fitting, they should touch the skin."
+   },
+   {
+    "from": "customer",
+    "text": "Ok thanks Joanne. I rasa satu top cukup la for 5 days, so I ambil Warm black S + neck warmer je. Dah order in the app."
+   },
+   {
+    "from": "staff",
+    "text": "Received, thank you Amirah! Will pack tomorrow 😊 Enjoy Tokyo with the kids!"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0313",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "layer duo blh jd extra warm dua2 x. g seoul 11 nov. size L"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Izzati, Joanne here, maaf malam baru balas 🙏 Boleh. Order Layer Duo L macam biasa, tulis dalam notes 'Extra + Extra'. Beza harga RM42 (Warm→Extra RM16 + Light→Extra RM26), bayar asing guna link ni: [payment link: Kabus Travel Wear, RM42.00]\nSeoul ikut guide kami memang Extra Warm (lebih kurang -8 to 3°C Dis–Jan), pakai dengan jaket ya."
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 30,
+    "text": "dah order & bayar link. notes tu sy tersilap tulis 'Warm + Extra' 🙈 nk extra dua2 ye"
+   },
+   {
+    "from": "staff",
+    "text": "Takpe, RM42 dah masuk, kami pack Extra + Extra 👍 Pos esok."
+   }
+  ]
+ },
+ {
+  "id": "winter-t0314",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Good evening. For the Legs Warm Set, can the leggings be the stirrup type instead of footed? My wife saw a travel creator wearing the stirrup ones and now she only wants those 😅 Size L for her."
+   },
+   {
+    "from": "customer",
+    "text": "Also for the Thermal Duo, which size for me? 163cm, 49kg, chest about 85cm. First time going somewhere cold, Kyoto on the 11th."
+   },
+   {
+    "from": "staff",
+    "text": "Good evening Kah Wai, Joanne here, only saw this now, sorry 🙏 Yes can. Stirrup is the same price as footed, no extra. Order the Legs Warm Set in L and write 'stirrup' in the order notes, we'll follow your note when packing, as long as stock is there. The strap goes under the arch so they don't ride up; wear socks over the strap."
+   },
+   {
+    "from": "staff",
+    "text": "For you, S. 85cm chest and 49kg are right in the middle of our S. The tops are meant to hug the body, that's what keeps the warm air in, so no need to size up. For Kyoto, Warm is what our guide suggests, so the Duo is a good fit."
+   },
+   {
+    "from": "customer",
+    "text": "Great, thanks. I'll get the leggings set first, the Duo maybe next payday haha"
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 15,
+    "text": "Ordered, put it in the notes."
+   },
+   {
+    "from": "staff",
+    "text": "Thank you! Will pack it in the morning. Enjoy Kyoto, the autumn colours should still be around 🍁 – Joanne"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0315",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "if i order now can reach before my flight or not?? osaka wed 4 nov 😭 means tmr already. totally forgot abt thermals, so scared i freeze there"
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 3,
+    "text": "i stay kepong"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Atikah, so sorry, only saw this now, our chat closes at 7pm 🙏 For a Wed 4 Nov flight it was already too late by last night: same-day express needs payment by 3pm (RM25 to Kepong), and standard paid last night would only go out today and usually reach Kepong Thu 5–Sat 7 Nov. So it wouldn't have reached before your flight, sorry ya."
+   },
+   {
+    "from": "customer",
+    "text": "ya im at klia already lol 🥲 but my husband flying sat to join me. if i order now send to house, can reach before he go?"
+   },
+   {
+    "from": "staff",
+    "text": "If paid before 2pm today it goes out today; Kepong is usually 1–3 working days after dispatch, so around Thu–Sat. Not guaranteed though, Sat would be tight. He can also self-pickup for free at our Puchong showroom, Mon–Sat 11am–7pm, if that's easier."
+   },
+   {
+    "from": "customer",
+    "text": "aiya he work in town no time go puchong. ok i risk it la standard, free shipping some more. ordered head to toe set, XS top S leggings"
+   },
+   {
+    "from": "staff",
+    "text": "Received 😊 Going out this afternoon, fingers crossed it reaches before Saturday. Have a good trip, Atikah 🙏"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0316",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hi"
+   },
+   {
+    "from": "customer",
+    "text": "saw ur thermal top in someone's hokkaido trip post"
+   },
+   {
+    "from": "customer",
+    "text": "got wool or not? my skin very sensitive, wool sure itchy one"
+   },
+   {
+    "from": "staff",
+    "text": "Hi! Sorry for the late reply, only saw this this morning 🙏 Depends on the grade: Light and Warm have no wool at all (brushed polyester + spandex). Extra Warm has 20% merino wool (with 70% polyester, 10% spandex). Merino is softer than normal wool, but on sensitive skin it may feel slightly itchy at first; it usually softens after a few washes. Where are you heading? I can suggest a grade."
+   },
+   {
+    "from": "customer",
+    "text": "hokkaido. jan"
+   },
+   {
+    "from": "staff",
+    "text": "For Sapporo our guide suggests Extra Warm (around -8 to 0°C) with a down jacket on top. If the itch really worries you, Warm has no wool, but then you'd need more layers over it. Wash cold, inside out, no tumble dry, and the merino gets softer over time."
+   },
+   {
+    "from": "customer",
+    "text": "ok extra la. cold more scary than itchy haha"
+   },
+   {
+    "from": "customer",
+    "text": "socks also wool ah"
+   },
+   {
+    "from": "staff",
+    "text": "Yes, the thermal socks are a 40% merino blend. Hand warmers no wool lah 😄"
+   },
+   {
+    "from": "customer",
+    "text": "ok. ordered extra S black, 2 socks black, 1 hand warmer"
+   },
+   {
+    "from": "staff",
+    "text": "Received, thanks Yee Ling! Btw for the hand warmers on the plane, airline rules differ, so please check with your airline before flying ya."
+   }
+  ]
+ },
+ {
+  "id": "winter-t0317",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "seoul on the 20th with my gf. she wants the legs warm set but minus the foot part, gonna wear her ankle boots with her own socks. possible? L size. reply fast pls 🙏"
+   },
+   {
+    "from": "staff",
+    "text": "Morning Eric, sorry ya, we only start replying at 10 🙏 Possible! Footless costs the same as the footed one, so no extra. Just get the set in size L from this link and key in 'footless' under order notes, we'll pack the footless one for her as long as stock is there.\nhttps://kabus.example/products/legs-warm-set"
+   },
+   {
+    "from": "customer",
+    "text": "settled. beige L, notes say pls change to footless. cheers!",
+    "gap_minutes": 140
+   }
+  ]
+ },
+ {
+  "id": "winter-t0318",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Salam. Thermal Duo ni boleh 1 grey 1 black? Black untuk I, grey untuk wife. Couple sikit masa jalan-jalan nanti hehe"
+   },
+   {
+    "from": "customer",
+    "text": "Oh and Legs Warm Set untuk wife size apa? Dia 166cm, 49kg"
+   },
+   {
+    "from": "staff",
+    "text": "Waalaikumsalam Hafiz! Maaf lambat, kami online pukul 10 🙏 Warna boleh: order Duo, tulis '1 grey 1 black' dalam order notes, kami pack ikut stok, harga sama RM89. Tapi note ya, Duo tu satu size untuk dua-dua top."
+   },
+   {
+    "from": "staff",
+    "text": "Untuk leggings wife: 49kg & 166cm, size M. Tapi dia tinggi sikit dari range M (155–165cm), so better ambil footless atau stirrup, kalau footed nanti tapak dia tarik kat tumit. Set tu footed by default, so tulis 'footless' atau 'stirrup' dalam notes, no extra charge."
+   },
+   {
+    "from": "customer",
+    "text": "Ohh satu size je ke. I XL, wife S kot. Takpe la, Duo tu I ambil grey dua-dua for myself, satu pakai satu basuh. Leggings nanti I tanya wife dulu nak style mana"
+   },
+   {
+    "from": "customer",
+    "gap_minutes": 95,
+    "text": "Dah order Duo XL, grey je"
+   },
+   {
+    "from": "staff",
+    "text": "Terima kasih Hafiz! Pos hari ni 😊"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0319",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hello boss, you all got sell snow boots? Need for me, my husband and 2 kids. Going Tokyo 26 Nov, one day plan to go up Fuji area to see snow"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Mei Yee! Sorry ya, we don't sell snow boots, and we don't have kids' sizes either. We only carry adult thermals, leggings, socks, fleece, down jackets and small accessories."
+   },
+   {
+    "from": "customer",
+    "text": "Aiya, ok. Kids' stuff also cannot. Never mind, I go find boots somewhere else first, paiseh ah"
+   },
+   {
+    "from": "staff",
+    "text": "No paiseh 😊 Have a great family trip!"
+   }
+  ]
+ },
+ {
+  "id": "winter-t0320",
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Hi! Esok (Khamis) sy fly London, pastu 17hb ke Zurich dgn adik ❄️ Layer Duo tu blh tukar jd Extra Warm dua2 x? Kalau order skrg sempat smpai x? Sy kat Kajang"
+   },
+   {
+    "from": "staff",
+    "text": "Hi Athirah! Boleh: order Layer Duo, tulis 'Extra + Extra' dalam notes, lepas tu sy WhatsApp link bayar beza RM42 (Warm→Extra RM16 + Light→Extra RM26). Zurich ikut guide kami Extra Warm (lebih kurang -2 to 4°C).\n\nPasal sampai: pos biasa kalau bayar sekarang keluar hari ni, biasanya sampai Kajang Khamis 5–Sabtu 7 Nov, so tak sempat untuk flight esok. Kalau nak sempat: same-day express hari ni kalau bayar sebelum 3pm (RM25 ke Kajang), atau self-pickup percuma kat showroom Puchong, 11am–7pm."
+   },
+   {
+    "from": "customer",
+    "text": "Alamak kena order, tulis notes, bayar link lain, tambah express lagi 😅 Leceh la, sy nk packing lg ni. Takpe la sy pakai baju sejuk yg ada je. Tq!"
+   }
+  ]
+ }
+]

@@ -1,0 +1,91 @@
+{
+  "id": "exp_001",
+  "proposal": {
+    "id": "prop_001",
+    "diagnosisId": "diag_001",
+    "hypothesis": "Buyers want to choose the colour of each top in the Thermal Duo; a colour option lets them buy without asking.",
+    "patches": [
+      {
+        "id": "patch_001",
+        "type": "add_option_group",
+        "target": "product:B01",
+        "payload": {
+          "id": "colour",
+          "label": "Colour of each top",
+          "type": "slots",
+          "count": 2,
+          "required": false,
+          "default": [
+            "grey",
+            "grey"
+          ],
+          "values": [
+            {
+              "id": "grey",
+              "label": "Heather grey",
+              "surcharge": 0
+            },
+            {
+              "id": "beige",
+              "label": "Beige",
+              "surcharge": 0
+            },
+            {
+              "id": "navy",
+              "label": "Navy",
+              "surcharge": 0
+            }
+          ]
+        },
+        "sourceRefs": [
+          "catalog:B01.page.option_groups.size"
+        ]
+      }
+    ],
+    "createdAt": "2026-11-05T09:00:00+08:00"
+  },
+  "controlVersionId": "v0",
+  "status": "promoted",
+  "sessionsPerArm": 300,
+  "seed": 42,
+  "startedAt": "2026-11-05T09:05:00+08:00",
+  "finishedAt": "2026-11-05T09:06:00+08:00",
+  "result": {
+    "a": {
+      "arm": "A",
+      "sessions": 300,
+      "views": 300,
+      "clicks": 180,
+      "addToCarts": 60,
+      "buys": 36,
+      "revenue": 3204,
+      "ctr": 0.6,
+      "cvr": 0.12,
+      "aov": 89,
+      "questionsAsked": 9
+    },
+    "b": {
+      "arm": "B",
+      "sessions": 300,
+      "views": 300,
+      "clicks": 186,
+      "addToCarts": 78,
+      "buys": 51,
+      "revenue": 4539,
+      "ctr": 0.62,
+      "cvr": 0.17,
+      "aov": 89,
+      "questionsAsked": 3
+    },
+    "metric": "cvr",
+    "lift": 0.4167,
+    "pBetter": 0.96,
+    "pValue": 0.078
+  },
+  "decision": {
+    "outcome": "promote",
+    "reasons": [
+      "P(B beats A on CVR) = 0.96 >= 0.95"
+    ]
+  }
+}

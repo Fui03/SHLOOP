@@ -1,0 +1,32 @@
+{
+  "pack": "clothing",
+  "description": "Clothing blocked: banned fit and fabric claims.",
+  "patches": [
+    {
+      "id": "cS3",
+      "type": "update_content",
+      "target": "product:C01",
+      "payload": {
+        "field": "description",
+        "value": "True to size and not see-through in any colour."
+      },
+      "sourceRefs": [
+        "catalog:C01.attributes"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "fail",
+    "violations": [
+      {
+        "rule": "claims.fit_and_fabric.banned_phrases",
+        "phrase": "true to size"
+      },
+      {
+        "rule": "claims.fit_and_fabric.banned_phrases",
+        "phrase": "not see through"
+      }
+    ],
+    "note": "Also false: the white shirt is slightly sheer."
+  }
+}

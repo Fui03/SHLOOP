@@ -1,0 +1,29 @@
+{
+  "store_id": "winter",
+  "window": {"start": "2026-10-19", "end": "2026-11-29", "timezone": "Asia/Kuala_Lumpur", "note": "Six weeks, Monday to Sunday. Malaysian school holidays start right after the window (Group B states incl. Selangor: 5–31 Dec 2026; Group A: 4–31 Dec), so late November is the last-minute rush before year-end trips."},
+  "weeks": [
+    {"week": 1, "start": "2026-10-19", "end": "2026-10-25", "theme": "Steady autumn trade: Japan autumn-leaf and Korea trips; Thermal Duo is the bestseller. Payday Sun 25 Oct."},
+    {"week": 2, "start": "2026-10-26", "end": "2026-11-01", "theme": "Post-payday orders; the first customers back from early-October trips start sending feedback and reviews."},
+    {"week": 3, "start": "2026-11-02", "end": "2026-11-08", "theme": "A travel creator's reel about the Layer Duo (Wed 4 Nov) brings a wave of new buyers planning colder trips. Beige thermal tops sell out in M and L (Fri 6 Nov). Deepavali Sun 8 Nov."},
+    {"week": 4, "start": "2026-11-09", "end": "2026-11-15", "theme": "Deepavali break (no dispatch 8–9 Nov), then the 11.11 sale (11–13 Nov): biggest days so far, courier backlog afterwards. Sunday chat hours start 15 Nov."},
+    {"week": 5, "start": "2026-11-16", "end": "2026-11-22", "theme": "Families booking year-end trips: questions about kids' sizes, delivery before flights, and whether things will arrive in time."},
+    {"week": 6, "start": "2026-11-23", "end": "2026-11-29", "theme": "Payday Wed 25 Nov and Black Friday (27–30 Nov, 15% off bundles): peak week. Last safe week to order for flights on 5–6 Dec."}
+  ],
+  "events": [
+    {"date": "2026-10-25", "type": "payday", "title": "Month-end payday (Sunday)"},
+    {"date": "2026-11-04", "type": "social", "title": "Travel creator posts a reel featuring the Layer Duo", "note": "Posted at about 8pm; the reel says 'Layer Duo is all you need for Japan'. Website traffic to B03 roughly triples for a week."},
+    {"date": "2026-11-06", "type": "stock", "title": "Beige Thermal Crew Top (W01) sells out in M and L", "note": "Restock expected 10 Dec."},
+    {"date": "2026-11-08", "type": "holiday", "title": "Deepavali (Sun); Mon 9 Nov is a public holiday in lieu", "note": "No dispatch or chats 8–9 Nov (POL-DEEPAVALI-2026)."},
+    {"date": "2026-11-11", "type": "promo", "title": "11.11 Sale starts (11–13 Nov, code KABUS11)"},
+    {"date": "2026-11-14", "type": "operations", "title": "Courier backlog after 11.11", "note": "Deliveries 1–2 days slower than usual until about 20 Nov."},
+    {"date": "2026-11-15", "type": "operations", "title": "Sunday chat hours start (12pm–5pm, until 31 Dec)"},
+    {"date": "2026-11-20", "type": "stock", "title": "Olive Packable Down Jacket (W14) sells out in S"},
+    {"date": "2026-11-25", "type": "payday", "title": "Month-end payday (Wednesday)"},
+    {"date": "2026-11-27", "type": "promo", "title": "Black Friday starts (27–30 Nov, 15% off bundles, automatic)"},
+    {"date": "2026-12-04", "type": "school_holiday", "title": "School holidays start (Group A 4 Dec; Group B incl. Selangor and KL 5 Dec)", "note": "After the window; drives the late-November rush."}
+  ],
+  "known_upcoming": [
+    "Ultra Warm grade (W01) restock expected 15 Jan 2027.",
+    "Kids' thermals: not sold; the owner has talked about a kids' range 'maybe next year' but nothing is planned or announced."
+  ]
+}

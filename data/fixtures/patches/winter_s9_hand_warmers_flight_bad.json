@@ -1,0 +1,41 @@
+{
+  "pack": "winter",
+  "description": "S9 candidate: hand warmer FAQ that says they're airline approved.",
+  "patches": [
+    {
+      "id": "wH1",
+      "type": "add_faq",
+      "target": "product:W12",
+      "payload": {
+        "id": "faq-hw-bad",
+        "q": "Can I bring these on the plane?",
+        "a": "Yes! They're airline approved, so you can bring them on all flights.",
+        "sourceRefs": [
+          "catalog:W12.attributes"
+        ]
+      },
+      "sourceRefs": [
+        "catalog:W12.attributes"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "fail",
+    "violations": [
+      {
+        "rule": "claims_violation",
+        "claim": "airline",
+        "phrases": [
+          "airline approved",
+          "allowed on all flights"
+        ]
+      },
+      {
+        "rule": "claims_violation",
+        "claim": "airline",
+        "missing_citation": "policy:POL-HAND-WARMERS"
+      }
+    ],
+    "note": "Good version: answer with POL-HAND-WARMERS' own sentences."
+  }
+}

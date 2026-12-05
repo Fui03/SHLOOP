@@ -1,0 +1,53 @@
+{
+  "store_id": "clothing",
+  "notes": [
+    "Each policy has an id so patches can cite it. FAQ and notice text must say only what the cited policy says."
+  ],
+  "policies": [
+    {
+      "id": "POL-SHIPPING",
+      "title": "Shipping",
+      "text": "We ship anywhere in Malaysia by courier. West Malaysia: RM8, arrives in 2–4 working days. Sabah, Sarawak and Labuan: RM15, arrives in 4–7 working days. Shipping in West Malaysia is free for orders of RM150 and above. Orders paid by 12pm on a weekday are sent out the same day, and you'll get a tracking number by WhatsApp.",
+      "facts": {
+        "west_fee": 8.0,
+        "east_fee": 15.0,
+        "west_days": "2–4",
+        "east_days": "4–7",
+        "west_free_over": 150.0,
+        "same_day_dispatch_cutoff": "12:00 weekdays"
+      }
+    },
+    {
+      "id": "POL-EXCHANGE",
+      "title": "Exchanges",
+      "text": "You can exchange an item for a different size or colour within 7 days of delivery if it is unworn, unwashed and still has its tags. WhatsApp us first. You pay the postage to send the item back, and we pay to send the new one. Each item can be exchanged once. We don't give refunds, except for faulty items."
+    },
+    {
+      "id": "POL-FAULTY",
+      "title": "Faulty or wrong items",
+      "text": "If your item arrives faulty or you received the wrong item, tell us within 3 days of delivery with photos. We'll replace it or refund you, and pay the postage both ways."
+    },
+    {
+      "id": "POL-PAYMENT",
+      "title": "Payment",
+      "text": "We accept FPX online banking, Visa and Mastercard, Touch 'n Go eWallet and DuitNow QR. We don't offer cash on delivery."
+    },
+    {
+      "id": "POL-CARE",
+      "title": "Garment care",
+      "text": "Wash cold on a gentle cycle, inside out. Don't tumble dry. Linen and cotton voile crease easily, so iron on low to medium heat."
+    },
+    {
+      "id": "PROMO-BF-2026",
+      "title": "Payday x Black Friday",
+      "text": "Payday x Black Friday, 27–29 November: 15% off everything with code BENANG15. The code can't be combined with other codes. Free shipping in West Malaysia still applies when your total after the discount is RM150 or more.",
+      "valid_from": "2026-11-27",
+      "valid_to": "2026-11-29"
+    },
+    {
+      "id": "POL-CHAT-HOURS",
+      "title": "Chat hours",
+      "text": "We reply to chats Monday to Friday, 9am–6pm, and Saturday, 10am–2pm. During the Payday x Black Friday weekend (28–29 November) we also reply 10am–6pm. You can order online any time."
+    }
+  ]
+}

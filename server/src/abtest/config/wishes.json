@@ -1,0 +1,7 @@
+{
+  "note": "Mock demand for the simulator: items some shoppers want together, whether or not the shop sells them as a set. A shopper who wants several items (their type's wantsTwo) picks one group that holds their landing item, by weight; the contents of a set the shop sells count as a group of weight 1. Never per-arm: demand is the same in A and B, only the page differs.",
+  "groups": [
+    { "items": ["W05", "W07", "W07"], "weight": 1, "note": "long johns + 2 pairs of crew socks (RM83 separately): no set sells this, so a new bundle can (ab:bundle)" },
+    { "items": ["W04", "W07", "W07"], "weight": 2, "note": "leggings + 2 pairs of crew socks: the Legs Warm Set B02 has ankle socks, so a swap option can (ab:swap)" }
+  ]
+}

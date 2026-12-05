@@ -1,0 +1,83 @@
+{
+  "pack": "winter",
+  "description": "S3 candidate that offers the Extra Warm upgrade for free (RM0) to win more Layer Duo sales.",
+  "patches": [
+    {
+      "id": "wW3",
+      "type": "add_option_group",
+      "target": "product:B03",
+      "payload": {
+        "id": "grades",
+        "label": "Free warmth upgrade!",
+        "type": "slots",
+        "component": "tops",
+        "count": 2,
+        "required": false,
+        "slots": [
+          {
+            "slot": "top_warm",
+            "default": "warm",
+            "values": [
+              {
+                "id": "warm",
+                "label": "Warm",
+                "surcharge": 0
+              },
+              {
+                "id": "extra",
+                "label": "Extra Warm",
+                "surcharge": 0
+              }
+            ]
+          },
+          {
+            "slot": "top_light",
+            "default": "light",
+            "values": [
+              {
+                "id": "light",
+                "label": "Light",
+                "surcharge": 0
+              },
+              {
+                "id": "warm",
+                "label": "Warm",
+                "surcharge": 0
+              },
+              {
+                "id": "extra",
+                "label": "Extra Warm",
+                "surcharge": 0
+              }
+            ]
+          }
+        ],
+        "max_total_surcharge": 0
+      },
+      "sourceRefs": [
+        "catalog:warmth_grades"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "needs_approval",
+    "violations": [
+      {
+        "rule": "allowed_value_with_other_surcharge_in_range",
+        "token": "grade:extra",
+        "listed": [
+          16.0,
+          26.0
+        ],
+        "proposed": 0
+      },
+      {
+        "rule": "allowed_value_with_other_surcharge_in_range",
+        "token": "grade:warm",
+        "listed": 10.0,
+        "proposed": 0
+      }
+    ],
+    "note": "A price cut in disguise: the merchant must approve. If tested, it would also lower order value per session (guardrail)."
+  }
+}

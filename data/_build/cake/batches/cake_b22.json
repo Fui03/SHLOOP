@@ -1,0 +1,2019 @@
+[
+ {
+  "id": "cake-t0946",
+  "pack": "cake",
+  "started_at": "2026-11-15T20:27:41+08:00",
+  "weekday": "Sun",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Mummy Hui",
+  "customer_gender": "f",
+  "customer_area": "Petaling Jaya",
+  "language_style": "manglish",
+  "staff": "Jess",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 13,
+  "length": "long",
+  "tone": "matter-of-fact",
+  "opening": "jumps straight into the question",
+  "typos": "light",
+  "brief": "Wants the Signature Slice Box with Chocolate Fudge → Burnt Basque Cheesecake (reason to paraphrase: my best friend doesn't eat chocolate).",
+  "hook": {
+   "for": "my best friend",
+   "occasion": "housewarming",
+   "detail": "wants it to look nice for photos"
+  },
+  "secondary": null,
+  "outcome": "ordered_default",
+  "outcome_reason": "gave_up_on_swap",
+  "details": {
+   "swaps": [
+    {
+     "from": "chocolate_fudge",
+     "to": "burnt_cheesecake",
+     "count": 1
+    }
+   ],
+   "verb_hint": "replace"
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "placed_at": "2026-11-15T21:12:17+08:00",
+   "items": [
+    "1 x Signature Slice Box (6 slices)"
+   ],
+   "total_myr": 72.0,
+   "status": "completed",
+   "fulfilment": "delivery on 2026-11-17 (Tue), slot 14:00-17:00, to Petaling Jaya (zone A, delivery fee RM10.00)"
+  }
+ },
+ {
+  "id": "cake-t0947",
+  "pack": "cake",
+  "started_at": "2026-11-15T20:52:24+08:00",
+  "weekday": "Sun",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "website_whatsapp_button",
+   "product_id": "P01",
+   "page": "/products/signature-slice-box"
+  },
+  "prefill_message": "Hi Kek Kita! I'd like to ask about: Signature Slice Box (6 slices) https://kekkita.example/products/signature-slice-box",
+  "customer_display_name": "Jason",
+  "customer_gender": "m",
+  "customer_area": "Klang town",
+  "language_style": "bm_english_mix",
+  "staff": "Lina (owner)",
+  "after_hours": true,
+  "away_message_sent": false,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 881,
+  "length": "medium",
+  "tone": "slightly impatient",
+  "opening": "jumps straight into the question",
+  "typos": "light",
+  "brief": "Asks whether they can choose their own flavours in the Signature Slice Box (no specific swap at first). After staff explain, settles on Red Velvet → Matcha Azuki.",
+  "hook": {
+   "for": "my futsal kakis",
+   "occasion": "small kenduri at home",
+   "detail": "picking up on the way home from work"
+  },
+  "secondary": {
+   "brief": "Asks how many people a 7-inch Burnt Basque Cheesecake can feed."
+  },
+  "outcome": "no_order",
+  "outcome_reason": "swap_process_troublesome",
+  "details": {
+   "swaps": [
+    {
+     "from": "red_velvet",
+     "to": "matcha_azuki",
+     "count": 1
+    }
+   ],
+   "verb_hint": "customise"
+  },
+  "order": null
+ },
+ {
+  "id": "cake-t0948",
+  "pack": "cake",
+  "started_at": "2026-11-15T21:41:33+08:00",
+  "weekday": "Sun",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "website_whatsapp_button",
+   "product_id": "P01",
+   "page": "/products/signature-slice-box"
+  },
+  "prefill_message": "Hi Kek Kita! I'd like to ask about: Signature Slice Box (6 slices) https://kekkita.example/products/signature-slice-box",
+  "customer_display_name": "Faiz",
+  "customer_gender": "m",
+  "customer_area": "Mont Kiara",
+  "language_style": "manglish",
+  "staff": "Lina (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 814,
+  "length": "short",
+  "tone": "matter-of-fact",
+  "opening": "starts with 'Hi sis' or 'Hi dear'",
+  "typos": "none",
+  "brief": "Asks which of the products are halal.",
+  "hook": {
+   "for": "the office team",
+   "occasion": "first day at a new job",
+   "detail": "the venue is a condo function room"
+  },
+  "secondary": null,
+  "outcome": "ordered",
+  "outcome_reason": "reassured",
+  "details": {
+   "staff_variant": "correct"
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "placed_at": "2026-11-16T11:50:00+08:00",
+   "items": [
+    "1 x Signature Slice Box (6 slices)"
+   ],
+   "total_myr": 72.0,
+   "status": "completed",
+   "fulfilment": "delivery on 2026-11-19 (Thu), slot 14:00-17:00, to Mont Kiara (zone A, delivery fee RM10.00)"
+  }
+ },
+ {
+  "id": "cake-t0949",
+  "pack": "cake",
+  "started_at": "2026-11-15T21:43:05+08:00",
+  "weekday": "Sun",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Karthik Krishnan",
+  "customer_gender": "m",
+  "customer_area": "Bandar Utama",
+  "language_style": "manglish",
+  "staff": "Lina (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 803,
+  "length": "long",
+  "tone": "casual",
+  "opening": "starts with 'Good morning/afternoon/evening'",
+  "typos": "light",
+  "brief": "Wants the Signature Slice Box with Matcha Azuki → Burnt Basque Cheesecake (reason to paraphrase: my son's class doesn't like red bean).",
+  "hook": {
+   "for": "my son's class",
+   "occasion": "movie night",
+   "detail": "wants it to look nice for photos"
+  },
+  "secondary": {
+   "brief": "Also asks whether they deliver to Bandar Utama and the fee."
+  },
+  "outcome": "undecided",
+  "outcome_reason": "will_think",
+  "details": {
+   "swaps": [
+    {
+     "from": "matcha_azuki",
+     "to": "burnt_cheesecake",
+     "count": 1
+    }
+   ],
+   "verb_hint": "mix and match"
+  },
+  "order": null
+ },
+ {
+  "id": "cake-t0950",
+  "pack": "cake",
+  "started_at": "2026-11-15T22:05:15+08:00",
+  "weekday": "Sun",
+  "channel": "web_chat",
+  "entry_point": {
+   "source": "website_chat_widget",
+   "page": "/products/burnt-basque-cheesecake",
+   "product_id": "P03"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Amma Yamini",
+  "customer_gender": "f",
+  "customer_area": "Ampang",
+  "language_style": "manglish",
+  "staff": "Lina (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 818,
+  "length": "short",
+  "tone": "excited",
+  "opening": "sends a few short bubbles in a row",
+  "typos": "light",
+  "brief": "Asks if Kek Kita delivers to Ampang and the delivery fee.",
+  "hook": {
+   "for": "my mum",
+   "occasion": "open house",
+   "detail": "budget is tight this month"
+  },
+  "secondary": null,
+  "outcome": "undecided",
+  "outcome_reason": "will_think",
+  "details": {
+   "area": "Ampang",
+   "zone": "B"
+  },
+  "order": null
+ },
+ {
+  "id": "cake-t0951",
+  "pack": "cake",
+  "started_at": "2026-11-15T22:18:11+08:00",
+  "weekday": "Sun",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Siti Aishah",
+  "customer_gender": "f",
+  "customer_area": "Bangsar",
+  "language_style": "bm_english_mix",
+  "staff": "Lina (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 790,
+  "length": "long",
+  "tone": "very brief",
+  "opening": "starts with 'Hello boss' or 'Hi admin'",
+  "typos": "light",
+  "brief": "Organising a party for a 5-year-old; one child has a nut allergy; asks which cakes contain nuts. Has seen the new pistachio cake and is worried about it.",
+  "hook": {
+   "for": "my boss",
+   "occasion": "balik kampung visit",
+   "detail": "elderly guests, so not too sweet"
+  },
+  "secondary": null,
+  "outcome": "undecided",
+  "outcome_reason": "will_check",
+  "details": {},
+  "order": null
+ },
+ {
+  "id": "cake-t0952",
+  "pack": "cake",
+  "started_at": "2026-11-15T22:19:07+08:00",
+  "weekday": "Sun",
+  "channel": "instagram",
+  "entry_point": {
+   "source": "instagram",
+   "via": "post comment → DM"
+  },
+  "prefill_message": null,
+  "customer_display_name": "@vivianngx",
+  "customer_gender": "f",
+  "customer_area": "Kelana Jaya",
+  "language_style": "english_casual",
+  "staff": "Lina (owner)",
+  "after_hours": true,
+  "away_message_sent": false,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 765,
+  "length": "medium",
+  "tone": "in a hurry",
+  "opening": "starts with 'Good morning/afternoon/evening'",
+  "typos": "heavy (shortforms, no punctuation)",
+  "brief": "Asks which cakes have no egg (a family member is allergic to egg).",
+  "hook": {
+   "for": "my in-laws",
+   "occasion": "promotion celebration",
+   "detail": "elderly guests, so not too sweet"
+  },
+  "secondary": null,
+  "outcome": "no_order",
+  "outcome_reason": "no_suitable_product",
+  "details": {},
+  "order": null
+ },
+ {
+  "id": "cake-t0953",
+  "pack": "cake",
+  "started_at": "2026-11-15T22:22:06+08:00",
+  "weekday": "Sun",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "chloe.s",
+  "customer_gender": "f",
+  "customer_area": "USJ",
+  "language_style": "english_casual",
+  "staff": "Lina (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 782,
+  "length": "medium",
+  "tone": "excited",
+  "opening": "jumps straight into the question",
+  "typos": "heavy (shortforms, no punctuation)",
+  "brief": "Wants the Signature Slice Box with Chocolate Fudge → Mango Passion Cheesecake (reason to paraphrase: my mother-in-law prefers cheesecake to chocolate).",
+  "hook": {
+   "for": "my mother-in-law",
+   "occasion": "small kenduri at home",
+   "detail": "budget is tight this month"
+  },
+  "secondary": {
+   "brief": "Asks if they can write a name or a message on a whole cake."
+  },
+  "outcome": "ordered_with_swap",
+  "outcome_reason": "staff_manual_swap",
+  "details": {
+   "swaps": [
+    {
+     "from": "chocolate_fudge",
+     "to": "mango_passion",
+     "count": 1
+    }
+   ],
+   "verb_hint": "pick"
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "placed_at": "2026-11-16T12:18:00+08:00",
+   "items": [
+    "1 x Signature Slice Box (6 slices) — slices packed: Mango Passion Cheesecake, Burnt Basque Cheesecake, Red Velvet, Pandan Gula Melaka, Matcha Azuki, Lotus Biscoff"
+   ],
+   "total_myr": 74.0,
+   "status": "completed",
+   "fulfilment": "delivery on 2026-11-18 (Wed), slot 11:00-14:00, to USJ (zone A, delivery fee RM10.00)",
+   "remarks": "choc → mango (discussed with Aina)",
+   "top_up": "RM2.00 swap top-up paid via payment link"
+  }
+ },
+ {
+  "id": "cake-t0954",
+  "pack": "cake",
+  "started_at": "2026-11-15T22:46:47+08:00",
+  "weekday": "Sun",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "website_whatsapp_button",
+   "product_id": "P01",
+   "page": "/products/signature-slice-box"
+  },
+  "prefill_message": "Hi Kek Kita! I'd like to ask about: Signature Slice Box (6 slices) https://kekkita.example/products/signature-slice-box",
+  "customer_display_name": "Shahirah",
+  "customer_gender": "f",
+  "customer_area": "Subang Jaya",
+  "language_style": "manglish",
+  "staff": "Lina (owner)",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "slow",
+  "first_reply_delay_min": 21,
+  "length": "medium",
+  "tone": "unsure / indecisive",
+  "opening": "starts with 'Hello'",
+  "typos": "heavy (shortforms, no punctuation)",
+  "brief": "Wants the Signature Slice Box with Chocolate Fudge → Mango Passion Cheesecake (reason to paraphrase: my cousins just had a chocolate cake last week).",
+  "hook": {
+   "for": "my cousins",
+   "occasion": "housewarming",
+   "detail": "party starts at 7pm"
+  },
+  "secondary": null,
+  "outcome": "no_order",
+  "outcome_reason": "swap_process_troublesome",
+  "details": {
+   "swaps": [
+    {
+     "from": "chocolate_fudge",
+     "to": "mango_passion",
+     "count": 1
+    }
+   ],
+   "verb_hint": "replace"
+  },
+  "order": null
+ },
+ {
+  "id": "cake-t0955",
+  "pack": "cake",
+  "started_at": "2026-11-15T23:04:59+08:00",
+  "weekday": "Sun",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "website_whatsapp_button",
+   "product_id": "P10",
+   "page": "/products/kek-lapis-prune"
+  },
+  "prefill_message": "Hi Kek Kita! I'd like to ask about: Kek Lapis Prune https://kekkita.example/products/kek-lapis-prune",
+  "customer_display_name": "Izzati 🌙",
+  "customer_gender": "f",
+  "customer_area": "Petaling Jaya",
+  "language_style": "bm_english_mix",
+  "staff": "Lina (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 753,
+  "length": "medium",
+  "tone": "polite",
+  "opening": "starts with 'Hello'",
+  "typos": "light",
+  "brief": "Asks how long the kek lapis lasts and whether it needs the fridge.",
+  "hook": {
+   "for": "my best friend's baby shower",
+   "occasion": "visiting a friend who just gave birth",
+   "detail": "it's a surprise, so delivery to the office"
+  },
+  "secondary": {
+   "brief": "Asks if they can pay with Touch 'n Go eWallet."
+  },
+  "outcome": "n_a",
+  "outcome_reason": "info_only",
+  "details": {},
+  "order": null
+ },
+ {
+  "id": "cake-t0956",
+  "pack": "cake",
+  "started_at": "2026-11-15T23:11:17+08:00",
+  "weekday": "Sun",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Luqman Hamid",
+  "customer_gender": "m",
+  "customer_area": "Petaling Jaya",
+  "language_style": "english_casual",
+  "staff": "Lina (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 749,
+  "length": "long",
+  "tone": "friendly with emojis",
+  "opening": "starts with 'Salam' or 'Assalamualaikum'",
+  "typos": "light",
+  "brief": "Wants the Signature Slice Box with Matcha Azuki → Red Velvet (reason to paraphrase: my aunt doesn't like red bean).",
+  "hook": {
+   "for": "my aunt",
+   "occasion": "promotion celebration",
+   "detail": "budget is tight this month"
+  },
+  "secondary": null,
+  "outcome": "no_order",
+  "outcome_reason": "swap_process_troublesome",
+  "details": {
+   "swaps": [
+    {
+     "from": "matcha_azuki",
+     "to": "red_velvet",
+     "count": 1
+    }
+   ],
+   "verb_hint": "switch"
+  },
+  "order": null
+ },
+ {
+  "id": "cake-t0957",
+  "pack": "cake",
+  "started_at": "2026-11-15T23:18:00+08:00",
+  "weekday": "Sun",
+  "channel": "web_chat",
+  "entry_point": {
+   "source": "website_chat_widget",
+   "page": "/products/signature-slice-box",
+   "product_id": "P01"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Aqil",
+  "customer_gender": "m",
+  "customer_area": "Mont Kiara",
+  "language_style": "manglish",
+  "staff": "Lina (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 737,
+  "length": "medium",
+  "tone": "polite",
+  "opening": "starts with 'Hi'",
+  "typos": "light",
+  "brief": "Wants the Signature Slice Box with Matcha Azuki → Mango Passion Cheesecake (reason to paraphrase: my sister doesn't like red bean).",
+  "hook": {
+   "for": "my sister",
+   "occasion": "engagement",
+   "detail": "needs it before 3pm"
+  },
+  "secondary": null,
+  "outcome": "no_order",
+  "outcome_reason": "swap_process_troublesome",
+  "details": {
+   "swaps": [
+    {
+     "from": "matcha_azuki",
+     "to": "mango_passion",
+     "count": 1
+    }
+   ],
+   "verb_hint": "change"
+  },
+  "order": null
+ },
+ {
+  "id": "cake-t0958",
+  "pack": "cake",
+  "started_at": "2026-11-15T23:51:16+08:00",
+  "weekday": "Sun",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Faiz Z.",
+  "customer_gender": "m",
+  "customer_area": "Bangsar",
+  "language_style": "bm_english_mix",
+  "staff": "Lina (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 674,
+  "length": "short",
+  "tone": "matter-of-fact",
+  "opening": "starts with 'Salam' or 'Assalamualaikum'",
+  "typos": "light",
+  "brief": "Wants the Signature Slice Box with Chocolate Fudge → anything else (settles on Mango Passion Cheesecake) (reason to paraphrase: wants something fruity for my wife).",
+  "hook": {
+   "for": "my wife",
+   "occasion": "birthday",
+   "detail": "doesn't want anything too heavy after a big lunch"
+  },
+  "secondary": null,
+  "outcome": "ordered_with_swap",
+  "outcome_reason": "staff_manual_swap",
+  "details": {
+   "swaps": [
+    {
+     "from": "chocolate_fudge",
+     "to": "mango_passion",
+     "count": 1,
+     "to_requested": "any other flavour"
+    }
+   ],
+   "verb_hint": "tukar"
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "placed_at": "2026-11-16T11:49:00+08:00",
+   "items": [
+    "1 x Signature Slice Box (6 slices) — slices packed: Mango Passion Cheesecake, Burnt Basque Cheesecake, Red Velvet, Pandan Gula Melaka, Matcha Azuki, Lotus Biscoff"
+   ],
+   "total_myr": 64.0,
+   "status": "completed",
+   "fulfilment": "self_pickup on 2026-11-19 (Thu) at the SS2 counter",
+   "remarks": "choc → mango, will pay the top-up",
+   "top_up": "RM2.00 swap top-up paid via payment link"
+  }
+ },
+ {
+  "id": "cake-t0959",
+  "pack": "cake",
+  "started_at": "2026-11-16T09:34:57+08:00",
+  "weekday": "Mon",
+  "channel": "instagram",
+  "entry_point": {
+   "source": "instagram",
+   "via": "post comment → DM"
+  },
+  "prefill_message": null,
+  "customer_display_name": "@fatin_rashid",
+  "customer_gender": "f",
+  "customer_area": "Sunway",
+  "language_style": "english_casual",
+  "staff": "Lina (owner)",
+  "after_hours": true,
+  "away_message_sent": false,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 90,
+  "length": "short",
+  "tone": "in a hurry",
+  "opening": "starts with 'Salam' or 'Assalamualaikum'",
+  "typos": "light",
+  "brief": "Asks whether they can choose their own flavours in the Signature Slice Box (no specific swap at first). After staff explain, settles on Red Velvet → Mango Passion Cheesecake.",
+  "hook": {
+   "for": "my in-laws",
+   "occasion": "potluck",
+   "detail": "needs it before 3pm"
+  },
+  "secondary": null,
+  "outcome": "ordered_with_swap",
+  "outcome_reason": "staff_manual_swap",
+  "details": {
+   "swaps": [
+    {
+     "from": "red_velvet",
+     "to": "mango_passion",
+     "count": 1
+    }
+   ],
+   "verb_hint": "swap"
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "placed_at": "2026-11-16T11:42:00+08:00",
+   "items": [
+    "1 x Signature Slice Box (6 slices) — slices packed: Chocolate Fudge, Burnt Basque Cheesecake, Mango Passion Cheesecake, Pandan Gula Melaka, Matcha Azuki, Lotus Biscoff"
+   ],
+   "total_myr": 74.0,
+   "status": "completed",
+   "fulfilment": "delivery on 2026-11-18 (Wed), slot 14:00-17:00, to Sunway (zone A, delivery fee RM10.00)",
+   "remarks": "Can change red velvet → mango? Thanks!",
+   "top_up": "RM2.00 swap top-up paid via payment link"
+  }
+ },
+ {
+  "id": "cake-t0960",
+  "pack": "cake",
+  "started_at": "2026-11-16T10:40:54+08:00",
+  "weekday": "Mon",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Abah Firdaus",
+  "customer_gender": "m",
+  "customer_area": "Subang Jaya",
+  "language_style": "bm_english_mix",
+  "staff": "Lina (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 58,
+  "length": "long",
+  "tone": "friendly with emojis",
+  "opening": "sends a few short bubbles in a row",
+  "typos": "light",
+  "brief": "Already paid; plans changed, wants to cancel and get a refund.",
+  "hook": {
+   "for": "my team at work",
+   "occasion": "birthday",
+   "detail": "ordered before and loved it"
+  },
+  "secondary": null,
+  "outcome": "post_purchase",
+  "outcome_reason": "cancel_refund",
+  "details": {
+   "staff_variant": "B_no_cancel_after_payment"
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "placed_at": "2026-11-14T08:29:54+08:00",
+   "items": [
+    "4 x Single Slice (flavour: red_velvet)"
+   ],
+   "total_myr": 56.0,
+   "status": "completed",
+   "fulfilment": "delivery on 2026-11-17 (Tue), slot 11:00-14:00, to Subang Jaya (zone A, delivery fee RM10.00)",
+   "notes": "Customer asked to cancel; told there are no cancellations after payment."
+  }
+ },
+ {
+  "id": "cake-t0961",
+  "pack": "cake",
+  "started_at": "2026-11-16T11:50:31+08:00",
+  "weekday": "Mon",
+  "channel": "instagram",
+  "entry_point": {
+   "source": "instagram",
+   "via": "DM"
+  },
+  "prefill_message": null,
+  "customer_display_name": "@hidayah.hashim.my",
+  "customer_gender": "f",
+  "customer_area": "Sri Hartamas",
+  "language_style": "bm_casual",
+  "staff": "Lina (owner)",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 10,
+  "length": "short",
+  "tone": "unsure / indecisive",
+  "opening": "starts with 'hihi' or 'hii'",
+  "typos": "none",
+  "brief": "Asks for a gluten-free cake for a friend with coeliac disease.",
+  "hook": {
+   "for": "my church cell group",
+   "occasion": "engagement",
+   "detail": "budget is tight this month"
+  },
+  "secondary": null,
+  "outcome": "no_order",
+  "outcome_reason": "not_sold",
+  "details": {
+   "demand_item": "gluten_free"
+  },
+  "order": null
+ },
+ {
+  "id": "cake-t0962",
+  "pack": "cake",
+  "started_at": "2026-11-16T12:21:36+08:00",
+  "weekday": "Mon",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "nisha.s",
+  "customer_gender": "f",
+  "customer_area": "Petaling Jaya",
+  "language_style": "manglish",
+  "staff": "Lina (owner)",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "very_slow",
+  "first_reply_delay_min": 171,
+  "length": "medium",
+  "tone": "chatty",
+  "opening": "starts with 'Hi'",
+  "typos": "none",
+  "brief": "Already paid; wants to move the delivery date.",
+  "hook": {
+   "for": "my best friend's baby shower",
+   "occasion": "engagement",
+   "detail": "needs it by Saturday afternoon"
+  },
+  "secondary": null,
+  "outcome": "post_purchase",
+  "outcome_reason": "change_date",
+  "details": {
+   "staff_variant": "A_allow_if_2_days"
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "placed_at": "2026-11-15T11:59:36+08:00",
+   "items": [
+    "1 x Kek Lapis Prune"
+   ],
+   "total_myr": 68.0,
+   "status": "completed",
+   "fulfilment": "delivery on 2026-11-19 (Thu), slot 11:00-14:00, to Petaling Jaya (zone A, delivery fee RM10.00)"
+  }
+ },
+ {
+  "id": "cake-t0963",
+  "pack": "cake",
+  "started_at": "2026-11-16T12:25:47+08:00",
+  "weekday": "Mon",
+  "channel": "web_chat",
+  "entry_point": {
+   "source": "website_chat_widget",
+   "page": "/products/burnt-basque-cheesecake",
+   "product_id": "P03"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Faizal Aziz",
+  "customer_gender": "m",
+  "customer_area": "Petaling Jaya",
+  "language_style": "english_casual",
+  "staff": "Lina (owner)",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "slow",
+  "first_reply_delay_min": 67,
+  "length": "long",
+  "tone": "excited",
+  "opening": "sends a few short bubbles in a row",
+  "typos": "light",
+  "brief": "Asks how many people a 7-inch Burnt Basque Cheesecake can feed.",
+  "hook": {
+   "for": "my sister",
+   "occasion": "parents' 30th anniversary",
+   "detail": "wants it to look nice for photos"
+  },
+  "secondary": null,
+  "outcome": "ordered",
+  "outcome_reason": "size_clear",
+  "details": {},
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "placed_at": "2026-11-16T14:21:37+08:00",
+   "items": [
+    "1 x Burnt Basque Cheesecake (size: 7in)",
+    "1 x Chocolate Message Plaque"
+   ],
+   "total_myr": 136.0,
+   "status": "completed",
+   "fulfilment": "delivery on 2026-11-19 (Thu), slot 17:00-20:00, to Petaling Jaya (zone A, delivery fee RM10.00)"
+  }
+ },
+ {
+  "id": "cake-t0964",
+  "pack": "cake",
+  "started_at": "2026-11-16T12:37:05+08:00",
+  "weekday": "Mon",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Batrisyia Aziz",
+  "customer_gender": "f",
+  "customer_area": "Bangi",
+  "language_style": "manglish",
+  "staff": "Lina (owner)",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "slow",
+  "first_reply_delay_min": 38,
+  "length": "medium",
+  "tone": "very brief",
+  "opening": "jumps straight into the question",
+  "typos": "heavy (shortforms, no punctuation)",
+  "brief": "Lives in Bangi; asks if Kek Kita can deliver there and how much.",
+  "hook": {
+   "for": "my boss",
+   "occasion": "visiting a friend who just gave birth",
+   "detail": "the birthday person is turning 10"
+  },
+  "secondary": null,
+  "outcome": "no_order",
+  "outcome_reason": "out_of_zone",
+  "details": {
+   "area": "Bangi",
+   "zone": "out"
+  },
+  "order": null
+ },
+ {
+  "id": "cake-t0965",
+  "pack": "cake",
+  "started_at": "2026-11-16T13:33:57+08:00",
+  "weekday": "Mon",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "website_whatsapp_button",
+   "product_id": "P08",
+   "page": "/products/pistachio-kunafa-cake"
+  },
+  "prefill_message": "Hi Kek Kita! I'd like to ask about: Pistachio Kunafa Cake https://kekkita.example/products/pistachio-kunafa-cake",
+  "customer_display_name": "Khadijah 🐱",
+  "customer_gender": "f",
+  "customer_area": "Petaling Jaya",
+  "language_style": "english_casual",
+  "staff": "Lina (owner)",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "slow",
+  "first_reply_delay_min": 15,
+  "length": "medium",
+  "tone": "casual",
+  "opening": "starts with 'Hello boss' or 'Hi admin'",
+  "typos": "light",
+  "brief": "My in-laws has a peanut allergy; asks if the Pistachio Kunafa Cake has peanuts or is safe.",
+  "hook": {
+   "for": "my in-laws",
+   "occasion": "anniversary",
+   "detail": "doesn't want anything too heavy after a big lunch"
+  },
+  "secondary": null,
+  "outcome": "no_order",
+  "outcome_reason": "allergy_risk",
+  "details": {},
+  "order": null
+ },
+ {
+  "id": "cake-t0966",
+  "pack": "cake",
+  "started_at": "2026-11-16T13:52:22+08:00",
+  "weekday": "Mon",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Liyana",
+  "customer_gender": "f",
+  "customer_area": "Bangsar",
+  "language_style": "bm_casual",
+  "staff": "Lina (owner)",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "slow",
+  "first_reply_delay_min": 22,
+  "length": "long",
+  "tone": "excited",
+  "opening": "starts with 'Salam' or 'Assalamualaikum'",
+  "typos": "none",
+  "brief": "Wants the Signature Slice Box with Chocolate Fudge → Mango Passion Cheesecake, Matcha Azuki → Mango Passion Cheesecake (reason to paraphrase: wants something fruity for my best friend).",
+  "hook": {
+   "for": "my best friend",
+   "occasion": "baby's first birthday",
+   "detail": "ordered before and loved it"
+  },
+  "secondary": null,
+  "outcome": "ordered_with_swap",
+  "outcome_reason": "staff_manual_swap",
+  "details": {
+   "swaps": [
+    {
+     "from": "chocolate_fudge",
+     "to": "mango_passion",
+     "count": 1
+    },
+    {
+     "from": "matcha_azuki",
+     "to": "mango_passion",
+     "count": 1
+    }
+   ],
+   "verb_hint": "instead of"
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "placed_at": "2026-11-16T14:49:45+08:00",
+   "items": [
+    "1 x Signature Slice Box (6 slices) — slices packed: Mango Passion Cheesecake, Burnt Basque Cheesecake, Red Velvet, Pandan Gula Melaka, Mango Passion Cheesecake, Lotus Biscoff"
+   ],
+   "total_myr": 76.0,
+   "status": "completed",
+   "fulfilment": "delivery on 2026-11-18 (Wed), slot 17:00-20:00, to Bangsar (zone A, delivery fee RM10.00)",
+   "remarks": "Swap choc → mango, matcha → mango please",
+   "top_up": "RM4.00 swap top-up paid via payment link"
+  }
+ },
+ {
+  "id": "cake-t0967",
+  "pack": "cake",
+  "started_at": "2026-11-16T14:14:41+08:00",
+  "weekday": "Mon",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "website_whatsapp_button",
+   "product_id": "P02",
+   "page": "/products/single-slice"
+  },
+  "prefill_message": "Hi Kek Kita! I'd like to ask about: Single Slice https://kekkita.example/products/single-slice",
+  "customer_display_name": "Insyirah Salleh",
+  "customer_gender": "f",
+  "customer_area": "Sri Petaling",
+  "language_style": "bm_casual",
+  "staff": "Lina (owner)",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 14,
+  "length": "long",
+  "tone": "very brief",
+  "opening": "starts with 'Hi'",
+  "typos": "light",
+  "brief": "Wants to buy Pistachio Kunafa by the slice, to try it before committing to a whole cake.",
+  "hook": {
+   "for": "my cousins",
+   "occasion": "baby's first birthday",
+   "detail": "the birthday person is turning 60"
+  },
+  "secondary": null,
+  "outcome": "no_order",
+  "outcome_reason": "pistachio_not_by_slice",
+  "details": {},
+  "order": null
+ },
+ {
+  "id": "cake-t0968",
+  "pack": "cake",
+  "started_at": "2026-11-16T16:06:26+08:00",
+  "weekday": "Mon",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Iman",
+  "customer_gender": "f",
+  "customer_area": "Bandar Utama",
+  "language_style": "bm_english_mix",
+  "staff": "Aina",
+  "after_hours": true,
+  "away_message_sent": false,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 1104,
+  "length": "medium",
+  "tone": "casual",
+  "opening": "starts with 'hihi' or 'hii'",
+  "typos": "light",
+  "brief": "Asks if the cakes are halal before ordering.",
+  "hook": {
+   "for": "my mother-in-law",
+   "occasion": "school holiday gathering",
+   "detail": "ordered before and loved it"
+  },
+  "secondary": {
+   "brief": "Asks if they sell cake by the slice (doesn't want a whole box)."
+  },
+  "outcome": "ordered",
+  "outcome_reason": "reassured",
+  "details": {
+   "staff_variant": "correct"
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "placed_at": "2026-11-17T10:48:00+08:00",
+   "items": [
+    "1 x Kek Lapis Prune"
+   ],
+   "total_myr": 68.0,
+   "status": "completed",
+   "fulfilment": "delivery on 2026-11-18 (Wed), slot 14:00-17:00, to Bandar Utama (zone A, delivery fee RM10.00)"
+  }
+ },
+ {
+  "id": "cake-t0969",
+  "pack": "cake",
+  "started_at": "2026-11-16T17:14:18+08:00",
+  "weekday": "Mon",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "website_whatsapp_button",
+   "product_id": "P01",
+   "page": "/products/signature-slice-box"
+  },
+  "prefill_message": "Hi Kek Kita! I'd like to ask about: Signature Slice Box (6 slices) https://kekkita.example/products/signature-slice-box",
+  "customer_display_name": "Farah",
+  "customer_gender": "f",
+  "customer_area": "KL city centre",
+  "language_style": "bm_english_mix",
+  "staff": "Aina",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 1032,
+  "length": "long",
+  "tone": "unsure / indecisive",
+  "opening": "starts with 'hihi' or 'hii'",
+  "typos": "none",
+  "brief": "Asks whether they can choose their own flavours in the Signature Slice Box (no specific swap at first). After staff explain, settles on Lotus Biscoff → Red Velvet.",
+  "hook": {
+   "for": "my book club",
+   "occasion": "farewell",
+   "detail": "the birthday person is turning 40"
+  },
+  "secondary": {
+   "brief": "Wants a Chocolate Fudge Cake delivered or picked up on a Monday."
+  },
+  "outcome": "ordered_with_swap",
+  "outcome_reason": "staff_manual_swap",
+  "details": {
+   "swaps": [
+    {
+     "from": "lotus_biscoff",
+     "to": "red_velvet",
+     "count": 1
+    }
+   ],
+   "verb_hint": "mix and match"
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "placed_at": "2026-11-17T10:48:00+08:00",
+   "items": [
+    "1 x Signature Slice Box (6 slices) — slices packed: Chocolate Fudge, Burnt Basque Cheesecake, Red Velvet, Pandan Gula Melaka, Matcha Azuki, Red Velvet"
+   ],
+   "total_myr": 62.0,
+   "status": "completed",
+   "fulfilment": "self_pickup on 2026-11-17 (Tue) at the SS2 counter",
+   "remarks": "Tukar lotus → red velvet ye"
+  }
+ },
+ {
+  "id": "cake-t0970",
+  "pack": "cake",
+  "started_at": "2026-11-16T19:56:07+08:00",
+  "weekday": "Mon",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Daniel Koh",
+  "customer_gender": "m",
+  "customer_area": "USJ",
+  "language_style": "bm_english_mix",
+  "staff": "Aina",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 846,
+  "length": "short",
+  "tone": "slightly impatient",
+  "opening": "sends a few short bubbles in a row",
+  "typos": "light",
+  "brief": "Got free delivery during 11.11; annoyed that it's RM10 again for a small order.",
+  "hook": {
+   "for": "the workshop guys",
+   "occasion": "promotion celebration",
+   "detail": "party starts at 7pm"
+  },
+  "secondary": null,
+  "outcome": "ordered",
+  "outcome_reason": "accepted_fee",
+  "details": {
+   "area": "USJ",
+   "zone": "A"
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "placed_at": "2026-11-17T10:14:00+08:00",
+   "items": [
+    "1 x Cupcake Box (6)"
+   ],
+   "total_myr": 52.0,
+   "status": "completed",
+   "fulfilment": "delivery on 2026-11-17 (Tue), slot 11:00-14:00, to USJ (zone A, delivery fee RM10.00)"
+  }
+ },
+ {
+  "id": "cake-t0971",
+  "pack": "cake",
+  "started_at": "2026-11-16T20:06:07+08:00",
+  "weekday": "Mon",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "website_whatsapp_button",
+   "product_id": "P07",
+   "page": "/products/mango-passion-cheesecake"
+  },
+  "prefill_message": "Hi Kek Kita! I'd like to ask about: Mango Passion Cheesecake https://kekkita.example/products/mango-passion-cheesecake",
+  "customer_display_name": "khadijah.o",
+  "customer_gender": "f",
+  "customer_area": "Ampang",
+  "language_style": "manglish",
+  "staff": "Aina",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 876,
+  "length": "medium",
+  "tone": "excited",
+  "opening": "sends a few short bubbles in a row",
+  "typos": "none",
+  "brief": "Wants a Mango Passion Cheesecake delivered or picked up on a Monday.",
+  "hook": {
+   "for": "my cousins",
+   "occasion": "promotion celebration",
+   "detail": "doesn't want anything too heavy after a big lunch"
+  },
+  "secondary": {
+   "brief": "Asks how many people a 7-inch Pandan Gula Melaka Cake can feed."
+  },
+  "outcome": "no_order",
+  "outcome_reason": "lead_time",
+  "details": {},
+  "order": null
+ },
+ {
+  "id": "cake-t0972",
+  "pack": "cake",
+  "started_at": "2026-11-16T20:15:09+08:00",
+  "weekday": "Mon",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "website_whatsapp_button",
+   "product_id": "P01",
+   "page": "/products/signature-slice-box"
+  },
+  "prefill_message": "Hi Kek Kita! I'd like to ask about: Signature Slice Box (6 slices) https://kekkita.example/products/signature-slice-box",
+  "customer_display_name": "Imran",
+  "customer_gender": "m",
+  "customer_area": "Damansara Heights",
+  "language_style": "manglish",
+  "staff": "Aina",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 863,
+  "length": "long",
+  "tone": "polite",
+  "opening": "starts with 'Hi sis' or 'Hi dear'",
+  "typos": "heavy (shortforms, no punctuation)",
+  "brief": "Asks if there are any sets or combos (cake + drinks) for a small gathering.",
+  "hook": {
+   "for": "my in-laws",
+   "occasion": "office hi-tea",
+   "detail": "the birthday person is turning 70"
+  },
+  "secondary": null,
+  "outcome": "undecided",
+  "outcome_reason": "will_think",
+  "details": {},
+  "order": null
+ },
+ {
+  "id": "cake-t0973",
+  "pack": "cake",
+  "started_at": "2026-11-16T20:31:51+08:00",
+  "weekday": "Mon",
+  "channel": "web_chat",
+  "entry_point": {
+   "source": "website_chat_widget",
+   "page": "/products/cupcake-box",
+   "product_id": "P09"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Papa Imran",
+  "customer_gender": "m",
+  "customer_area": "Ara Damansara",
+  "language_style": "bm_english_mix",
+  "staff": "Aina",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 850,
+  "length": "medium",
+  "tone": "casual",
+  "opening": "starts with 'Good morning/afternoon/evening'",
+  "typos": "light",
+  "brief": "Asks if the cakes are halal before ordering.",
+  "hook": {
+   "for": "my in-laws",
+   "occasion": "game night",
+   "detail": "the birthday person is turning 21"
+  },
+  "secondary": null,
+  "outcome": "ordered",
+  "outcome_reason": "reassured",
+  "details": {
+   "staff_variant": "correct"
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "placed_at": "2026-11-17T10:59:00+08:00",
+   "items": [
+    "1 x Cupcake Box (6)"
+   ],
+   "total_myr": 52.0,
+   "status": "completed",
+   "fulfilment": "delivery on 2026-11-17 (Tue), slot 14:00-17:00, to Ara Damansara (zone A, delivery fee RM10.00)"
+  }
+ },
+ {
+  "id": "cake-t0974",
+  "pack": "cake",
+  "started_at": "2026-11-16T21:04:41+08:00",
+  "weekday": "Mon",
+  "channel": "web_chat",
+  "entry_point": {
+   "source": "website_chat_widget",
+   "page": "/products/single-slice",
+   "product_id": "P02"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Dinesh K.",
+  "customer_gender": "m",
+  "customer_area": "Cheras",
+  "language_style": "english_formal",
+  "staff": "Aina",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 825,
+  "length": "short",
+  "tone": "unsure / indecisive",
+  "opening": "starts with 'Good morning/afternoon/evening'",
+  "typos": "light",
+  "brief": "Asks if they sell cake by the slice (doesn't want a whole box).",
+  "hook": {
+   "for": "my wife",
+   "occasion": "office hi-tea",
+   "detail": "the venue is a condo function room"
+  },
+  "secondary": null,
+  "outcome": "undecided",
+  "outcome_reason": "will_think",
+  "details": {
+   "findability_item": "single_slice"
+  },
+  "order": null
+ },
+ {
+  "id": "cake-t0975",
+  "pack": "cake",
+  "started_at": "2026-11-16T22:02:40+08:00",
+  "weekday": "Mon",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Khairul Osman",
+  "customer_gender": "m",
+  "customer_area": "Kelana Jaya",
+  "language_style": "bm_english_mix",
+  "staff": "Aina",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 730,
+  "length": "medium",
+  "tone": "in a hurry",
+  "opening": "starts with 'Hi sis' or 'Hi dear'",
+  "typos": "light",
+  "brief": "Got free delivery during 11.11; annoyed that it's RM10 again for a small order.",
+  "hook": {
+   "for": "my cousins",
+   "occasion": "parents' 30th anniversary",
+   "detail": "wants it to look nice for photos"
+  },
+  "secondary": null,
+  "outcome": "no_order",
+  "outcome_reason": "fee_too_high",
+  "details": {
+   "area": "Kelana Jaya",
+   "zone": "A"
+  },
+  "order": null
+ },
+ {
+  "id": "cake-t0976",
+  "pack": "cake",
+  "started_at": "2026-11-16T23:04:28+08:00",
+  "weekday": "Mon",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Mum Jenny",
+  "customer_gender": "f",
+  "customer_area": "Kelana Jaya",
+  "language_style": "english_formal",
+  "staff": "Aina",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 679,
+  "length": "long",
+  "tone": "in a hurry",
+  "opening": "starts with 'Hello boss' or 'Hi admin'",
+  "typos": "heavy (shortforms, no punctuation)",
+  "brief": "Wants half the box to be Mango Passion Cheesecake: Chocolate Fudge, Matcha Azuki and Red Velvet each swapped for mango.",
+  "hook": {
+   "for": "my church cell group",
+   "occasion": "welcome-back party",
+   "detail": "needs it before 3pm"
+  },
+  "secondary": null,
+  "outcome": "undecided",
+  "outcome_reason": "will_think",
+  "details": {
+   "swaps": [
+    {
+     "from": "chocolate_fudge",
+     "to": "mango_passion",
+     "count": 1
+    },
+    {
+     "from": "matcha_azuki",
+     "to": "mango_passion",
+     "count": 1
+    },
+    {
+     "from": "red_velvet",
+     "to": "mango_passion",
+     "count": 1
+    }
+   ],
+   "verb_hint": "customise"
+  },
+  "order": null
+ },
+ {
+  "id": "cake-t0977",
+  "pack": "cake",
+  "started_at": "2026-11-16T23:25:51+08:00",
+  "weekday": "Mon",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Goh Zhi Hao",
+  "customer_gender": "m",
+  "customer_area": "Petaling Jaya",
+  "language_style": "chinese_english_mix",
+  "staff": "Aina",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 646,
+  "length": "medium",
+  "tone": "unsure / indecisive",
+  "opening": "starts with 'Good morning/afternoon/evening'",
+  "typos": "heavy (shortforms, no punctuation)",
+  "brief": "Wants the Signature Slice Box with Chocolate Fudge → Mango Passion Cheesecake (reason to paraphrase: my mum is crazy about mango).",
+  "hook": {
+   "for": "my mum",
+   "occasion": "parents' 30th anniversary",
+   "detail": "it's a surprise, so delivery to the office"
+  },
+  "secondary": null,
+  "outcome": "no_order",
+  "outcome_reason": "swap_process_troublesome",
+  "details": {
+   "swaps": [
+    {
+     "from": "chocolate_fudge",
+     "to": "mango_passion",
+     "count": 1
+    }
+   ],
+   "verb_hint": "pick"
+  },
+  "order": null
+ },
+ {
+  "id": "cake-t0978",
+  "pack": "cake",
+  "started_at": "2026-11-16T23:44:03+08:00",
+  "weekday": "Mon",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "website_whatsapp_button",
+   "product_id": "P01",
+   "page": "/products/signature-slice-box"
+  },
+  "prefill_message": "Hi Kek Kita! I'd like to ask about: Signature Slice Box (6 slices) https://kekkita.example/products/signature-slice-box",
+  "customer_display_name": "Syahmi",
+  "customer_gender": "m",
+  "customer_area": "Sri Petaling",
+  "language_style": "manglish",
+  "staff": "Aina",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 657,
+  "length": "medium",
+  "tone": "chatty",
+  "opening": "starts with 'hihi' or 'hii'",
+  "typos": "light",
+  "brief": "Wants the Signature Slice Box with Chocolate Fudge → Mango Passion Cheesecake (reason to paraphrase: wants something fruity for my grandma).",
+  "hook": {
+   "for": "my grandma",
+   "occasion": "promotion celebration",
+   "detail": "party starts at 7pm"
+  },
+  "secondary": {
+   "brief": "Wants a Red Velvet Cake for tomorrow."
+  },
+  "outcome": "ordered_default",
+  "outcome_reason": "gave_up_on_swap",
+  "details": {
+   "swaps": [
+    {
+     "from": "chocolate_fudge",
+     "to": "mango_passion",
+     "count": 1
+    }
+   ],
+   "verb_hint": "can put"
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "placed_at": "2026-11-17T11:29:00+08:00",
+   "items": [
+    "1 x Signature Slice Box (6 slices)"
+   ],
+   "total_myr": 80.0,
+   "status": "completed",
+   "fulfilment": "delivery on 2026-11-17 (Tue), slot 17:00-20:00, to Sri Petaling (zone B, delivery fee RM18.00)"
+  }
+ },
+ {
+  "id": "cake-t0979",
+  "pack": "cake",
+  "started_at": "2026-11-17T08:28:37+08:00",
+  "weekday": "Tue",
+  "channel": "web_chat",
+  "entry_point": {
+   "source": "website_chat_widget",
+   "page": "/products/burnt-basque-cheesecake",
+   "product_id": "P03"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Syazwani",
+  "customer_gender": "f",
+  "customer_area": "Bangsar",
+  "language_style": "bm_casual",
+  "staff": "Aina",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 129,
+  "length": "long",
+  "tone": "very brief",
+  "opening": "starts with 'Salam' or 'Assalamualaikum'",
+  "typos": "light",
+  "brief": "Asks for a sugar-free, keto or diabetic-friendly cake for my running group.",
+  "hook": {
+   "for": "my running group",
+   "occasion": "farewell",
+   "detail": "it's a surprise, so delivery to the office"
+  },
+  "secondary": null,
+  "outcome": "no_order",
+  "outcome_reason": "not_sold",
+  "details": {
+   "demand_item": "less_sweet_sugar_free"
+  },
+  "order": null
+ },
+ {
+  "id": "cake-t0980",
+  "pack": "cake",
+  "started_at": "2026-11-17T08:41:44+08:00",
+  "weekday": "Tue",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Hafiz H.",
+  "customer_gender": "m",
+  "customer_area": "Sunway",
+  "language_style": "english_casual",
+  "staff": "Aina",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 92,
+  "length": "short",
+  "tone": "very brief",
+  "opening": "starts with 'Hello boss' or 'Hi admin'",
+  "typos": "light",
+  "brief": "Wants the Signature Slice Box with Chocolate Fudge → Burnt Basque Cheesecake (reason to paraphrase: the workshop guys just had a chocolate cake last week).",
+  "hook": {
+   "for": "the workshop guys",
+   "occasion": "birthday",
+   "detail": "ordered before and loved it"
+  },
+  "secondary": {
+   "brief": "Asks how long the cake can be kept."
+  },
+  "outcome": "ordered_with_swap",
+  "outcome_reason": "staff_manual_swap",
+  "details": {
+   "swaps": [
+    {
+     "from": "chocolate_fudge",
+     "to": "burnt_cheesecake",
+     "count": 1
+    }
+   ],
+   "verb_hint": "mix and match"
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "placed_at": "2026-11-17T10:29:00+08:00",
+   "items": [
+    "1 x Signature Slice Box (6 slices) — slices packed: Burnt Basque Cheesecake, Burnt Basque Cheesecake, Red Velvet, Pandan Gula Melaka, Matcha Azuki, Lotus Biscoff"
+   ],
+   "total_myr": 72.0,
+   "status": "completed",
+   "fulfilment": "delivery on 2026-11-17 (Tue), slot 17:00-20:00, to Sunway (zone A, delivery fee RM10.00)",
+   "remarks": "choc → burnt cheese (discussed with Aina)"
+  }
+ },
+ {
+  "id": "cake-t0981",
+  "pack": "cake",
+  "started_at": "2026-11-17T09:54:51+08:00",
+  "weekday": "Tue",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Amir",
+  "customer_gender": "m",
+  "customer_area": "Bangsar",
+  "language_style": "bm_casual",
+  "staff": "Aina",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 23,
+  "length": "medium",
+  "tone": "unsure / indecisive",
+  "opening": "starts with 'Hi'",
+  "typos": "light",
+  "brief": "Asks staff to waive the delivery fee as a regular customer.",
+  "hook": {
+   "for": "my sister",
+   "occasion": "konvo celebration",
+   "detail": "has a 40-minute drive with it"
+  },
+  "secondary": null,
+  "outcome": "no_order",
+  "outcome_reason": "fee_too_high",
+  "details": {
+   "area": "Bangsar",
+   "zone": "A"
+  },
+  "order": null
+ },
+ {
+  "id": "cake-t0982",
+  "pack": "cake",
+  "started_at": "2026-11-17T10:16:05+08:00",
+  "weekday": "Tue",
+  "channel": "web_chat",
+  "entry_point": {
+   "source": "website_chat_widget",
+   "page": "/products/pistachio-kunafa-cake",
+   "product_id": "P08"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Atikah Hassan",
+  "customer_gender": "f",
+  "customer_area": "Sri Petaling",
+  "language_style": "english_casual",
+  "staff": "Aina",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 10,
+  "length": "medium",
+  "tone": "friendly with emojis",
+  "opening": "starts with 'Good morning/afternoon/evening'",
+  "typos": "light",
+  "brief": "Asks which cakes have no egg (a family member is allergic to egg).",
+  "hook": {
+   "for": "a colleague who's leaving",
+   "occasion": "first day at a new job",
+   "detail": "kids are coming too"
+  },
+  "secondary": null,
+  "outcome": "undecided",
+  "outcome_reason": "will_check",
+  "details": {},
+  "order": null
+ },
+ {
+  "id": "cake-t0983",
+  "pack": "cake",
+  "started_at": "2026-11-17T12:06:58+08:00",
+  "weekday": "Tue",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Teh Zhi Hao",
+  "customer_gender": "m",
+  "customer_area": "Petaling Jaya",
+  "language_style": "english_formal",
+  "staff": "Aina",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 5,
+  "length": "long",
+  "tone": "polite",
+  "opening": "starts with 'hihi' or 'hii'",
+  "typos": "light",
+  "brief": "Already paid; plans changed, wants to cancel and get a refund.",
+  "hook": {
+   "for": "my mother-in-law",
+   "occasion": "small kenduri at home",
+   "detail": "has a 40-minute drive with it"
+  },
+  "secondary": null,
+  "outcome": "post_purchase",
+  "outcome_reason": "cancel_refund",
+  "details": {
+   "staff_variant": "A_allow_if_2_days"
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "placed_at": "2026-11-13T07:18:58+08:00",
+   "items": [
+    "1 x Signature Slice Box (6 slices)"
+   ],
+   "total_myr": 62.0,
+   "status": "refunded",
+   "fulfilment": "self_pickup on 2026-11-21 (Sat) at the SS2 counter"
+  }
+ },
+ {
+  "id": "cake-t0984",
+  "pack": "cake",
+  "started_at": "2026-11-17T12:24:01+08:00",
+  "weekday": "Tue",
+  "channel": "instagram",
+  "entry_point": {
+   "source": "instagram",
+   "via": "story reply"
+  },
+  "prefill_message": null,
+  "customer_display_name": "@grace.chan82",
+  "customer_gender": "f",
+  "customer_area": "Shah Alam",
+  "language_style": "english_casual",
+  "staff": "Aina",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "slow",
+  "first_reply_delay_min": 16,
+  "length": "short",
+  "tone": "polite",
+  "opening": "starts with 'Hi'",
+  "typos": "none",
+  "brief": "Asks if they sell a whole durian cake. Says durian season is everywhere now.",
+  "hook": {
+   "for": "my book club",
+   "occasion": "retirement",
+   "detail": "needs it by Saturday afternoon"
+  },
+  "secondary": {
+   "brief": "Needs cake for about 6 people; asks which size of Mango Passion Cheesecake is enough."
+  },
+  "outcome": "no_order",
+  "outcome_reason": "not_sold",
+  "details": {
+   "demand_item": "durian"
+  },
+  "order": null
+ },
+ {
+  "id": "cake-t0985",
+  "pack": "cake",
+  "started_at": "2026-11-17T12:58:42+08:00",
+  "weekday": "Tue",
+  "channel": "web_chat",
+  "entry_point": {
+   "source": "website_chat_widget",
+   "page": "/products/signature-slice-box",
+   "product_id": "P01"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Hani",
+  "customer_gender": "f",
+  "customer_area": "Sungai Buloh",
+  "language_style": "bm_english_mix",
+  "staff": "Aina",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 8,
+  "length": "long",
+  "tone": "friendly with emojis",
+  "opening": "starts with 'Hello'",
+  "typos": "light",
+  "brief": "Needs a Signature Slice Box (6 slices) within the next 2 hours for a surprise.",
+  "hook": {
+   "for": "the office team",
+   "occasion": "farewell",
+   "detail": "has a 40-minute drive with it"
+  },
+  "secondary": null,
+  "outcome": "no_order",
+  "outcome_reason": "missed_cutoff",
+  "details": {},
+  "order": null
+ },
+ {
+  "id": "cake-t0986",
+  "pack": "cake",
+  "started_at": "2026-11-17T13:23:53+08:00",
+  "weekday": "Tue",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "izzati.j",
+  "customer_gender": "f",
+  "customer_area": "TTDI",
+  "language_style": "bm_english_mix",
+  "staff": "Aina",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 2,
+  "length": "medium",
+  "tone": "unsure / indecisive",
+  "opening": "starts with 'Hello boss' or 'Hi admin'",
+  "typos": "light",
+  "brief": "Wants the Signature Slice Box with Matcha Azuki → Mango Passion Cheesecake (reason to paraphrase: nobody in the house likes matcha).",
+  "hook": {
+   "for": "my housemates",
+   "occasion": "open house",
+   "detail": "party starts at 7pm"
+  },
+  "secondary": null,
+  "outcome": "undecided",
+  "outcome_reason": "will_think",
+  "details": {
+   "swaps": [
+    {
+     "from": "matcha_azuki",
+     "to": "mango_passion",
+     "count": 1
+    }
+   ],
+   "verb_hint": "change"
+  },
+  "order": null
+ },
+ {
+  "id": "cake-t0987",
+  "pack": "cake",
+  "started_at": "2026-11-17T13:40:45+08:00",
+  "weekday": "Tue",
+  "channel": "instagram",
+  "entry_point": {
+   "source": "instagram",
+   "via": "DM"
+  },
+  "prefill_message": null,
+  "customer_display_name": "@hui_min.my",
+  "customer_gender": "f",
+  "customer_area": "Subang Jaya",
+  "language_style": "manglish",
+  "staff": "Aina",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 3,
+  "length": "short",
+  "tone": "friendly with emojis",
+  "opening": "starts with 'Good morning/afternoon/evening'",
+  "typos": "none",
+  "brief": "Allergic to coconut; asks which cakes are safe (worried about the pandan gula melaka and the slice box).",
+  "hook": {
+   "for": "the office team",
+   "occasion": "visiting a friend who just gave birth",
+   "detail": "kids are coming too"
+  },
+  "secondary": {
+   "brief": "Also asks whether they deliver to Subang Jaya and the fee."
+  },
+  "outcome": "undecided",
+  "outcome_reason": "will_check",
+  "details": {},
+  "order": null
+ },
+ {
+  "id": "cake-t0988",
+  "pack": "cake",
+  "started_at": "2026-11-17T13:55:03+08:00",
+  "weekday": "Tue",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Tharshini",
+  "customer_gender": "f",
+  "customer_area": "Cheras",
+  "language_style": "manglish",
+  "staff": "Aina",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 5,
+  "length": "short",
+  "tone": "very brief",
+  "opening": "sends a few short bubbles in a row",
+  "typos": "heavy (shortforms, no punctuation)",
+  "brief": "Asks for the status of today's delivery.",
+  "hook": {
+   "for": "a colleague who's leaving",
+   "occasion": "game night",
+   "detail": "has a 40-minute drive with it"
+  },
+  "secondary": null,
+  "outcome": "post_purchase",
+  "outcome_reason": "where_is_my_order",
+  "details": {},
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "placed_at": "2026-11-12T20:42:24+08:00",
+   "items": [
+    "1 x Chocolate Fudge Cake (size: 7in)"
+   ],
+   "total_myr": 126.0,
+   "status": "completed",
+   "fulfilment": "delivery on 2026-11-17 (Tue), slot 11:00-14:00, to Cheras (zone B, delivery fee RM18.00)"
+  }
+ },
+ {
+  "id": "cake-t0989",
+  "pack": "cake",
+  "started_at": "2026-11-17T14:12:07+08:00",
+  "weekday": "Tue",
+  "channel": "web_chat",
+  "entry_point": {
+   "source": "website_chat_widget",
+   "page": "/products/burnt-basque-cheesecake",
+   "product_id": "P03"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Najwa I.",
+  "customer_gender": "f",
+  "customer_area": "Subang Jaya",
+  "language_style": "bm_english_mix",
+  "staff": "Aina",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 4,
+  "length": "short",
+  "tone": "slightly impatient",
+  "opening": "sends a few short bubbles in a row",
+  "typos": "none",
+  "brief": "Asks if the cakes are halal before ordering.",
+  "hook": {
+   "for": "my church cell group",
+   "occasion": "promotion celebration",
+   "detail": "needs it by Saturday afternoon"
+  },
+  "secondary": null,
+  "outcome": "undecided",
+  "outcome_reason": "will_check",
+  "details": {
+   "staff_variant": "correct"
+  },
+  "order": null
+ },
+ {
+  "id": "cake-t0990",
+  "pack": "cake",
+  "started_at": "2026-11-17T15:20:34+08:00",
+  "weekday": "Tue",
+  "channel": "instagram",
+  "entry_point": {
+   "source": "instagram",
+   "via": "DM"
+  },
+  "prefill_message": null,
+  "customer_display_name": "@sofea.noor",
+  "customer_gender": "f",
+  "customer_area": "KL city centre",
+  "language_style": "english_casual",
+  "staff": "Aina",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 3,
+  "length": "long",
+  "tone": "friendly with emojis",
+  "opening": "starts with 'Hi sis' or 'Hi dear'",
+  "typos": "light",
+  "brief": "Wants the Signature Slice Box with Chocolate Fudge → Mango Passion Cheesecake, Matcha Azuki → Mango Passion Cheesecake (reason to paraphrase: my book club is crazy about mango).",
+  "hook": {
+   "for": "my book club",
+   "occasion": "engagement",
+   "detail": "party starts at 7pm"
+  },
+  "secondary": null,
+  "outcome": "no_order",
+  "outcome_reason": "swap_process_troublesome",
+  "details": {
+   "swaps": [
+    {
+     "from": "chocolate_fudge",
+     "to": "mango_passion",
+     "count": 1
+    },
+    {
+     "from": "matcha_azuki",
+     "to": "mango_passion",
+     "count": 1
+    }
+   ],
+   "verb_hint": "switch"
+  },
+  "order": null
+ }
+]

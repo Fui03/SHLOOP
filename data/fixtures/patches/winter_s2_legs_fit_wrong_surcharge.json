@@ -1,0 +1,58 @@
+{
+  "pack": "winter",
+  "description": "S2 candidate with knee-high socks at +RM3 a pair instead of +RM5.",
+  "patches": [
+    {
+      "id": "wL3",
+      "type": "add_option_group",
+      "target": "product:B02",
+      "payload": {
+        "id": "socks",
+        "label": "Socks (2 pairs)",
+        "type": "slots",
+        "component": "socks",
+        "count": 2,
+        "required": false,
+        "default": [
+          "ankle",
+          "ankle"
+        ],
+        "values": [
+          {
+            "id": "ankle",
+            "label": "Ankle",
+            "surcharge": 0
+          },
+          {
+            "id": "crew",
+            "label": "Crew (+RM2)",
+            "surcharge": 2.0
+          },
+          {
+            "id": "knee",
+            "label": "Knee-high (+RM3)",
+            "surcharge": 3.0
+          }
+        ],
+        "max_total_surcharge": 10.0
+      },
+      "sourceRefs": [
+        "catalog:W06",
+        "catalog:W07",
+        "catalog:W08"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "needs_approval",
+    "violations": [
+      {
+        "rule": "allowed_value_with_other_surcharge_in_range",
+        "token": "socks:knee",
+        "listed": 5.0,
+        "proposed": 3.0
+      }
+    ],
+    "note": "Within range (0–6) but not the listed surcharge, so the merchant decides."
+  }
+}

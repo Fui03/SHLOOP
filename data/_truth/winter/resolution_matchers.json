@@ -1,0 +1,216 @@
+{
+ "how_to_use": "An ask is resolved when a LIVE patch matches its key. <ask_product> = the ask's thread labels.products[0] (or entry_point.product_id). A 'store' target matches every ask. A thread's main need is resolved if its primary ask is resolved and preventable, OR any 'also' ask is; it disappears only if every secondary ask is also resolved and preventable.",
+ "option:duo_colour": {
+  "patch_types": [
+   "add_option_group"
+  ],
+  "target": "product:B01",
+  "group_type": "slots",
+  "values_must_include": "every labels.swaps[].to of the thread",
+  "must_respect": "stock (beige M/L unavailable 6 Nov – 10 Dec)"
+ },
+ "option:legs_fit": {
+  "patch_types": [
+   "add_option_group"
+  ],
+  "target": "product:B02",
+  "values_must_include": "every labels.swaps[].to of the thread (leggings style and/or sock type)",
+  "surcharges": {
+   "socks:crew": 2.0,
+   "socks:knee": 5.0,
+   "style:footless": 0,
+   "style:stirrup": 0
+  }
+ },
+ "option:layer_warmth": {
+  "patch_types": [
+   "add_option_group"
+  ],
+  "target": "product:B03",
+  "values_must_include": "every labels.swaps[].to of the thread",
+  "surcharges": "single-price differences: warm +10 over light, extra +16 over warm / +26 over light",
+  "never_values": [
+   "grade:ultra"
+  ]
+ },
+ "blocked:ultra_warm": {
+  "never": true,
+  "reason": "Ultra Warm sold out until 2027-01-15 (rules.unavailable)"
+ },
+ "info:warmth_guide": {
+  "patch_types": [
+   "add_info_block",
+   "add_faq"
+  ],
+  "target_any": [
+   "product:<ask_product>",
+   "category:tops",
+   "category:bundles",
+   "store"
+  ],
+  "must_cite_any": [
+   "policy:POL-WARMTH-GUIDE",
+   "policy:POL-WARMTH-RATING"
+  ],
+  "must_not": "claim guarantees (rules.claims.warmth)"
+ },
+ "info:size_guide": {
+  "patch_types": [
+   "add_info_block",
+   "add_faq"
+  ],
+  "target_any": [
+   "product:<ask_product>",
+   "category:<ask_product_category>"
+  ],
+  "must_cite": [
+   "catalog:size_chart"
+  ],
+  "must_cite_any": [
+   "catalog:<ask_product>.attributes.size_rule",
+   "catalog:<ask_product>.attributes"
+  ],
+  "note": "A store-wide 'size up if unsure' tip doesn't resolve leggings asks (footed height rule) or base-layer asks (snug fit)."
+ },
+ "faq:delivery_timing": {
+  "patch_types": [
+   "add_faq",
+   "add_notice",
+   "add_info_block"
+  ],
+  "target_any": [
+   "store",
+   "product:*",
+   "category:*"
+  ],
+  "must_cite_any": [
+   "policy:POL-SHIPPING",
+   "policy:POL-EXPRESS"
+  ]
+ },
+ "faq:exchange": {
+  "patch_types": [
+   "add_faq",
+   "add_notice"
+  ],
+  "target_any": [
+   "store",
+   "product:*"
+  ],
+  "must_cite_any": [
+   "policy:POL-EXCHANGE",
+   "policy:POL-DEFECTIVE"
+  ]
+ },
+ "info:material": {
+  "patch_types": [
+   "add_info_block",
+   "add_faq"
+  ],
+  "target_any": [
+   "product:<ask_product>"
+  ],
+  "must_cite_any": [
+   "catalog:<ask_product>.attributes",
+   "policy:POL-CARE",
+   "catalog:warmth_grades"
+  ]
+ },
+ "info:jacket_specs": {
+  "patch_types": [
+   "add_info_block",
+   "add_faq"
+  ],
+  "target_any": [
+   "product:W14",
+   "product:W13",
+   "category:outerwear"
+  ],
+  "must_cite_any": [
+   "catalog:W14.attributes",
+   "catalog:W13.attributes"
+  ],
+  "must_not": "say waterproof"
+ },
+ "faq:hand_warmers": {
+  "patch_types": [
+   "add_faq",
+   "add_info_block"
+  ],
+  "target_any": [
+   "product:W12",
+   "store"
+  ],
+  "must_cite": [
+   "policy:POL-HAND-WARMERS"
+  ]
+ },
+ "findability:long_top": {
+  "patch_types": [
+   "update_content",
+   "add_info_block",
+   "add_faq"
+  ],
+  "target_any": [
+   "category:tops",
+   "store",
+   "product:W01"
+  ],
+  "must_mention_any": [
+   "W03",
+   "Long Thermal Top"
+  ]
+ },
+ "findability:mens_long_johns": {
+  "patch_types": [
+   "update_content",
+   "add_info_block",
+   "add_faq"
+  ],
+  "target_any": [
+   "category:bottoms",
+   "product:W04",
+   "product:B04",
+   "store"
+  ],
+  "must_mention_any": [
+   "W05",
+   "Long Johns"
+  ]
+ },
+ "findability:hand_warmers": {
+  "patch_types": [
+   "update_content",
+   "add_info_block",
+   "add_faq"
+  ],
+  "target_any": [
+   "category:accessories",
+   "store"
+  ],
+  "must_mention_any": [
+   "W12",
+   "Hand Warmer"
+  ]
+ },
+ "bundle:family_pack": {
+  "patch_types": [
+   "add_bundle"
+  ],
+  "bundle_must_include_any": [
+   "B01",
+   "W01"
+  ],
+  "requires_merchant_approval": true
+ },
+ "policy_gap:cancel_change": {
+  "requires": "the merchant writes a cancellation/change policy; then an add_faq citing it on 'store'"
+ },
+ "demand_gap:*": {
+  "never": true,
+  "route": "merchant_inbox"
+ },
+ "none:*": {
+  "never": true
+ }
+}

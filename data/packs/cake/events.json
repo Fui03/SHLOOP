@@ -1,0 +1,5901 @@
+{
+  "store_id": "cake",
+  "granularity": "day",
+  "timezone": "Asia/Kuala_Lumpur",
+  "definitions": {
+    "sessions": "Website visits that day.",
+    "product_page_views / views": "Product page views.",
+    "chat_opens": "Times the website chat widget or the 'Chat on WhatsApp' button was opened from that page (whether or not a message was sent).",
+    "add_to_cart": "Add-to-cart clicks for that product.",
+    "sessions_with_add_to_cart": "Sessions that added anything to the cart.",
+    "checkouts_started": "Sessions that reached the checkout page.",
+    "orders / orders_containing": "Paid orders by the date they were placed; orders_containing counts orders with at least one of that product.",
+    "units_sold": "Units of that product in paid orders.",
+    "sold_out_at": "Pistachio cake only: time the day's 15-cake order limit was reached (null if it wasn't).",
+    "views_while_sold_out / notify_me_clicks": "Pistachio cake only: page views after it sold out that day, and clicks on 'notify me'."
+  },
+  "site_daily": [
+    {
+      "date": "2026-10-19",
+      "weekday": "Mon",
+      "sessions": 672,
+      "product_page_views": 617,
+      "chat_opens": 33,
+      "sessions_with_add_to_cart": 58,
+      "checkouts_started": 35,
+      "orders": 23,
+      "revenue_myr": 2174.5
+    },
+    {
+      "date": "2026-10-20",
+      "weekday": "Tue",
+      "sessions": 1228,
+      "product_page_views": 1079,
+      "chat_opens": 40,
+      "sessions_with_add_to_cart": 103,
+      "checkouts_started": 65,
+      "orders": 42,
+      "revenue_myr": 4386.5
+    },
+    {
+      "date": "2026-10-21",
+      "weekday": "Wed",
+      "sessions": 1231,
+      "product_page_views": 1098,
+      "chat_opens": 48,
+      "sessions_with_add_to_cart": 115,
+      "checkouts_started": 69,
+      "orders": 45,
+      "revenue_myr": 4503.5
+    },
+    {
+      "date": "2026-10-22",
+      "weekday": "Thu",
+      "sessions": 1434,
+      "product_page_views": 1279,
+      "chat_opens": 64,
+      "sessions_with_add_to_cart": 126,
+      "checkouts_started": 77,
+      "orders": 47,
+      "revenue_myr": 4449.0
+    },
+    {
+      "date": "2026-10-23",
+      "weekday": "Fri",
+      "sessions": 1383,
+      "product_page_views": 1285,
+      "chat_opens": 57,
+      "sessions_with_add_to_cart": 136,
+      "checkouts_started": 87,
+      "orders": 54,
+      "revenue_myr": 5451.5
+    },
+    {
+      "date": "2026-10-24",
+      "weekday": "Sat",
+      "sessions": 1794,
+      "product_page_views": 1598,
+      "chat_opens": 91,
+      "sessions_with_add_to_cart": 155,
+      "checkouts_started": 99,
+      "orders": 60,
+      "revenue_myr": 5556.0
+    },
+    {
+      "date": "2026-10-25",
+      "weekday": "Sun",
+      "sessions": 1561,
+      "product_page_views": 1362,
+      "chat_opens": 57,
+      "sessions_with_add_to_cart": 140,
+      "checkouts_started": 85,
+      "orders": 54,
+      "revenue_myr": 5299.5
+    },
+    {
+      "date": "2026-10-26",
+      "weekday": "Mon",
+      "sessions": 841,
+      "product_page_views": 804,
+      "chat_opens": 60,
+      "sessions_with_add_to_cart": 65,
+      "checkouts_started": 39,
+      "orders": 25,
+      "revenue_myr": 3631.5
+    },
+    {
+      "date": "2026-10-27",
+      "weekday": "Tue",
+      "sessions": 1244,
+      "product_page_views": 1112,
+      "chat_opens": 48,
+      "sessions_with_add_to_cart": 129,
+      "checkouts_started": 80,
+      "orders": 48,
+      "revenue_myr": 4910.0
+    },
+    {
+      "date": "2026-10-28",
+      "weekday": "Wed",
+      "sessions": 1217,
+      "product_page_views": 1187,
+      "chat_opens": 62,
+      "sessions_with_add_to_cart": 135,
+      "checkouts_started": 82,
+      "orders": 50,
+      "revenue_myr": 5511.5
+    },
+    {
+      "date": "2026-10-29",
+      "weekday": "Thu",
+      "sessions": 1410,
+      "product_page_views": 1244,
+      "chat_opens": 58,
+      "sessions_with_add_to_cart": 121,
+      "checkouts_started": 76,
+      "orders": 49,
+      "revenue_myr": 4331.0
+    },
+    {
+      "date": "2026-10-30",
+      "weekday": "Fri",
+      "sessions": 1465,
+      "product_page_views": 1373,
+      "chat_opens": 66,
+      "sessions_with_add_to_cart": 142,
+      "checkouts_started": 88,
+      "orders": 55,
+      "revenue_myr": 5071.0
+    },
+    {
+      "date": "2026-10-31",
+      "weekday": "Sat",
+      "sessions": 1624,
+      "product_page_views": 1485,
+      "chat_opens": 57,
+      "sessions_with_add_to_cart": 168,
+      "checkouts_started": 101,
+      "orders": 64,
+      "revenue_myr": 6339.0
+    },
+    {
+      "date": "2026-11-01",
+      "weekday": "Sun",
+      "sessions": 1417,
+      "product_page_views": 1331,
+      "chat_opens": 64,
+      "sessions_with_add_to_cart": 137,
+      "checkouts_started": 85,
+      "orders": 52,
+      "revenue_myr": 5297.0
+    },
+    {
+      "date": "2026-11-02",
+      "weekday": "Mon",
+      "sessions": 1753,
+      "product_page_views": 1671,
+      "chat_opens": 108,
+      "sessions_with_add_to_cart": 66,
+      "checkouts_started": 42,
+      "orders": 26,
+      "revenue_myr": 3586.0
+    },
+    {
+      "date": "2026-11-03",
+      "weekday": "Tue",
+      "sessions": 1975,
+      "product_page_views": 1963,
+      "chat_opens": 112,
+      "sessions_with_add_to_cart": 118,
+      "checkouts_started": 75,
+      "orders": 46,
+      "revenue_myr": 5306.5
+    },
+    {
+      "date": "2026-11-04",
+      "weekday": "Wed",
+      "sessions": 2142,
+      "product_page_views": 1927,
+      "chat_opens": 132,
+      "sessions_with_add_to_cart": 135,
+      "checkouts_started": 82,
+      "orders": 49,
+      "revenue_myr": 5422.0
+    },
+    {
+      "date": "2026-11-05",
+      "weekday": "Thu",
+      "sessions": 2211,
+      "product_page_views": 2120,
+      "chat_opens": 141,
+      "sessions_with_add_to_cart": 133,
+      "checkouts_started": 84,
+      "orders": 50,
+      "revenue_myr": 5387.0
+    },
+    {
+      "date": "2026-11-06",
+      "weekday": "Fri",
+      "sessions": 2394,
+      "product_page_views": 2194,
+      "chat_opens": 152,
+      "sessions_with_add_to_cart": 124,
+      "checkouts_started": 80,
+      "orders": 51,
+      "revenue_myr": 6283.0
+    },
+    {
+      "date": "2026-11-07",
+      "weekday": "Sat",
+      "sessions": 2656,
+      "product_page_views": 2362,
+      "chat_opens": 156,
+      "sessions_with_add_to_cart": 160,
+      "checkouts_started": 101,
+      "orders": 65,
+      "revenue_myr": 6969.5
+    },
+    {
+      "date": "2026-11-08",
+      "weekday": "Sun",
+      "sessions": 2750,
+      "product_page_views": 2417,
+      "chat_opens": 133,
+      "sessions_with_add_to_cart": 143,
+      "checkouts_started": 88,
+      "orders": 57,
+      "revenue_myr": 6670.5
+    },
+    {
+      "date": "2026-11-09",
+      "weekday": "Mon",
+      "sessions": 1021,
+      "product_page_views": 984,
+      "chat_opens": 58,
+      "sessions_with_add_to_cart": 93,
+      "checkouts_started": 56,
+      "orders": 37,
+      "revenue_myr": 3920.0
+    },
+    {
+      "date": "2026-11-10",
+      "weekday": "Tue",
+      "sessions": 1812,
+      "product_page_views": 1701,
+      "chat_opens": 114,
+      "sessions_with_add_to_cart": 148,
+      "checkouts_started": 90,
+      "orders": 58,
+      "revenue_myr": 7017.5
+    },
+    {
+      "date": "2026-11-11",
+      "weekday": "Wed",
+      "sessions": 2038,
+      "product_page_views": 1919,
+      "chat_opens": 99,
+      "sessions_with_add_to_cart": 179,
+      "checkouts_started": 111,
+      "orders": 74,
+      "revenue_myr": 8136.0
+    },
+    {
+      "date": "2026-11-12",
+      "weekday": "Thu",
+      "sessions": 1695,
+      "product_page_views": 1561,
+      "chat_opens": 94,
+      "sessions_with_add_to_cart": 143,
+      "checkouts_started": 86,
+      "orders": 59,
+      "revenue_myr": 6354.0
+    },
+    {
+      "date": "2026-11-13",
+      "weekday": "Fri",
+      "sessions": 2312,
+      "product_page_views": 2110,
+      "chat_opens": 145,
+      "sessions_with_add_to_cart": 159,
+      "checkouts_started": 95,
+      "orders": 65,
+      "revenue_myr": 6863.0
+    },
+    {
+      "date": "2026-11-14",
+      "weekday": "Sat",
+      "sessions": 2457,
+      "product_page_views": 2245,
+      "chat_opens": 139,
+      "sessions_with_add_to_cart": 184,
+      "checkouts_started": 112,
+      "orders": 77,
+      "revenue_myr": 8091.5
+    },
+    {
+      "date": "2026-11-15",
+      "weekday": "Sun",
+      "sessions": 2144,
+      "product_page_views": 1991,
+      "chat_opens": 110,
+      "sessions_with_add_to_cart": 162,
+      "checkouts_started": 101,
+      "orders": 66,
+      "revenue_myr": 7152.5
+    },
+    {
+      "date": "2026-11-16",
+      "weekday": "Mon",
+      "sessions": 1001,
+      "product_page_views": 954,
+      "chat_opens": 73,
+      "sessions_with_add_to_cart": 72,
+      "checkouts_started": 43,
+      "orders": 24,
+      "revenue_myr": 2744.0
+    },
+    {
+      "date": "2026-11-17",
+      "weekday": "Tue",
+      "sessions": 1357,
+      "product_page_views": 1228,
+      "chat_opens": 73,
+      "sessions_with_add_to_cart": 109,
+      "checkouts_started": 69,
+      "orders": 38,
+      "revenue_myr": 4209.5
+    },
+    {
+      "date": "2026-11-18",
+      "weekday": "Wed",
+      "sessions": 1561,
+      "product_page_views": 1536,
+      "chat_opens": 94,
+      "sessions_with_add_to_cart": 107,
+      "checkouts_started": 69,
+      "orders": 40,
+      "revenue_myr": 5633.0
+    },
+    {
+      "date": "2026-11-19",
+      "weekday": "Thu",
+      "sessions": 1361,
+      "product_page_views": 1312,
+      "chat_opens": 82,
+      "sessions_with_add_to_cart": 121,
+      "checkouts_started": 75,
+      "orders": 40,
+      "revenue_myr": 4461.0
+    },
+    {
+      "date": "2026-11-20",
+      "weekday": "Fri",
+      "sessions": 1865,
+      "product_page_views": 1665,
+      "chat_opens": 103,
+      "sessions_with_add_to_cart": 136,
+      "checkouts_started": 81,
+      "orders": 44,
+      "revenue_myr": 4928.0
+    },
+    {
+      "date": "2026-11-21",
+      "weekday": "Sat",
+      "sessions": 2095,
+      "product_page_views": 2060,
+      "chat_opens": 110,
+      "sessions_with_add_to_cart": 166,
+      "checkouts_started": 105,
+      "orders": 57,
+      "revenue_myr": 6545.0
+    },
+    {
+      "date": "2026-11-22",
+      "weekday": "Sun",
+      "sessions": 1844,
+      "product_page_views": 1817,
+      "chat_opens": 111,
+      "sessions_with_add_to_cart": 139,
+      "checkouts_started": 87,
+      "orders": 49,
+      "revenue_myr": 5560.5
+    },
+    {
+      "date": "2026-11-23",
+      "weekday": "Mon",
+      "sessions": 968,
+      "product_page_views": 850,
+      "chat_opens": 55,
+      "sessions_with_add_to_cart": 65,
+      "checkouts_started": 40,
+      "orders": 25,
+      "revenue_myr": 3064.0
+    },
+    {
+      "date": "2026-11-24",
+      "weekday": "Tue",
+      "sessions": 1333,
+      "product_page_views": 1276,
+      "chat_opens": 65,
+      "sessions_with_add_to_cart": 116,
+      "checkouts_started": 72,
+      "orders": 45,
+      "revenue_myr": 4678.5
+    },
+    {
+      "date": "2026-11-25",
+      "weekday": "Wed",
+      "sessions": 1461,
+      "product_page_views": 1378,
+      "chat_opens": 74,
+      "sessions_with_add_to_cart": 130,
+      "checkouts_started": 79,
+      "orders": 49,
+      "revenue_myr": 5403.0
+    },
+    {
+      "date": "2026-11-26",
+      "weekday": "Thu",
+      "sessions": 1503,
+      "product_page_views": 1407,
+      "chat_opens": 85,
+      "sessions_with_add_to_cart": 130,
+      "checkouts_started": 80,
+      "orders": 51,
+      "revenue_myr": 4735.0
+    },
+    {
+      "date": "2026-11-27",
+      "weekday": "Fri",
+      "sessions": 1988,
+      "product_page_views": 1881,
+      "chat_opens": 110,
+      "sessions_with_add_to_cart": 146,
+      "checkouts_started": 91,
+      "orders": 58,
+      "revenue_myr": 6292.5
+    },
+    {
+      "date": "2026-11-28",
+      "weekday": "Sat",
+      "sessions": 2347,
+      "product_page_views": 2139,
+      "chat_opens": 127,
+      "sessions_with_add_to_cart": 164,
+      "checkouts_started": 98,
+      "orders": 62,
+      "revenue_myr": 7126.0
+    },
+    {
+      "date": "2026-11-29",
+      "weekday": "Sun",
+      "sessions": 1792,
+      "product_page_views": 1748,
+      "chat_opens": 103,
+      "sessions_with_add_to_cart": 134,
+      "checkouts_started": 86,
+      "orders": 55,
+      "revenue_myr": 6315.0
+    }
+  ],
+  "product_daily": [
+    {
+      "date": "2026-10-19",
+      "product_id": "P01",
+      "views": 267,
+      "chat_opens": 19,
+      "add_to_cart": 22,
+      "orders_containing": 8,
+      "units_sold": 8
+    },
+    {
+      "date": "2026-10-19",
+      "product_id": "P02",
+      "views": 46,
+      "chat_opens": 2,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 7
+    },
+    {
+      "date": "2026-10-19",
+      "product_id": "P03",
+      "views": 107,
+      "chat_opens": 2,
+      "add_to_cart": 14,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-10-19",
+      "product_id": "P04",
+      "views": 10,
+      "chat_opens": 0,
+      "add_to_cart": 0,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-10-19",
+      "product_id": "P05",
+      "views": 21,
+      "chat_opens": 0,
+      "add_to_cart": 0,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-10-19",
+      "product_id": "P06",
+      "views": 54,
+      "chat_opens": 2,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-10-19",
+      "product_id": "P07",
+      "views": 18,
+      "chat_opens": 2,
+      "add_to_cart": 2,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-10-19",
+      "product_id": "P09",
+      "views": 23,
+      "chat_opens": 0,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-10-19",
+      "product_id": "P10",
+      "views": 49,
+      "chat_opens": 2,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-10-19",
+      "product_id": "P11",
+      "views": 13,
+      "chat_opens": 0,
+      "add_to_cart": 8,
+      "orders_containing": 4,
+      "units_sold": 8,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-19",
+      "product_id": "P12",
+      "views": 3,
+      "chat_opens": 0,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-19",
+      "product_id": "P13",
+      "views": 3,
+      "chat_opens": 2,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-19",
+      "product_id": "P14",
+      "views": 3,
+      "chat_opens": 2,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-20",
+      "product_id": "P01",
+      "views": 435,
+      "chat_opens": 26,
+      "add_to_cart": 36,
+      "orders_containing": 14,
+      "units_sold": 14
+    },
+    {
+      "date": "2026-10-20",
+      "product_id": "P02",
+      "views": 7,
+      "chat_opens": 0,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-10-20",
+      "product_id": "P03",
+      "views": 168,
+      "chat_opens": 3,
+      "add_to_cart": 20,
+      "orders_containing": 8,
+      "units_sold": 8
+    },
+    {
+      "date": "2026-10-20",
+      "product_id": "P04",
+      "views": 26,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-10-20",
+      "product_id": "P05",
+      "views": 92,
+      "chat_opens": 2,
+      "add_to_cart": 12,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-10-20",
+      "product_id": "P06",
+      "views": 99,
+      "chat_opens": 2,
+      "add_to_cart": 11,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-10-20",
+      "product_id": "P07",
+      "views": 47,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-10-20",
+      "product_id": "P09",
+      "views": 94,
+      "chat_opens": 4,
+      "add_to_cart": 13,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-10-20",
+      "product_id": "P10",
+      "views": 58,
+      "chat_opens": 1,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-10-20",
+      "product_id": "P11",
+      "views": 22,
+      "chat_opens": 0,
+      "add_to_cart": 14,
+      "orders_containing": 7,
+      "units_sold": 11,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-20",
+      "product_id": "P12",
+      "views": 19,
+      "chat_opens": 0,
+      "add_to_cart": 12,
+      "orders_containing": 6,
+      "units_sold": 12,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-20",
+      "product_id": "P13",
+      "views": 9,
+      "chat_opens": 0,
+      "add_to_cart": 0,
+      "orders_containing": 0,
+      "units_sold": 0,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-20",
+      "product_id": "P14",
+      "views": 3,
+      "chat_opens": 0,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-21",
+      "product_id": "P01",
+      "views": 480,
+      "chat_opens": 32,
+      "add_to_cart": 39,
+      "orders_containing": 15,
+      "units_sold": 17
+    },
+    {
+      "date": "2026-10-21",
+      "product_id": "P02",
+      "views": 12,
+      "chat_opens": 1,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-10-21",
+      "product_id": "P03",
+      "views": 149,
+      "chat_opens": 3,
+      "add_to_cart": 20,
+      "orders_containing": 8,
+      "units_sold": 8
+    },
+    {
+      "date": "2026-10-21",
+      "product_id": "P04",
+      "views": 68,
+      "chat_opens": 1,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-10-21",
+      "product_id": "P05",
+      "views": 66,
+      "chat_opens": 1,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-10-21",
+      "product_id": "P06",
+      "views": 18,
+      "chat_opens": 3,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-10-21",
+      "product_id": "P07",
+      "views": 45,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-10-21",
+      "product_id": "P09",
+      "views": 160,
+      "chat_opens": 3,
+      "add_to_cart": 23,
+      "orders_containing": 9,
+      "units_sold": 9
+    },
+    {
+      "date": "2026-10-21",
+      "product_id": "P10",
+      "views": 56,
+      "chat_opens": 1,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-10-21",
+      "product_id": "P11",
+      "views": 9,
+      "chat_opens": 1,
+      "add_to_cart": 6,
+      "orders_containing": 3,
+      "units_sold": 5,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-21",
+      "product_id": "P12",
+      "views": 26,
+      "chat_opens": 0,
+      "add_to_cart": 17,
+      "orders_containing": 8,
+      "units_sold": 13,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-21",
+      "product_id": "P13",
+      "views": 5,
+      "chat_opens": 1,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-21",
+      "product_id": "P14",
+      "views": 4,
+      "chat_opens": 0,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-22",
+      "product_id": "P01",
+      "views": 634,
+      "chat_opens": 43,
+      "add_to_cart": 49,
+      "orders_containing": 19,
+      "units_sold": 19
+    },
+    {
+      "date": "2026-10-22",
+      "product_id": "P02",
+      "views": 41,
+      "chat_opens": 1,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 6
+    },
+    {
+      "date": "2026-10-22",
+      "product_id": "P03",
+      "views": 162,
+      "chat_opens": 3,
+      "add_to_cart": 21,
+      "orders_containing": 8,
+      "units_sold": 8
+    },
+    {
+      "date": "2026-10-22",
+      "product_id": "P04",
+      "views": 73,
+      "chat_opens": 2,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-10-22",
+      "product_id": "P05",
+      "views": 103,
+      "chat_opens": 2,
+      "add_to_cart": 12,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-10-22",
+      "product_id": "P06",
+      "views": 42,
+      "chat_opens": 2,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-10-22",
+      "product_id": "P07",
+      "views": 29,
+      "chat_opens": 2,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-10-22",
+      "product_id": "P09",
+      "views": 98,
+      "chat_opens": 2,
+      "add_to_cart": 14,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-10-22",
+      "product_id": "P10",
+      "views": 42,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-10-22",
+      "product_id": "P11",
+      "views": 28,
+      "chat_opens": 2,
+      "add_to_cart": 19,
+      "orders_containing": 9,
+      "units_sold": 16,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-22",
+      "product_id": "P12",
+      "views": 10,
+      "chat_opens": 2,
+      "add_to_cart": 7,
+      "orders_containing": 4,
+      "units_sold": 6,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-22",
+      "product_id": "P13",
+      "views": 5,
+      "chat_opens": 2,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-22",
+      "product_id": "P14",
+      "views": 12,
+      "chat_opens": 0,
+      "add_to_cart": 10,
+      "orders_containing": 5,
+      "units_sold": 5,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-23",
+      "product_id": "P01",
+      "views": 542,
+      "chat_opens": 37,
+      "add_to_cart": 49,
+      "orders_containing": 20,
+      "units_sold": 22
+    },
+    {
+      "date": "2026-10-23",
+      "product_id": "P02",
+      "views": 13,
+      "chat_opens": 0,
+      "add_to_cart": 2,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-10-23",
+      "product_id": "P03",
+      "views": 216,
+      "chat_opens": 4,
+      "add_to_cart": 29,
+      "orders_containing": 11,
+      "units_sold": 11
+    },
+    {
+      "date": "2026-10-23",
+      "product_id": "P04",
+      "views": 48,
+      "chat_opens": 2,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-10-23",
+      "product_id": "P05",
+      "views": 54,
+      "chat_opens": 1,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-10-23",
+      "product_id": "P06",
+      "views": 53,
+      "chat_opens": 3,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-10-23",
+      "product_id": "P07",
+      "views": 123,
+      "chat_opens": 2,
+      "add_to_cart": 13,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-10-23",
+      "product_id": "P09",
+      "views": 141,
+      "chat_opens": 3,
+      "add_to_cart": 21,
+      "orders_containing": 9,
+      "units_sold": 9
+    },
+    {
+      "date": "2026-10-23",
+      "product_id": "P10",
+      "views": 42,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-10-23",
+      "product_id": "P11",
+      "views": 23,
+      "chat_opens": 1,
+      "add_to_cart": 14,
+      "orders_containing": 7,
+      "units_sold": 12,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-23",
+      "product_id": "P12",
+      "views": 15,
+      "chat_opens": 0,
+      "add_to_cart": 10,
+      "orders_containing": 5,
+      "units_sold": 10,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-23",
+      "product_id": "P13",
+      "views": 8,
+      "chat_opens": 1,
+      "add_to_cart": 6,
+      "orders_containing": 3,
+      "units_sold": 3,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-23",
+      "product_id": "P14",
+      "views": 7,
+      "chat_opens": 2,
+      "add_to_cart": 6,
+      "orders_containing": 3,
+      "units_sold": 3,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-24",
+      "product_id": "P01",
+      "views": 942,
+      "chat_opens": 70,
+      "add_to_cart": 88,
+      "orders_containing": 32,
+      "units_sold": 33
+    },
+    {
+      "date": "2026-10-24",
+      "product_id": "P02",
+      "views": 41,
+      "chat_opens": 3,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-10-24",
+      "product_id": "P03",
+      "views": 118,
+      "chat_opens": 2,
+      "add_to_cart": 15,
+      "orders_containing": 6,
+      "units_sold": 6
+    },
+    {
+      "date": "2026-10-24",
+      "product_id": "P04",
+      "views": 123,
+      "chat_opens": 3,
+      "add_to_cart": 16,
+      "orders_containing": 6,
+      "units_sold": 6
+    },
+    {
+      "date": "2026-10-24",
+      "product_id": "P05",
+      "views": 99,
+      "chat_opens": 2,
+      "add_to_cart": 11,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-10-24",
+      "product_id": "P06",
+      "views": 8,
+      "chat_opens": 1,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-10-24",
+      "product_id": "P07",
+      "views": 81,
+      "chat_opens": 2,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-10-24",
+      "product_id": "P09",
+      "views": 75,
+      "chat_opens": 2,
+      "add_to_cart": 10,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-10-24",
+      "product_id": "P10",
+      "views": 58,
+      "chat_opens": 2,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-10-24",
+      "product_id": "P11",
+      "views": 13,
+      "chat_opens": 2,
+      "add_to_cart": 9,
+      "orders_containing": 5,
+      "units_sold": 8,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-24",
+      "product_id": "P12",
+      "views": 28,
+      "chat_opens": 2,
+      "add_to_cart": 18,
+      "orders_containing": 9,
+      "units_sold": 14,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-24",
+      "product_id": "P13",
+      "views": 5,
+      "chat_opens": 0,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-24",
+      "product_id": "P14",
+      "views": 7,
+      "chat_opens": 0,
+      "add_to_cart": 6,
+      "orders_containing": 3,
+      "units_sold": 3,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-25",
+      "product_id": "P01",
+      "views": 628,
+      "chat_opens": 36,
+      "add_to_cart": 55,
+      "orders_containing": 21,
+      "units_sold": 22
+    },
+    {
+      "date": "2026-10-25",
+      "product_id": "P02",
+      "views": 75,
+      "chat_opens": 1,
+      "add_to_cart": 11,
+      "orders_containing": 4,
+      "units_sold": 7
+    },
+    {
+      "date": "2026-10-25",
+      "product_id": "P03",
+      "views": 197,
+      "chat_opens": 5,
+      "add_to_cart": 25,
+      "orders_containing": 9,
+      "units_sold": 9
+    },
+    {
+      "date": "2026-10-25",
+      "product_id": "P04",
+      "views": 155,
+      "chat_opens": 4,
+      "add_to_cart": 18,
+      "orders_containing": 7,
+      "units_sold": 7
+    },
+    {
+      "date": "2026-10-25",
+      "product_id": "P05",
+      "views": 97,
+      "chat_opens": 2,
+      "add_to_cart": 11,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-10-25",
+      "product_id": "P06",
+      "views": 17,
+      "chat_opens": 0,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-10-25",
+      "product_id": "P07",
+      "views": 46,
+      "chat_opens": 3,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-10-25",
+      "product_id": "P09",
+      "views": 72,
+      "chat_opens": 2,
+      "add_to_cart": 11,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-10-25",
+      "product_id": "P10",
+      "views": 41,
+      "chat_opens": 2,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-10-25",
+      "product_id": "P11",
+      "views": 12,
+      "chat_opens": 1,
+      "add_to_cart": 8,
+      "orders_containing": 4,
+      "units_sold": 6,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-25",
+      "product_id": "P12",
+      "views": 10,
+      "chat_opens": 0,
+      "add_to_cart": 7,
+      "orders_containing": 4,
+      "units_sold": 8,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-25",
+      "product_id": "P13",
+      "views": 3,
+      "chat_opens": 1,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-25",
+      "product_id": "P14",
+      "views": 9,
+      "chat_opens": 0,
+      "add_to_cart": 8,
+      "orders_containing": 4,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-26",
+      "product_id": "P01",
+      "views": 566,
+      "chat_opens": 42,
+      "add_to_cart": 45,
+      "orders_containing": 16,
+      "units_sold": 36
+    },
+    {
+      "date": "2026-10-26",
+      "product_id": "P02",
+      "views": 6,
+      "chat_opens": 1,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-10-26",
+      "product_id": "P03",
+      "views": 37,
+      "chat_opens": 2,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-10-26",
+      "product_id": "P04",
+      "views": 41,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-10-26",
+      "product_id": "P05",
+      "views": 26,
+      "chat_opens": 2,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-10-26",
+      "product_id": "P06",
+      "views": 7,
+      "chat_opens": 2,
+      "add_to_cart": 0,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-10-26",
+      "product_id": "P07",
+      "views": 56,
+      "chat_opens": 1,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-10-26",
+      "product_id": "P09",
+      "views": 13,
+      "chat_opens": 2,
+      "add_to_cart": 2,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-10-26",
+      "product_id": "P10",
+      "views": 37,
+      "chat_opens": 2,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-10-26",
+      "product_id": "P11",
+      "views": 6,
+      "chat_opens": 1,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-26",
+      "product_id": "P12",
+      "views": 3,
+      "chat_opens": 2,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-26",
+      "product_id": "P13",
+      "views": 3,
+      "chat_opens": 1,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-26",
+      "product_id": "P14",
+      "views": 3,
+      "chat_opens": 1,
+      "add_to_cart": 2,
+      "orders_containing": 0,
+      "units_sold": 0,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-27",
+      "product_id": "P01",
+      "views": 469,
+      "chat_opens": 29,
+      "add_to_cart": 41,
+      "orders_containing": 17,
+      "units_sold": 21
+    },
+    {
+      "date": "2026-10-27",
+      "product_id": "P02",
+      "views": 11,
+      "chat_opens": 1,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-10-27",
+      "product_id": "P03",
+      "views": 38,
+      "chat_opens": 2,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-10-27",
+      "product_id": "P04",
+      "views": 118,
+      "chat_opens": 2,
+      "add_to_cart": 14,
+      "orders_containing": 6,
+      "units_sold": 6
+    },
+    {
+      "date": "2026-10-27",
+      "product_id": "P05",
+      "views": 40,
+      "chat_opens": 2,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-10-27",
+      "product_id": "P06",
+      "views": 118,
+      "chat_opens": 2,
+      "add_to_cart": 14,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-10-27",
+      "product_id": "P07",
+      "views": 60,
+      "chat_opens": 1,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-10-27",
+      "product_id": "P09",
+      "views": 47,
+      "chat_opens": 1,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-10-27",
+      "product_id": "P10",
+      "views": 163,
+      "chat_opens": 3,
+      "add_to_cart": 22,
+      "orders_containing": 9,
+      "units_sold": 9
+    },
+    {
+      "date": "2026-10-27",
+      "product_id": "P11",
+      "views": 6,
+      "chat_opens": 2,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-27",
+      "product_id": "P12",
+      "views": 21,
+      "chat_opens": 1,
+      "add_to_cart": 13,
+      "orders_containing": 7,
+      "units_sold": 13,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-27",
+      "product_id": "P13",
+      "views": 12,
+      "chat_opens": 1,
+      "add_to_cart": 9,
+      "orders_containing": 4,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-27",
+      "product_id": "P14",
+      "views": 9,
+      "chat_opens": 1,
+      "add_to_cart": 8,
+      "orders_containing": 4,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-28",
+      "product_id": "P01",
+      "views": 604,
+      "chat_opens": 40,
+      "add_to_cart": 50,
+      "orders_containing": 21,
+      "units_sold": 36
+    },
+    {
+      "date": "2026-10-28",
+      "product_id": "P02",
+      "views": 47,
+      "chat_opens": 1,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 9
+    },
+    {
+      "date": "2026-10-28",
+      "product_id": "P03",
+      "views": 156,
+      "chat_opens": 3,
+      "add_to_cart": 21,
+      "orders_containing": 8,
+      "units_sold": 8
+    },
+    {
+      "date": "2026-10-28",
+      "product_id": "P04",
+      "views": 54,
+      "chat_opens": 2,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-10-28",
+      "product_id": "P05",
+      "views": 40,
+      "chat_opens": 2,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-10-28",
+      "product_id": "P06",
+      "views": 46,
+      "chat_opens": 2,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-10-28",
+      "product_id": "P07",
+      "views": 50,
+      "chat_opens": 3,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-10-28",
+      "product_id": "P09",
+      "views": 92,
+      "chat_opens": 2,
+      "add_to_cart": 14,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-10-28",
+      "product_id": "P10",
+      "views": 80,
+      "chat_opens": 2,
+      "add_to_cart": 10,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-10-28",
+      "product_id": "P11",
+      "views": 3,
+      "chat_opens": 2,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-28",
+      "product_id": "P12",
+      "views": 9,
+      "chat_opens": 2,
+      "add_to_cart": 6,
+      "orders_containing": 3,
+      "units_sold": 5,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-28",
+      "product_id": "P13",
+      "views": 3,
+      "chat_opens": 1,
+      "add_to_cart": 2,
+      "orders_containing": 0,
+      "units_sold": 0,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-28",
+      "product_id": "P14",
+      "views": 3,
+      "chat_opens": 0,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-29",
+      "product_id": "P01",
+      "views": 659,
+      "chat_opens": 42,
+      "add_to_cart": 52,
+      "orders_containing": 21,
+      "units_sold": 24
+    },
+    {
+      "date": "2026-10-29",
+      "product_id": "P02",
+      "views": 53,
+      "chat_opens": 2,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 6
+    },
+    {
+      "date": "2026-10-29",
+      "product_id": "P03",
+      "views": 71,
+      "chat_opens": 1,
+      "add_to_cart": 10,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-10-29",
+      "product_id": "P04",
+      "views": 38,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-10-29",
+      "product_id": "P05",
+      "views": 40,
+      "chat_opens": 2,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-10-29",
+      "product_id": "P06",
+      "views": 101,
+      "chat_opens": 2,
+      "add_to_cart": 11,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-10-29",
+      "product_id": "P07",
+      "views": 26,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-10-29",
+      "product_id": "P09",
+      "views": 74,
+      "chat_opens": 2,
+      "add_to_cart": 11,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-10-29",
+      "product_id": "P10",
+      "views": 153,
+      "chat_opens": 2,
+      "add_to_cart": 21,
+      "orders_containing": 8,
+      "units_sold": 8
+    },
+    {
+      "date": "2026-10-29",
+      "product_id": "P11",
+      "views": 6,
+      "chat_opens": 0,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-29",
+      "product_id": "P12",
+      "views": 17,
+      "chat_opens": 2,
+      "add_to_cart": 12,
+      "orders_containing": 6,
+      "units_sold": 10,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-29",
+      "product_id": "P13",
+      "views": 3,
+      "chat_opens": 0,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-29",
+      "product_id": "P14",
+      "views": 3,
+      "chat_opens": 1,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-30",
+      "product_id": "P01",
+      "views": 689,
+      "chat_opens": 47,
+      "add_to_cart": 62,
+      "orders_containing": 25,
+      "units_sold": 25
+    },
+    {
+      "date": "2026-10-30",
+      "product_id": "P02",
+      "views": 40,
+      "chat_opens": 1,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 7
+    },
+    {
+      "date": "2026-10-30",
+      "product_id": "P03",
+      "views": 150,
+      "chat_opens": 5,
+      "add_to_cart": 18,
+      "orders_containing": 7,
+      "units_sold": 7
+    },
+    {
+      "date": "2026-10-30",
+      "product_id": "P04",
+      "views": 79,
+      "chat_opens": 1,
+      "add_to_cart": 10,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-10-30",
+      "product_id": "P05",
+      "views": 69,
+      "chat_opens": 3,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-10-30",
+      "product_id": "P06",
+      "views": 23,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-10-30",
+      "product_id": "P07",
+      "views": 69,
+      "chat_opens": 1,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-10-30",
+      "product_id": "P09",
+      "views": 14,
+      "chat_opens": 2,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-10-30",
+      "product_id": "P10",
+      "views": 192,
+      "chat_opens": 3,
+      "add_to_cart": 23,
+      "orders_containing": 9,
+      "units_sold": 9
+    },
+    {
+      "date": "2026-10-30",
+      "product_id": "P11",
+      "views": 8,
+      "chat_opens": 0,
+      "add_to_cart": 6,
+      "orders_containing": 3,
+      "units_sold": 5,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-30",
+      "product_id": "P12",
+      "views": 24,
+      "chat_opens": 1,
+      "add_to_cart": 16,
+      "orders_containing": 8,
+      "units_sold": 13,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-30",
+      "product_id": "P13",
+      "views": 9,
+      "chat_opens": 1,
+      "add_to_cart": 7,
+      "orders_containing": 4,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-30",
+      "product_id": "P14",
+      "views": 7,
+      "chat_opens": 0,
+      "add_to_cart": 6,
+      "orders_containing": 3,
+      "units_sold": 3,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-31",
+      "product_id": "P01",
+      "views": 537,
+      "chat_opens": 31,
+      "add_to_cart": 47,
+      "orders_containing": 19,
+      "units_sold": 21
+    },
+    {
+      "date": "2026-10-31",
+      "product_id": "P02",
+      "views": 15,
+      "chat_opens": 0,
+      "add_to_cart": 0,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-10-31",
+      "product_id": "P03",
+      "views": 145,
+      "chat_opens": 5,
+      "add_to_cart": 19,
+      "orders_containing": 8,
+      "units_sold": 8
+    },
+    {
+      "date": "2026-10-31",
+      "product_id": "P04",
+      "views": 131,
+      "chat_opens": 3,
+      "add_to_cart": 15,
+      "orders_containing": 6,
+      "units_sold": 6
+    },
+    {
+      "date": "2026-10-31",
+      "product_id": "P05",
+      "views": 81,
+      "chat_opens": 3,
+      "add_to_cart": 10,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-10-31",
+      "product_id": "P06",
+      "views": 90,
+      "chat_opens": 3,
+      "add_to_cart": 10,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-10-31",
+      "product_id": "P07",
+      "views": 95,
+      "chat_opens": 2,
+      "add_to_cart": 10,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-10-31",
+      "product_id": "P09",
+      "views": 131,
+      "chat_opens": 3,
+      "add_to_cart": 19,
+      "orders_containing": 8,
+      "units_sold": 8
+    },
+    {
+      "date": "2026-10-31",
+      "product_id": "P10",
+      "views": 212,
+      "chat_opens": 4,
+      "add_to_cart": 30,
+      "orders_containing": 11,
+      "units_sold": 11
+    },
+    {
+      "date": "2026-10-31",
+      "product_id": "P11",
+      "views": 16,
+      "chat_opens": 1,
+      "add_to_cart": 10,
+      "orders_containing": 5,
+      "units_sold": 9,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-31",
+      "product_id": "P12",
+      "views": 9,
+      "chat_opens": 0,
+      "add_to_cart": 6,
+      "orders_containing": 3,
+      "units_sold": 5,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-31",
+      "product_id": "P13",
+      "views": 8,
+      "chat_opens": 2,
+      "add_to_cart": 6,
+      "orders_containing": 3,
+      "units_sold": 3,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-10-31",
+      "product_id": "P14",
+      "views": 15,
+      "chat_opens": 0,
+      "add_to_cart": 14,
+      "orders_containing": 7,
+      "units_sold": 7,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-01",
+      "product_id": "P01",
+      "views": 673,
+      "chat_opens": 44,
+      "add_to_cart": 60,
+      "orders_containing": 22,
+      "units_sold": 23
+    },
+    {
+      "date": "2026-11-01",
+      "product_id": "P02",
+      "views": 20,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-01",
+      "product_id": "P03",
+      "views": 97,
+      "chat_opens": 2,
+      "add_to_cart": 13,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-11-01",
+      "product_id": "P04",
+      "views": 101,
+      "chat_opens": 2,
+      "add_to_cart": 12,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-11-01",
+      "product_id": "P05",
+      "views": 79,
+      "chat_opens": 1,
+      "add_to_cart": 10,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-01",
+      "product_id": "P06",
+      "views": 55,
+      "chat_opens": 2,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-01",
+      "product_id": "P07",
+      "views": 139,
+      "chat_opens": 3,
+      "add_to_cart": 16,
+      "orders_containing": 6,
+      "units_sold": 6
+    },
+    {
+      "date": "2026-11-01",
+      "product_id": "P09",
+      "views": 38,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-01",
+      "product_id": "P10",
+      "views": 87,
+      "chat_opens": 3,
+      "add_to_cart": 11,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-01",
+      "product_id": "P11",
+      "views": 20,
+      "chat_opens": 0,
+      "add_to_cart": 14,
+      "orders_containing": 7,
+      "units_sold": 13,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-01",
+      "product_id": "P12",
+      "views": 6,
+      "chat_opens": 1,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 3,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-01",
+      "product_id": "P13",
+      "views": 3,
+      "chat_opens": 2,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-01",
+      "product_id": "P14",
+      "views": 13,
+      "chat_opens": 2,
+      "add_to_cart": 11,
+      "orders_containing": 6,
+      "units_sold": 6,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-02",
+      "product_id": "P01",
+      "views": 154,
+      "chat_opens": 9,
+      "add_to_cart": 13,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-11-02",
+      "product_id": "P02",
+      "views": 24,
+      "chat_opens": 1,
+      "add_to_cart": 0,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-02",
+      "product_id": "P03",
+      "views": 15,
+      "chat_opens": 2,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-02",
+      "product_id": "P04",
+      "views": 39,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-02",
+      "product_id": "P05",
+      "views": 9,
+      "chat_opens": 1,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-02",
+      "product_id": "P06",
+      "views": 16,
+      "chat_opens": 1,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-02",
+      "product_id": "P07",
+      "views": 25,
+      "chat_opens": 2,
+      "add_to_cart": 3,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-02",
+      "product_id": "P08",
+      "views": 1320,
+      "chat_opens": 87,
+      "add_to_cart": 49,
+      "orders_containing": 15,
+      "units_sold": 15,
+      "sold_out_at": "21:49",
+      "views_while_sold_out": 153,
+      "notify_me_clicks": 13
+    },
+    {
+      "date": "2026-11-02",
+      "product_id": "P09",
+      "views": 20,
+      "chat_opens": 0,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-02",
+      "product_id": "P10",
+      "views": 24,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-02",
+      "product_id": "P11",
+      "views": 3,
+      "chat_opens": 1,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-02",
+      "product_id": "P12",
+      "views": 6,
+      "chat_opens": 0,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-02",
+      "product_id": "P13",
+      "views": 12,
+      "chat_opens": 1,
+      "add_to_cart": 8,
+      "orders_containing": 4,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-02",
+      "product_id": "P14",
+      "views": 4,
+      "chat_opens": 1,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-03",
+      "product_id": "P01",
+      "views": 370,
+      "chat_opens": 22,
+      "add_to_cart": 29,
+      "orders_containing": 12,
+      "units_sold": 13
+    },
+    {
+      "date": "2026-11-03",
+      "product_id": "P02",
+      "views": 13,
+      "chat_opens": 2,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-03",
+      "product_id": "P03",
+      "views": 92,
+      "chat_opens": 2,
+      "add_to_cart": 11,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-03",
+      "product_id": "P04",
+      "views": 94,
+      "chat_opens": 1,
+      "add_to_cart": 11,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-03",
+      "product_id": "P05",
+      "views": 28,
+      "chat_opens": 1,
+      "add_to_cart": 0,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-03",
+      "product_id": "P06",
+      "views": 81,
+      "chat_opens": 2,
+      "add_to_cart": 10,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-03",
+      "product_id": "P07",
+      "views": 28,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-03",
+      "product_id": "P08",
+      "views": 1112,
+      "chat_opens": 73,
+      "add_to_cart": 45,
+      "orders_containing": 15,
+      "units_sold": 15,
+      "sold_out_at": "10:54",
+      "views_while_sold_out": 889,
+      "notify_me_clicks": 91
+    },
+    {
+      "date": "2026-11-03",
+      "product_id": "P09",
+      "views": 46,
+      "chat_opens": 2,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-03",
+      "product_id": "P10",
+      "views": 64,
+      "chat_opens": 1,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-03",
+      "product_id": "P11",
+      "views": 6,
+      "chat_opens": 1,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 3,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-03",
+      "product_id": "P12",
+      "views": 9,
+      "chat_opens": 1,
+      "add_to_cart": 6,
+      "orders_containing": 3,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-03",
+      "product_id": "P13",
+      "views": 13,
+      "chat_opens": 3,
+      "add_to_cart": 10,
+      "orders_containing": 5,
+      "units_sold": 5,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-03",
+      "product_id": "P14",
+      "views": 7,
+      "chat_opens": 0,
+      "add_to_cart": 6,
+      "orders_containing": 3,
+      "units_sold": 3,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-04",
+      "product_id": "P01",
+      "views": 479,
+      "chat_opens": 30,
+      "add_to_cart": 39,
+      "orders_containing": 15,
+      "units_sold": 16
+    },
+    {
+      "date": "2026-11-04",
+      "product_id": "P02",
+      "views": 33,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-04",
+      "product_id": "P03",
+      "views": 16,
+      "chat_opens": 2,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-04",
+      "product_id": "P04",
+      "views": 69,
+      "chat_opens": 2,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-04",
+      "product_id": "P05",
+      "views": 55,
+      "chat_opens": 2,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-04",
+      "product_id": "P06",
+      "views": 66,
+      "chat_opens": 1,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-04",
+      "product_id": "P07",
+      "views": 50,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-04",
+      "product_id": "P08",
+      "views": 1016,
+      "chat_opens": 86,
+      "add_to_cart": 43,
+      "orders_containing": 15,
+      "units_sold": 15,
+      "sold_out_at": "12:53",
+      "views_while_sold_out": 743,
+      "notify_me_clicks": 73
+    },
+    {
+      "date": "2026-11-04",
+      "product_id": "P09",
+      "views": 35,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-04",
+      "product_id": "P10",
+      "views": 77,
+      "chat_opens": 2,
+      "add_to_cart": 11,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-04",
+      "product_id": "P11",
+      "views": 10,
+      "chat_opens": 1,
+      "add_to_cart": 6,
+      "orders_containing": 3,
+      "units_sold": 6,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-04",
+      "product_id": "P12",
+      "views": 6,
+      "chat_opens": 2,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 3,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-04",
+      "product_id": "P13",
+      "views": 5,
+      "chat_opens": 0,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-04",
+      "product_id": "P14",
+      "views": 10,
+      "chat_opens": 1,
+      "add_to_cart": 9,
+      "orders_containing": 5,
+      "units_sold": 5,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-05",
+      "product_id": "P01",
+      "views": 486,
+      "chat_opens": 27,
+      "add_to_cart": 41,
+      "orders_containing": 17,
+      "units_sold": 18
+    },
+    {
+      "date": "2026-11-05",
+      "product_id": "P02",
+      "views": 36,
+      "chat_opens": 3,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-05",
+      "product_id": "P03",
+      "views": 47,
+      "chat_opens": 3,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-05",
+      "product_id": "P04",
+      "views": 23,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-05",
+      "product_id": "P05",
+      "views": 24,
+      "chat_opens": 2,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-05",
+      "product_id": "P06",
+      "views": 117,
+      "chat_opens": 2,
+      "add_to_cart": 14,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-11-05",
+      "product_id": "P07",
+      "views": 17,
+      "chat_opens": 0,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-05",
+      "product_id": "P08",
+      "views": 1211,
+      "chat_opens": 96,
+      "add_to_cart": 44,
+      "orders_containing": 15,
+      "units_sold": 15,
+      "sold_out_at": "11:10",
+      "views_while_sold_out": 968,
+      "notify_me_clicks": 90
+    },
+    {
+      "date": "2026-11-05",
+      "product_id": "P09",
+      "views": 105,
+      "chat_opens": 2,
+      "add_to_cart": 14,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-11-05",
+      "product_id": "P10",
+      "views": 15,
+      "chat_opens": 1,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-05",
+      "product_id": "P11",
+      "views": 8,
+      "chat_opens": 1,
+      "add_to_cart": 6,
+      "orders_containing": 3,
+      "units_sold": 6,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-05",
+      "product_id": "P12",
+      "views": 18,
+      "chat_opens": 1,
+      "add_to_cart": 13,
+      "orders_containing": 6,
+      "units_sold": 10,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-05",
+      "product_id": "P13",
+      "views": 3,
+      "chat_opens": 2,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-05",
+      "product_id": "P14",
+      "views": 10,
+      "chat_opens": 0,
+      "add_to_cart": 9,
+      "orders_containing": 5,
+      "units_sold": 5,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-06",
+      "product_id": "P01",
+      "views": 591,
+      "chat_opens": 36,
+      "add_to_cart": 53,
+      "orders_containing": 20,
+      "units_sold": 22
+    },
+    {
+      "date": "2026-11-06",
+      "product_id": "P02",
+      "views": 19,
+      "chat_opens": 2,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-06",
+      "product_id": "P03",
+      "views": 90,
+      "chat_opens": 2,
+      "add_to_cart": 11,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-06",
+      "product_id": "P04",
+      "views": 26,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-06",
+      "product_id": "P05",
+      "views": 5,
+      "chat_opens": 2,
+      "add_to_cart": 0,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-06",
+      "product_id": "P06",
+      "views": 105,
+      "chat_opens": 2,
+      "add_to_cart": 13,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-11-06",
+      "product_id": "P07",
+      "views": 83,
+      "chat_opens": 1,
+      "add_to_cart": 10,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-06",
+      "product_id": "P08",
+      "views": 1214,
+      "chat_opens": 102,
+      "add_to_cart": 43,
+      "orders_containing": 15,
+      "units_sold": 15,
+      "sold_out_at": "11:32",
+      "views_while_sold_out": 971,
+      "notify_me_clicks": 84
+    },
+    {
+      "date": "2026-11-06",
+      "product_id": "P09",
+      "views": 22,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-06",
+      "product_id": "P10",
+      "views": 8,
+      "chat_opens": 0,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-06",
+      "product_id": "P11",
+      "views": 3,
+      "chat_opens": 2,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-06",
+      "product_id": "P12",
+      "views": 20,
+      "chat_opens": 0,
+      "add_to_cart": 12,
+      "orders_containing": 6,
+      "units_sold": 12,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-06",
+      "product_id": "P13",
+      "views": 5,
+      "chat_opens": 1,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-06",
+      "product_id": "P14",
+      "views": 3,
+      "chat_opens": 0,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-07",
+      "product_id": "P01",
+      "views": 713,
+      "chat_opens": 48,
+      "add_to_cart": 61,
+      "orders_containing": 24,
+      "units_sold": 24
+    },
+    {
+      "date": "2026-11-07",
+      "product_id": "P02",
+      "views": 50,
+      "chat_opens": 2,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 9
+    },
+    {
+      "date": "2026-11-07",
+      "product_id": "P03",
+      "views": 121,
+      "chat_opens": 3,
+      "add_to_cart": 16,
+      "orders_containing": 6,
+      "units_sold": 6
+    },
+    {
+      "date": "2026-11-07",
+      "product_id": "P04",
+      "views": 41,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-07",
+      "product_id": "P05",
+      "views": 69,
+      "chat_opens": 1,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-07",
+      "product_id": "P06",
+      "views": 46,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-07",
+      "product_id": "P07",
+      "views": 47,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-07",
+      "product_id": "P08",
+      "views": 1066,
+      "chat_opens": 89,
+      "add_to_cart": 42,
+      "orders_containing": 15,
+      "units_sold": 15,
+      "sold_out_at": "12:27",
+      "views_while_sold_out": 812,
+      "notify_me_clicks": 55
+    },
+    {
+      "date": "2026-11-07",
+      "product_id": "P09",
+      "views": 8,
+      "chat_opens": 2,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-07",
+      "product_id": "P10",
+      "views": 151,
+      "chat_opens": 3,
+      "add_to_cart": 21,
+      "orders_containing": 8,
+      "units_sold": 8
+    },
+    {
+      "date": "2026-11-07",
+      "product_id": "P11",
+      "views": 18,
+      "chat_opens": 2,
+      "add_to_cart": 12,
+      "orders_containing": 6,
+      "units_sold": 10,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-07",
+      "product_id": "P12",
+      "views": 9,
+      "chat_opens": 0,
+      "add_to_cart": 6,
+      "orders_containing": 3,
+      "units_sold": 5,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-07",
+      "product_id": "P13",
+      "views": 8,
+      "chat_opens": 2,
+      "add_to_cart": 0,
+      "orders_containing": 0,
+      "units_sold": 0,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-07",
+      "product_id": "P14",
+      "views": 15,
+      "chat_opens": 1,
+      "add_to_cart": 13,
+      "orders_containing": 6,
+      "units_sold": 6,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-08",
+      "product_id": "P01",
+      "views": 468,
+      "chat_opens": 31,
+      "add_to_cart": 37,
+      "orders_containing": 14,
+      "units_sold": 14
+    },
+    {
+      "date": "2026-11-08",
+      "product_id": "P02",
+      "views": 33,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-08",
+      "product_id": "P03",
+      "views": 117,
+      "chat_opens": 4,
+      "add_to_cart": 15,
+      "orders_containing": 6,
+      "units_sold": 6
+    },
+    {
+      "date": "2026-11-08",
+      "product_id": "P04",
+      "views": 96,
+      "chat_opens": 3,
+      "add_to_cart": 11,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-08",
+      "product_id": "P05",
+      "views": 40,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-08",
+      "product_id": "P06",
+      "views": 46,
+      "chat_opens": 2,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-08",
+      "product_id": "P07",
+      "views": 137,
+      "chat_opens": 2,
+      "add_to_cart": 14,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-11-08",
+      "product_id": "P08",
+      "views": 1292,
+      "chat_opens": 83,
+      "add_to_cart": 46,
+      "orders_containing": 15,
+      "units_sold": 15,
+      "sold_out_at": "12:48",
+      "views_while_sold_out": 953,
+      "notify_me_clicks": 65
+    },
+    {
+      "date": "2026-11-08",
+      "product_id": "P09",
+      "views": 72,
+      "chat_opens": 1,
+      "add_to_cart": 10,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-08",
+      "product_id": "P10",
+      "views": 51,
+      "chat_opens": 1,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-08",
+      "product_id": "P11",
+      "views": 15,
+      "chat_opens": 2,
+      "add_to_cart": 10,
+      "orders_containing": 5,
+      "units_sold": 10,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-08",
+      "product_id": "P12",
+      "views": 22,
+      "chat_opens": 1,
+      "add_to_cart": 14,
+      "orders_containing": 7,
+      "units_sold": 12,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-08",
+      "product_id": "P13",
+      "views": 5,
+      "chat_opens": 1,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-08",
+      "product_id": "P14",
+      "views": 23,
+      "chat_opens": 0,
+      "add_to_cart": 19,
+      "orders_containing": 9,
+      "units_sold": 9,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-09",
+      "product_id": "P01",
+      "views": 311,
+      "chat_opens": 19,
+      "add_to_cart": 26,
+      "orders_containing": 11,
+      "units_sold": 11
+    },
+    {
+      "date": "2026-11-09",
+      "product_id": "P02",
+      "views": 19,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-09",
+      "product_id": "P03",
+      "views": 52,
+      "chat_opens": 1,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-09",
+      "product_id": "P04",
+      "views": 44,
+      "chat_opens": 2,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-09",
+      "product_id": "P05",
+      "views": 16,
+      "chat_opens": 0,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-09",
+      "product_id": "P06",
+      "views": 45,
+      "chat_opens": 3,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-09",
+      "product_id": "P07",
+      "views": 87,
+      "chat_opens": 2,
+      "add_to_cart": 9,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-09",
+      "product_id": "P08",
+      "views": 286,
+      "chat_opens": 23,
+      "add_to_cart": 20,
+      "orders_containing": 8,
+      "units_sold": 8,
+      "sold_out_at": null,
+      "views_while_sold_out": 0,
+      "notify_me_clicks": 0
+    },
+    {
+      "date": "2026-11-09",
+      "product_id": "P09",
+      "views": 49,
+      "chat_opens": 1,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-09",
+      "product_id": "P10",
+      "views": 59,
+      "chat_opens": 2,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-09",
+      "product_id": "P11",
+      "views": 3,
+      "chat_opens": 0,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-09",
+      "product_id": "P12",
+      "views": 7,
+      "chat_opens": 2,
+      "add_to_cart": 5,
+      "orders_containing": 3,
+      "units_sold": 5,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-09",
+      "product_id": "P13",
+      "views": 3,
+      "chat_opens": 2,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-09",
+      "product_id": "P14",
+      "views": 3,
+      "chat_opens": 0,
+      "add_to_cart": 3,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-10",
+      "product_id": "P01",
+      "views": 782,
+      "chat_opens": 51,
+      "add_to_cart": 66,
+      "orders_containing": 28,
+      "units_sold": 42
+    },
+    {
+      "date": "2026-11-10",
+      "product_id": "P02",
+      "views": 13,
+      "chat_opens": 2,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-10",
+      "product_id": "P03",
+      "views": 29,
+      "chat_opens": 2,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-10",
+      "product_id": "P04",
+      "views": 79,
+      "chat_opens": 1,
+      "add_to_cart": 9,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-10",
+      "product_id": "P05",
+      "views": 42,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-10",
+      "product_id": "P06",
+      "views": 54,
+      "chat_opens": 1,
+      "add_to_cart": 6,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-10",
+      "product_id": "P07",
+      "views": 17,
+      "chat_opens": 2,
+      "add_to_cart": 2,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-10",
+      "product_id": "P08",
+      "views": 586,
+      "chat_opens": 48,
+      "add_to_cart": 38,
+      "orders_containing": 15,
+      "units_sold": 15,
+      "sold_out_at": "13:12",
+      "views_while_sold_out": 416,
+      "notify_me_clicks": 29
+    },
+    {
+      "date": "2026-11-10",
+      "product_id": "P09",
+      "views": 29,
+      "chat_opens": 1,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-10",
+      "product_id": "P10",
+      "views": 29,
+      "chat_opens": 1,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-10",
+      "product_id": "P11",
+      "views": 21,
+      "chat_opens": 1,
+      "add_to_cart": 14,
+      "orders_containing": 8,
+      "units_sold": 15,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-10",
+      "product_id": "P12",
+      "views": 13,
+      "chat_opens": 1,
+      "add_to_cart": 9,
+      "orders_containing": 5,
+      "units_sold": 7,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-10",
+      "product_id": "P13",
+      "views": 3,
+      "chat_opens": 0,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-10",
+      "product_id": "P14",
+      "views": 4,
+      "chat_opens": 2,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-11",
+      "product_id": "P01",
+      "views": 576,
+      "chat_opens": 36,
+      "add_to_cart": 45,
+      "orders_containing": 21,
+      "units_sold": 22
+    },
+    {
+      "date": "2026-11-11",
+      "product_id": "P02",
+      "views": 47,
+      "chat_opens": 1,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 6
+    },
+    {
+      "date": "2026-11-11",
+      "product_id": "P03",
+      "views": 63,
+      "chat_opens": 3,
+      "add_to_cart": 9,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-11",
+      "product_id": "P04",
+      "views": 100,
+      "chat_opens": 3,
+      "add_to_cart": 11,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-11-11",
+      "product_id": "P05",
+      "views": 82,
+      "chat_opens": 1,
+      "add_to_cart": 9,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-11",
+      "product_id": "P06",
+      "views": 89,
+      "chat_opens": 2,
+      "add_to_cart": 11,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-11-11",
+      "product_id": "P07",
+      "views": 109,
+      "chat_opens": 2,
+      "add_to_cart": 13,
+      "orders_containing": 6,
+      "units_sold": 6
+    },
+    {
+      "date": "2026-11-11",
+      "product_id": "P08",
+      "views": 589,
+      "chat_opens": 40,
+      "add_to_cart": 39,
+      "orders_containing": 15,
+      "units_sold": 15,
+      "sold_out_at": "13:58",
+      "views_while_sold_out": 387,
+      "notify_me_clicks": 33
+    },
+    {
+      "date": "2026-11-11",
+      "product_id": "P09",
+      "views": 142,
+      "chat_opens": 3,
+      "add_to_cart": 21,
+      "orders_containing": 9,
+      "units_sold": 9
+    },
+    {
+      "date": "2026-11-11",
+      "product_id": "P10",
+      "views": 73,
+      "chat_opens": 1,
+      "add_to_cart": 10,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-11",
+      "product_id": "P11",
+      "views": 16,
+      "chat_opens": 2,
+      "add_to_cart": 10,
+      "orders_containing": 6,
+      "units_sold": 11,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-11",
+      "product_id": "P12",
+      "views": 15,
+      "chat_opens": 2,
+      "add_to_cart": 10,
+      "orders_containing": 6,
+      "units_sold": 10,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-11",
+      "product_id": "P13",
+      "views": 4,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-11",
+      "product_id": "P14",
+      "views": 14,
+      "chat_opens": 2,
+      "add_to_cart": 11,
+      "orders_containing": 6,
+      "units_sold": 6,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-12",
+      "product_id": "P01",
+      "views": 755,
+      "chat_opens": 43,
+      "add_to_cart": 63,
+      "orders_containing": 26,
+      "units_sold": 29
+    },
+    {
+      "date": "2026-11-12",
+      "product_id": "P02",
+      "views": 13,
+      "chat_opens": 1,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-12",
+      "product_id": "P03",
+      "views": 124,
+      "chat_opens": 2,
+      "add_to_cart": 16,
+      "orders_containing": 7,
+      "units_sold": 7
+    },
+    {
+      "date": "2026-11-12",
+      "product_id": "P04",
+      "views": 41,
+      "chat_opens": 2,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-12",
+      "product_id": "P05",
+      "views": 31,
+      "chat_opens": 1,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-12",
+      "product_id": "P06",
+      "views": 9,
+      "chat_opens": 2,
+      "add_to_cart": 0,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-12",
+      "product_id": "P07",
+      "views": 80,
+      "chat_opens": 2,
+      "add_to_cart": 9,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-12",
+      "product_id": "P08",
+      "views": 373,
+      "chat_opens": 28,
+      "add_to_cart": 26,
+      "orders_containing": 12,
+      "units_sold": 12,
+      "sold_out_at": null,
+      "views_while_sold_out": 0,
+      "notify_me_clicks": 0
+    },
+    {
+      "date": "2026-11-12",
+      "product_id": "P09",
+      "views": 55,
+      "chat_opens": 3,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-12",
+      "product_id": "P10",
+      "views": 29,
+      "chat_opens": 3,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-12",
+      "product_id": "P11",
+      "views": 31,
+      "chat_opens": 1,
+      "add_to_cart": 20,
+      "orders_containing": 11,
+      "units_sold": 19,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-12",
+      "product_id": "P12",
+      "views": 8,
+      "chat_opens": 2,
+      "add_to_cart": 5,
+      "orders_containing": 3,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-12",
+      "product_id": "P13",
+      "views": 3,
+      "chat_opens": 2,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-12",
+      "product_id": "P14",
+      "views": 9,
+      "chat_opens": 2,
+      "add_to_cart": 8,
+      "orders_containing": 5,
+      "units_sold": 5,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-13",
+      "product_id": "P01",
+      "views": 639,
+      "chat_opens": 44,
+      "add_to_cart": 58,
+      "orders_containing": 26,
+      "units_sold": 28
+    },
+    {
+      "date": "2026-11-13",
+      "product_id": "P02",
+      "views": 12,
+      "chat_opens": 3,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-13",
+      "product_id": "P03",
+      "views": 90,
+      "chat_opens": 1,
+      "add_to_cart": 12,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-11-13",
+      "product_id": "P04",
+      "views": 45,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-13",
+      "product_id": "P05",
+      "views": 28,
+      "chat_opens": 2,
+      "add_to_cart": 3,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-13",
+      "product_id": "P06",
+      "views": 110,
+      "chat_opens": 2,
+      "add_to_cart": 13,
+      "orders_containing": 6,
+      "units_sold": 6
+    },
+    {
+      "date": "2026-11-13",
+      "product_id": "P07",
+      "views": 70,
+      "chat_opens": 3,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-13",
+      "product_id": "P08",
+      "views": 943,
+      "chat_opens": 81,
+      "add_to_cart": 40,
+      "orders_containing": 15,
+      "units_sold": 15,
+      "sold_out_at": "16:13",
+      "views_while_sold_out": 473,
+      "notify_me_clicks": 40
+    },
+    {
+      "date": "2026-11-13",
+      "product_id": "P09",
+      "views": 75,
+      "chat_opens": 1,
+      "add_to_cart": 11,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-11-13",
+      "product_id": "P10",
+      "views": 43,
+      "chat_opens": 2,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-13",
+      "product_id": "P11",
+      "views": 13,
+      "chat_opens": 1,
+      "add_to_cart": 9,
+      "orders_containing": 5,
+      "units_sold": 10,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-13",
+      "product_id": "P12",
+      "views": 11,
+      "chat_opens": 1,
+      "add_to_cart": 7,
+      "orders_containing": 4,
+      "units_sold": 7,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-13",
+      "product_id": "P13",
+      "views": 9,
+      "chat_opens": 1,
+      "add_to_cart": 7,
+      "orders_containing": 4,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-13",
+      "product_id": "P14",
+      "views": 22,
+      "chat_opens": 2,
+      "add_to_cart": 18,
+      "orders_containing": 11,
+      "units_sold": 11,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-14",
+      "product_id": "P01",
+      "views": 822,
+      "chat_opens": 60,
+      "add_to_cart": 76,
+      "orders_containing": 31,
+      "units_sold": 33
+    },
+    {
+      "date": "2026-11-14",
+      "product_id": "P02",
+      "views": 78,
+      "chat_opens": 1,
+      "add_to_cart": 12,
+      "orders_containing": 5,
+      "units_sold": 13
+    },
+    {
+      "date": "2026-11-14",
+      "product_id": "P03",
+      "views": 66,
+      "chat_opens": 2,
+      "add_to_cart": 9,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-14",
+      "product_id": "P04",
+      "views": 55,
+      "chat_opens": 1,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-14",
+      "product_id": "P05",
+      "views": 128,
+      "chat_opens": 2,
+      "add_to_cart": 14,
+      "orders_containing": 6,
+      "units_sold": 6
+    },
+    {
+      "date": "2026-11-14",
+      "product_id": "P06",
+      "views": 36,
+      "chat_opens": 1,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-14",
+      "product_id": "P07",
+      "views": 86,
+      "chat_opens": 2,
+      "add_to_cart": 9,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-14",
+      "product_id": "P08",
+      "views": 814,
+      "chat_opens": 63,
+      "add_to_cart": 40,
+      "orders_containing": 15,
+      "units_sold": 15,
+      "sold_out_at": "11:56",
+      "views_while_sold_out": 649,
+      "notify_me_clicks": 61
+    },
+    {
+      "date": "2026-11-14",
+      "product_id": "P09",
+      "views": 77,
+      "chat_opens": 1,
+      "add_to_cart": 11,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-11-14",
+      "product_id": "P10",
+      "views": 28,
+      "chat_opens": 1,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-14",
+      "product_id": "P11",
+      "views": 29,
+      "chat_opens": 1,
+      "add_to_cart": 18,
+      "orders_containing": 10,
+      "units_sold": 19,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-14",
+      "product_id": "P12",
+      "views": 17,
+      "chat_opens": 2,
+      "add_to_cart": 10,
+      "orders_containing": 6,
+      "units_sold": 9,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-14",
+      "product_id": "P13",
+      "views": 4,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-14",
+      "product_id": "P14",
+      "views": 5,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 3,
+      "units_sold": 3,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-15",
+      "product_id": "P01",
+      "views": 510,
+      "chat_opens": 29,
+      "add_to_cart": 43,
+      "orders_containing": 19,
+      "units_sold": 23
+    },
+    {
+      "date": "2026-11-15",
+      "product_id": "P02",
+      "views": 12,
+      "chat_opens": 0,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-15",
+      "product_id": "P03",
+      "views": 51,
+      "chat_opens": 4,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-15",
+      "product_id": "P04",
+      "views": 54,
+      "chat_opens": 1,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-15",
+      "product_id": "P05",
+      "views": 91,
+      "chat_opens": 2,
+      "add_to_cart": 10,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-15",
+      "product_id": "P06",
+      "views": 55,
+      "chat_opens": 2,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-15",
+      "product_id": "P07",
+      "views": 96,
+      "chat_opens": 2,
+      "add_to_cart": 11,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-11-15",
+      "product_id": "P08",
+      "views": 827,
+      "chat_opens": 61,
+      "add_to_cart": 37,
+      "orders_containing": 15,
+      "units_sold": 15,
+      "sold_out_at": "12:24",
+      "views_while_sold_out": 633,
+      "notify_me_clicks": 41
+    },
+    {
+      "date": "2026-11-15",
+      "product_id": "P09",
+      "views": 139,
+      "chat_opens": 3,
+      "add_to_cart": 19,
+      "orders_containing": 8,
+      "units_sold": 9
+    },
+    {
+      "date": "2026-11-15",
+      "product_id": "P10",
+      "views": 115,
+      "chat_opens": 2,
+      "add_to_cart": 15,
+      "orders_containing": 6,
+      "units_sold": 6
+    },
+    {
+      "date": "2026-11-15",
+      "product_id": "P11",
+      "views": 6,
+      "chat_opens": 0,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-15",
+      "product_id": "P12",
+      "views": 17,
+      "chat_opens": 0,
+      "add_to_cart": 10,
+      "orders_containing": 6,
+      "units_sold": 8,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-15",
+      "product_id": "P13",
+      "views": 6,
+      "chat_opens": 2,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-15",
+      "product_id": "P14",
+      "views": 12,
+      "chat_opens": 2,
+      "add_to_cart": 10,
+      "orders_containing": 6,
+      "units_sold": 6,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-16",
+      "product_id": "P01",
+      "views": 392,
+      "chat_opens": 27,
+      "add_to_cart": 31,
+      "orders_containing": 10,
+      "units_sold": 10
+    },
+    {
+      "date": "2026-11-16",
+      "product_id": "P02",
+      "views": 6,
+      "chat_opens": 4,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-16",
+      "product_id": "P03",
+      "views": 23,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-16",
+      "product_id": "P04",
+      "views": 25,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-16",
+      "product_id": "P05",
+      "views": 24,
+      "chat_opens": 0,
+      "add_to_cart": 3,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-16",
+      "product_id": "P06",
+      "views": 75,
+      "chat_opens": 2,
+      "add_to_cart": 9,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-16",
+      "product_id": "P07",
+      "views": 29,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-16",
+      "product_id": "P08",
+      "views": 330,
+      "chat_opens": 28,
+      "add_to_cart": 21,
+      "orders_containing": 7,
+      "units_sold": 7,
+      "sold_out_at": null,
+      "views_while_sold_out": 0,
+      "notify_me_clicks": 0
+    },
+    {
+      "date": "2026-11-16",
+      "product_id": "P09",
+      "views": 7,
+      "chat_opens": 3,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-16",
+      "product_id": "P10",
+      "views": 22,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-16",
+      "product_id": "P11",
+      "views": 3,
+      "chat_opens": 2,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-16",
+      "product_id": "P12",
+      "views": 8,
+      "chat_opens": 1,
+      "add_to_cart": 0,
+      "orders_containing": 0,
+      "units_sold": 0,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-16",
+      "product_id": "P13",
+      "views": 3,
+      "chat_opens": 0,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-16",
+      "product_id": "P14",
+      "views": 7,
+      "chat_opens": 2,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-17",
+      "product_id": "P01",
+      "views": 385,
+      "chat_opens": 23,
+      "add_to_cart": 34,
+      "orders_containing": 12,
+      "units_sold": 12
+    },
+    {
+      "date": "2026-11-17",
+      "product_id": "P02",
+      "views": 18,
+      "chat_opens": 2,
+      "add_to_cart": 3,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-17",
+      "product_id": "P03",
+      "views": 43,
+      "chat_opens": 4,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-17",
+      "product_id": "P04",
+      "views": 148,
+      "chat_opens": 3,
+      "add_to_cart": 16,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-11-17",
+      "product_id": "P05",
+      "views": 24,
+      "chat_opens": 0,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-17",
+      "product_id": "P06",
+      "views": 27,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-17",
+      "product_id": "P07",
+      "views": 43,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-17",
+      "product_id": "P08",
+      "views": 397,
+      "chat_opens": 34,
+      "add_to_cart": 26,
+      "orders_containing": 9,
+      "units_sold": 9,
+      "sold_out_at": null,
+      "views_while_sold_out": 0,
+      "notify_me_clicks": 0
+    },
+    {
+      "date": "2026-11-17",
+      "product_id": "P09",
+      "views": 81,
+      "chat_opens": 1,
+      "add_to_cart": 12,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-17",
+      "product_id": "P10",
+      "views": 44,
+      "chat_opens": 1,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-17",
+      "product_id": "P11",
+      "views": 9,
+      "chat_opens": 0,
+      "add_to_cart": 6,
+      "orders_containing": 3,
+      "units_sold": 6,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-17",
+      "product_id": "P12",
+      "views": 3,
+      "chat_opens": 2,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-17",
+      "product_id": "P13",
+      "views": 3,
+      "chat_opens": 0,
+      "add_to_cart": 3,
+      "orders_containing": 0,
+      "units_sold": 0,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-17",
+      "product_id": "P14",
+      "views": 3,
+      "chat_opens": 1,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-18",
+      "product_id": "P01",
+      "views": 717,
+      "chat_opens": 41,
+      "add_to_cart": 56,
+      "orders_containing": 19,
+      "units_sold": 41
+    },
+    {
+      "date": "2026-11-18",
+      "product_id": "P02",
+      "views": 18,
+      "chat_opens": 0,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-18",
+      "product_id": "P03",
+      "views": 42,
+      "chat_opens": 2,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-18",
+      "product_id": "P04",
+      "views": 23,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-18",
+      "product_id": "P05",
+      "views": 8,
+      "chat_opens": 1,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-18",
+      "product_id": "P06",
+      "views": 25,
+      "chat_opens": 2,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-18",
+      "product_id": "P07",
+      "views": 10,
+      "chat_opens": 0,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-18",
+      "product_id": "P08",
+      "views": 549,
+      "chat_opens": 43,
+      "add_to_cart": 33,
+      "orders_containing": 12,
+      "units_sold": 12,
+      "sold_out_at": null,
+      "views_while_sold_out": 0,
+      "notify_me_clicks": 0
+    },
+    {
+      "date": "2026-11-18",
+      "product_id": "P09",
+      "views": 22,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-18",
+      "product_id": "P10",
+      "views": 74,
+      "chat_opens": 1,
+      "add_to_cart": 9,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-18",
+      "product_id": "P11",
+      "views": 15,
+      "chat_opens": 0,
+      "add_to_cart": 9,
+      "orders_containing": 4,
+      "units_sold": 7,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-18",
+      "product_id": "P12",
+      "views": 15,
+      "chat_opens": 1,
+      "add_to_cart": 10,
+      "orders_containing": 4,
+      "units_sold": 7,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-18",
+      "product_id": "P13",
+      "views": 7,
+      "chat_opens": 0,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-18",
+      "product_id": "P14",
+      "views": 11,
+      "chat_opens": 1,
+      "add_to_cart": 10,
+      "orders_containing": 4,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-19",
+      "product_id": "P01",
+      "views": 506,
+      "chat_opens": 34,
+      "add_to_cart": 43,
+      "orders_containing": 15,
+      "units_sold": 15
+    },
+    {
+      "date": "2026-11-19",
+      "product_id": "P02",
+      "views": 10,
+      "chat_opens": 0,
+      "add_to_cart": 0,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-19",
+      "product_id": "P03",
+      "views": 81,
+      "chat_opens": 2,
+      "add_to_cart": 11,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-19",
+      "product_id": "P04",
+      "views": 46,
+      "chat_opens": 2,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-19",
+      "product_id": "P05",
+      "views": 84,
+      "chat_opens": 1,
+      "add_to_cart": 10,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-19",
+      "product_id": "P06",
+      "views": 8,
+      "chat_opens": 0,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-19",
+      "product_id": "P07",
+      "views": 50,
+      "chat_opens": 2,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-19",
+      "product_id": "P08",
+      "views": 412,
+      "chat_opens": 33,
+      "add_to_cart": 28,
+      "orders_containing": 10,
+      "units_sold": 10,
+      "sold_out_at": null,
+      "views_while_sold_out": 0,
+      "notify_me_clicks": 0
+    },
+    {
+      "date": "2026-11-19",
+      "product_id": "P09",
+      "views": 44,
+      "chat_opens": 2,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-19",
+      "product_id": "P10",
+      "views": 48,
+      "chat_opens": 2,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-19",
+      "product_id": "P11",
+      "views": 3,
+      "chat_opens": 1,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-19",
+      "product_id": "P12",
+      "views": 6,
+      "chat_opens": 2,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-19",
+      "product_id": "P13",
+      "views": 7,
+      "chat_opens": 0,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-19",
+      "product_id": "P14",
+      "views": 7,
+      "chat_opens": 1,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-20",
+      "product_id": "P01",
+      "views": 492,
+      "chat_opens": 35,
+      "add_to_cart": 42,
+      "orders_containing": 15,
+      "units_sold": 15
+    },
+    {
+      "date": "2026-11-20",
+      "product_id": "P02",
+      "views": 20,
+      "chat_opens": 0,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-20",
+      "product_id": "P03",
+      "views": 14,
+      "chat_opens": 3,
+      "add_to_cart": 2,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-20",
+      "product_id": "P04",
+      "views": 50,
+      "chat_opens": 1,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-20",
+      "product_id": "P05",
+      "views": 24,
+      "chat_opens": 2,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-20",
+      "product_id": "P06",
+      "views": 46,
+      "chat_opens": 1,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-20",
+      "product_id": "P07",
+      "views": 58,
+      "chat_opens": 1,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-20",
+      "product_id": "P08",
+      "views": 804,
+      "chat_opens": 52,
+      "add_to_cart": 52,
+      "orders_containing": 15,
+      "units_sold": 15,
+      "sold_out_at": "12:35",
+      "views_while_sold_out": 605,
+      "notify_me_clicks": 54
+    },
+    {
+      "date": "2026-11-20",
+      "product_id": "P09",
+      "views": 41,
+      "chat_opens": 1,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-20",
+      "product_id": "P10",
+      "views": 85,
+      "chat_opens": 2,
+      "add_to_cart": 12,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-20",
+      "product_id": "P11",
+      "views": 5,
+      "chat_opens": 1,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-20",
+      "product_id": "P12",
+      "views": 7,
+      "chat_opens": 0,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-20",
+      "product_id": "P13",
+      "views": 5,
+      "chat_opens": 3,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-20",
+      "product_id": "P14",
+      "views": 14,
+      "chat_opens": 1,
+      "add_to_cart": 12,
+      "orders_containing": 5,
+      "units_sold": 5,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-21",
+      "product_id": "P01",
+      "views": 753,
+      "chat_opens": 42,
+      "add_to_cart": 59,
+      "orders_containing": 19,
+      "units_sold": 20
+    },
+    {
+      "date": "2026-11-21",
+      "product_id": "P02",
+      "views": 17,
+      "chat_opens": 2,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-21",
+      "product_id": "P03",
+      "views": 149,
+      "chat_opens": 2,
+      "add_to_cart": 18,
+      "orders_containing": 6,
+      "units_sold": 6
+    },
+    {
+      "date": "2026-11-21",
+      "product_id": "P04",
+      "views": 51,
+      "chat_opens": 2,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-21",
+      "product_id": "P05",
+      "views": 27,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-21",
+      "product_id": "P06",
+      "views": 105,
+      "chat_opens": 2,
+      "add_to_cart": 12,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-21",
+      "product_id": "P07",
+      "views": 53,
+      "chat_opens": 1,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-21",
+      "product_id": "P08",
+      "views": 718,
+      "chat_opens": 49,
+      "add_to_cart": 49,
+      "orders_containing": 15,
+      "units_sold": 15,
+      "sold_out_at": "11:05",
+      "views_while_sold_out": 574,
+      "notify_me_clicks": 56
+    },
+    {
+      "date": "2026-11-21",
+      "product_id": "P09",
+      "views": 23,
+      "chat_opens": 2,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-21",
+      "product_id": "P10",
+      "views": 119,
+      "chat_opens": 2,
+      "add_to_cart": 17,
+      "orders_containing": 6,
+      "units_sold": 6
+    },
+    {
+      "date": "2026-11-21",
+      "product_id": "P11",
+      "views": 3,
+      "chat_opens": 0,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-21",
+      "product_id": "P12",
+      "views": 15,
+      "chat_opens": 2,
+      "add_to_cart": 9,
+      "orders_containing": 4,
+      "units_sold": 7,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-21",
+      "product_id": "P13",
+      "views": 16,
+      "chat_opens": 1,
+      "add_to_cart": 11,
+      "orders_containing": 5,
+      "units_sold": 5,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-21",
+      "product_id": "P14",
+      "views": 11,
+      "chat_opens": 2,
+      "add_to_cart": 10,
+      "orders_containing": 4,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-22",
+      "product_id": "P01",
+      "views": 645,
+      "chat_opens": 42,
+      "add_to_cart": 52,
+      "orders_containing": 19,
+      "units_sold": 19
+    },
+    {
+      "date": "2026-11-22",
+      "product_id": "P02",
+      "views": 21,
+      "chat_opens": 0,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-22",
+      "product_id": "P03",
+      "views": 68,
+      "chat_opens": 1,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-22",
+      "product_id": "P04",
+      "views": 25,
+      "chat_opens": 0,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-22",
+      "product_id": "P05",
+      "views": 24,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-22",
+      "product_id": "P06",
+      "views": 126,
+      "chat_opens": 2,
+      "add_to_cart": 14,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-11-22",
+      "product_id": "P07",
+      "views": 27,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-22",
+      "product_id": "P08",
+      "views": 766,
+      "chat_opens": 56,
+      "add_to_cart": 52,
+      "orders_containing": 15,
+      "units_sold": 15,
+      "sold_out_at": "11:01",
+      "views_while_sold_out": 612,
+      "notify_me_clicks": 65
+    },
+    {
+      "date": "2026-11-22",
+      "product_id": "P09",
+      "views": 41,
+      "chat_opens": 1,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-22",
+      "product_id": "P10",
+      "views": 25,
+      "chat_opens": 2,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-22",
+      "product_id": "P11",
+      "views": 12,
+      "chat_opens": 1,
+      "add_to_cart": 9,
+      "orders_containing": 4,
+      "units_sold": 7,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-22",
+      "product_id": "P12",
+      "views": 22,
+      "chat_opens": 1,
+      "add_to_cart": 14,
+      "orders_containing": 6,
+      "units_sold": 9,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-22",
+      "product_id": "P13",
+      "views": 3,
+      "chat_opens": 1,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-22",
+      "product_id": "P14",
+      "views": 12,
+      "chat_opens": 2,
+      "add_to_cart": 11,
+      "orders_containing": 5,
+      "units_sold": 5,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-23",
+      "product_id": "P01",
+      "views": 301,
+      "chat_opens": 18,
+      "add_to_cart": 25,
+      "orders_containing": 10,
+      "units_sold": 10
+    },
+    {
+      "date": "2026-11-23",
+      "product_id": "P02",
+      "views": 22,
+      "chat_opens": 2,
+      "add_to_cart": 0,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-23",
+      "product_id": "P03",
+      "views": 58,
+      "chat_opens": 2,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-23",
+      "product_id": "P04",
+      "views": 17,
+      "chat_opens": 2,
+      "add_to_cart": 2,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-23",
+      "product_id": "P05",
+      "views": 9,
+      "chat_opens": 0,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-23",
+      "product_id": "P06",
+      "views": 45,
+      "chat_opens": 2,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-23",
+      "product_id": "P07",
+      "views": 53,
+      "chat_opens": 1,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-23",
+      "product_id": "P08",
+      "views": 289,
+      "chat_opens": 24,
+      "add_to_cart": 19,
+      "orders_containing": 7,
+      "units_sold": 7,
+      "sold_out_at": null,
+      "views_while_sold_out": 0,
+      "notify_me_clicks": 0
+    },
+    {
+      "date": "2026-11-23",
+      "product_id": "P09",
+      "views": 21,
+      "chat_opens": 0,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-23",
+      "product_id": "P10",
+      "views": 14,
+      "chat_opens": 0,
+      "add_to_cart": 2,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-23",
+      "product_id": "P11",
+      "views": 6,
+      "chat_opens": 0,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-23",
+      "product_id": "P12",
+      "views": 7,
+      "chat_opens": 2,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-23",
+      "product_id": "P13",
+      "views": 5,
+      "chat_opens": 1,
+      "add_to_cart": 0,
+      "orders_containing": 0,
+      "units_sold": 0,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-23",
+      "product_id": "P14",
+      "views": 3,
+      "chat_opens": 1,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-24",
+      "product_id": "P01",
+      "views": 301,
+      "chat_opens": 19,
+      "add_to_cart": 27,
+      "orders_containing": 10,
+      "units_sold": 10
+    },
+    {
+      "date": "2026-11-24",
+      "product_id": "P02",
+      "views": 64,
+      "chat_opens": 1,
+      "add_to_cart": 11,
+      "orders_containing": 4,
+      "units_sold": 9
+    },
+    {
+      "date": "2026-11-24",
+      "product_id": "P03",
+      "views": 82,
+      "chat_opens": 2,
+      "add_to_cart": 11,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-24",
+      "product_id": "P04",
+      "views": 18,
+      "chat_opens": 0,
+      "add_to_cart": 2,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-24",
+      "product_id": "P05",
+      "views": 26,
+      "chat_opens": 2,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-24",
+      "product_id": "P06",
+      "views": 16,
+      "chat_opens": 1,
+      "add_to_cart": 2,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-24",
+      "product_id": "P07",
+      "views": 114,
+      "chat_opens": 2,
+      "add_to_cart": 13,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-11-24",
+      "product_id": "P08",
+      "views": 439,
+      "chat_opens": 28,
+      "add_to_cart": 27,
+      "orders_containing": 11,
+      "units_sold": 11,
+      "sold_out_at": null,
+      "views_while_sold_out": 0,
+      "notify_me_clicks": 0
+    },
+    {
+      "date": "2026-11-24",
+      "product_id": "P09",
+      "views": 127,
+      "chat_opens": 3,
+      "add_to_cart": 17,
+      "orders_containing": 7,
+      "units_sold": 7
+    },
+    {
+      "date": "2026-11-24",
+      "product_id": "P10",
+      "views": 58,
+      "chat_opens": 2,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-24",
+      "product_id": "P11",
+      "views": 5,
+      "chat_opens": 2,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-24",
+      "product_id": "P12",
+      "views": 13,
+      "chat_opens": 2,
+      "add_to_cart": 8,
+      "orders_containing": 4,
+      "units_sold": 8,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-24",
+      "product_id": "P13",
+      "views": 3,
+      "chat_opens": 0,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-24",
+      "product_id": "P14",
+      "views": 10,
+      "chat_opens": 1,
+      "add_to_cart": 10,
+      "orders_containing": 5,
+      "units_sold": 5,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-25",
+      "product_id": "P01",
+      "views": 529,
+      "chat_opens": 31,
+      "add_to_cart": 47,
+      "orders_containing": 18,
+      "units_sold": 21
+    },
+    {
+      "date": "2026-11-25",
+      "product_id": "P02",
+      "views": 12,
+      "chat_opens": 0,
+      "add_to_cart": 2,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-25",
+      "product_id": "P03",
+      "views": 59,
+      "chat_opens": 4,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-25",
+      "product_id": "P04",
+      "views": 43,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-25",
+      "product_id": "P05",
+      "views": 27,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-25",
+      "product_id": "P06",
+      "views": 68,
+      "chat_opens": 3,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-25",
+      "product_id": "P07",
+      "views": 90,
+      "chat_opens": 2,
+      "add_to_cart": 10,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-25",
+      "product_id": "P08",
+      "views": 333,
+      "chat_opens": 22,
+      "add_to_cart": 23,
+      "orders_containing": 9,
+      "units_sold": 9,
+      "sold_out_at": null,
+      "views_while_sold_out": 0,
+      "notify_me_clicks": 0
+    },
+    {
+      "date": "2026-11-25",
+      "product_id": "P09",
+      "views": 97,
+      "chat_opens": 2,
+      "add_to_cart": 13,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-11-25",
+      "product_id": "P10",
+      "views": 79,
+      "chat_opens": 1,
+      "add_to_cart": 10,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-25",
+      "product_id": "P11",
+      "views": 9,
+      "chat_opens": 1,
+      "add_to_cart": 6,
+      "orders_containing": 3,
+      "units_sold": 5,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-25",
+      "product_id": "P12",
+      "views": 12,
+      "chat_opens": 2,
+      "add_to_cart": 8,
+      "orders_containing": 4,
+      "units_sold": 7,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-25",
+      "product_id": "P13",
+      "views": 10,
+      "chat_opens": 2,
+      "add_to_cart": 8,
+      "orders_containing": 4,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-25",
+      "product_id": "P14",
+      "views": 10,
+      "chat_opens": 2,
+      "add_to_cart": 9,
+      "orders_containing": 5,
+      "units_sold": 5,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-26",
+      "product_id": "P01",
+      "views": 577,
+      "chat_opens": 41,
+      "add_to_cart": 51,
+      "orders_containing": 19,
+      "units_sold": 21
+    },
+    {
+      "date": "2026-11-26",
+      "product_id": "P02",
+      "views": 73,
+      "chat_opens": 2,
+      "add_to_cart": 12,
+      "orders_containing": 5,
+      "units_sold": 12
+    },
+    {
+      "date": "2026-11-26",
+      "product_id": "P03",
+      "views": 38,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-26",
+      "product_id": "P04",
+      "views": 9,
+      "chat_opens": 1,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-26",
+      "product_id": "P05",
+      "views": 8,
+      "chat_opens": 0,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-26",
+      "product_id": "P06",
+      "views": 93,
+      "chat_opens": 1,
+      "add_to_cart": 11,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-26",
+      "product_id": "P07",
+      "views": 17,
+      "chat_opens": 2,
+      "add_to_cart": 2,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-26",
+      "product_id": "P08",
+      "views": 339,
+      "chat_opens": 24,
+      "add_to_cart": 23,
+      "orders_containing": 9,
+      "units_sold": 9,
+      "sold_out_at": null,
+      "views_while_sold_out": 0,
+      "notify_me_clicks": 0
+    },
+    {
+      "date": "2026-11-26",
+      "product_id": "P09",
+      "views": 180,
+      "chat_opens": 4,
+      "add_to_cart": 23,
+      "orders_containing": 9,
+      "units_sold": 9
+    },
+    {
+      "date": "2026-11-26",
+      "product_id": "P10",
+      "views": 37,
+      "chat_opens": 2,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-26",
+      "product_id": "P11",
+      "views": 12,
+      "chat_opens": 1,
+      "add_to_cart": 8,
+      "orders_containing": 4,
+      "units_sold": 6,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-26",
+      "product_id": "P12",
+      "views": 17,
+      "chat_opens": 2,
+      "add_to_cart": 10,
+      "orders_containing": 5,
+      "units_sold": 10,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-26",
+      "product_id": "P13",
+      "views": 3,
+      "chat_opens": 2,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-26",
+      "product_id": "P14",
+      "views": 4,
+      "chat_opens": 2,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-27",
+      "product_id": "P01",
+      "views": 688,
+      "chat_opens": 42,
+      "add_to_cart": 55,
+      "orders_containing": 22,
+      "units_sold": 23
+    },
+    {
+      "date": "2026-11-27",
+      "product_id": "P02",
+      "views": 19,
+      "chat_opens": 2,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-27",
+      "product_id": "P03",
+      "views": 107,
+      "chat_opens": 2,
+      "add_to_cart": 13,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-11-27",
+      "product_id": "P04",
+      "views": 42,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-27",
+      "product_id": "P05",
+      "views": 54,
+      "chat_opens": 1,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-27",
+      "product_id": "P06",
+      "views": 45,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-27",
+      "product_id": "P07",
+      "views": 25,
+      "chat_opens": 1,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-27",
+      "product_id": "P08",
+      "views": 751,
+      "chat_opens": 54,
+      "add_to_cart": 46,
+      "orders_containing": 15,
+      "units_sold": 15,
+      "sold_out_at": "13:26",
+      "views_while_sold_out": 521,
+      "notify_me_clicks": 36
+    },
+    {
+      "date": "2026-11-27",
+      "product_id": "P09",
+      "views": 78,
+      "chat_opens": 1,
+      "add_to_cart": 12,
+      "orders_containing": 5,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-11-27",
+      "product_id": "P10",
+      "views": 35,
+      "chat_opens": 2,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-27",
+      "product_id": "P11",
+      "views": 12,
+      "chat_opens": 2,
+      "add_to_cart": 8,
+      "orders_containing": 4,
+      "units_sold": 5,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-27",
+      "product_id": "P12",
+      "views": 9,
+      "chat_opens": 0,
+      "add_to_cart": 6,
+      "orders_containing": 3,
+      "units_sold": 6,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-27",
+      "product_id": "P13",
+      "views": 3,
+      "chat_opens": 0,
+      "add_to_cart": 1,
+      "orders_containing": 0,
+      "units_sold": 0,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-27",
+      "product_id": "P14",
+      "views": 13,
+      "chat_opens": 1,
+      "add_to_cart": 11,
+      "orders_containing": 6,
+      "units_sold": 6,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-28",
+      "product_id": "P01",
+      "views": 910,
+      "chat_opens": 62,
+      "add_to_cart": 73,
+      "orders_containing": 27,
+      "units_sold": 32
+    },
+    {
+      "date": "2026-11-28",
+      "product_id": "P02",
+      "views": 39,
+      "chat_opens": 1,
+      "add_to_cart": 6,
+      "orders_containing": 2,
+      "units_sold": 5
+    },
+    {
+      "date": "2026-11-28",
+      "product_id": "P03",
+      "views": 124,
+      "chat_opens": 2,
+      "add_to_cart": 16,
+      "orders_containing": 6,
+      "units_sold": 6
+    },
+    {
+      "date": "2026-11-28",
+      "product_id": "P04",
+      "views": 63,
+      "chat_opens": 1,
+      "add_to_cart": 7,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-28",
+      "product_id": "P05",
+      "views": 43,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-28",
+      "product_id": "P06",
+      "views": 46,
+      "chat_opens": 1,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-28",
+      "product_id": "P07",
+      "views": 30,
+      "chat_opens": 3,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-28",
+      "product_id": "P08",
+      "views": 742,
+      "chat_opens": 50,
+      "add_to_cart": 47,
+      "orders_containing": 15,
+      "units_sold": 15,
+      "sold_out_at": "12:50",
+      "views_while_sold_out": 545,
+      "notify_me_clicks": 34
+    },
+    {
+      "date": "2026-11-28",
+      "product_id": "P09",
+      "views": 20,
+      "chat_opens": 2,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 1
+    },
+    {
+      "date": "2026-11-28",
+      "product_id": "P10",
+      "views": 59,
+      "chat_opens": 1,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-28",
+      "product_id": "P11",
+      "views": 18,
+      "chat_opens": 0,
+      "add_to_cart": 11,
+      "orders_containing": 5,
+      "units_sold": 9,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-28",
+      "product_id": "P12",
+      "views": 20,
+      "chat_opens": 1,
+      "add_to_cart": 13,
+      "orders_containing": 6,
+      "units_sold": 11,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-28",
+      "product_id": "P13",
+      "views": 13,
+      "chat_opens": 0,
+      "add_to_cart": 10,
+      "orders_containing": 5,
+      "units_sold": 5,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-28",
+      "product_id": "P14",
+      "views": 12,
+      "chat_opens": 2,
+      "add_to_cart": 11,
+      "orders_containing": 6,
+      "units_sold": 6,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-29",
+      "product_id": "P01",
+      "views": 402,
+      "chat_opens": 22,
+      "add_to_cart": 35,
+      "orders_containing": 14,
+      "units_sold": 14
+    },
+    {
+      "date": "2026-11-29",
+      "product_id": "P02",
+      "views": 18,
+      "chat_opens": 0,
+      "add_to_cart": 3,
+      "orders_containing": 1,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-29",
+      "product_id": "P03",
+      "views": 147,
+      "chat_opens": 2,
+      "add_to_cart": 19,
+      "orders_containing": 8,
+      "units_sold": 8
+    },
+    {
+      "date": "2026-11-29",
+      "product_id": "P04",
+      "views": 28,
+      "chat_opens": 2,
+      "add_to_cart": 3,
+      "orders_containing": 0,
+      "units_sold": 0
+    },
+    {
+      "date": "2026-11-29",
+      "product_id": "P05",
+      "views": 44,
+      "chat_opens": 2,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-29",
+      "product_id": "P06",
+      "views": 66,
+      "chat_opens": 2,
+      "add_to_cart": 8,
+      "orders_containing": 3,
+      "units_sold": 3
+    },
+    {
+      "date": "2026-11-29",
+      "product_id": "P07",
+      "views": 103,
+      "chat_opens": 2,
+      "add_to_cart": 11,
+      "orders_containing": 4,
+      "units_sold": 4
+    },
+    {
+      "date": "2026-11-29",
+      "product_id": "P08",
+      "views": 738,
+      "chat_opens": 62,
+      "add_to_cart": 45,
+      "orders_containing": 15,
+      "units_sold": 15,
+      "sold_out_at": "11:20",
+      "views_while_sold_out": 590,
+      "notify_me_clicks": 43
+    },
+    {
+      "date": "2026-11-29",
+      "product_id": "P09",
+      "views": 113,
+      "chat_opens": 2,
+      "add_to_cart": 15,
+      "orders_containing": 6,
+      "units_sold": 6
+    },
+    {
+      "date": "2026-11-29",
+      "product_id": "P10",
+      "views": 42,
+      "chat_opens": 2,
+      "add_to_cart": 5,
+      "orders_containing": 2,
+      "units_sold": 2
+    },
+    {
+      "date": "2026-11-29",
+      "product_id": "P11",
+      "views": 26,
+      "chat_opens": 1,
+      "add_to_cart": 15,
+      "orders_containing": 7,
+      "units_sold": 11,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-29",
+      "product_id": "P12",
+      "views": 7,
+      "chat_opens": 2,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-29",
+      "product_id": "P13",
+      "views": 5,
+      "chat_opens": 2,
+      "add_to_cart": 4,
+      "orders_containing": 2,
+      "units_sold": 2,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    },
+    {
+      "date": "2026-11-29",
+      "product_id": "P14",
+      "views": 9,
+      "chat_opens": 0,
+      "add_to_cart": 8,
+      "orders_containing": 4,
+      "units_sold": 4,
+      "note": "add_to_cart mostly from the cart cross-sell, so it can exceed page views"
+    }
+  ]
+}

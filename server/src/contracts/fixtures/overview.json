@@ -1,0 +1,15 @@
+{
+  "revenueByDay": [
+    { "date": "2026-11-01", "revenue": 1840, "orders": 14 },
+    { "date": "2026-11-02", "revenue": 2210, "orders": 17 },
+    { "date": "2026-11-03", "revenue": 1975, "orders": 15 }
+  ],
+  "conversionRate": 0.031,
+  "ctr": 0.42,
+  "topicsByProduct": [
+    { "productId": "B01", "topic": "bundle_swap", "count": 7 },
+    { "productId": "W06", "topic": "bundle_offer", "count": 3 },
+    { "productId": null, "topic": "item_not_found", "count": 2 }
+  ],
+  "demandGaps": [{ "label": "Ski pants", "count": 2, "examples": ["Do you sell ski pants?"] }]
+}

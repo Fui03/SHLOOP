@@ -1,0 +1,110 @@
+{
+  "size_advice": {
+    "category": "info",
+    "key": "info:size_guide",
+    "weekly_counts": [
+      28,
+      34
+    ],
+    "base_preventable_probability": 0.85
+  },
+  "wrong_size_exchange": {
+    "category": "policy",
+    "key": "faq:exchange",
+    "weekly_counts": [
+      6,
+      8
+    ],
+    "base_preventable_probability": 0.1
+  },
+  "fabric": {
+    "category": "info",
+    "key": "info:fabric",
+    "weekly_counts": [
+      7,
+      8
+    ],
+    "base_preventable_probability": 0.7
+  },
+  "exchange_question": {
+    "category": "policy",
+    "key": "faq:exchange",
+    "weekly_counts": [
+      5,
+      6
+    ],
+    "base_preventable_probability": 0.8
+  },
+  "shipping": {
+    "category": "policy",
+    "key": "faq:shipping",
+    "weekly_counts": [
+      6,
+      7
+    ],
+    "base_preventable_probability": 0.75
+  },
+  "order_status": {
+    "category": "none",
+    "key": "none:order_status",
+    "weekly_counts": [
+      5,
+      7
+    ],
+    "base_preventable_probability": 0.0
+  },
+  "restock": {
+    "category": "none",
+    "key": "none:restock",
+    "weekly_counts": [
+      4,
+      4
+    ],
+    "base_preventable_probability": 0.0
+  },
+  "demand_gap": {
+    "category": "demand_gap",
+    "key": "demand_gap:*",
+    "weekly_counts": [
+      3,
+      4
+    ],
+    "base_preventable_probability": 0.0
+  },
+  "colour_accuracy": {
+    "category": "none",
+    "key": "none:colour_accuracy",
+    "weekly_counts": [
+      2,
+      3
+    ],
+    "base_preventable_probability": 0.0
+  },
+  "promo": {
+    "category": "none",
+    "key": "none:promo",
+    "weekly_counts": [
+      0,
+      6
+    ],
+    "base_preventable_probability": 0.0
+  },
+  "raya_collection": {
+    "category": "none",
+    "key": "none:raya_collection",
+    "weekly_counts": [
+      0,
+      3
+    ],
+    "base_preventable_probability": 0.0
+  },
+  "misc": {
+    "category": "none",
+    "key": "none:misc",
+    "weekly_counts": [
+      2,
+      2
+    ],
+    "base_preventable_probability": 0.0
+  }
+}

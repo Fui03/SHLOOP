@@ -1,0 +1,27 @@
+{
+  "pack": "cake",
+  "description": "S8: store FAQ quoting POL-DELIVERY-ZONES. Expected to cut questions but not change completion (most askers are out of zone), so Decide holds.",
+  "patches": [
+    {
+      "id": "pZ1",
+      "type": "add_faq",
+      "target": "store",
+      "payload": {
+        "id": "faq-zones",
+        "q": "Where do you deliver?",
+        "a": "We deliver Tuesday to Sunday in two zones. Zone A (RM10): Petaling Jaya (including Damansara Utama, Damansara Jaya, Kelana Jaya, Ara Damansara and Bandar Utama), TTDI, Subang Jaya, USJ, Sunway, Bangsar, Mont Kiara, Sri Hartamas and Damansara Heights. Zone B (RM18): KL city centre, Bangsar South, Old Klang Road, Cheras, Kepong, Setapak, Sri Petaling, Bukit Jalil, Seri Kembangan, Puchong, Ampang, Kota Damansara, Sungai Buloh, Shah Alam, Setia Alam, Kota Kemuning and Klang town. Delivery in Zone A is free for orders of RM150 and above. We don't deliver to other areas, including Cyberjaya, Putrajaya, Kajang, Bangi, Semenyih, Rawang and Port Klang. If you're outside our zones, you can pick up from our SS2 counter or book your own courier to collect from us, at your own risk. Not sure which zone you're in? Send us your postcode.",
+        "sourceRefs": [
+          "policy:POL-DELIVERY-ZONES"
+        ]
+      },
+      "sourceRefs": [
+        "policy:POL-DELIVERY-ZONES"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "pass",
+    "violations": [],
+    "note": null
+  }
+}

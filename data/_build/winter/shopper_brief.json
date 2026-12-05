@@ -1,0 +1,121 @@
+{
+ "store_id": "winter",
+ "source": "Derived from orders.json and the customer chats (topic shares). Contains no information about planned store changes.",
+ "what_customers_ask_about": {
+  "wants different colours in the Thermal Duo": 0.123,
+  "asks which warmth grade to buy for a destination": 0.111,
+  "wants different warmth grades in the Layer Duo": 0.097,
+  "asks which size to buy": 0.096,
+  "wants a different leggings style or socks in the Legs Warm Set": 0.084,
+  "asks where their parcel is": 0.077,
+  "asks if delivery will arrive before their flight": 0.073,
+  "asks for products the shop doesn't sell": 0.044,
+  "asks about exchanges or returns": 0.041,
+  "asks about fabric, wool or washing": 0.041,
+  "wants to cancel or change a paid order": 0.039,
+  "asks about the jackets (waterproof, warmth, packing)": 0.027,
+  "can't find an item the shop does sell": 0.024,
+  "asks for a couple/family set or combo price": 0.022,
+  "asks about a sale or code": 0.022,
+  "wants a sold-out variant": 0.02,
+  "had a payment problem": 0.018,
+  "other": 0.015,
+  "asks about hand warmers": 0.013,
+  "group or company order": 0.011
+ },
+ "orders": {
+  "count": 5007,
+  "average_order_value_myr": 125.51,
+  "by_channel": {
+   "website": 2887,
+   "marketplace": 1771,
+   "whatsapp_order": 349
+  }
+ },
+ "bundles": {
+  "share_of_orders_with_a_bundle": 0.541,
+  "thermal_duo_lines": 937,
+  "thermal_duo_lines_packed_differently_from_default": 219,
+  "legs_set_lines": 661,
+  "legs_set_lines_packed_differently_from_default": 127,
+  "layer_duo_lines": 754,
+  "layer_duo_lines_packed_differently_from_default": 123,
+  "colour_combinations_customers_asked_for_in_the_duo": {
+   "beige+grey": 47,
+   "black+grey": 28,
+   "black+black": 17,
+   "beige+black": 16,
+   "grey+navy": 12,
+   "black+white": 9,
+   "beige+beige": 8,
+   "grey+white": 7
+  },
+  "legs_set_changes_customers_asked_for": {
+   "footless": 35,
+   "crew": 23,
+   "stirrup": 16,
+   "knee": 12,
+   "crew,footless": 12
+  },
+  "layer_duo_grade_combinations_customers_asked_for": {
+   "warm+extra": 43,
+   "ultra+extra": 26,
+   "extra+extra": 25,
+   "warm+warm": 20
+  },
+  "note": "Held-out shopper goals must use combinations that are NOT in these lists."
+ },
+ "destinations_mentioned": {
+  "Seoul": 146,
+  "Tokyo": 120,
+  "Sapporo": 82,
+  "Cappadocia": 56,
+  "Osaka": 53,
+  "Beijing": 45,
+  "Kyoto": 38,
+  "Istanbul": 36,
+  "Busan": 34,
+  "Zurich": 25,
+  "London": 24,
+  "Paris": 19,
+  "Taipei": 16,
+  "Harbin": 15
+ },
+ "size_questions": {
+  "by_product": {
+   "B02": 27,
+   "W04": 21,
+   "W14": 13,
+   "B01": 13,
+   "W01": 12,
+   "B03": 11,
+   "W05": 10,
+   "B04": 5
+  },
+  "how_they_describe_themselves": {
+   "height_weight": 73,
+   "measurements": 23,
+   "usual_size": 16
+  }
+ },
+ "ship_to_states": {
+  "Selangor": 2371,
+  "Penang": 430,
+  "Johor": 407,
+  "Kuala Lumpur": 366,
+  "Perak": 305,
+  "Negeri Sembilan": 208,
+  "Sabah": 188,
+  "Sarawak": 153,
+  "Melaka": 153,
+  "Kedah": 144,
+  "Kelantan": 107,
+  "Pahang": 97,
+  "Terengganu": 78
+ },
+ "shipping_methods": {
+  "standard": 4925,
+  "express": 38,
+  "pickup": 44
+ }
+}

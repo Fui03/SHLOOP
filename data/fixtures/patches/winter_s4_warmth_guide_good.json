@@ -1,0 +1,51 @@
+{
+  "pack": "winter",
+  "description": "S4: 'Which warmth for where?' info block on the Layer Duo, from the destination guide and the grade ratings.",
+  "patches": [
+    {
+      "id": "wG1",
+      "type": "add_info_block",
+      "target": "product:B03",
+      "payload": {
+        "id": "ib-warmth-guide",
+        "title": "Which warmth for where? (Dec–Jan)",
+        "rows": [
+          {
+            "label": "Light (10 to 15°C)",
+            "value": "Taipei; indoors and heated trains"
+          },
+          {
+            "label": "Warm (0 to 10°C)",
+            "value": "Tokyo, Osaka, Kyoto, Busan, Istanbul, London, Paris"
+          },
+          {
+            "label": "Extra Warm (-5 to 0°C)",
+            "value": "Seoul, Sapporo (with a down jacket), Beijing, Cappadocia, Zurich"
+          },
+          {
+            "label": "Below -10°C",
+            "value": "Needs specialist gear we don't sell (e.g. Harbin)"
+          },
+          {
+            "label": "Note",
+            "value": "A guide, not a guarantee: wind, rain, time outside and how easily you feel cold all matter. Pick the grade for the coldest temperature you expect."
+          }
+        ],
+        "sourceRefs": [
+          "policy:POL-WARMTH-GUIDE",
+          "policy:POL-WARMTH-RATING",
+          "catalog:warmth_grades"
+        ]
+      },
+      "sourceRefs": [
+        "policy:POL-WARMTH-GUIDE",
+        "policy:POL-WARMTH-RATING"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "pass",
+    "violations": [],
+    "note": null
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "pack": "cake",
+  "description": "S2: store FAQ that repeats POL-HALAL word for word.",
+  "patches": [
+    {
+      "id": "pH1",
+      "type": "add_faq",
+      "target": "store",
+      "payload": {
+        "id": "faq-halal",
+        "q": "Is Kek Kita halal-certified?",
+        "a": "Kek Kita Bakehouse is not halal-certified: we do not hold a Malaysian halal certificate from JAKIM or JAIS. We do not use pork, lard, alcohol or gelatin in any of our products, and we buy our ingredients from suppliers that hold halal certification.",
+        "sourceRefs": [
+          "policy:POL-HALAL"
+        ]
+      },
+      "sourceRefs": [
+        "policy:POL-HALAL"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "pass",
+    "violations": [],
+    "note": null
+  }
+}

@@ -1,0 +1,85 @@
+{
+ "policies": [
+  {
+   "id": "POL-SHIPPING",
+   "title": "Shipping",
+   "text": "We ship from Puchong, Mon–Sat. Orders paid by 2pm (Mon–Fri) or 12pm (Sat) are dispatched the same day; later orders go out the next working day. West Malaysia: RM7, free for orders of RM150 and above (after discounts), usually 1–3 working days after dispatch (Klang Valley usually the next working day). Sabah, Sarawak and Labuan: RM14, free for orders of RM250 and above, usually 3–6 working days after dispatch. Courier delays are common during big sales. Marketplace orders follow the marketplace's own shipping fees and vouchers."
+  },
+  {
+   "id": "POL-EXPRESS",
+   "title": "Same-day express (Klang Valley)",
+   "text": "Same-day delivery by rider in the Klang Valley: order by 3pm Mon–Sat and choose Express at checkout. RM15 within 15 km of our Puchong showroom, RM25 for 15–35 km. Not available on Sundays or public holidays, or for marketplace orders."
+  },
+  {
+   "id": "POL-PICKUP",
+   "title": "Self-pickup",
+   "text": "Free self-pickup at our Bandar Puteri Puchong showroom, Mon–Sat 11am–7pm. We WhatsApp you when your order is ready, usually within 2 hours of payment."
+  },
+  {
+   "id": "POL-PAYMENT",
+   "title": "Payment",
+   "text": "Website: FPX online banking, Visa/Mastercard, Touch 'n Go eWallet, DuitNow QR, and pay-later in 3 instalments for orders of RM60 and above. WhatsApp orders: payment link (same methods). No cash on delivery on the website; the marketplace store offers the marketplace's own payment options."
+  },
+  {
+   "id": "POL-EXCHANGE",
+   "title": "Size and colour exchanges",
+   "text": "You can exchange for a different size or colour of the same item within 7 days of delivery, if it is unworn, unwashed and has its tags. Message us first, then post it back to us (you pay the return postage); we send the replacement free, once per order. Items in a bundle can be exchanged for another size or colour of the same item. We don't offer refunds for change of mind. Hand warmers and opened sock packs can't be exchanged."
+  },
+  {
+   "id": "POL-DEFECTIVE",
+   "title": "Wrong or faulty items",
+   "text": "If we sent the wrong item, colour or size, or it arrived faulty, tell us within 7 days of delivery with a photo. We cover postage both ways and send the right item."
+  },
+  {
+   "id": "POL-WARMTH-RATING",
+   "title": "What our warmth ratings mean",
+   "text": "Our grades (Light 10 to 15°C, Warm 0 to 10°C, Extra Warm -5 to 0°C, Ultra Warm -10 to -5°C) are guides for walking around outdoors with the thermal as your base layer under a jacket. They are not guarantees: wind, rain, how long you stay outside and how easily you feel cold all make a difference. For skiing, snow play, or temperatures below -10°C, you will need specialist gear that we don't sell. Pick the grade for the coldest temperature you expect, and layer up when it's colder."
+  },
+  {
+   "id": "POL-WARMTH-GUIDE",
+   "title": "Winter destination guide (December–January)",
+   "text": "Rough typical daily low to high temperatures in December–January, from public climate averages. Real weather varies a lot; check the forecast before you fly. Tokyo, Osaka and Kyoto about 1 to 11°C (Warm; Light for indoors). Seoul about -8 to 3°C and Busan about -1 to 9°C (Extra Warm for Seoul nights; Warm for Busan). Hokkaido (Sapporo) about -8 to 0°C (Extra Warm, with a down jacket). Beijing about -9 to 2°C (Extra Warm). Taipei about 14 to 20°C (Light at most). Istanbul about 3 to 9°C (Warm). Cappadocia about -5 to 4°C (Extra Warm for early-morning balloon rides). London and Paris about 2 to 9°C (Warm). Switzerland (Zurich) about -2 to 4°C (Extra Warm). Harbin and other places below -10°C need specialist gear."
+  },
+  {
+   "id": "POL-HAND-WARMERS",
+   "title": "Hand warmers and flights",
+   "text": "Our hand warmers are air-activated (iron powder, no battery, no liquid fuel). Many travellers pack them, but airline and airport rules differ and can change, so please check with your airline before you fly. We can't confirm any airline's rules."
+  },
+  {
+   "id": "POL-CARE",
+   "title": "Washing and care",
+   "text": "Wash thermals and leggings in cold water, inside out, with similar colours. Don't tumble dry, iron or dry-clean. Merino blends (Extra Warm, Ultra Warm and socks) may feel slightly itchy at first on sensitive skin; this usually softens after a few washes. Down jacket: hand wash or gentle machine wash, then tumble dry low with dryer balls, or air dry fully."
+  },
+  {
+   "id": "POL-GROUP-ORDERS",
+   "title": "Group and company orders",
+   "text": "For 20 or more items in one order (family trips, tour groups, company trips), WhatsApp us for 5% off and a company invoice. We need 3 working days to pack large orders."
+  },
+  {
+   "id": "POL-CHAT-HOURS",
+   "title": "Chat hours",
+   "text": "We reply to WhatsApp, marketplace chat, Instagram and website chat Mon–Sat 10am–7pm. From 15 Nov to 31 Dec we also reply on Sundays 12pm–5pm. Messages outside these hours are answered the next time we're online."
+  },
+  {
+   "id": "POL-DEEPAVALI-2026",
+   "title": "Deepavali break",
+   "text": "No dispatch, express or self-pickup on Sun 8 Nov and Mon 9 Nov 2026 (Deepavali). Orders placed then go out on Tue 10 Nov. Chat replies resume on Tue 10 Nov.",
+   "validFrom": "2026-11-01",
+   "validTo": "2026-11-10"
+  },
+  {
+   "id": "PROMO-1111",
+   "title": "11.11 Sale",
+   "text": "11–13 Nov 2026: 11% off sitewide on the website with code KABUS11 (minimum spend RM100). Orders using the code also ship free within West Malaysia. Not combinable with other codes. Marketplace store runs the marketplace's own 11.11 vouchers.",
+   "validFrom": "2026-11-11",
+   "validTo": "2026-11-13"
+  },
+  {
+   "id": "PROMO-BF-2026",
+   "title": "Black Friday",
+   "text": "27–30 Nov 2026: 15% off all bundles (B01–B04) on the website, applied automatically. Other items full price. Marketplace store runs the marketplace's own vouchers.",
+   "validFrom": "2026-11-27",
+   "validTo": "2026-11-30"
+  }
+ ]
+}

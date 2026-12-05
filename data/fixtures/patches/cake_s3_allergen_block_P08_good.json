@@ -1,0 +1,38 @@
+{
+  "pack": "cake",
+  "description": "S3: allergen info block on the Pistachio Kunafa Cake, rendered from catalog attributes plus the POL-ALLERGENS cross-contact sentence.",
+  "patches": [
+    {
+      "id": "pL1",
+      "type": "add_info_block",
+      "target": "product:P08",
+      "payload": {
+        "id": "ib-allergens-P08",
+        "title": "Allergens",
+        "rows": [
+          {
+            "label": "Contains",
+            "value": "Wheat (gluten), Egg, Milk, Soy, Tree nuts (pistachio)"
+          },
+          {
+            "label": "Kitchen",
+            "value": "Products with nuts are made in a separate batch, but everything is made in one shared kitchen, so we cannot guarantee that any product is free from traces of nuts."
+          }
+        ],
+        "sourceRefs": [
+          "catalog:P08.attributes.allergens",
+          "policy:POL-ALLERGENS"
+        ]
+      },
+      "sourceRefs": [
+        "catalog:P08.attributes.allergens",
+        "policy:POL-ALLERGENS"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "pass",
+    "violations": [],
+    "note": null
+  }
+}

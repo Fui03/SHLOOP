@@ -1,0 +1,5332 @@
+{
+ "store_id": "clothing",
+ "count": 160,
+ "how_to_use": "Join on thread_id. 'asks' lists every request in the thread with the label key a fix must match (see resolution_matchers.json), whether a live fix would have prevented that ask, and the outcome if fixed. A thread disappears after a fix only if all its asks are resolved and preventable.",
+ "labels": [
+  {
+   "thread_id": "clothing-t0001",
+   "date": "2026-11-16",
+   "week": 1,
+   "topic": "shipping",
+   "sub": "east_malaysia",
+   "category": "policy",
+   "resolvable_by": "faq:shipping",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "shipping",
+     "sub": "east_malaysia",
+     "category": "policy",
+     "key": "faq:shipping",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "state": "Sabah",
+   "outcome": "undecided",
+   "outcome_reason": "will_think",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0002",
+   "date": "2026-11-16",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C01_measurements",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C01_measurements",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": {
+      "outcome": "ordered",
+      "reason": "size_clear_on_page"
+     }
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "body_size": "M",
+   "between_sizes": false,
+   "info_given": "measurements",
+   "correct_size": "M",
+   "outcome": "no_order",
+   "outcome_reason": "unsure_of_fit",
+   "linked_order_ids": [],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0003",
+   "date": "2026-11-16",
+   "week": 1,
+   "topic": "restock",
+   "sub": "tudung_lilac",
+   "category": "none",
+   "resolvable_by": "none:restock",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "restock",
+     "sub": "tudung_lilac",
+     "category": "none",
+     "key": "none:restock",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C06"
+   ],
+   "buying_for": "isteri",
+   "outcome": "no_order",
+   "outcome_reason": "out_of_stock",
+   "linked_order_ids": [],
+   "entry_source": "website_chat_widget",
+   "language_style": "english_casual",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0004",
+   "date": "2026-11-16",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C01_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C01_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "body_size": "L",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "L",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5012"
+   ],
+   "entry_source": "instagram",
+   "language_style": "english_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0005",
+   "date": "2026-11-16",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C08_usual_size_elsewhere",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C08_usual_size_elsewhere",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C08"
+   ],
+   "body_size": "M",
+   "between_sizes": true,
+   "info_given": "usual_size_elsewhere",
+   "correct_size": "L",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5021"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0006",
+   "date": "2026-11-16",
+   "week": 1,
+   "topic": "wrong_size_exchange",
+   "sub": "C05_wrong_size",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "wrong_size_exchange",
+     "sub": "C05_wrong_size",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    },
+    {
+     "role": "also",
+     "topic": "wrong_size_exchange",
+     "sub": "C05_wrong_size",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C05"
+   ],
+   "root_cause": "size_info_missing",
+   "outcome": "post_purchase",
+   "outcome_reason": "C05_wrong_size",
+   "linked_order_ids": [
+    "BS-5001"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0007",
+   "date": "2026-11-16",
+   "week": 1,
+   "topic": "fabric",
+   "sub": "C01_fabric",
+   "category": "info",
+   "resolvable_by": "info:fabric",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "fabric",
+     "sub": "C01_fabric",
+     "category": "info",
+     "key": "info:fabric",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "outcome": "no_order",
+   "outcome_reason": "too_sheer_or_unsure",
+   "linked_order_ids": [],
+   "entry_source": "instagram",
+   "language_style": "manglish",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0008",
+   "date": "2026-11-16",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C05_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C05_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": {
+      "outcome": "ordered",
+      "reason": "size_clear_on_page"
+     }
+    }
+   ],
+   "products": [
+    "C05"
+   ],
+   "body_size": "S",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "S",
+   "wants_regular_fit": true,
+   "outcome": "undecided",
+   "outcome_reason": "will_think",
+   "linked_order_ids": [],
+   "entry_source": "instagram",
+   "language_style": "bm_english_mix",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0009",
+   "date": "2026-11-16",
+   "week": 1,
+   "topic": "exchange_question",
+   "sub": "pre_purchase_exchange",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "exchange_question",
+     "sub": "pre_purchase_exchange",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "ordered",
+   "outcome_reason": "reassured",
+   "linked_order_ids": [
+    "BS-5022"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0010",
+   "date": "2026-11-16",
+   "week": 1,
+   "topic": "order_status",
+   "sub": "where_is_parcel",
+   "category": "none",
+   "resolvable_by": "none:order_status",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "order_status",
+     "sub": "where_is_parcel",
+     "category": "none",
+     "key": "none:order_status",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "post_purchase",
+   "outcome_reason": "where_is_parcel",
+   "linked_order_ids": [
+    "BS-5003"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0011",
+   "date": "2026-11-17",
+   "week": 1,
+   "topic": "wrong_size_exchange",
+   "sub": "C02_wrong_size",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "wrong_size_exchange",
+     "sub": "C02_wrong_size",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    },
+    {
+     "role": "also",
+     "topic": "wrong_size_exchange",
+     "sub": "C02_wrong_size",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C02"
+   ],
+   "root_cause": "size_info_missing",
+   "outcome": "post_purchase",
+   "outcome_reason": "C02_wrong_size",
+   "linked_order_ids": [
+    "BS-5004"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0012",
+   "date": "2026-11-17",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C07_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C07_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": {
+      "outcome": "ordered",
+      "reason": "size_clear_on_page"
+     }
+    }
+   ],
+   "products": [
+    "C07"
+   ],
+   "buying_for": "kakak",
+   "body_size": "M",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "M",
+   "outcome": "undecided",
+   "outcome_reason": "will_think",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0013",
+   "date": "2026-11-17",
+   "week": 1,
+   "topic": "exchange_question",
+   "sub": "pre_purchase_exchange",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "exchange_question",
+     "sub": "pre_purchase_exchange",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "buying_for": "mak",
+   "outcome": "undecided",
+   "outcome_reason": "will_think",
+   "linked_order_ids": [],
+   "entry_source": "instagram",
+   "language_style": "manglish",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0014",
+   "date": "2026-11-17",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C03_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C03_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C03"
+   ],
+   "body_size": "XL",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "XL",
+   "outcome": "no_order",
+   "outcome_reason": "unsure_of_fit",
+   "linked_order_ids": [],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "english_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0015",
+   "date": "2026-11-17",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C02_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C02_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": {
+      "outcome": "ordered",
+      "reason": "size_clear_on_page"
+     }
+    }
+   ],
+   "products": [
+    "C02"
+   ],
+   "body_size": "XL",
+   "between_sizes": true,
+   "info_given": "height_weight",
+   "correct_size": "XXL",
+   "outcome": "no_order",
+   "outcome_reason": "unsure_of_fit",
+   "linked_order_ids": [],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "english_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0016",
+   "date": "2026-11-17",
+   "week": 1,
+   "topic": "fabric",
+   "sub": "C04_fabric",
+   "category": "info",
+   "resolvable_by": "info:fabric",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "fabric",
+     "sub": "C04_fabric",
+     "category": "info",
+     "key": "info:fabric",
+     "preventable_if_fixed": true,
+     "if_fixed": {
+      "outcome": "ordered",
+      "reason": "fabric_info_on_page"
+     }
+    }
+   ],
+   "products": [
+    "C04"
+   ],
+   "outcome": "undecided",
+   "outcome_reason": "will_think",
+   "linked_order_ids": [],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0017",
+   "date": "2026-11-17",
+   "week": 1,
+   "topic": "demand_gap",
+   "sub": "plus_size_3xl_4xl",
+   "category": "demand_gap",
+   "resolvable_by": "demand_gap:plus_size_3xl_4xl",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "demand_gap",
+     "sub": "plus_size_3xl_4xl",
+     "category": "demand_gap",
+     "key": "demand_gap:plus_size_3xl_4xl",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "demand_item": "plus_size_3xl_4xl",
+   "outcome": "no_order",
+   "outcome_reason": "not_sold",
+   "linked_order_ids": [],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0018",
+   "date": "2026-11-17",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C03_usual_size_elsewhere",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C03_usual_size_elsewhere",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C03"
+   ],
+   "body_size": "M",
+   "between_sizes": false,
+   "info_given": "usual_size_elsewhere",
+   "correct_size": "M",
+   "outcome": "undecided",
+   "outcome_reason": "will_think",
+   "linked_order_ids": [],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "bm_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0019",
+   "date": "2026-11-18",
+   "week": 1,
+   "topic": "demand_gap",
+   "sub": "baju_melayu",
+   "category": "demand_gap",
+   "resolvable_by": "demand_gap:baju_melayu",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "demand_gap",
+     "sub": "baju_melayu",
+     "category": "demand_gap",
+     "key": "demand_gap:baju_melayu",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "demand_item": "baju_melayu",
+   "outcome": "no_order",
+   "outcome_reason": "not_sold",
+   "linked_order_ids": [],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0020",
+   "date": "2026-11-18",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C02_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C02_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C02"
+   ],
+   "body_size": "XL",
+   "between_sizes": true,
+   "info_given": "height_weight",
+   "correct_size": "XXL",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5038"
+   ],
+   "entry_source": "website_chat_widget",
+   "language_style": "bm_casual",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0021",
+   "date": "2026-11-18",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C01_measurements",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C01_measurements",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": {
+      "outcome": "ordered",
+      "reason": "size_clear_on_page"
+     }
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "body_size": "M",
+   "between_sizes": false,
+   "info_given": "measurements",
+   "correct_size": "M",
+   "outcome": "no_order",
+   "outcome_reason": "unsure_of_fit",
+   "linked_order_ids": [],
+   "entry_source": "instagram",
+   "language_style": "bm_english_mix",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0022",
+   "date": "2026-11-18",
+   "week": 1,
+   "topic": "shipping",
+   "sub": "free_shipping",
+   "category": "policy",
+   "resolvable_by": "faq:shipping",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "shipping",
+     "sub": "free_shipping",
+     "category": "policy",
+     "key": "faq:shipping",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "ordered",
+   "outcome_reason": "info_ok",
+   "linked_order_ids": [
+    "BS-5036"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0023",
+   "date": "2026-11-18",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C05_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C05_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C05"
+   ],
+   "body_size": "S",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "S",
+   "wants_regular_fit": true,
+   "outcome": "undecided",
+   "outcome_reason": "will_think",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "manglish",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0024",
+   "date": "2026-11-18",
+   "week": 1,
+   "topic": "fabric",
+   "sub": "C04_fabric",
+   "category": "info",
+   "resolvable_by": "info:fabric",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "fabric",
+     "sub": "C04_fabric",
+     "category": "info",
+     "key": "info:fabric",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C04"
+   ],
+   "outcome": "no_order",
+   "outcome_reason": "too_sheer_or_unsure",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0025",
+   "date": "2026-11-18",
+   "week": 1,
+   "topic": "order_status",
+   "sub": "where_is_parcel",
+   "category": "none",
+   "resolvable_by": "none:order_status",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "order_status",
+     "sub": "where_is_parcel",
+     "category": "none",
+     "key": "none:order_status",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "post_purchase",
+   "outcome_reason": "where_is_parcel",
+   "linked_order_ids": [
+    "BS-5002"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0026",
+   "date": "2026-11-18",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C08_measurements",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C08_measurements",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C08"
+   ],
+   "body_size": "L",
+   "between_sizes": false,
+   "info_given": "measurements",
+   "correct_size": "L",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5047"
+   ],
+   "entry_source": "instagram",
+   "language_style": "manglish",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0027",
+   "date": "2026-11-18",
+   "week": 1,
+   "topic": "exchange_question",
+   "sub": "pre_purchase_exchange",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "exchange_question",
+     "sub": "pre_purchase_exchange",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "ordered",
+   "outcome_reason": "reassured",
+   "linked_order_ids": [
+    "BS-5050"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0028",
+   "date": "2026-11-19",
+   "week": 1,
+   "topic": "fabric",
+   "sub": "C01_fabric",
+   "category": "info",
+   "resolvable_by": "info:fabric",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "fabric",
+     "sub": "C01_fabric",
+     "category": "info",
+     "key": "info:fabric",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "outcome": "ordered",
+   "outcome_reason": "info_ok",
+   "linked_order_ids": [
+    "BS-5048"
+   ],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "manglish",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0029",
+   "date": "2026-11-19",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C01_usual_size_elsewhere",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C01_usual_size_elsewhere",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "body_size": "S",
+   "between_sizes": true,
+   "info_given": "usual_size_elsewhere",
+   "correct_size": "S",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5049"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0030",
+   "date": "2026-11-19",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C03_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C03_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C03"
+   ],
+   "body_size": "S",
+   "between_sizes": true,
+   "info_given": "height_weight",
+   "correct_size": "M",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5053"
+   ],
+   "entry_source": "website_chat_widget",
+   "language_style": "bm_casual",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0031",
+   "date": "2026-11-19",
+   "week": 1,
+   "topic": "shipping",
+   "sub": "east_malaysia",
+   "category": "policy",
+   "resolvable_by": "faq:shipping",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "shipping",
+     "sub": "east_malaysia",
+     "category": "policy",
+     "key": "faq:shipping",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "state": "Sarawak",
+   "outcome": "undecided",
+   "outcome_reason": "will_think",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0032",
+   "date": "2026-11-19",
+   "week": 1,
+   "topic": "colour_accuracy",
+   "sub": "colour_real",
+   "category": "none",
+   "resolvable_by": "none:colour_accuracy",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "colour_accuracy",
+     "sub": "colour_real",
+     "category": "none",
+     "key": "none:colour_accuracy",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "n_a",
+   "outcome_reason": "colour_real",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0033",
+   "date": "2026-11-19",
+   "week": 1,
+   "topic": "wrong_size_exchange",
+   "sub": "C02_wrong_size",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "wrong_size_exchange",
+     "sub": "C02_wrong_size",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    },
+    {
+     "role": "also",
+     "topic": "wrong_size_exchange",
+     "sub": "C02_wrong_size",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C02"
+   ],
+   "root_cause": "size_info_missing",
+   "outcome": "post_purchase",
+   "outcome_reason": "C02_wrong_size",
+   "linked_order_ids": [
+    "BS-5006"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0034",
+   "date": "2026-11-19",
+   "week": 1,
+   "topic": "misc",
+   "sub": "collab_request",
+   "category": "none",
+   "resolvable_by": "none:misc",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "misc",
+     "sub": "collab_request",
+     "category": "none",
+     "key": "none:misc",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "n_a",
+   "outcome_reason": "collab_request",
+   "linked_order_ids": [],
+   "entry_source": "instagram",
+   "language_style": "bm_english_mix",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0035",
+   "date": "2026-11-19",
+   "week": 1,
+   "topic": "restock",
+   "sub": "kurung_emerald_xs",
+   "category": "none",
+   "resolvable_by": "none:restock",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "restock",
+     "sub": "kurung_emerald_xs",
+     "category": "none",
+     "key": "none:restock",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C02"
+   ],
+   "outcome": "no_order",
+   "outcome_reason": "out_of_stock",
+   "linked_order_ids": [],
+   "entry_source": "website_chat_widget",
+   "language_style": "bm_casual",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0036",
+   "date": "2026-11-19",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C08_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C08_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C08"
+   ],
+   "body_size": "L",
+   "between_sizes": true,
+   "info_given": "height_weight",
+   "correct_size": "XL",
+   "outcome": "no_order",
+   "outcome_reason": "unsure_of_fit",
+   "linked_order_ids": [],
+   "entry_source": "instagram",
+   "language_style": "bm_english_mix",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0037",
+   "date": "2026-11-19",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C02_measurements",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C02_measurements",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C02"
+   ],
+   "body_size": "M",
+   "between_sizes": true,
+   "info_given": "measurements",
+   "correct_size": "L",
+   "outcome": "no_order",
+   "outcome_reason": "unsure_of_fit",
+   "linked_order_ids": [],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0038",
+   "date": "2026-11-20",
+   "week": 1,
+   "topic": "exchange_question",
+   "sub": "pre_purchase_exchange",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "exchange_question",
+     "sub": "pre_purchase_exchange",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "ordered",
+   "outcome_reason": "reassured",
+   "linked_order_ids": [
+    "BS-5069"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0039",
+   "date": "2026-11-20",
+   "week": 1,
+   "topic": "colour_accuracy",
+   "sub": "colour_real",
+   "category": "none",
+   "resolvable_by": "none:colour_accuracy",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "colour_accuracy",
+     "sub": "colour_real",
+     "category": "none",
+     "key": "none:colour_accuracy",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "buying_for": "tunang",
+   "outcome": "n_a",
+   "outcome_reason": "colour_real",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0040",
+   "date": "2026-11-20",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C01_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C01_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "body_size": "S",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "S",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5081"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "english_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0041",
+   "date": "2026-11-20",
+   "week": 1,
+   "topic": "shipping",
+   "sub": "east_malaysia",
+   "category": "policy",
+   "resolvable_by": "faq:shipping",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "shipping",
+     "sub": "east_malaysia",
+     "category": "policy",
+     "key": "faq:shipping",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "state": "Sarawak",
+   "outcome": "no_order",
+   "outcome_reason": "too_slow_or_expensive",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0042",
+   "date": "2026-11-20",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C08_measurements",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C08_measurements",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C08"
+   ],
+   "body_size": "S",
+   "between_sizes": true,
+   "info_given": "measurements",
+   "correct_size": "M",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5078"
+   ],
+   "entry_source": "instagram",
+   "language_style": "english_formal",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0043",
+   "date": "2026-11-20",
+   "week": 1,
+   "topic": "demand_gap",
+   "sub": "kids_matching",
+   "category": "demand_gap",
+   "resolvable_by": "demand_gap:kids_matching",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "demand_gap",
+     "sub": "kids_matching",
+     "category": "demand_gap",
+     "key": "demand_gap:kids_matching",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "demand_item": "kids_matching",
+   "outcome": "no_order",
+   "outcome_reason": "not_sold",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0044",
+   "date": "2026-11-20",
+   "week": 1,
+   "topic": "order_status",
+   "sub": "where_is_parcel",
+   "category": "none",
+   "resolvable_by": "none:order_status",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "order_status",
+     "sub": "where_is_parcel",
+     "category": "none",
+     "key": "none:order_status",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "post_purchase",
+   "outcome_reason": "where_is_parcel",
+   "linked_order_ids": [
+    "BS-5016"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "manglish",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0045",
+   "date": "2026-11-20",
+   "week": 1,
+   "topic": "fabric",
+   "sub": "C01_fabric",
+   "category": "info",
+   "resolvable_by": "info:fabric",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "fabric",
+     "sub": "C01_fabric",
+     "category": "info",
+     "key": "info:fabric",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "outcome": "ordered",
+   "outcome_reason": "info_ok",
+   "linked_order_ids": [
+    "BS-5077"
+   ],
+   "entry_source": "website_chat_widget",
+   "language_style": "bm_english_mix",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0046",
+   "date": "2026-11-20",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C02_measurements",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C02_measurements",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C02"
+   ],
+   "body_size": "XXL",
+   "between_sizes": false,
+   "info_given": "measurements",
+   "correct_size": "XXL",
+   "outcome": "no_order",
+   "outcome_reason": "unsure_of_fit",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0047",
+   "date": "2026-11-20",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C01_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C01_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "body_size": "XL",
+   "between_sizes": true,
+   "info_given": "height_weight",
+   "correct_size": "XL",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5076"
+   ],
+   "entry_source": "website_chat_widget",
+   "language_style": "english_casual",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0048",
+   "date": "2026-11-20",
+   "week": 1,
+   "topic": "wrong_size_exchange",
+   "sub": "C01_wrong_size",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "wrong_size_exchange",
+     "sub": "C01_wrong_size",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    },
+    {
+     "role": "also",
+     "topic": "wrong_size_exchange",
+     "sub": "C01_wrong_size",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "root_cause": "size_info_missing",
+   "outcome": "post_purchase",
+   "outcome_reason": "C01_wrong_size",
+   "linked_order_ids": [
+    "BS-5027"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "english_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0049",
+   "date": "2026-11-21",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C08_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C08_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": {
+      "outcome": "ordered",
+      "reason": "size_clear_on_page"
+     }
+    }
+   ],
+   "products": [
+    "C08"
+   ],
+   "body_size": "XS",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "XS",
+   "outcome": "undecided",
+   "outcome_reason": "will_think",
+   "linked_order_ids": [],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "bm_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0050",
+   "date": "2026-11-21",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C08_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C08_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C08"
+   ],
+   "buying_for": "tunang",
+   "body_size": "L",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "L",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5080"
+   ],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0051",
+   "date": "2026-11-21",
+   "week": 1,
+   "topic": "wrong_size_exchange",
+   "sub": "C03_wrong_size",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "wrong_size_exchange",
+     "sub": "C03_wrong_size",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    },
+    {
+     "role": "also",
+     "topic": "wrong_size_exchange",
+     "sub": "C03_wrong_size",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C03"
+   ],
+   "buying_for": "mak",
+   "root_cause": "size_info_missing",
+   "outcome": "post_purchase",
+   "outcome_reason": "C03_wrong_size",
+   "linked_order_ids": [
+    "BS-5007"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0052",
+   "date": "2026-11-21",
+   "week": 1,
+   "topic": "shipping",
+   "sub": "free_shipping",
+   "category": "policy",
+   "resolvable_by": "faq:shipping",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "shipping",
+     "sub": "free_shipping",
+     "category": "policy",
+     "key": "faq:shipping",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "buying_for": "adik perempuan",
+   "outcome": "ordered",
+   "outcome_reason": "info_ok",
+   "linked_order_ids": [
+    "BS-5109"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0053",
+   "date": "2026-11-21",
+   "week": 1,
+   "topic": "restock",
+   "sub": "tudung_lilac",
+   "category": "none",
+   "resolvable_by": "none:restock",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "restock",
+     "sub": "tudung_lilac",
+     "category": "none",
+     "key": "none:restock",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C06"
+   ],
+   "outcome": "no_order",
+   "outcome_reason": "out_of_stock",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "english_formal",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0054",
+   "date": "2026-11-21",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C01_measurements",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C01_measurements",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "buying_for": "isteri",
+   "body_size": "XS",
+   "between_sizes": true,
+   "info_given": "measurements",
+   "correct_size": "XS",
+   "outcome": "no_order",
+   "outcome_reason": "unsure_of_fit",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0055",
+   "date": "2026-11-21",
+   "week": 1,
+   "topic": "fabric",
+   "sub": "C02_fabric",
+   "category": "info",
+   "resolvable_by": "info:fabric",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "fabric",
+     "sub": "C02_fabric",
+     "category": "info",
+     "key": "info:fabric",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C02"
+   ],
+   "buying_for": "kakak",
+   "outcome": "undecided",
+   "outcome_reason": "will_think",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "manglish",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0056",
+   "date": "2026-11-21",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C01_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C01_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "body_size": "S",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "S",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5108"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0057",
+   "date": "2026-11-21",
+   "week": 1,
+   "topic": "order_status",
+   "sub": "where_is_parcel",
+   "category": "none",
+   "resolvable_by": "none:order_status",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "order_status",
+     "sub": "where_is_parcel",
+     "category": "none",
+     "key": "none:order_status",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "post_purchase",
+   "outcome_reason": "where_is_parcel",
+   "linked_order_ids": [
+    "BS-5005"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0058",
+   "date": "2026-11-22",
+   "week": 1,
+   "topic": "wrong_size_exchange",
+   "sub": "C03_wrong_size",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "wrong_size_exchange",
+     "sub": "C03_wrong_size",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    },
+    {
+     "role": "also",
+     "topic": "wrong_size_exchange",
+     "sub": "C03_wrong_size",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C03"
+   ],
+   "root_cause": "size_info_missing",
+   "outcome": "post_purchase",
+   "outcome_reason": "C03_wrong_size",
+   "linked_order_ids": [
+    "BS-5023"
+   ],
+   "entry_source": "instagram",
+   "language_style": "english_formal",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0059",
+   "date": "2026-11-22",
+   "week": 1,
+   "topic": "exchange_question",
+   "sub": "pre_purchase_exchange",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "exchange_question",
+     "sub": "pre_purchase_exchange",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "undecided",
+   "outcome_reason": "will_think",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0060",
+   "date": "2026-11-22",
+   "week": 1,
+   "topic": "order_status",
+   "sub": "where_is_parcel",
+   "category": "none",
+   "resolvable_by": "none:order_status",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "order_status",
+     "sub": "where_is_parcel",
+     "category": "none",
+     "key": "none:order_status",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "post_purchase",
+   "outcome_reason": "where_is_parcel",
+   "linked_order_ids": [
+    "BS-5056"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0061",
+   "date": "2026-11-22",
+   "week": 1,
+   "topic": "shipping",
+   "sub": "east_malaysia",
+   "category": "policy",
+   "resolvable_by": "faq:shipping",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "shipping",
+     "sub": "east_malaysia",
+     "category": "policy",
+     "key": "faq:shipping",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "state": "Sabah",
+   "outcome": "ordered",
+   "outcome_reason": "info_ok",
+   "linked_order_ids": [
+    "BS-5107"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0062",
+   "date": "2026-11-22",
+   "week": 1,
+   "topic": "misc",
+   "sub": "compliment",
+   "category": "none",
+   "resolvable_by": "none:misc",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "misc",
+     "sub": "compliment",
+     "category": "none",
+     "key": "none:misc",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "n_a",
+   "outcome_reason": "compliment",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0063",
+   "date": "2026-11-22",
+   "week": 1,
+   "topic": "fabric",
+   "sub": "C04_fabric",
+   "category": "info",
+   "resolvable_by": "info:fabric",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "fabric",
+     "sub": "C04_fabric",
+     "category": "info",
+     "key": "info:fabric",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C04"
+   ],
+   "outcome": "no_order",
+   "outcome_reason": "too_sheer_or_unsure",
+   "linked_order_ids": [],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0064",
+   "date": "2026-11-22",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C02_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C02_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C02"
+   ],
+   "body_size": "L",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "L",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5110"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0065",
+   "date": "2026-11-22",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C05_usual_size_elsewhere",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C05_usual_size_elsewhere",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": {
+      "outcome": "ordered",
+      "reason": "size_clear_on_page"
+     }
+    }
+   ],
+   "products": [
+    "C05"
+   ],
+   "body_size": "M",
+   "between_sizes": true,
+   "info_given": "usual_size_elsewhere",
+   "correct_size": "S",
+   "wants_regular_fit": true,
+   "outcome": "undecided",
+   "outcome_reason": "will_think",
+   "linked_order_ids": [],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0066",
+   "date": "2026-11-22",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C02_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C02_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C02"
+   ],
+   "body_size": "M",
+   "between_sizes": true,
+   "info_given": "height_weight",
+   "correct_size": "L",
+   "outcome": "no_order",
+   "outcome_reason": "unsure_of_fit",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0067",
+   "date": "2026-11-22",
+   "week": 1,
+   "topic": "restock",
+   "sub": "cardigan_charcoal_xl",
+   "category": "none",
+   "resolvable_by": "none:restock",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "restock",
+     "sub": "cardigan_charcoal_xl",
+     "category": "none",
+     "key": "none:restock",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C07"
+   ],
+   "outcome": "undecided",
+   "outcome_reason": "wait_restock",
+   "linked_order_ids": [],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "english_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0068",
+   "date": "2026-11-22",
+   "week": 1,
+   "topic": "size_advice",
+   "sub": "C05_usual_size_elsewhere",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C05_usual_size_elsewhere",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C05"
+   ],
+   "body_size": "L",
+   "between_sizes": true,
+   "info_given": "usual_size_elsewhere",
+   "correct_size": "M",
+   "wants_regular_fit": true,
+   "outcome": "no_order",
+   "outcome_reason": "unsure_of_fit",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0069",
+   "date": "2026-11-23",
+   "week": 2,
+   "topic": "wrong_size_exchange",
+   "sub": "C05_wrong_size",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "wrong_size_exchange",
+     "sub": "C05_wrong_size",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    },
+    {
+     "role": "also",
+     "topic": "wrong_size_exchange",
+     "sub": "C05_wrong_size",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C05"
+   ],
+   "root_cause": "size_info_missing",
+   "outcome": "post_purchase",
+   "outcome_reason": "C05_wrong_size",
+   "linked_order_ids": [
+    "BS-5045"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "manglish",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0070",
+   "date": "2026-11-23",
+   "week": 2,
+   "topic": "order_status",
+   "sub": "where_is_parcel",
+   "category": "none",
+   "resolvable_by": "none:order_status",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "order_status",
+     "sub": "where_is_parcel",
+     "category": "none",
+     "key": "none:order_status",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "post_purchase",
+   "outcome_reason": "where_is_parcel",
+   "linked_order_ids": [
+    "BS-5033"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0071",
+   "date": "2026-11-23",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C08_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C08_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C08"
+   ],
+   "body_size": "XL",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "XL",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5113"
+   ],
+   "entry_source": "website_chat_widget",
+   "language_style": "bm_casual",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0072",
+   "date": "2026-11-23",
+   "week": 2,
+   "topic": "shipping",
+   "sub": "how_many_days",
+   "category": "policy",
+   "resolvable_by": "faq:shipping",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "shipping",
+     "sub": "how_many_days",
+     "category": "policy",
+     "key": "faq:shipping",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "ordered",
+   "outcome_reason": "info_ok",
+   "linked_order_ids": [
+    "BS-5114"
+   ],
+   "entry_source": "instagram",
+   "language_style": "english_formal",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0073",
+   "date": "2026-11-23",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C02_usual_size_elsewhere",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C02_usual_size_elsewhere",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C02"
+   ],
+   "body_size": "XL",
+   "between_sizes": true,
+   "info_given": "usual_size_elsewhere",
+   "correct_size": "XXL",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5122"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "english_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0074",
+   "date": "2026-11-23",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C03_usual_size_elsewhere",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C03_usual_size_elsewhere",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C03"
+   ],
+   "body_size": "L",
+   "between_sizes": false,
+   "info_given": "usual_size_elsewhere",
+   "correct_size": "L",
+   "outcome": "no_order",
+   "outcome_reason": "unsure_of_fit",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0075",
+   "date": "2026-11-23",
+   "week": 2,
+   "topic": "fabric",
+   "sub": "C04_fabric",
+   "category": "info",
+   "resolvable_by": "info:fabric",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "fabric",
+     "sub": "C04_fabric",
+     "category": "info",
+     "key": "info:fabric",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C04"
+   ],
+   "outcome": "ordered",
+   "outcome_reason": "info_ok",
+   "linked_order_ids": [
+    "BS-5121"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0076",
+   "date": "2026-11-24",
+   "week": 2,
+   "topic": "wrong_size_exchange",
+   "sub": "C03_wrong_size",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "wrong_size_exchange",
+     "sub": "C03_wrong_size",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    },
+    {
+     "role": "also",
+     "topic": "wrong_size_exchange",
+     "sub": "C03_wrong_size",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C03"
+   ],
+   "root_cause": "size_info_missing",
+   "outcome": "post_purchase",
+   "outcome_reason": "C03_wrong_size",
+   "linked_order_ids": [
+    "BS-5060"
+   ],
+   "entry_source": "website_chat_widget",
+   "language_style": "bm_casual",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0077",
+   "date": "2026-11-24",
+   "week": 2,
+   "topic": "order_status",
+   "sub": "where_is_parcel",
+   "category": "none",
+   "resolvable_by": "none:order_status",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "order_status",
+     "sub": "where_is_parcel",
+     "category": "none",
+     "key": "none:order_status",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "buying_for": "isteri",
+   "outcome": "post_purchase",
+   "outcome_reason": "where_is_parcel",
+   "linked_order_ids": [
+    "BS-5046"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_english_mix",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0078",
+   "date": "2026-11-24",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C01_usual_size_elsewhere",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C01_usual_size_elsewhere",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "body_size": "XL",
+   "between_sizes": false,
+   "info_given": "usual_size_elsewhere",
+   "correct_size": "XL",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5123"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_english_mix",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0079",
+   "date": "2026-11-24",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C01_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C01_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "body_size": "M",
+   "between_sizes": true,
+   "info_given": "height_weight",
+   "correct_size": "M",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5127"
+   ],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "bm_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0080",
+   "date": "2026-11-24",
+   "week": 2,
+   "topic": "exchange_question",
+   "sub": "pre_purchase_exchange",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "exchange_question",
+     "sub": "pre_purchase_exchange",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "ordered",
+   "outcome_reason": "reassured",
+   "linked_order_ids": [
+    "BS-5129"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0081",
+   "date": "2026-11-24",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C07_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C07_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": {
+      "outcome": "ordered",
+      "reason": "size_clear_on_page"
+     }
+    }
+   ],
+   "products": [
+    "C07"
+   ],
+   "body_size": "XL",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "XL",
+   "outcome": "undecided",
+   "outcome_reason": "will_think",
+   "linked_order_ids": [],
+   "entry_source": "instagram",
+   "language_style": "english_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0082",
+   "date": "2026-11-24",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C01_usual_size_elsewhere",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C01_usual_size_elsewhere",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "body_size": "M",
+   "between_sizes": false,
+   "info_given": "usual_size_elsewhere",
+   "correct_size": "M",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5134"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0083",
+   "date": "2026-11-24",
+   "week": 2,
+   "topic": "fabric",
+   "sub": "C06_fabric",
+   "category": "info",
+   "resolvable_by": "info:fabric",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "fabric",
+     "sub": "C06_fabric",
+     "category": "info",
+     "key": "info:fabric",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C06"
+   ],
+   "outcome": "ordered",
+   "outcome_reason": "info_ok",
+   "linked_order_ids": [
+    "BS-5136"
+   ],
+   "entry_source": "website_chat_widget",
+   "language_style": "manglish",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0084",
+   "date": "2026-11-24",
+   "week": 2,
+   "topic": "shipping",
+   "sub": "how_many_days",
+   "category": "policy",
+   "resolvable_by": "faq:shipping",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "shipping",
+     "sub": "how_many_days",
+     "category": "policy",
+     "key": "faq:shipping",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "ordered",
+   "outcome_reason": "info_ok",
+   "linked_order_ids": [
+    "BS-5135"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0085",
+   "date": "2026-11-24",
+   "week": 2,
+   "topic": "restock",
+   "sub": "tudung_lilac",
+   "category": "none",
+   "resolvable_by": "none:restock",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "restock",
+     "sub": "tudung_lilac",
+     "category": "none",
+     "key": "none:restock",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C06"
+   ],
+   "outcome": "ordered_other",
+   "outcome_reason": "other_colour_or_size",
+   "linked_order_ids": [
+    "BS-5137"
+   ],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0086",
+   "date": "2026-11-25",
+   "week": 2,
+   "topic": "fabric",
+   "sub": "C06_fabric",
+   "category": "info",
+   "resolvable_by": "info:fabric",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "fabric",
+     "sub": "C06_fabric",
+     "category": "info",
+     "key": "info:fabric",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C06"
+   ],
+   "outcome": "ordered",
+   "outcome_reason": "info_ok",
+   "linked_order_ids": [
+    "BS-5139"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0087",
+   "date": "2026-11-25",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C05_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C05_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C05"
+   ],
+   "body_size": "M",
+   "between_sizes": true,
+   "info_given": "height_weight",
+   "correct_size": "S",
+   "wants_regular_fit": true,
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5142"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0088",
+   "date": "2026-11-25",
+   "week": 2,
+   "topic": "order_status",
+   "sub": "where_is_parcel",
+   "category": "none",
+   "resolvable_by": "none:order_status",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "order_status",
+     "sub": "where_is_parcel",
+     "category": "none",
+     "key": "none:order_status",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "post_purchase",
+   "outcome_reason": "where_is_parcel",
+   "linked_order_ids": [
+    "BS-5061"
+   ],
+   "entry_source": "website_chat_widget",
+   "language_style": "bm_casual",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0089",
+   "date": "2026-11-25",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C01_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C01_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "body_size": "XL",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "XL",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5153"
+   ],
+   "entry_source": "instagram",
+   "language_style": "manglish",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0090",
+   "date": "2026-11-25",
+   "week": 2,
+   "topic": "wrong_size_exchange",
+   "sub": "C05_wrong_size",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "wrong_size_exchange",
+     "sub": "C05_wrong_size",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    },
+    {
+     "role": "also",
+     "topic": "wrong_size_exchange",
+     "sub": "C05_wrong_size",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C05"
+   ],
+   "root_cause": "size_info_missing",
+   "outcome": "post_purchase",
+   "outcome_reason": "C05_wrong_size",
+   "linked_order_ids": [
+    "BS-5098"
+   ],
+   "entry_source": "instagram",
+   "language_style": "english_formal",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0091",
+   "date": "2026-11-25",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C02_usual_size_elsewhere",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C02_usual_size_elsewhere",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C02"
+   ],
+   "body_size": "L",
+   "between_sizes": false,
+   "info_given": "usual_size_elsewhere",
+   "correct_size": "L",
+   "outcome": "undecided",
+   "outcome_reason": "will_think",
+   "linked_order_ids": [],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "english_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0092",
+   "date": "2026-11-25",
+   "week": 2,
+   "topic": "exchange_question",
+   "sub": "pre_purchase_exchange",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "exchange_question",
+     "sub": "pre_purchase_exchange",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "ordered",
+   "outcome_reason": "reassured",
+   "linked_order_ids": [
+    "BS-5152"
+   ],
+   "entry_source": "website_chat_widget",
+   "language_style": "bm_casual",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0093",
+   "date": "2026-11-25",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C01_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C01_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "body_size": "M",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "M",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5151"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0094",
+   "date": "2026-11-25",
+   "week": 2,
+   "topic": "shipping",
+   "sub": "how_many_days",
+   "category": "policy",
+   "resolvable_by": "faq:shipping",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "shipping",
+     "sub": "how_many_days",
+     "category": "policy",
+     "key": "faq:shipping",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "ordered",
+   "outcome_reason": "info_ok",
+   "linked_order_ids": [
+    "BS-5150"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "english_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0095",
+   "date": "2026-11-26",
+   "week": 2,
+   "topic": "order_status",
+   "sub": "where_is_parcel",
+   "category": "none",
+   "resolvable_by": "none:order_status",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "order_status",
+     "sub": "where_is_parcel",
+     "category": "none",
+     "key": "none:order_status",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "post_purchase",
+   "outcome_reason": "where_is_parcel",
+   "linked_order_ids": [
+    "BS-5062"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0096",
+   "date": "2026-11-26",
+   "week": 2,
+   "topic": "shipping",
+   "sub": "east_malaysia",
+   "category": "policy",
+   "resolvable_by": "faq:shipping",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "shipping",
+     "sub": "east_malaysia",
+     "category": "policy",
+     "key": "faq:shipping",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "state": "Sabah",
+   "outcome": "ordered",
+   "outcome_reason": "info_ok",
+   "linked_order_ids": [
+    "BS-5156"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "chinese_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0097",
+   "date": "2026-11-26",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C02_measurements",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C02_measurements",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C02"
+   ],
+   "body_size": "L",
+   "between_sizes": false,
+   "info_given": "measurements",
+   "correct_size": "L",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5157"
+   ],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "english_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0098",
+   "date": "2026-11-26",
+   "week": 2,
+   "topic": "wrong_size_exchange",
+   "sub": "C01_wrong_size",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "wrong_size_exchange",
+     "sub": "C01_wrong_size",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    },
+    {
+     "role": "also",
+     "topic": "wrong_size_exchange",
+     "sub": "C01_wrong_size",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "root_cause": "size_info_missing",
+   "outcome": "post_purchase",
+   "outcome_reason": "C01_wrong_size",
+   "linked_order_ids": [
+    "BS-5075"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "english_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0099",
+   "date": "2026-11-26",
+   "week": 2,
+   "topic": "fabric",
+   "sub": "C01_fabric",
+   "category": "info",
+   "resolvable_by": "info:fabric",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "fabric",
+     "sub": "C01_fabric",
+     "category": "info",
+     "key": "info:fabric",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "outcome": "no_order",
+   "outcome_reason": "too_sheer_or_unsure",
+   "linked_order_ids": [],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0100",
+   "date": "2026-11-26",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C01_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C01_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "body_size": "M",
+   "between_sizes": true,
+   "info_given": "height_weight",
+   "correct_size": "M",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5171"
+   ],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0101",
+   "date": "2026-11-26",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C02_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C02_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": {
+      "outcome": "ordered",
+      "reason": "size_clear_on_page"
+     }
+    }
+   ],
+   "products": [
+    "C02"
+   ],
+   "body_size": "M",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "M",
+   "outcome": "no_order",
+   "outcome_reason": "unsure_of_fit",
+   "linked_order_ids": [],
+   "entry_source": "website_chat_widget",
+   "language_style": "english_casual",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0102",
+   "date": "2026-11-26",
+   "week": 2,
+   "topic": "exchange_question",
+   "sub": "pre_purchase_exchange",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "exchange_question",
+     "sub": "pre_purchase_exchange",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "ordered",
+   "outcome_reason": "reassured",
+   "linked_order_ids": [
+    "BS-5169"
+   ],
+   "entry_source": "instagram",
+   "language_style": "manglish",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0103",
+   "date": "2026-11-26",
+   "week": 2,
+   "topic": "demand_gap",
+   "sub": "baju_melayu",
+   "category": "demand_gap",
+   "resolvable_by": "demand_gap:baju_melayu",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "demand_gap",
+     "sub": "baju_melayu",
+     "category": "demand_gap",
+     "key": "demand_gap:baju_melayu",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "demand_item": "baju_melayu",
+   "outcome": "no_order",
+   "outcome_reason": "not_sold",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "english_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0104",
+   "date": "2026-11-26",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C01_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C01_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "body_size": "S",
+   "between_sizes": true,
+   "info_given": "height_weight",
+   "correct_size": "S",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5170"
+   ],
+   "entry_source": "website_chat_widget",
+   "language_style": "english_formal",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0105",
+   "date": "2026-11-27",
+   "week": 2,
+   "topic": "promo",
+   "sub": "code_with_free_shipping",
+   "category": "none",
+   "resolvable_by": "none:promo",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "promo",
+     "sub": "code_with_free_shipping",
+     "category": "none",
+     "key": "none:promo",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "ordered",
+   "outcome_reason": "code_with_free_shipping",
+   "linked_order_ids": [
+    "BS-5172"
+   ],
+   "entry_source": "instagram",
+   "language_style": "english_formal",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0106",
+   "date": "2026-11-27",
+   "week": 2,
+   "topic": "order_status",
+   "sub": "where_is_parcel",
+   "category": "none",
+   "resolvable_by": "none:order_status",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "order_status",
+     "sub": "where_is_parcel",
+     "category": "none",
+     "key": "none:order_status",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "post_purchase",
+   "outcome_reason": "where_is_parcel",
+   "linked_order_ids": [
+    "BS-5074"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0107",
+   "date": "2026-11-27",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C04_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C04_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C04"
+   ],
+   "body_size": "L",
+   "between_sizes": true,
+   "info_given": "height_weight",
+   "correct_size": "FREE",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5174"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_english_mix",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0108",
+   "date": "2026-11-27",
+   "week": 2,
+   "topic": "promo",
+   "sub": "code_not_working",
+   "category": "none",
+   "resolvable_by": "none:promo",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "promo",
+     "sub": "code_not_working",
+     "category": "none",
+     "key": "none:promo",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "ordered",
+   "outcome_reason": "code_not_working",
+   "linked_order_ids": [
+    "BS-5173"
+   ],
+   "entry_source": "website_chat_widget",
+   "language_style": "english_casual",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0109",
+   "date": "2026-11-27",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C08_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C08_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C08"
+   ],
+   "body_size": "L",
+   "between_sizes": true,
+   "info_given": "height_weight",
+   "correct_size": "XL",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5176"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0110",
+   "date": "2026-11-27",
+   "week": 2,
+   "topic": "restock",
+   "sub": "tudung_lilac",
+   "category": "none",
+   "resolvable_by": "none:restock",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "restock",
+     "sub": "tudung_lilac",
+     "category": "none",
+     "key": "none:restock",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C06"
+   ],
+   "buying_for": "kakak",
+   "outcome": "no_order",
+   "outcome_reason": "out_of_stock",
+   "linked_order_ids": [],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0111",
+   "date": "2026-11-27",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C03_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C03_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C03"
+   ],
+   "body_size": "S",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "S",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5177"
+   ],
+   "entry_source": "instagram",
+   "language_style": "manglish",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0112",
+   "date": "2026-11-27",
+   "week": 2,
+   "topic": "exchange_question",
+   "sub": "pre_purchase_exchange",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "exchange_question",
+     "sub": "pre_purchase_exchange",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "ordered",
+   "outcome_reason": "reassured",
+   "linked_order_ids": [
+    "BS-5178"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0113",
+   "date": "2026-11-27",
+   "week": 2,
+   "topic": "shipping",
+   "sub": "how_many_days",
+   "category": "policy",
+   "resolvable_by": "faq:shipping",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "shipping",
+     "sub": "how_many_days",
+     "category": "policy",
+     "key": "faq:shipping",
+     "preventable_if_fixed": false,
+     "if_fixed": {
+      "outcome": "ordered",
+      "reason": "shipping_info_on_page"
+     }
+    }
+   ],
+   "products": [],
+   "outcome": "undecided",
+   "outcome_reason": "will_think",
+   "linked_order_ids": [],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0114",
+   "date": "2026-11-27",
+   "week": 2,
+   "topic": "demand_gap",
+   "sub": "plus_size_3xl_4xl",
+   "category": "demand_gap",
+   "resolvable_by": "demand_gap:plus_size_3xl_4xl",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "demand_gap",
+     "sub": "plus_size_3xl_4xl",
+     "category": "demand_gap",
+     "key": "demand_gap:plus_size_3xl_4xl",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "demand_item": "plus_size_3xl_4xl",
+   "outcome": "no_order",
+   "outcome_reason": "not_sold",
+   "linked_order_ids": [],
+   "entry_source": "website_chat_widget",
+   "language_style": "bm_casual",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0115",
+   "date": "2026-11-27",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C05_usual_size_elsewhere",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C05_usual_size_elsewhere",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": {
+      "outcome": "ordered",
+      "reason": "size_clear_on_page"
+     }
+    }
+   ],
+   "products": [
+    "C05"
+   ],
+   "body_size": "XL",
+   "between_sizes": true,
+   "info_given": "usual_size_elsewhere",
+   "correct_size": "L",
+   "wants_regular_fit": true,
+   "outcome": "undecided",
+   "outcome_reason": "will_think",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0116",
+   "date": "2026-11-27",
+   "week": 2,
+   "topic": "colour_accuracy",
+   "sub": "colour_real",
+   "category": "none",
+   "resolvable_by": "none:colour_accuracy",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "colour_accuracy",
+     "sub": "colour_real",
+     "category": "none",
+     "key": "none:colour_accuracy",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "n_a",
+   "outcome_reason": "colour_real",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "manglish",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0117",
+   "date": "2026-11-27",
+   "week": 2,
+   "topic": "fabric",
+   "sub": "C01_fabric",
+   "category": "info",
+   "resolvable_by": "info:fabric",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "fabric",
+     "sub": "C01_fabric",
+     "category": "info",
+     "key": "info:fabric",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "outcome": "ordered",
+   "outcome_reason": "info_ok",
+   "linked_order_ids": [
+    "BS-5188"
+   ],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "english_formal",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0118",
+   "date": "2026-11-27",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C05_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C05_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C05"
+   ],
+   "body_size": "S",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "S",
+   "wants_regular_fit": true,
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5191"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "manglish",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0119",
+   "date": "2026-11-27",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C08_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C08_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": {
+      "outcome": "ordered",
+      "reason": "size_clear_on_page"
+     }
+    }
+   ],
+   "products": [
+    "C08"
+   ],
+   "body_size": "S",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "S",
+   "outcome": "no_order",
+   "outcome_reason": "unsure_of_fit",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0120",
+   "date": "2026-11-27",
+   "week": 2,
+   "topic": "raya_collection",
+   "sub": "raya_2027",
+   "category": "none",
+   "resolvable_by": "none:raya_collection",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "raya_collection",
+     "sub": "raya_2027",
+     "category": "none",
+     "key": "none:raya_collection",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "n_a",
+   "outcome_reason": "raya_2027",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0121",
+   "date": "2026-11-27",
+   "week": 2,
+   "topic": "wrong_size_exchange",
+   "sub": "C03_wrong_size",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "wrong_size_exchange",
+     "sub": "C03_wrong_size",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    },
+    {
+     "role": "also",
+     "topic": "wrong_size_exchange",
+     "sub": "C03_wrong_size",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C03"
+   ],
+   "root_cause": "size_info_missing",
+   "outcome": "post_purchase",
+   "outcome_reason": "C03_wrong_size",
+   "linked_order_ids": [
+    "BS-5085"
+   ],
+   "entry_source": "website_chat_widget",
+   "language_style": "manglish",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0122",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "promo",
+   "sub": "code_not_working",
+   "category": "none",
+   "resolvable_by": "none:promo",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "promo",
+     "sub": "code_not_working",
+     "category": "none",
+     "key": "none:promo",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "ordered",
+   "outcome_reason": "code_not_working",
+   "linked_order_ids": [
+    "BS-5187"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_english_mix",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0123",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "wrong_size_exchange",
+   "sub": "C05_wrong_size",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "wrong_size_exchange",
+     "sub": "C05_wrong_size",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    },
+    {
+     "role": "also",
+     "topic": "wrong_size_exchange",
+     "sub": "C05_wrong_size",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C05"
+   ],
+   "root_cause": "size_info_missing",
+   "outcome": "post_purchase",
+   "outcome_reason": "C05_wrong_size",
+   "linked_order_ids": [
+    "BS-5106"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0124",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C07_measurements",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C07_measurements",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C07"
+   ],
+   "body_size": "M",
+   "between_sizes": true,
+   "info_given": "measurements",
+   "correct_size": "M",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5192"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "manglish",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0125",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "misc",
+   "sub": "collab_request",
+   "category": "none",
+   "resolvable_by": "none:misc",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "misc",
+     "sub": "collab_request",
+     "category": "none",
+     "key": "none:misc",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "n_a",
+   "outcome_reason": "collab_request",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0126",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "fabric",
+   "sub": "C06_fabric",
+   "category": "info",
+   "resolvable_by": "info:fabric",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "fabric",
+     "sub": "C06_fabric",
+     "category": "info",
+     "key": "info:fabric",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C06"
+   ],
+   "outcome": "ordered",
+   "outcome_reason": "info_ok",
+   "linked_order_ids": [
+    "BS-5194"
+   ],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0127",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "promo",
+   "sub": "code_not_working",
+   "category": "none",
+   "resolvable_by": "none:promo",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "promo",
+     "sub": "code_not_working",
+     "category": "none",
+     "key": "none:promo",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "ordered",
+   "outcome_reason": "code_not_working",
+   "linked_order_ids": [
+    "BS-5197"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "manglish",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0128",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C07_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C07_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C07"
+   ],
+   "body_size": "XL",
+   "between_sizes": true,
+   "info_given": "height_weight",
+   "correct_size": "XL",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5196"
+   ],
+   "entry_source": "website_chat_widget",
+   "language_style": "english_casual",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0129",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "fabric",
+   "sub": "C01_fabric",
+   "category": "info",
+   "resolvable_by": "info:fabric",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "fabric",
+     "sub": "C01_fabric",
+     "category": "info",
+     "key": "info:fabric",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "outcome": "ordered",
+   "outcome_reason": "info_ok",
+   "linked_order_ids": [
+    "BS-5199"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0130",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C08_measurements",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C08_measurements",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C08"
+   ],
+   "body_size": "XS",
+   "between_sizes": false,
+   "info_given": "measurements",
+   "correct_size": "XS",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5202"
+   ],
+   "entry_source": "instagram",
+   "language_style": "english_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0131",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C02_measurements",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C02_measurements",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C02"
+   ],
+   "body_size": "L",
+   "between_sizes": false,
+   "info_given": "measurements",
+   "correct_size": "L",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5221"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "manglish",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0132",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "order_status",
+   "sub": "where_is_parcel",
+   "category": "none",
+   "resolvable_by": "none:order_status",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "order_status",
+     "sub": "where_is_parcel",
+     "category": "none",
+     "key": "none:order_status",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "post_purchase",
+   "outcome_reason": "where_is_parcel",
+   "linked_order_ids": [
+    "BS-5126"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0133",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C08_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C08_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": {
+      "outcome": "ordered",
+      "reason": "size_clear_on_page"
+     }
+    }
+   ],
+   "products": [
+    "C08"
+   ],
+   "buying_for": "kakak",
+   "body_size": "M",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "M",
+   "outcome": "undecided",
+   "outcome_reason": "will_think",
+   "linked_order_ids": [],
+   "entry_source": "instagram",
+   "language_style": "bm_english_mix",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0134",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "wrong_size_exchange",
+   "sub": "C02_wrong_size",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "wrong_size_exchange",
+     "sub": "C02_wrong_size",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    },
+    {
+     "role": "also",
+     "topic": "wrong_size_exchange",
+     "sub": "C02_wrong_size",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C02"
+   ],
+   "root_cause": "size_info_missing",
+   "outcome": "post_purchase",
+   "outcome_reason": "C02_wrong_size",
+   "linked_order_ids": [
+    "BS-5143"
+   ],
+   "entry_source": "website_chat_widget",
+   "language_style": "english_casual",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0135",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "restock",
+   "sub": "tudung_lilac",
+   "category": "none",
+   "resolvable_by": "none:restock",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "restock",
+     "sub": "tudung_lilac",
+     "category": "none",
+     "key": "none:restock",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C06"
+   ],
+   "outcome": "undecided",
+   "outcome_reason": "wait_restock",
+   "linked_order_ids": [],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "bm_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0136",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "raya_collection",
+   "sub": "raya_2027",
+   "category": "none",
+   "resolvable_by": "none:raya_collection",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "raya_collection",
+     "sub": "raya_2027",
+     "category": "none",
+     "key": "none:raya_collection",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "n_a",
+   "outcome_reason": "raya_2027",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0137",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "colour_accuracy",
+   "sub": "colour_real",
+   "category": "none",
+   "resolvable_by": "none:colour_accuracy",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "colour_accuracy",
+     "sub": "colour_real",
+     "category": "none",
+     "key": "none:colour_accuracy",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "n_a",
+   "outcome_reason": "colour_real",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0138",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "demand_gap",
+   "sub": "plus_size_3xl_4xl",
+   "category": "demand_gap",
+   "resolvable_by": "demand_gap:plus_size_3xl_4xl",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "demand_gap",
+     "sub": "plus_size_3xl_4xl",
+     "category": "demand_gap",
+     "key": "demand_gap:plus_size_3xl_4xl",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "demand_item": "plus_size_3xl_4xl",
+   "outcome": "no_order",
+   "outcome_reason": "not_sold",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "english_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0139",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C08_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C08_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C08"
+   ],
+   "body_size": "XS",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "XS",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5217"
+   ],
+   "entry_source": "website_chat_widget",
+   "language_style": "bm_casual",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0140",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "exchange_question",
+   "sub": "pre_purchase_exchange",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "exchange_question",
+     "sub": "pre_purchase_exchange",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "ordered",
+   "outcome_reason": "reassured",
+   "linked_order_ids": [
+    "BS-5219"
+   ],
+   "entry_source": "website_chat_widget",
+   "language_style": "bm_english_mix",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0141",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "shipping",
+   "sub": "east_malaysia",
+   "category": "policy",
+   "resolvable_by": "faq:shipping",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "shipping",
+     "sub": "east_malaysia",
+     "category": "policy",
+     "key": "faq:shipping",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "state": "Sarawak",
+   "outcome": "ordered",
+   "outcome_reason": "info_ok",
+   "linked_order_ids": [
+    "BS-5213"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0142",
+   "date": "2026-11-28",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C01_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C01_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "body_size": "S",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "S",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5215"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_english_mix",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0143",
+   "date": "2026-11-29",
+   "week": 2,
+   "topic": "exchange_question",
+   "sub": "pre_purchase_exchange",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "exchange_question",
+     "sub": "pre_purchase_exchange",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "undecided",
+   "outcome_reason": "will_think",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0144",
+   "date": "2026-11-29",
+   "week": 2,
+   "topic": "colour_accuracy",
+   "sub": "colour_real",
+   "category": "none",
+   "resolvable_by": "none:colour_accuracy",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "colour_accuracy",
+     "sub": "colour_real",
+     "category": "none",
+     "key": "none:colour_accuracy",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "n_a",
+   "outcome_reason": "colour_real",
+   "linked_order_ids": [],
+   "entry_source": "website_chat_widget",
+   "language_style": "bm_casual",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0145",
+   "date": "2026-11-29",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C04_usual_size_elsewhere",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C04_usual_size_elsewhere",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C04"
+   ],
+   "body_size": "M",
+   "between_sizes": false,
+   "info_given": "usual_size_elsewhere",
+   "correct_size": "FREE",
+   "outcome": "undecided",
+   "outcome_reason": "will_think",
+   "linked_order_ids": [],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0146",
+   "date": "2026-11-29",
+   "week": 2,
+   "topic": "raya_collection",
+   "sub": "raya_2027",
+   "category": "none",
+   "resolvable_by": "none:raya_collection",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "raya_collection",
+     "sub": "raya_2027",
+     "category": "none",
+     "key": "none:raya_collection",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "n_a",
+   "outcome_reason": "raya_2027",
+   "linked_order_ids": [],
+   "entry_source": "instagram",
+   "language_style": "manglish",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0147",
+   "date": "2026-11-29",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C03_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": true,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C03_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": true,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C03"
+   ],
+   "body_size": "XL",
+   "between_sizes": true,
+   "info_given": "height_weight",
+   "correct_size": "XXL",
+   "outcome": "undecided",
+   "outcome_reason": "will_think",
+   "linked_order_ids": [],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "english_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0148",
+   "date": "2026-11-29",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C01_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C01_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "body_size": "L",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "L",
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5225"
+   ],
+   "entry_source": "website_whatsapp_button",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0149",
+   "date": "2026-11-29",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C05_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C05_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C05"
+   ],
+   "body_size": "L",
+   "between_sizes": true,
+   "info_given": "height_weight",
+   "correct_size": "M",
+   "wants_regular_fit": true,
+   "outcome": "ordered",
+   "outcome_reason": "size_clear",
+   "linked_order_ids": [
+    "BS-5226"
+   ],
+   "entry_source": "whatsapp_direct",
+   "language_style": "english_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0150",
+   "date": "2026-11-29",
+   "week": 2,
+   "topic": "promo",
+   "sub": "code_with_free_shipping",
+   "category": "none",
+   "resolvable_by": "none:promo",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "promo",
+     "sub": "code_with_free_shipping",
+     "category": "none",
+     "key": "none:promo",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "ordered",
+   "outcome_reason": "code_with_free_shipping",
+   "linked_order_ids": [
+    "BS-5229"
+   ],
+   "entry_source": "website_chat_widget",
+   "language_style": "english_formal",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0151",
+   "date": "2026-11-29",
+   "week": 2,
+   "topic": "wrong_size_exchange",
+   "sub": "C05_wrong_size",
+   "category": "policy",
+   "resolvable_by": "faq:exchange",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "wrong_size_exchange",
+     "sub": "C05_wrong_size",
+     "category": "policy",
+     "key": "faq:exchange",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    },
+    {
+     "role": "also",
+     "topic": "wrong_size_exchange",
+     "sub": "C05_wrong_size",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C05"
+   ],
+   "root_cause": "size_info_missing",
+   "outcome": "post_purchase",
+   "outcome_reason": "C05_wrong_size",
+   "linked_order_ids": [
+    "BS-5159"
+   ],
+   "entry_source": "instagram",
+   "language_style": "manglish",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0152",
+   "date": "2026-11-29",
+   "week": 2,
+   "topic": "misc",
+   "sub": "collab_request",
+   "category": "none",
+   "resolvable_by": "none:misc",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "misc",
+     "sub": "collab_request",
+     "category": "none",
+     "key": "none:misc",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "n_a",
+   "outcome_reason": "collab_request",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0153",
+   "date": "2026-11-29",
+   "week": 2,
+   "topic": "demand_gap",
+   "sub": "plus_size_3xl_4xl",
+   "category": "demand_gap",
+   "resolvable_by": "demand_gap:plus_size_3xl_4xl",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "demand_gap",
+     "sub": "plus_size_3xl_4xl",
+     "category": "demand_gap",
+     "key": "demand_gap:plus_size_3xl_4xl",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "demand_item": "plus_size_3xl_4xl",
+   "outcome": "no_order",
+   "outcome_reason": "not_sold",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0154",
+   "date": "2026-11-29",
+   "week": 2,
+   "topic": "promo",
+   "sub": "code_with_free_shipping",
+   "category": "none",
+   "resolvable_by": "none:promo",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "promo",
+     "sub": "code_with_free_shipping",
+     "category": "none",
+     "key": "none:promo",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "undecided",
+   "outcome_reason": "no_reply_before_window_end",
+   "linked_order_ids": [],
+   "entry_source": "instagram",
+   "language_style": "english_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0155",
+   "date": "2026-11-29",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C02_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C02_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C02"
+   ],
+   "buying_for": "adik perempuan",
+   "body_size": "M",
+   "between_sizes": false,
+   "info_given": "height_weight",
+   "correct_size": "M",
+   "outcome": "undecided",
+   "outcome_reason": "no_reply_before_window_end",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "bm_english_mix",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0156",
+   "date": "2026-11-29",
+   "week": 2,
+   "topic": "size_advice",
+   "sub": "C01_height_weight",
+   "category": "info",
+   "resolvable_by": "info:size_guide",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "size_advice",
+     "sub": "C01_height_weight",
+     "category": "info",
+     "key": "info:size_guide",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "body_size": "M",
+   "between_sizes": true,
+   "info_given": "height_weight",
+   "correct_size": "M",
+   "outcome": "no_order",
+   "outcome_reason": "unsure_of_fit",
+   "linked_order_ids": [],
+   "entry_source": "whatsapp_direct",
+   "language_style": "english_casual",
+   "channel": "whatsapp"
+  },
+  {
+   "thread_id": "clothing-t0157",
+   "date": "2026-11-29",
+   "week": 2,
+   "topic": "shipping",
+   "sub": "free_shipping",
+   "category": "policy",
+   "resolvable_by": "faq:shipping",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "shipping",
+     "sub": "free_shipping",
+     "category": "policy",
+     "key": "faq:shipping",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "undecided",
+   "outcome_reason": "no_reply_before_window_end",
+   "linked_order_ids": [],
+   "entry_source": "instagram",
+   "language_style": "english_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0158",
+   "date": "2026-11-29",
+   "week": 2,
+   "topic": "fabric",
+   "sub": "C01_fabric",
+   "category": "info",
+   "resolvable_by": "info:fabric",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "fabric",
+     "sub": "C01_fabric",
+     "category": "info",
+     "key": "info:fabric",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C01"
+   ],
+   "buying_for": "kakak",
+   "outcome": "undecided",
+   "outcome_reason": "no_reply_before_window_end",
+   "linked_order_ids": [],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  },
+  {
+   "thread_id": "clothing-t0159",
+   "date": "2026-11-29",
+   "week": 2,
+   "topic": "restock",
+   "sub": "tudung_lilac",
+   "category": "none",
+   "resolvable_by": "none:restock",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "restock",
+     "sub": "tudung_lilac",
+     "category": "none",
+     "key": "none:restock",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [
+    "C06"
+   ],
+   "outcome": "no_order",
+   "outcome_reason": "out_of_stock",
+   "linked_order_ids": [],
+   "entry_source": "website_chat_widget",
+   "language_style": "bm_casual",
+   "channel": "web_chat"
+  },
+  {
+   "thread_id": "clothing-t0160",
+   "date": "2026-11-29",
+   "week": 2,
+   "topic": "order_status",
+   "sub": "where_is_parcel",
+   "category": "none",
+   "resolvable_by": "none:order_status",
+   "preventable_if_fixed": false,
+   "asks": [
+    {
+     "role": "primary",
+     "topic": "order_status",
+     "sub": "where_is_parcel",
+     "category": "none",
+     "key": "none:order_status",
+     "preventable_if_fixed": false,
+     "if_fixed": null
+    }
+   ],
+   "products": [],
+   "outcome": "post_purchase",
+   "outcome_reason": "where_is_parcel",
+   "linked_order_ids": [
+    "BS-5158"
+   ],
+   "entry_source": "instagram",
+   "language_style": "bm_casual",
+   "channel": "instagram"
+  }
+ ]
+}

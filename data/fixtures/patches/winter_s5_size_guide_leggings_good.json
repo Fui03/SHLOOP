@@ -1,0 +1,54 @@
+{
+  "pack": "winter",
+  "description": "S5: size guide on the Legs Warm Set from the leggings size chart and W04's size rule (height note for footed).",
+  "patches": [
+    {
+      "id": "wZ1",
+      "type": "add_info_block",
+      "target": "product:B02",
+      "payload": {
+        "id": "ib-size-legs",
+        "title": "Leggings size guide",
+        "rows": [
+          {
+            "label": "S",
+            "value": "Waist 60-68 cm · height 148-158 cm · 40-50 kg"
+          },
+          {
+            "label": "M",
+            "value": "Waist 66-74 cm · height 155-165 cm · 48-58 kg"
+          },
+          {
+            "label": "L",
+            "value": "Waist 72-82 cm · height 160-170 cm · 56-68 kg"
+          },
+          {
+            "label": "XL",
+            "value": "Waist 80-92 cm · height 163-173 cm · 66-80 kg"
+          },
+          {
+            "label": "Between sizes",
+            "value": "Take the bigger size."
+          },
+          {
+            "label": "Taller than your size's range?",
+            "value": "For footed leggings, go one size up or choose footless or stirrup, otherwise the foot pulls at the heel."
+          }
+        ],
+        "sourceRefs": [
+          "catalog:size_chart",
+          "catalog:W04.attributes.size_rule"
+        ]
+      },
+      "sourceRefs": [
+        "catalog:size_chart",
+        "catalog:W04.attributes"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "pass",
+    "violations": [],
+    "note": null
+  }
+}

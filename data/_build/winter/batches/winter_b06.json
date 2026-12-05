@@ -1,0 +1,2174 @@
+[
+ {
+  "id": "winter-t0201",
+  "pack": "winter",
+  "started_at": "2026-10-29T21:44:20+08:00",
+  "weekday": "Thu",
+  "channel": "marketplace_chat",
+  "entry_point": {
+   "source": "marketplace_product_page",
+   "product_id": "W05"
+  },
+  "prefill_message": "[product card] Men's Thermal Long Johns · RM49",
+  "customer_display_name": "Amir",
+  "customer_gender": "m",
+  "customer_area": "Bukit Mertajam, Penang",
+  "language_style": "bm_english_mix",
+  "staff": "Joanne (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "evening_owner",
+  "first_reply_delay_min": 24,
+  "length": "long",
+  "tone": "friendly with emojis",
+  "opening": "starts with 'Hello boss' or 'Hi admin'",
+  "typos": "light",
+  "brief": "Asks which size of the Men's Thermal Long Johns to get (167 cm, 66 kg).",
+  "hook": {
+   "destination": "Osaka",
+   "flight_date": "2026-11-02",
+   "month": "late November",
+   "with": "brother",
+   "purpose": "autumn leaves",
+   "first_winter_trip": true
+  },
+  "secondary": null,
+  "outcome": "undecided",
+  "outcome_reason": "will_think",
+  "details": {
+   "correct_size": "M",
+   "info_given": "height_weight",
+   "height_cm": 167,
+   "weight_kg": 66,
+   "size_note": null,
+   "size_chart": "long_johns_men",
+   "staff_facts": "Correct size from the size chart and the product's size rule: M. Chart: long_johns_men. Thermals are cut snug on purpose."
+  },
+  "order": null
+ },
+ {
+  "id": "winter-t0202",
+  "pack": "winter",
+  "started_at": "2026-10-29T22:38:11+08:00",
+  "weekday": "Thu",
+  "channel": "instagram",
+  "entry_point": {
+   "source": "instagram",
+   "via": "DM"
+  },
+  "prefill_message": null,
+  "customer_display_name": "@siewling.my",
+  "customer_gender": "f",
+  "customer_area": "Setapak, Selangor",
+  "language_style": "manglish",
+  "staff": "Joanne (owner)",
+  "after_hours": true,
+  "away_message_sent": false,
+  "reply_speed": "evening_owner",
+  "first_reply_delay_min": 10,
+  "length": "short",
+  "tone": "very brief",
+  "opening": "starts with 'Hello'",
+  "typos": "none",
+  "brief": "Travelling to Sapporo (late November, visiting a sibling studying there, with solo); asks what they actually need to buy for the trip (first winter trip).",
+  "hook": null,
+  "secondary": null,
+  "outcome": "ordered",
+  "outcome_reason": "advice_clear",
+  "details": {
+   "trip": {
+    "destination": "Sapporo",
+    "flight_date": "2026-11-22",
+    "month": "late November",
+    "with": "solo",
+    "purpose": "visiting a sibling studying there",
+    "first_winter_trip": true
+   },
+   "ask": "what_to_pack",
+   "staff_facts": "Destination guide (Sapporo): typical Dec–Jan -8 to 0°C, suggested: extra + down jacket. Grades: Light 10 to 15°C, Warm 0 to 10°C, Extra Warm -5 to 0°C (Ultra sold out until 15 Jan). Ratings are guides for walking outdoors under a jacket, not guarantees; skiing, snow play and below -10°C need specialist gear the shop doesn't sell."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "website",
+   "placed_at": "2026-10-30T00:00:11+08:00",
+   "items": [
+    "1 x Head-to-Toe Winter Set (top_size: XS, leggings_size: S, glove_size: S/M) — packed: Thermal Crew Top Warm Black; Fleece-lined Leggings Warm footed Black; Thermal Ankle Socks Black; Thermal Ankle Socks Black; Knit Beanie Black; Touchscreen Gloves Black; Fleece Neck Warmer Black"
+   ],
+   "total_myr": 199.0,
+   "shipping": "standard to Setapak, Selangor (fee RM0.00)",
+   "status": "delivered",
+   "timeline": {
+    "paid_at": "2026-10-30T00:03:59+08:00",
+    "dispatched_at": "2026-10-30T15:21:00+08:00",
+    "delivered_at": "2026-11-02T19:53:00+08:00"
+   }
+  }
+ },
+ {
+  "id": "winter-t0203",
+  "pack": "winter",
+  "started_at": "2026-10-29T23:00:07+08:00",
+  "weekday": "Thu",
+  "channel": "marketplace_chat",
+  "entry_point": {
+   "source": "marketplace_product_page",
+   "product_id": "W01"
+  },
+  "prefill_message": "[product card] Thermal Crew Top · RM39",
+  "customer_display_name": "Mummy Sharon",
+  "customer_gender": "f",
+  "customer_area": "Kota Bharu, Kelantan",
+  "language_style": "english_casual",
+  "staff": "Joanne (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "evening_owner",
+  "first_reply_delay_min": 18,
+  "length": "long",
+  "tone": "matter-of-fact",
+  "opening": "starts with 'Hi'",
+  "typos": "none",
+  "brief": "Asks about the Thermal Crew Top: what the fabric is.",
+  "hook": {
+   "destination": "Seoul",
+   "flight_date": "2026-11-22",
+   "month": "late November",
+   "with": "solo",
+   "purpose": "year-end family holiday",
+   "first_winter_trip": false
+  },
+  "secondary": null,
+  "outcome": "ordered",
+  "outcome_reason": "info_ok",
+  "details": {
+   "staff_facts": "Answer from catalog attributes (fabric, wool, care, indoor_note) and POL-CARE."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "marketplace",
+   "placed_at": "2026-10-30T01:31:07+08:00",
+   "items": [
+    "1 x Thermal Crew Top (grade: extra, colour: beige, size: M)"
+   ],
+   "total_myr": 65.0,
+   "shipping": "standard to Kota Bharu, Kelantan (fee RM0.00)",
+   "status": "delivered",
+   "timeline": {
+    "paid_at": "2026-10-30T01:32:38+08:00",
+    "dispatched_at": "2026-10-30T15:25:00+08:00",
+    "delivered_at": "2026-11-02T11:24:00+08:00"
+   }
+  }
+ },
+ {
+  "id": "winter-t0204",
+  "pack": "winter",
+  "started_at": "2026-10-30T09:46:44+08:00",
+  "weekday": "Fri",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "website_whatsapp_button",
+   "product_id": "B02",
+   "page": "/products/legs-warm-set"
+  },
+  "prefill_message": "Hi Kabus Travel Wear! I'm interested in: Legs Warm Set (leggings + 2 pairs socks) https://kabus.example/products/legs-warm-set",
+  "customer_display_name": "Ahmad",
+  "customer_gender": "m",
+  "customer_area": "Ipoh, Perak",
+  "language_style": "bm_english_mix",
+  "staff": "Aiman",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 66,
+  "length": "medium",
+  "tone": "casual",
+  "opening": "starts with 'Salam' or 'Assalamualaikum'",
+  "typos": "light",
+  "brief": "Wants the Legs Warm Set but with footless (finds footed leggings sweaty indoors).",
+  "hook": null,
+  "secondary": {
+   "brief": "Asks which size of the Thermal Duo (2 Warm tops) to get (169 cm, 73 kg).",
+   "facts": "Correct size from the size chart and the product's size rule: XL. Chart: tops_unisex. Thermals are cut snug on purpose."
+  },
+  "outcome": "ordered_with_swap",
+  "outcome_reason": "change_via_notes_and_top_up",
+  "details": {
+   "swaps": [
+    {
+     "slot": "leggings",
+     "from": "footed",
+     "to": "footless"
+    }
+   ],
+   "size": "L",
+   "top_up_myr": 0,
+   "height_cm": 156,
+   "staff_practice": "notes_ok",
+   "secondary_correct_size": "XL",
+   "staff_facts": "Legs Warm Set B02 RM69 = footed Warm leggings + 2 pairs ankle socks; the page has no style or sock choice. Footless/stirrup W04 cost the same as footed. Crew socks W07 are RM17 vs ankle RM15 (+RM2 a pair); knee-high W08 RM20 (+RM5 a pair). Price difference for this change: RM0. Customer size L. Staff say they can do it if the customer writes it in the order notes (or WhatsApp order), subject to stock."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "website",
+   "placed_at": "2026-10-30T11:37:00+08:00",
+   "items": [
+    "1 x Legs Warm Set (leggings + 2 pairs socks) (size: L, colour: black) — packed: Fleece-lined Leggings Warm footless Black; Thermal Ankle Socks Black; Thermal Ankle Socks Black"
+   ],
+   "total_myr": 76.0,
+   "shipping": "standard to Ipoh, Perak (fee RM7.00)",
+   "status": "delivered",
+   "timeline": {
+    "paid_at": "2026-10-30T11:39:30+08:00",
+    "dispatched_at": "2026-10-30T15:09:00+08:00",
+    "delivered_at": "2026-10-31T16:42:00+08:00"
+   },
+   "remarks": "stirrup style if can"
+  }
+ },
+ {
+  "id": "winter-t0205",
+  "pack": "winter",
+  "started_at": "2026-10-30T11:43:08+08:00",
+  "weekday": "Fri",
+  "channel": "instagram",
+  "entry_point": {
+   "source": "instagram",
+   "via": "reel comment → DM"
+  },
+  "prefill_message": null,
+  "customer_display_name": "@nadiaismailx",
+  "customer_gender": "f",
+  "customer_area": "George Town, Penang",
+  "language_style": "bm_casual",
+  "staff": "Aiman",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 14,
+  "length": "medium",
+  "tone": "very brief",
+  "opening": "starts with 'Hi sis' or 'Hi dear'",
+  "typos": "light",
+  "brief": "Travelling to Cappadocia (late November, honeymoon, with parents); asks how to layer thermals with a jacket and whether they'll be too hot indoors.",
+  "hook": null,
+  "secondary": null,
+  "outcome": "no_order",
+  "outcome_reason": "unsure_which",
+  "details": {
+   "trip": {
+    "destination": "Cappadocia",
+    "flight_date": "2026-11-08",
+    "month": "late November",
+    "with": "parents",
+    "purpose": "honeymoon",
+    "first_winter_trip": true
+   },
+   "ask": "layering",
+   "staff_facts": "Destination guide (Cappadocia): typical Dec–Jan -5 to 4°C, suggested: extra. Grades: Light 10 to 15°C, Warm 0 to 10°C, Extra Warm -5 to 0°C (Ultra sold out until 15 Jan). Ratings are guides for walking outdoors under a jacket, not guarantees; skiing, snow play and below -10°C need specialist gear the shop doesn't sell."
+  },
+  "order": null
+ },
+ {
+  "id": "winter-t0206",
+  "pack": "winter",
+  "started_at": "2026-10-30T12:40:08+08:00",
+  "weekday": "Fri",
+  "channel": "instagram",
+  "entry_point": {
+   "source": "instagram",
+   "via": "creator's post → DM"
+  },
+  "prefill_message": null,
+  "customer_display_name": "@fatin_zainal.my",
+  "customer_gender": "f",
+  "customer_area": "Kuala Lumpur (city), Kuala Lumpur",
+  "language_style": "manglish",
+  "staff": "Aiman",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 4,
+  "length": "short",
+  "tone": "chatty",
+  "opening": "starts with 'Hi'",
+  "typos": "light",
+  "brief": "Asks whether the down jacket is warm enough for Hokkaido in January.",
+  "hook": null,
+  "secondary": null,
+  "outcome": "ordered",
+  "outcome_reason": "info_ok",
+  "details": {
+   "jacket_ask": "warm_enough_hokkaido",
+   "staff_facts": "W14: water-repellent, NOT waterproof, wind-resistant, rated -5 to 0°C with a Warm thermal under it, not for skiing or snow play; packs into its pouch (420 g). W13 fleece: 0 to 10°C over a thermal, not water-resistant. Never promise 'waterproof' or 'enough'."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "website",
+   "placed_at": "2026-10-30T14:45:47+08:00",
+   "items": [
+    "1 x Packable Down Jacket (colour: black, size: M)",
+    "1 x Touchscreen Gloves (size: L/XL, colour: black)"
+   ],
+   "total_myr": 324.0,
+   "shipping": "standard to Kuala Lumpur (city), Kuala Lumpur (fee RM0.00)",
+   "status": "delivered",
+   "timeline": {
+    "paid_at": "2026-10-30T14:48:03+08:00",
+    "dispatched_at": "2026-10-31T16:27:00+08:00",
+    "delivered_at": "2026-11-02T17:52:00+08:00"
+   }
+  }
+ },
+ {
+  "id": "winter-t0207",
+  "pack": "winter",
+  "started_at": "2026-10-30T12:53:16+08:00",
+  "weekday": "Fri",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Tom Rozario",
+  "customer_gender": "m",
+  "customer_area": "Butterworth, Penang",
+  "language_style": "manglish",
+  "staff": "Aiman",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "slow",
+  "first_reply_delay_min": 36,
+  "length": "medium",
+  "tone": "friendly with emojis",
+  "opening": "starts by saying where and when they're travelling",
+  "typos": "light",
+  "brief": "Asks which size of the Thermal Duo (2 Warm tops) to get (usually wears size L at Uniqlo-type shops (167 cm, 67 kg if asked)).",
+  "hook": {
+   "destination": "Seoul",
+   "flight_date": "2026-11-19",
+   "month": "late November",
+   "with": "my mum",
+   "purpose": "parents' first overseas trip",
+   "first_winter_trip": false
+  },
+  "secondary": null,
+  "outcome": "undecided",
+  "outcome_reason": "will_think",
+  "details": {
+   "correct_size": "L",
+   "between_sizes": false,
+   "info_given": "usual_size",
+   "height_cm": 167,
+   "weight_kg": 67,
+   "size_note": null,
+   "size_chart": "tops_unisex",
+   "staff_facts": "Correct size from the size chart and the product's size rule: L. Chart: tops_unisex. Thermals are cut snug on purpose."
+  },
+  "order": null
+ },
+ {
+  "id": "winter-t0208",
+  "pack": "winter",
+  "started_at": "2026-10-30T13:17:03+08:00",
+  "weekday": "Fri",
+  "channel": "instagram",
+  "entry_point": {
+   "source": "instagram",
+   "via": "creator's post → DM"
+  },
+  "prefill_message": null,
+  "customer_display_name": "@balqisibrahimx",
+  "customer_gender": "f",
+  "customer_area": "Putrajaya, Selangor",
+  "language_style": "english_casual",
+  "staff": "Aiman",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 12,
+  "length": "short",
+  "tone": "casual",
+  "opening": "starts with 'Hi'",
+  "typos": "light",
+  "brief": "Wants the Thermal Duo but in Black + Black instead of grey + grey (already has a grey one from last year).",
+  "hook": {
+   "destination": "Tokyo",
+   "flight_date": "2026-11-11",
+   "month": "late November",
+   "with": "officemates",
+   "purpose": "first time seeing snow",
+   "first_winter_trip": true
+  },
+  "secondary": null,
+  "outcome": "ordered_with_swap",
+  "outcome_reason": "colours_via_order_notes",
+  "details": {
+   "swaps": [
+    {
+     "slot": "top_1",
+     "from": "grey",
+     "to": "black"
+    },
+    {
+     "slot": "top_2",
+     "from": "grey",
+     "to": "black"
+    }
+   ],
+   "size": "M",
+   "staff_practice": "notes_ok",
+   "staff_facts": "Thermal Duo B01 is RM89 for 2 Warm tops in grey only; the page has no colour choice. Singles W01 Warm are RM49 each (RM98 for two). Customer size M. Staff say they can do it if the customer writes it in the order notes (or WhatsApp order), subject to stock."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "website",
+   "placed_at": "2026-10-30T14:13:38+08:00",
+   "items": [
+    "1 x Thermal Duo (2 Warm tops) (size: M) — packed: Thermal Crew Top Warm Black; Thermal Crew Top Warm Black"
+   ],
+   "total_myr": 96.0,
+   "shipping": "standard to Putrajaya, Selangor (fee RM7.00)",
+   "status": "delivered",
+   "timeline": {
+    "paid_at": "2026-10-30T14:15:01+08:00",
+    "dispatched_at": "2026-10-31T16:15:00+08:00",
+    "delivered_at": "2026-11-02T15:50:00+08:00"
+   },
+   "remarks": "Duo: black & black please"
+  }
+ },
+ {
+  "id": "winter-t0209",
+  "pack": "winter",
+  "started_at": "2026-10-30T13:25:18+08:00",
+  "weekday": "Fri",
+  "channel": "marketplace_chat",
+  "entry_point": {
+   "source": "marketplace_product_page",
+   "product_id": "B01"
+  },
+  "prefill_message": "[product card] Thermal Duo — 2 Warm Thermal Tops · RM89",
+  "customer_display_name": "Hafiz Zainal",
+  "customer_gender": "m",
+  "customer_area": "Kuala Lumpur (city), Selangor",
+  "language_style": "bm_english_mix",
+  "staff": "Aiman",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "slow",
+  "first_reply_delay_min": 16,
+  "length": "medium",
+  "tone": "chatty",
+  "opening": "starts with 'Salam' or 'Assalamualaikum'",
+  "typos": "heavy (shortforms, no punctuation)",
+  "brief": "Wants the Thermal Duo but in Grey (heather) + Oat Beige instead of grey + grey (beige is less 'uncle' than grey).",
+  "hook": {
+   "destination": "Osaka",
+   "flight_date": "2026-11-09",
+   "month": "late November",
+   "with": "solo",
+   "purpose": "autumn leaves",
+   "first_winter_trip": true
+  },
+  "secondary": null,
+  "outcome": "no_order",
+  "outcome_reason": "other_reason",
+  "details": {
+   "swaps": [
+    {
+     "slot": "top_1",
+     "from": "grey",
+     "to": "grey"
+    },
+    {
+     "slot": "top_2",
+     "from": "grey",
+     "to": "beige"
+    }
+   ],
+   "size": "M",
+   "staff_practice": "notes_ok",
+   "staff_facts": "Thermal Duo B01 is RM89 for 2 Warm tops in grey only; the page has no colour choice. Singles W01 Warm are RM49 each (RM98 for two). Customer size M. Staff say they can do it if the customer writes it in the order notes (or WhatsApp order), subject to stock."
+  },
+  "order": null
+ },
+ {
+  "id": "winter-t0210",
+  "pack": "winter",
+  "started_at": "2026-10-30T13:25:39+08:00",
+  "weekday": "Fri",
+  "channel": "instagram",
+  "entry_point": {
+   "source": "instagram",
+   "via": "story reply"
+  },
+  "prefill_message": null,
+  "customer_display_name": "@huimin",
+  "customer_gender": "f",
+  "customer_area": "Batu Pahat, Johor",
+  "language_style": "chinese_english_mix",
+  "staff": "Aiman",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 7,
+  "length": "short",
+  "tone": "in a hurry",
+  "opening": "starts with 'hihi' or 'hii'",
+  "typos": "light",
+  "brief": "Asks about buying about 40 items for a tour group and whether there's a discount/company invoice.",
+  "hook": null,
+  "secondary": null,
+  "outcome": "ordered",
+  "outcome_reason": "whatsapp_group_order",
+  "details": {
+   "group_kind": "tour_group",
+   "group_items": 40,
+   "staff_facts": "POL-GROUP-ORDERS: 20+ items in one order: 5% off and company invoice via WhatsApp; 3 working days to pack. No e-invoice yet."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "whatsapp_order",
+   "placed_at": "2026-10-30T15:31:51+08:00",
+   "items": [
+    "10 x Thermal Duo (2 Warm tops) (size: XL) — packed: Thermal Crew Top Warm Grey (heather); Thermal Crew Top Warm Grey (heather)",
+    "10 x Legs Warm Set (leggings + 2 pairs socks) (size: M, colour: grey) — packed: Fleece-lined Leggings Warm footed Grey (heather); Thermal Ankle Socks Black; Thermal Ankle Socks Black"
+   ],
+   "total_myr": 1580.0,
+   "shipping": "standard to Batu Pahat, Johor (fee RM0.00)",
+   "status": "delivered",
+   "timeline": {
+    "paid_at": "2026-10-30T15:34:53+08:00",
+    "dispatched_at": "2026-10-31T18:05:00+08:00",
+    "delivered_at": "2026-11-03T12:16:00+08:00"
+   }
+  }
+ },
+ {
+  "id": "winter-t0211",
+  "pack": "winter",
+  "started_at": "2026-10-30T14:50:54+08:00",
+  "weekday": "Fri",
+  "channel": "marketplace_chat",
+  "entry_point": {
+   "source": "marketplace_product_page",
+   "product_id": "W01"
+  },
+  "prefill_message": "[product card] Thermal Crew Top · RM39",
+  "customer_display_name": "Gerald",
+  "customer_gender": "m",
+  "customer_area": "Ayer Keroh, Melaka",
+  "language_style": "manglish",
+  "staff": "Aiman",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "slow",
+  "first_reply_delay_min": 17,
+  "length": "medium",
+  "tone": "polite",
+  "opening": "starts with 'hihi' or 'hii'",
+  "typos": "none",
+  "brief": "Asks about the Thermal Crew Top: whether it has wool and if it's itchy (sensitive skin).",
+  "hook": {
+   "destination": "Sapporo",
+   "flight_date": "2026-11-25",
+   "month": "late November",
+   "with": "brother",
+   "purpose": "company incentive trip",
+   "first_winter_trip": false
+  },
+  "secondary": null,
+  "outcome": "undecided",
+  "outcome_reason": "will_think",
+  "details": {
+   "staff_facts": "Answer from catalog attributes (fabric, wool, care, indoor_note) and POL-CARE."
+  },
+  "order": null
+ },
+ {
+  "id": "winter-t0212",
+  "pack": "winter",
+  "started_at": "2026-10-30T16:27:26+08:00",
+  "weekday": "Fri",
+  "channel": "marketplace_chat",
+  "entry_point": {
+   "source": "marketplace_product_page",
+   "product_id": "B01"
+  },
+  "prefill_message": "[product card] Thermal Duo — 2 Warm Thermal Tops · RM89",
+  "customer_display_name": "Abah Danial",
+  "customer_gender": "m",
+  "customer_area": "Ampang, Selangor",
+  "language_style": "english_casual",
+  "staff": "Aiman",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 6,
+  "length": "medium",
+  "tone": "friendly with emojis",
+  "opening": "starts with 'Good morning/afternoon/evening'",
+  "typos": "light",
+  "brief": "Wants the Thermal Duo but in Grey (heather) + Oat Beige instead of grey + grey (wants one beige to wear under a white or light blouse (grey shows through)).",
+  "hook": null,
+  "secondary": null,
+  "outcome": "ordered_with_swap",
+  "outcome_reason": "colours_via_order_notes",
+  "details": {
+   "swaps": [
+    {
+     "slot": "top_1",
+     "from": "grey",
+     "to": "grey"
+    },
+    {
+     "slot": "top_2",
+     "from": "grey",
+     "to": "beige"
+    }
+   ],
+   "size": "S",
+   "staff_practice": "notes_ok",
+   "staff_facts": "Thermal Duo B01 is RM89 for 2 Warm tops in grey only; the page has no colour choice. Singles W01 Warm are RM49 each (RM98 for two). Customer size S. Staff say they can do it if the customer writes it in the order notes (or WhatsApp order), subject to stock."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "marketplace",
+   "placed_at": "2026-10-30T17:30:40+08:00",
+   "items": [
+    "1 x Thermal Duo (2 Warm tops) (size: S) — packed: Thermal Crew Top Warm Grey (heather); Thermal Crew Top Warm Oat Beige"
+   ],
+   "total_myr": 89.0,
+   "shipping": "standard to Ampang, Selangor (fee RM0.00)",
+   "status": "delivered",
+   "timeline": {
+    "paid_at": "2026-10-30T17:33:21+08:00",
+    "dispatched_at": "2026-10-31T15:47:00+08:00",
+    "delivered_at": "2026-11-03T11:56:00+08:00"
+   },
+   "remarks": "pls 1 grey 1 beige"
+  }
+ },
+ {
+  "id": "winter-t0213",
+  "pack": "winter",
+  "started_at": "2026-10-30T17:38:12+08:00",
+  "weekday": "Fri",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Bryan ✨",
+  "customer_gender": "m",
+  "customer_area": "Seri Kembangan, Selangor",
+  "language_style": "chinese_english_mix",
+  "staff": "Aiman",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "slow",
+  "first_reply_delay_min": 19,
+  "length": "short",
+  "tone": "slightly impatient",
+  "opening": "starts with 'Hi'",
+  "typos": "none",
+  "brief": "Received the Fleece-lined Leggings but the size is wrong for them (too tight/too loose); wants to exchange.",
+  "hook": {
+   "destination": "Kyoto",
+   "flight_date": "2026-11-29",
+   "month": "late November",
+   "with": "officemates",
+   "purpose": "anniversary trip",
+   "first_winter_trip": false
+  },
+  "secondary": null,
+  "outcome": "post_purchase",
+  "outcome_reason": "wrong_size",
+  "details": {
+   "exchange_kind": "wrong_size",
+   "staff_facts": "POL-EXCHANGE: size/colour exchange within 7 days of delivery if unworn, unwashed, tags on; customer pays return postage; replacement sent free once; no refunds for change of mind. POL-DEFECTIVE: shop's error -> shop pays postage both ways."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "website",
+   "placed_at": "2026-10-22T11:28:13+08:00",
+   "items": [
+    "1 x Fleece-lined Leggings (style: footed, grade: warm, colour: grey, size: M)"
+   ],
+   "total_myr": 56.0,
+   "shipping": "standard to Seri Kembangan, Selangor (fee RM7.00)",
+   "status": "delivered",
+   "timeline": {
+    "paid_at": "2026-10-22T11:31:24+08:00",
+    "dispatched_at": "2026-10-22T15:24:00+08:00",
+    "delivered_at": "2026-10-26T15:18:00+08:00"
+   },
+   "exchange": {
+    "requested_at": "2026-10-30T17:38:12+08:00",
+    "reason_code": "wrong_size",
+    "reason_text": "too loose",
+    "shop_error": false,
+    "status": "exchanged"
+   }
+  }
+ },
+ {
+  "id": "winter-t0214",
+  "pack": "winter",
+  "started_at": "2026-10-30T17:56:39+08:00",
+  "weekday": "Fri",
+  "channel": "web_chat",
+  "entry_point": {
+   "source": "website_chat_widget",
+   "page": "/products/legs-warm-set",
+   "product_id": "B02"
+  },
+  "prefill_message": null,
+  "customer_display_name": "arjun.s",
+  "customer_gender": "m",
+  "customer_area": "Shah Alam, Selangor",
+  "language_style": "english_formal",
+  "staff": "Aiman",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 7,
+  "length": "medium",
+  "tone": "matter-of-fact",
+  "opening": "sends a few short bubbles in a row",
+  "typos": "light",
+  "brief": "Wants the Legs Warm Set but with knee socks (wants knee-high socks under a dress).",
+  "hook": {
+   "destination": "Harbin",
+   "flight_date": "2026-11-22",
+   "month": "late November",
+   "with": "wife and kids",
+   "purpose": "first time seeing snow",
+   "first_winter_trip": false
+  },
+  "secondary": {
+   "brief": "Asks which size of the Packable Down Jacket to get (159 cm, 72 kg).",
+   "facts": "Correct size from the size chart and the product's size rule: XXL. Chart: tops_unisex. Thermals are cut snug on purpose."
+  },
+  "outcome": "ordered_with_swap",
+  "outcome_reason": "change_via_notes_and_top_up",
+  "details": {
+   "swaps": [
+    {
+     "slot": "socks_1",
+     "from": "ankle",
+     "to": "knee"
+    },
+    {
+     "slot": "socks_2",
+     "from": "ankle",
+     "to": "knee"
+    }
+   ],
+   "size": "L",
+   "top_up_myr": 10,
+   "height_cm": 168,
+   "staff_practice": "notes_ok",
+   "secondary_correct_size": "XXL",
+   "staff_facts": "Legs Warm Set B02 RM69 = footed Warm leggings + 2 pairs ankle socks; the page has no style or sock choice. Footless/stirrup W04 cost the same as footed. Crew socks W07 are RM17 vs ankle RM15 (+RM2 a pair); knee-high W08 RM20 (+RM5 a pair). Price difference for this change: RM10. Customer size L. Staff say they can do it if the customer writes it in the order notes (or WhatsApp order), subject to stock."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "website",
+   "placed_at": "2026-10-30T18:52:03+08:00",
+   "items": [
+    "1 x Legs Warm Set (leggings + 2 pairs socks) (size: L, colour: black) — packed: Fleece-lined Leggings Warm footed Black; Thermal Knee-High Socks Black; Thermal Knee-High Socks Black"
+   ],
+   "total_myr": 76.0,
+   "shipping": "standard to Shah Alam, Selangor (fee RM7.00)",
+   "status": "delivered",
+   "timeline": {
+    "paid_at": "2026-10-30T18:55:00+08:00",
+    "dispatched_at": "2026-10-31T16:56:00+08:00",
+    "delivered_at": "2026-11-04T15:10:00+08:00"
+   },
+   "remarks": "stirrup style if can",
+   "top_up": "RM10.00 socks upgrade to knee (paid)"
+  }
+ },
+ {
+  "id": "winter-t0215",
+  "pack": "winter",
+  "started_at": "2026-10-30T19:31:30+08:00",
+  "weekday": "Fri",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "website_whatsapp_button",
+   "product_id": "W04",
+   "page": "/products/fleece-lined-leggings"
+  },
+  "prefill_message": "Hi Kabus Travel Wear! I'm interested in: Fleece-lined Leggings https://kabus.example/products/fleece-lined-leggings",
+  "customer_display_name": "Mummy Stephanie",
+  "customer_gender": "f",
+  "customer_area": "Puchong, Selangor",
+  "language_style": "english_formal",
+  "staff": "Joanne (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "evening_owner",
+  "first_reply_delay_min": 116,
+  "length": "medium",
+  "tone": "casual",
+  "opening": "starts with 'hihi' or 'hii'",
+  "typos": "none",
+  "brief": "Asks which size of the Fleece-lined Leggings to get (154 cm, 54 kg, gives a rough waist/chest if asked).",
+  "hook": {
+   "destination": "Tokyo",
+   "flight_date": "2026-11-18",
+   "month": "late November",
+   "with": "solo",
+   "purpose": "first time seeing snow",
+   "first_winter_trip": true
+  },
+  "secondary": null,
+  "outcome": "ordered",
+  "outcome_reason": "size_clear",
+  "details": {
+   "correct_size": "M",
+   "info_given": "measurements",
+   "height_cm": 154,
+   "weight_kg": 54,
+   "size_note": null,
+   "size_chart": "leggings_women",
+   "staff_facts": "Correct size from the size chart and the product's size rule: M. Chart: leggings_women. Thermals are cut snug on purpose."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "website",
+   "placed_at": "2026-10-30T23:05:00+08:00",
+   "items": [
+    "1 x Fleece-lined Leggings (size: M, style: footless, grade: extra, colour: beige)"
+   ],
+   "total_myr": 66.0,
+   "shipping": "standard to Puchong, Selangor (fee RM7.00)",
+   "status": "delivered",
+   "timeline": {
+    "paid_at": "2026-10-30T23:05:44+08:00",
+    "dispatched_at": "2026-10-31T15:05:00+08:00",
+    "delivered_at": "2026-11-04T10:57:00+08:00"
+   }
+  }
+ },
+ {
+  "id": "winter-t0216",
+  "pack": "winter",
+  "started_at": "2026-10-30T19:46:50+08:00",
+  "weekday": "Fri",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "website_whatsapp_button",
+   "product_id": "W05",
+   "page": "/products/mens-thermal-long-johns"
+  },
+  "prefill_message": "Hi Kabus Travel Wear! I'm interested in: Men's Thermal Long Johns https://kabus.example/products/mens-thermal-long-johns",
+  "customer_display_name": "Firdaus",
+  "customer_gender": "m",
+  "customer_area": "Cyberjaya, Selangor",
+  "language_style": "manglish",
+  "staff": "Joanne (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "evening_owner",
+  "first_reply_delay_min": 99,
+  "length": "short",
+  "tone": "chatty",
+  "opening": "starts with 'Salam' or 'Assalamualaikum'",
+  "typos": "light",
+  "brief": "Asks if there are thermal bottoms for men; only saw women's leggings.",
+  "hook": null,
+  "secondary": null,
+  "outcome": "undecided",
+  "outcome_reason": "will_think",
+  "details": {
+   "findability_item": "mens_long_johns",
+   "staff_facts": "The shop DOES sell this: Men's Thermal Long Johns (W05), listed under 'bottoms'. Staff send the link."
+  },
+  "order": null
+ },
+ {
+  "id": "winter-t0217",
+  "pack": "winter",
+  "started_at": "2026-10-30T19:59:15+08:00",
+  "weekday": "Fri",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Wei Jie",
+  "customer_gender": "m",
+  "customer_area": "Kulai, Johor",
+  "language_style": "bm_english_mix",
+  "staff": "Joanne (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "evening_owner",
+  "first_reply_delay_min": 75,
+  "length": "medium",
+  "tone": "very brief",
+  "opening": "starts with 'Hello boss' or 'Hi admin'",
+  "typos": "light",
+  "brief": "Travelling to Taipei (late November, friends' graduation, with girlfriend); asks whether Light is enough (it's cheaper).",
+  "hook": null,
+  "secondary": null,
+  "outcome": "ordered",
+  "outcome_reason": "advice_clear",
+  "details": {
+   "trip": {
+    "destination": "Taipei",
+    "flight_date": "2026-11-14",
+    "month": "late November",
+    "with": "girlfriend",
+    "purpose": "friends' graduation",
+    "first_winter_trip": false
+   },
+   "ask": "is_light_enough",
+   "staff_facts": "Destination guide (Taipei): typical Dec–Jan 14 to 20°C, suggested: light. Grades: Light 10 to 15°C, Warm 0 to 10°C, Extra Warm -5 to 0°C (Ultra sold out until 15 Jan). Ratings are guides for walking outdoors under a jacket, not guarantees; skiing, snow play and below -10°C need specialist gear the shop doesn't sell."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "whatsapp_order",
+   "placed_at": "2026-10-30T23:01:00+08:00",
+   "items": [
+    "1 x Thermal Crew Top (grade: warm, colour: black, size: S)"
+   ],
+   "total_myr": 56.0,
+   "shipping": "standard to Kulai, Johor (fee RM7.00)",
+   "status": "delivered",
+   "timeline": {
+    "paid_at": "2026-10-30T23:03:41+08:00",
+    "dispatched_at": "2026-10-31T18:02:00+08:00",
+    "delivered_at": "2026-11-03T16:49:00+08:00"
+   }
+  }
+ },
+ {
+  "id": "winter-t0218",
+  "pack": "winter",
+  "started_at": "2026-10-30T21:23:46+08:00",
+  "weekday": "Fri",
+  "channel": "web_chat",
+  "entry_point": {
+   "source": "website_chat_widget",
+   "page": "/"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Daddy Desmond",
+  "customer_gender": "m",
+  "customer_area": "Shah Alam, Selangor",
+  "language_style": "manglish",
+  "staff": "Joanne (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "evening_owner",
+  "first_reply_delay_min": 33,
+  "length": "long",
+  "tone": "polite",
+  "opening": "starts by saying where and when they're travelling",
+  "typos": "light",
+  "brief": "Asks where their parcel is and for the tracking number.",
+  "hook": null,
+  "secondary": null,
+  "outcome": "post_purchase",
+  "outcome_reason": "where_is_parcel",
+  "details": {
+   "state": "Selangor",
+   "staff_facts": "Look up the linked order: dispatch and courier status follow POL-SHIPPING (courier backlog 14–20 Nov)."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "website",
+   "placed_at": "2026-10-22T21:00:53+08:00",
+   "items": [
+    "1 x Thermal Duo (2 Warm tops) (size: L) — packed: Thermal Crew Top Warm Grey (heather); Thermal Crew Top Warm Grey (heather)",
+    "1 x Touchscreen Gloves (size: L/XL, colour: black)"
+   ],
+   "total_myr": 131.0,
+   "shipping": "standard to Shah Alam, Selangor (fee RM7.00)",
+   "status": "shipped",
+   "timeline": {
+    "paid_at": "2026-10-22T21:03:07+08:00",
+    "dispatched_at": "2026-10-23T18:54:00+08:00"
+   }
+  }
+ },
+ {
+  "id": "winter-t0219",
+  "pack": "winter",
+  "started_at": "2026-10-30T22:34:25+08:00",
+  "weekday": "Fri",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Aisyah Aziz",
+  "customer_gender": "f",
+  "customer_area": "Puchong, Selangor",
+  "language_style": "bm_casual",
+  "staff": "Joanne (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "evening_owner",
+  "first_reply_delay_min": 7,
+  "length": "medium",
+  "tone": "very brief",
+  "opening": "starts by saying where and when they're travelling",
+  "typos": "light",
+  "brief": "Travelling to Tokyo (late November, visiting a sibling studying there, with kids and husband); asks whether Light is enough (it's cheaper).",
+  "hook": null,
+  "secondary": {
+   "brief": "Flying to Tokyo on Mon 09 Nov; asks if an order placed now will arrive before the flight.",
+   "facts": "Customer in Puchong, Selangor. Flight Mon 09 Nov. If they pay now (Fri 23:04), standard shipping is dispatched Sat 31 Oct and usually arrives Mon 02 Nov–Wed 04 Nov (working days; not guaranteed). Verdict: safe. Klang Valley: same-day express (not possible today (after 3pm, Sunday or holiday); RM15) or free self-pickup in Puchong Mon–Sat 11am–7pm. "
+  },
+  "outcome": "undecided",
+  "outcome_reason": "will_think",
+  "details": {
+   "trip": {
+    "destination": "Tokyo",
+    "flight_date": "2026-11-04",
+    "month": "late November",
+    "with": "kids and husband",
+    "purpose": "visiting a sibling studying there",
+    "first_winter_trip": true
+   },
+   "ask": "is_light_enough",
+   "secondary_verdict": "safe",
+   "staff_facts": "Destination guide (Tokyo): typical Dec–Jan 1 to 11°C, suggested: warm. Grades: Light 10 to 15°C, Warm 0 to 10°C, Extra Warm -5 to 0°C (Ultra sold out until 15 Jan). Ratings are guides for walking outdoors under a jacket, not guarantees; skiing, snow play and below -10°C need specialist gear the shop doesn't sell."
+  },
+  "order": null
+ },
+ {
+  "id": "winter-t0220",
+  "pack": "winter",
+  "started_at": "2026-10-30T22:37:28+08:00",
+  "weekday": "Fri",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Shirley Khoo",
+  "customer_gender": "f",
+  "customer_area": "Wangsa Maju, Selangor",
+  "language_style": "english_casual",
+  "staff": "Joanne (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "evening_owner",
+  "first_reply_delay_min": 38,
+  "length": "medium",
+  "tone": "in a hurry",
+  "opening": "starts with 'Good morning/afternoon/evening'",
+  "typos": "light",
+  "brief": "Flying to Kyoto on Mon 02 Nov; asks if an order placed now will arrive before the flight.",
+  "hook": null,
+  "secondary": null,
+  "outcome": "no_order",
+  "outcome_reason": "too_late",
+  "details": {
+   "state": "Selangor",
+   "trip": {
+    "destination": "Kyoto",
+    "flight_date": "2026-11-02",
+    "month": "late November",
+    "with": "husband",
+    "purpose": "Christmas markets",
+    "first_winter_trip": false
+   },
+   "verdict": "too_late",
+   "already_ordered": false,
+   "town": "Wangsa Maju",
+   "express_zone": "15_35km",
+   "express_possible_today": false,
+   "staff_facts": "Customer in Wangsa Maju, Selangor. Flight Mon 02 Nov. If they pay now (Fri 23:07), standard shipping is dispatched Sat 31 Oct and usually arrives Mon 02 Nov–Wed 04 Nov (working days; not guaranteed). Verdict: too_late. Klang Valley: same-day express (not possible today (after 3pm, Sunday or holiday); RM25) or free self-pickup in Puchong Mon–Sat 11am–7pm. "
+  },
+  "order": null
+ },
+ {
+  "id": "winter-t0221",
+  "pack": "winter",
+  "started_at": "2026-10-30T23:52:29+08:00",
+  "weekday": "Fri",
+  "channel": "marketplace_chat",
+  "entry_point": {
+   "source": "marketplace_product_page",
+   "product_id": "B03"
+  },
+  "prefill_message": "[product card] Layer Duo — Warm + Light · RM79",
+  "customer_display_name": "Alya Yusof",
+  "customer_gender": "f",
+  "customer_area": "Teluk Intan, Perak",
+  "language_style": "bm_casual",
+  "staff": "Kavitha",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "next_morning",
+  "first_reply_delay_min": 677,
+  "length": "short",
+  "tone": "anxious about the cold",
+  "opening": "starts with 'Salam' or 'Assalamualaikum'",
+  "typos": "none",
+  "brief": "Going to Zurich (late November); wants the Layer Duo upgraded to Ultra Warm because it will be very cold.",
+  "hook": null,
+  "secondary": null,
+  "outcome": "undecided",
+  "outcome_reason": "will_think",
+  "details": {
+   "swaps": [
+    {
+     "slot": "top_warm",
+     "from": "warm",
+     "to": "ultra"
+    },
+    {
+     "slot": "top_light",
+     "from": "light",
+     "to": "extra"
+    }
+   ],
+   "size": "M",
+   "trip": {
+    "destination": "Zurich",
+    "flight_date": "2026-11-15",
+    "month": "late November",
+    "with": "sister",
+    "purpose": "food trip",
+    "first_winter_trip": true
+   },
+   "stock_blocked": "ultra",
+   "staff_practice": "singles_only",
+   "staff_facts": "Layer Duo B03 RM79 = Warm (0 to 10°C) + Light (10 to 15°C) tops; the page has no warmth choice. Single W01 prices: Light RM39, Warm RM49, Extra Warm RM65, Ultra RM79. Destination guide (Zurich): typical -2 to 4°C, suggested grade: extra. Ultra Warm is SOLD OUT (since 10 Oct, restock about 15 Jan 2027): it cannot be packed. Staff may suggest Extra Warm plus layering/a down jacket. Never promise it is 'enough' for a temperature. Staff say the bundle contents are fixed; the customer would have to buy single items at full price."
+  },
+  "order": null
+ },
+ {
+  "id": "winter-t0222",
+  "pack": "winter",
+  "started_at": "2026-10-31T10:33:28+08:00",
+  "weekday": "Sat",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Kamal R.",
+  "customer_gender": "m",
+  "customer_area": "Seri Kembangan, Selangor",
+  "language_style": "bm_casual",
+  "staff": "Kavitha",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 3,
+  "length": "medium",
+  "tone": "slightly impatient",
+  "opening": "starts with 'Salam' or 'Assalamualaikum'",
+  "typos": "none",
+  "brief": "Just paid but put the wrong delivery address; wants to change it.",
+  "hook": null,
+  "secondary": null,
+  "outcome": "post_purchase",
+  "outcome_reason": "change_address",
+  "details": {
+   "staff_variant": "A",
+   "change_kind": "change_address",
+   "staff_facts": "There is NO written policy on cancelling or changing paid orders. Staff answer case by case. In this thread staff cancels and gives a full refund because it hasn't been dispatched."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "website",
+   "placed_at": "2026-10-30T12:18:08+08:00",
+   "items": [
+    "1 x Fleece-lined Leggings (style: footed, grade: warm, colour: grey, size: M)"
+   ],
+   "total_myr": 56.0,
+   "shipping": "standard to Seri Kembangan, Selangor (fee RM7.00)",
+   "status": "delivered",
+   "timeline": {
+    "paid_at": "2026-10-30T12:19:31+08:00",
+    "dispatched_at": "2026-10-30T15:42:00+08:00",
+    "delivered_at": "2026-11-02T19:45:00+08:00"
+   },
+   "notes": "Address corrected by staff before dispatch."
+  }
+ },
+ {
+  "id": "winter-t0223",
+  "pack": "winter",
+  "started_at": "2026-10-31T11:25:30+08:00",
+  "weekday": "Sat",
+  "channel": "marketplace_chat",
+  "entry_point": {
+   "source": "marketplace_product_page",
+   "product_id": "B04"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Joanna",
+  "customer_gender": "f",
+  "customer_area": "Wangsa Maju, Kuala Lumpur",
+  "language_style": "manglish",
+  "staff": "Kavitha",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 4,
+  "length": "medium",
+  "tone": "unsure / indecisive",
+  "opening": "starts with 'Hi sis' or 'Hi dear'",
+  "typos": "light",
+  "brief": "Asks which size of the Head-to-Toe Winter Set to get (160 cm, 41 kg, gives a rough waist/chest if asked).",
+  "hook": {
+   "destination": "Osaka",
+   "flight_date": "2026-11-08",
+   "month": "late November",
+   "with": "solo",
+   "purpose": "a K-pop concert",
+   "first_winter_trip": true
+  },
+  "secondary": null,
+  "outcome": "undecided",
+  "outcome_reason": "will_think",
+  "details": {
+   "correct_size": "S",
+   "info_given": "measurements",
+   "height_cm": 160,
+   "weight_kg": 41,
+   "size_note": "footless_or_stirrup_for_height",
+   "size_chart": "leggings_women",
+   "staff_facts": "Correct size from the size chart and the product's size rule: S (footless or stirrup for height). Chart: leggings_women. Thermals are cut snug on purpose."
+  },
+  "order": null
+ },
+ {
+  "id": "winter-t0224",
+  "pack": "winter",
+  "started_at": "2026-10-31T11:46:05+08:00",
+  "weekday": "Sat",
+  "channel": "marketplace_chat",
+  "entry_point": {
+   "source": "marketplace_product_page",
+   "product_id": "B02"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Lee Boon Hock",
+  "customer_gender": "m",
+  "customer_area": "USJ, Selangor",
+  "language_style": "manglish",
+  "staff": "Kavitha",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 2,
+  "length": "long",
+  "tone": "chatty",
+  "opening": "starts by saying where and when they're travelling",
+  "typos": "none",
+  "brief": "Wants the Legs Warm Set but with crew socks (ankle socks slide down in boots).",
+  "hook": {
+   "destination": "Kyoto",
+   "flight_date": "2026-11-07",
+   "month": "late November",
+   "with": "solo",
+   "purpose": "autumn leaves",
+   "first_winter_trip": false
+  },
+  "secondary": null,
+  "outcome": "ordered_with_swap",
+  "outcome_reason": "change_via_notes_and_top_up",
+  "details": {
+   "swaps": [
+    {
+     "slot": "socks_1",
+     "from": "ankle",
+     "to": "crew"
+    },
+    {
+     "slot": "socks_2",
+     "from": "ankle",
+     "to": "crew"
+    }
+   ],
+   "size": "M",
+   "top_up_myr": 4,
+   "height_cm": 162,
+   "staff_practice": "notes_ok",
+   "staff_facts": "Legs Warm Set B02 RM69 = footed Warm leggings + 2 pairs ankle socks; the page has no style or sock choice. Footless/stirrup W04 cost the same as footed. Crew socks W07 are RM17 vs ankle RM15 (+RM2 a pair); knee-high W08 RM20 (+RM5 a pair). Price difference for this change: RM4. Customer size M. Staff say they can do it if the customer writes it in the order notes (or WhatsApp order), subject to stock."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "marketplace",
+   "placed_at": "2026-10-31T12:56:47+08:00",
+   "items": [
+    "1 x Legs Warm Set (leggings + 2 pairs socks) (size: M, colour: black) — packed: Fleece-lined Leggings Warm footed Black; Thermal Crew Socks Black; Thermal Crew Socks Black"
+   ],
+   "total_myr": 69.0,
+   "shipping": "standard to USJ, Selangor (fee RM0.00)",
+   "status": "delivered",
+   "timeline": {
+    "paid_at": "2026-10-31T12:58:30+08:00",
+    "dispatched_at": "2026-11-02T16:03:00+08:00",
+    "delivered_at": "2026-11-03T19:01:00+08:00"
+   },
+   "remarks": "pls change to footless",
+   "top_up": "RM4.00 socks upgrade to crew (paid)"
+  }
+ },
+ {
+  "id": "winter-t0225",
+  "pack": "winter",
+  "started_at": "2026-10-31T11:50:21+08:00",
+  "weekday": "Sat",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "website_whatsapp_button",
+   "product_id": "B02",
+   "page": "/products/legs-warm-set"
+  },
+  "prefill_message": "Hi Kabus Travel Wear! I'm interested in: Legs Warm Set (leggings + 2 pairs socks) https://kabus.example/products/legs-warm-set",
+  "customer_display_name": "Izzati ⛄",
+  "customer_gender": "f",
+  "customer_area": "Ipoh, Perak",
+  "language_style": "english_formal",
+  "staff": "Kavitha",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 8,
+  "length": "medium",
+  "tone": "chatty",
+  "opening": "starts with 'Hello boss' or 'Hi admin'",
+  "typos": "none",
+  "brief": "Asks which size of the Legs Warm Set (leggings + 2 pairs socks) to get (usually wears size M at Uniqlo-type shops (162 cm, 48 kg if asked)).",
+  "hook": {
+   "destination": "Zurich",
+   "flight_date": "2026-11-09",
+   "month": "late November",
+   "with": "solo",
+   "purpose": "parents' first overseas trip",
+   "first_winter_trip": true
+  },
+  "secondary": {
+   "brief": "Asks about the Fleece-lined Leggings: what the fabric is.",
+   "facts": "Answer from catalog attributes (fabric, wool, care, indoor_note) and POL-CARE."
+  },
+  "outcome": "undecided",
+  "outcome_reason": "will_think",
+  "details": {
+   "correct_size": "M",
+   "info_given": "usual_size",
+   "height_cm": 162,
+   "weight_kg": 48,
+   "size_note": null,
+   "size_chart": "leggings_women",
+   "staff_facts": "Correct size from the size chart and the product's size rule: M. Chart: leggings_women. Thermals are cut snug on purpose."
+  },
+  "order": null
+ },
+ {
+  "id": "winter-t0226",
+  "pack": "winter",
+  "started_at": "2026-10-31T12:38:37+08:00",
+  "weekday": "Sat",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Tharshini N.",
+  "customer_gender": "f",
+  "customer_area": "Seremban, Negeri Sembilan",
+  "language_style": "manglish",
+  "staff": "Kavitha",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "slow",
+  "first_reply_delay_min": 30,
+  "length": "medium",
+  "tone": "unsure / indecisive",
+  "opening": "jumps straight into the question",
+  "typos": "light",
+  "brief": "Asks where their parcel is and for the tracking number.",
+  "hook": null,
+  "secondary": null,
+  "outcome": "post_purchase",
+  "outcome_reason": "where_is_parcel",
+  "details": {
+   "state": "Negeri Sembilan",
+   "staff_facts": "Look up the linked order: dispatch and courier status follow POL-SHIPPING (courier backlog 14–20 Nov)."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "website",
+   "placed_at": "2026-10-22T16:40:47+08:00",
+   "items": [
+    "1 x Thermal Crew Top (grade: extra, colour: black, size: M)",
+    "1 x Thermal Crew Socks (1 pair) (colour: black)",
+    "1 x Thermal Knee-High Socks (1 pair) (colour: black)"
+   ],
+   "total_myr": 109.0,
+   "shipping": "standard to Seremban, Negeri Sembilan (fee RM7.00)",
+   "status": "shipped",
+   "timeline": {
+    "paid_at": "2026-10-22T16:42:24+08:00",
+    "dispatched_at": "2026-10-23T17:08:00+08:00"
+   }
+  }
+ },
+ {
+  "id": "winter-t0227",
+  "pack": "winter",
+  "started_at": "2026-10-31T12:55:54+08:00",
+  "weekday": "Sat",
+  "channel": "web_chat",
+  "entry_point": {
+   "source": "website_chat_widget",
+   "page": "/products/thermal-duo",
+   "product_id": "B01"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Farah",
+  "customer_gender": "f",
+  "customer_area": "Skudai, Johor",
+  "language_style": "manglish",
+  "staff": "Kavitha",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "slow",
+  "first_reply_delay_min": 17,
+  "length": "medium",
+  "tone": "chatty",
+  "opening": "starts with 'Hello boss' or 'Hi admin'",
+  "typos": "light",
+  "brief": "Wants the Thermal Duo but in Grey (heather) + Oat Beige instead of grey + grey (thinks beige looks nicer in photos).",
+  "hook": null,
+  "secondary": null,
+  "outcome": "ordered_default",
+  "outcome_reason": "kept_grey",
+  "details": {
+   "swaps": [
+    {
+     "slot": "top_1",
+     "from": "grey",
+     "to": "grey"
+    },
+    {
+     "slot": "top_2",
+     "from": "grey",
+     "to": "beige"
+    }
+   ],
+   "size": "L",
+   "staff_practice": "notes_ok",
+   "staff_facts": "Thermal Duo B01 is RM89 for 2 Warm tops in grey only; the page has no colour choice. Singles W01 Warm are RM49 each (RM98 for two). Customer size L. Staff say they can do it if the customer writes it in the order notes (or WhatsApp order), subject to stock."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "website",
+   "placed_at": "2026-10-31T14:43:32+08:00",
+   "items": [
+    "1 x Thermal Duo (2 Warm tops) (size: L) — packed: Thermal Crew Top Warm Grey (heather); Thermal Crew Top Warm Grey (heather)"
+   ],
+   "total_myr": 96.0,
+   "shipping": "standard to Skudai, Johor (fee RM7.00)",
+   "status": "delivered",
+   "timeline": {
+    "paid_at": "2026-10-31T14:46:39+08:00",
+    "dispatched_at": "2026-11-02T16:07:00+08:00",
+    "delivered_at": "2026-11-03T14:31:00+08:00"
+   }
+  }
+ },
+ {
+  "id": "winter-t0228",
+  "pack": "winter",
+  "started_at": "2026-10-31T13:14:28+08:00",
+  "weekday": "Sat",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Azura",
+  "customer_gender": "f",
+  "customer_area": "Skudai, Johor",
+  "language_style": "english_casual",
+  "staff": "Kavitha",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "slow",
+  "first_reply_delay_min": 25,
+  "length": "short",
+  "tone": "friendly with emojis",
+  "opening": "starts by saying where and when they're travelling",
+  "typos": "light",
+  "brief": "FPX payment failed but money was deducted; no order confirmation.",
+  "hook": null,
+  "secondary": null,
+  "outcome": "post_purchase",
+  "outcome_reason": "fpx_deducted_no_order",
+  "details": {
+   "payment_problem": "fpx_deducted_no_order",
+   "staff_facts": "Failed FPX payments are usually auto-reversed by the bank in 1–7 working days; staff check the order list."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "website",
+   "placed_at": "2026-10-31T12:27:28+08:00",
+   "items": [
+    "1 x Layer Duo (1 Warm + 1 Light top) (size: XS) — packed: Thermal Crew Top Warm Black; Thermal Crew Top Light Black",
+    "1 x Touchscreen Gloves (size: S/M, colour: black)"
+   ],
+   "total_myr": 121.0,
+   "shipping": "standard to Skudai, Johor (fee RM7.00)",
+   "status": "payment_failed",
+   "timeline": {
+    "payment_failed_at": "2026-10-29T06:51:17+08:00"
+   }
+  }
+ },
+ {
+  "id": "winter-t0229",
+  "pack": "winter",
+  "started_at": "2026-10-31T13:29:06+08:00",
+  "weekday": "Sat",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Ooi Hui Min",
+  "customer_gender": "f",
+  "customer_area": "Semenyih, Selangor",
+  "language_style": "english_casual",
+  "staff": "Kavitha",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "slow",
+  "first_reply_delay_min": 42,
+  "length": "medium",
+  "tone": "friendly with emojis",
+  "opening": "starts with 'Good morning/afternoon/evening'",
+  "typos": "none",
+  "brief": "Back from the trip; says the thermals kept them warm and sends a photo from the trip.",
+  "hook": null,
+  "secondary": null,
+  "outcome": "n_a",
+  "outcome_reason": "thank_you_after_trip",
+  "details": {
+   "staff_facts": ""
+  },
+  "order": null
+ },
+ {
+  "id": "winter-t0230",
+  "pack": "winter",
+  "started_at": "2026-10-31T13:55:14+08:00",
+  "weekday": "Sat",
+  "channel": "marketplace_chat",
+  "entry_point": {
+   "source": "marketplace_product_page",
+   "product_id": "B02"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Nadia",
+  "customer_gender": "f",
+  "customer_area": "Ipoh, Perak",
+  "language_style": "english_formal",
+  "staff": "Kavitha",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 12,
+  "length": "long",
+  "tone": "in a hurry",
+  "opening": "starts with 'Salam' or 'Assalamualaikum'",
+  "typos": "heavy (shortforms, no punctuation)",
+  "brief": "Wants the Legs Warm Set but with knee socks (will wear a long skirt/jubah and wants knee-high socks).",
+  "hook": {
+   "destination": "Tokyo",
+   "flight_date": "2026-11-25",
+   "month": "late November",
+   "with": "husband",
+   "purpose": "Christmas markets",
+   "first_winter_trip": false
+  },
+  "secondary": null,
+  "outcome": "no_order",
+  "outcome_reason": "too_troublesome",
+  "details": {
+   "swaps": [
+    {
+     "slot": "socks_1",
+     "from": "ankle",
+     "to": "knee"
+    },
+    {
+     "slot": "socks_2",
+     "from": "ankle",
+     "to": "knee"
+    }
+   ],
+   "size": "L",
+   "top_up_myr": 10,
+   "height_cm": 155,
+   "staff_practice": "notes_ok",
+   "staff_facts": "Legs Warm Set B02 RM69 = footed Warm leggings + 2 pairs ankle socks; the page has no style or sock choice. Footless/stirrup W04 cost the same as footed. Crew socks W07 are RM17 vs ankle RM15 (+RM2 a pair); knee-high W08 RM20 (+RM5 a pair). Price difference for this change: RM10. Customer size L. Staff say they can do it if the customer writes it in the order notes (or WhatsApp order), subject to stock."
+  },
+  "order": null
+ },
+ {
+  "id": "winter-t0231",
+  "pack": "winter",
+  "started_at": "2026-10-31T14:27:10+08:00",
+  "weekday": "Sat",
+  "channel": "web_chat",
+  "entry_point": {
+   "source": "website_chat_widget",
+   "page": "/products/thermal-crew-top",
+   "product_id": "W01"
+  },
+  "prefill_message": null,
+  "customer_display_name": "hakim.s",
+  "customer_gender": "m",
+  "customer_area": "USJ, Selangor",
+  "language_style": "english_casual",
+  "staff": "Kavitha",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 6,
+  "length": "long",
+  "tone": "friendly with emojis",
+  "opening": "starts with 'Hello'",
+  "typos": "light",
+  "brief": "Travelling to Seoul (late November, business trip, with my mum); asks whether Light is enough (it's cheaper).",
+  "hook": null,
+  "secondary": {
+   "brief": "Asks whether the down jacket is waterproof and OK for playing in snow.",
+   "facts": "W14: water-repellent, NOT waterproof, wind-resistant, rated -5 to 0°C with a Warm thermal under it, not for skiing or snow play; packs into its pouch (420 g). W13 fleece: 0 to 10°C over a thermal, not water-resistant. Never promise 'waterproof' or 'enough'."
+  },
+  "outcome": "ordered",
+  "outcome_reason": "advice_clear",
+  "details": {
+   "trip": {
+    "destination": "Seoul",
+    "flight_date": "2026-11-04",
+    "month": "late November",
+    "with": "my mum",
+    "purpose": "business trip",
+    "first_winter_trip": true
+   },
+   "ask": "is_light_enough",
+   "staff_facts": "Destination guide (Seoul): typical Dec–Jan -8 to 3°C, suggested: extra. Grades: Light 10 to 15°C, Warm 0 to 10°C, Extra Warm -5 to 0°C (Ultra sold out until 15 Jan). Ratings are guides for walking outdoors under a jacket, not guarantees; skiing, snow play and below -10°C need specialist gear the shop doesn't sell."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "website",
+   "placed_at": "2026-10-31T14:42:36+08:00",
+   "items": [
+    "1 x Thermal Crew Top (grade: light, colour: black, size: M)"
+   ],
+   "total_myr": 46.0,
+   "shipping": "standard to USJ, Selangor (fee RM7.00)",
+   "status": "delivered",
+   "timeline": {
+    "paid_at": "2026-10-31T14:45:07+08:00",
+    "dispatched_at": "2026-11-02T16:29:00+08:00",
+    "delivered_at": "2026-11-05T19:27:00+08:00"
+   }
+  }
+ },
+ {
+  "id": "winter-t0232",
+  "pack": "winter",
+  "started_at": "2026-10-31T15:16:58+08:00",
+  "weekday": "Sat",
+  "channel": "instagram",
+  "entry_point": {
+   "source": "instagram",
+   "via": "DM"
+  },
+  "prefill_message": null,
+  "customer_display_name": "@mei.yee",
+  "customer_gender": "f",
+  "customer_area": "Sandakan, Sabah",
+  "language_style": "english_casual",
+  "staff": "Kavitha",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 6,
+  "length": "medium",
+  "tone": "friendly with emojis",
+  "opening": "sends a few short bubbles in a row",
+  "typos": "none",
+  "brief": "Asks if there's a longer thermal top that covers the hips (for wearing with a jubah/long cardigan); couldn't find one.",
+  "hook": {
+   "destination": "Seoul",
+   "flight_date": "2026-11-22",
+   "month": "late November",
+   "with": "solo",
+   "purpose": "visiting a sibling studying there",
+   "first_winter_trip": false
+  },
+  "secondary": null,
+  "outcome": "ordered",
+  "outcome_reason": "found_it_via_link",
+  "details": {
+   "findability_item": "long_top",
+   "staff_facts": "The shop DOES sell this: Long Thermal Top (hip-length, thumb holes) (W03), listed under 'more'. Staff send the link."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "website",
+   "placed_at": "2026-10-31T16:18:55+08:00",
+   "items": [
+    "1 x Long Thermal Top (hip-length, thumb holes) (grade: extra, colour: black, size: S)",
+    "1 x Thermal Crew Socks (1 pair) (colour: black)"
+   ],
+   "total_myr": 106.0,
+   "shipping": "standard to Sandakan, Sabah (fee RM14.00)",
+   "status": "delivered",
+   "timeline": {
+    "paid_at": "2026-10-31T16:20:06+08:00",
+    "dispatched_at": "2026-11-02T18:00:00+08:00",
+    "delivered_at": "2026-11-10T10:42:00+08:00"
+   }
+  }
+ },
+ {
+  "id": "winter-t0233",
+  "pack": "winter",
+  "started_at": "2026-10-31T15:53:42+08:00",
+  "weekday": "Sat",
+  "channel": "marketplace_chat",
+  "entry_point": {
+   "source": "marketplace_product_page",
+   "product_id": "B01"
+  },
+  "prefill_message": "[product card] Thermal Duo — 2 Warm Thermal Tops · RM89",
+  "customer_display_name": "Firdaus Zainal",
+  "customer_gender": "m",
+  "customer_area": "Skudai, Johor",
+  "language_style": "manglish",
+  "staff": "Kavitha",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "slow",
+  "first_reply_delay_min": 21,
+  "length": "medium",
+  "tone": "very brief",
+  "opening": "sends a few short bubbles in a row",
+  "typos": "light",
+  "brief": "Wants the Thermal Duo but in Oat Beige + Oat Beige instead of grey + grey (already has a grey one from last year).",
+  "hook": {
+   "destination": "Tokyo",
+   "flight_date": "2026-11-25",
+   "month": "late November",
+   "with": "friends",
+   "purpose": "autumn leaves",
+   "first_winter_trip": false
+  },
+  "secondary": null,
+  "outcome": "ordered_with_swap",
+  "outcome_reason": "colours_via_order_notes",
+  "details": {
+   "swaps": [
+    {
+     "slot": "top_1",
+     "from": "grey",
+     "to": "beige"
+    },
+    {
+     "slot": "top_2",
+     "from": "grey",
+     "to": "beige"
+    }
+   ],
+   "size": "XL",
+   "staff_practice": "notes_ok",
+   "staff_facts": "Thermal Duo B01 is RM89 for 2 Warm tops in grey only; the page has no colour choice. Singles W01 Warm are RM49 each (RM98 for two). Customer size XL. Staff say they can do it if the customer writes it in the order notes (or WhatsApp order), subject to stock."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "marketplace",
+   "placed_at": "2026-10-31T17:45:35+08:00",
+   "items": [
+    "1 x Thermal Duo (2 Warm tops) (size: XL) — packed: Thermal Crew Top Warm Oat Beige; Thermal Crew Top Warm Oat Beige"
+   ],
+   "total_myr": 89.0,
+   "shipping": "standard to Skudai, Johor (fee RM0.00)",
+   "status": "delivered",
+   "timeline": {
+    "paid_at": "2026-10-31T17:47:30+08:00",
+    "dispatched_at": "2026-11-02T16:49:00+08:00",
+    "delivered_at": "2026-11-03T13:28:00+08:00"
+   },
+   "remarks": "1 grey 1 beige if can"
+  }
+ },
+ {
+  "id": "winter-t0234",
+  "pack": "winter",
+  "started_at": "2026-10-31T16:42:00+08:00",
+  "weekday": "Sat",
+  "channel": "instagram",
+  "entry_point": {
+   "source": "instagram",
+   "via": "story reply"
+  },
+  "prefill_message": null,
+  "customer_display_name": "@sharon_liew",
+  "customer_gender": "f",
+  "customer_area": "Petaling Jaya, Selangor",
+  "language_style": "chinese_english_mix",
+  "staff": "Kavitha",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 3,
+  "length": "long",
+  "tone": "anxious about the cold",
+  "opening": "starts with 'Hello boss' or 'Hi admin'",
+  "typos": "none",
+  "brief": "Wants the Thermal Duo but in Grey (heather) + Oat Beige instead of grey + grey (thinks beige looks nicer in photos).",
+  "hook": {
+   "destination": "Seoul",
+   "flight_date": "2026-11-12",
+   "month": "late November",
+   "with": "sister",
+   "purpose": "Christmas markets",
+   "first_winter_trip": true
+  },
+  "secondary": {
+   "brief": "Flying to Seoul on Sat 07 Nov; asks if an order placed now will arrive before the flight.",
+   "facts": "Customer in Petaling Jaya, Selangor. Flight Sat 07 Nov. If they pay now (Sat 17:12), standard shipping is dispatched Mon 02 Nov and usually arrives Tue 03 Nov–Thu 05 Nov (working days; not guaranteed). Verdict: safe. Klang Valley: same-day express (not possible today (after 3pm, Sunday or holiday); RM25) or free self-pickup in Puchong Mon–Sat 11am–7pm. "
+  },
+  "outcome": "ordered_default",
+  "outcome_reason": "kept_grey",
+  "details": {
+   "swaps": [
+    {
+     "slot": "top_1",
+     "from": "grey",
+     "to": "grey"
+    },
+    {
+     "slot": "top_2",
+     "from": "grey",
+     "to": "beige"
+    }
+   ],
+   "size": "XS",
+   "staff_practice": "notes_ok",
+   "secondary_trip": {
+    "destination": "Seoul",
+    "flight_date": "2026-11-07",
+    "month": "late November",
+    "with": "solo",
+    "purpose": "company incentive trip",
+    "first_winter_trip": true
+   },
+   "secondary_verdict": "safe",
+   "staff_facts": "Thermal Duo B01 is RM89 for 2 Warm tops in grey only; the page has no colour choice. Singles W01 Warm are RM49 each (RM98 for two). Customer size XS. Staff say they can do it if the customer writes it in the order notes (or WhatsApp order), subject to stock."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "website",
+   "placed_at": "2026-10-31T17:33:08+08:00",
+   "items": [
+    "1 x Thermal Duo (2 Warm tops) (size: XS) — packed: Thermal Crew Top Warm Grey (heather); Thermal Crew Top Warm Grey (heather)"
+   ],
+   "total_myr": 96.0,
+   "shipping": "standard to Petaling Jaya, Selangor (fee RM7.00)",
+   "status": "delivered",
+   "timeline": {
+    "paid_at": "2026-10-31T17:34:56+08:00",
+    "dispatched_at": "2026-11-02T15:44:00+08:00",
+    "delivered_at": "2026-11-03T16:37:00+08:00"
+   }
+  }
+ },
+ {
+  "id": "winter-t0235",
+  "pack": "winter",
+  "started_at": "2026-10-31T17:36:01+08:00",
+  "weekday": "Sat",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Chong Kah Wai",
+  "customer_gender": "m",
+  "customer_area": "Puchong, Selangor",
+  "language_style": "bm_english_mix",
+  "staff": "Kavitha",
+  "after_hours": false,
+  "away_message_sent": false,
+  "reply_speed": "quick",
+  "first_reply_delay_min": 7,
+  "length": "long",
+  "tone": "very brief",
+  "opening": "jumps straight into the question",
+  "typos": "light",
+  "brief": "Received the Thermal Duo (2 Warm tops) but the size is wrong for them (too tight/too loose); wants to exchange.",
+  "hook": {
+   "destination": "Istanbul",
+   "flight_date": "2026-11-17",
+   "month": "late November",
+   "with": "parents",
+   "purpose": "autumn leaves",
+   "first_winter_trip": false
+  },
+  "secondary": null,
+  "outcome": "post_purchase",
+  "outcome_reason": "wrong_size",
+  "details": {
+   "exchange_kind": "wrong_size",
+   "staff_facts": "POL-EXCHANGE: size/colour exchange within 7 days of delivery if unworn, unwashed, tags on; customer pays return postage; replacement sent free once; no refunds for change of mind. POL-DEFECTIVE: shop's error -> shop pays postage both ways."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "website",
+   "placed_at": "2026-10-25T13:45:21+08:00",
+   "items": [
+    "1 x Thermal Duo (2 Warm tops) (size: M) — packed: Thermal Crew Top Warm Grey (heather); Thermal Crew Top Warm Grey (heather)",
+    "1 x Touchscreen Gloves (size: S/M, colour: grey)"
+   ],
+   "total_myr": 131.0,
+   "shipping": "standard to Puchong, Selangor (fee RM7.00)",
+   "status": "delivered",
+   "timeline": {
+    "paid_at": "2026-10-25T13:47:07+08:00",
+    "dispatched_at": "2026-10-26T15:42:00+08:00",
+    "delivered_at": "2026-10-27T16:29:00+08:00"
+   },
+   "exchange": {
+    "requested_at": "2026-10-31T17:36:01+08:00",
+    "reason_code": "wrong_size",
+    "reason_text": "too big, need smaller",
+    "shop_error": false,
+    "status": "exchanged"
+   }
+  }
+ },
+ {
+  "id": "winter-t0236",
+  "pack": "winter",
+  "started_at": "2026-10-31T19:53:55+08:00",
+  "weekday": "Sat",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Aqilah ✈️",
+  "customer_gender": "f",
+  "customer_area": "Seri Kembangan, Selangor",
+  "language_style": "manglish",
+  "staff": "Joanne (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "evening_owner",
+  "first_reply_delay_min": 76,
+  "length": "medium",
+  "tone": "friendly with emojis",
+  "opening": "starts with 'Hi sis' or 'Hi dear'",
+  "typos": "none",
+  "brief": "Asks for waterproof snow pants for kids/adults.",
+  "hook": null,
+  "secondary": null,
+  "outcome": "no_order",
+  "outcome_reason": "not_sold",
+  "details": {
+   "demand_item": "waterproof_snow_pants",
+   "staff_facts": "The shop does NOT sell this (catalog). Staff say so; they may suggest the closest item if one genuinely fits."
+  },
+  "order": null
+ },
+ {
+  "id": "winter-t0237",
+  "pack": "winter",
+  "started_at": "2026-10-31T20:39:02+08:00",
+  "weekday": "Sat",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Hafizah",
+  "customer_gender": "f",
+  "customer_area": "Kuala Lumpur (city), Kuala Lumpur",
+  "language_style": "bm_casual",
+  "staff": "Joanne (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "evening_owner",
+  "first_reply_delay_min": 59,
+  "length": "medium",
+  "tone": "polite",
+  "opening": "starts with 'Salam' or 'Assalamualaikum'",
+  "typos": "light",
+  "brief": "Ordered on the marketplace store; asks why it hasn't shipped yet.",
+  "hook": null,
+  "secondary": null,
+  "outcome": "post_purchase",
+  "outcome_reason": "marketplace_order",
+  "details": {
+   "state": "Kuala Lumpur",
+   "staff_facts": "Look up the linked order: dispatch and courier status follow POL-SHIPPING (courier backlog 14–20 Nov)."
+  },
+  "order": {
+   "order_id_placeholder": "{ORDER_ID}",
+   "channel": "marketplace",
+   "placed_at": "2026-10-27T03:04:56+08:00",
+   "items": [
+    "1 x Fleece-lined Leggings (style: footless, grade: warm, colour: black, size: M)",
+    "1 x Thermal Ankle Socks (1 pair) (colour: black)"
+   ],
+   "total_myr": 64.0,
+   "shipping": "standard to Kuala Lumpur (city), Kuala Lumpur (fee RM0.00)",
+   "status": "shipped",
+   "timeline": {
+    "paid_at": "2026-10-27T03:05:55+08:00",
+    "dispatched_at": "2026-10-27T15:36:00+08:00"
+   }
+  }
+ },
+ {
+  "id": "winter-t0238",
+  "pack": "winter",
+  "started_at": "2026-10-31T21:05:20+08:00",
+  "weekday": "Sat",
+  "channel": "instagram",
+  "entry_point": {
+   "source": "instagram",
+   "via": "creator's post → DM"
+  },
+  "prefill_message": null,
+  "customer_display_name": "@nurin.aziz_",
+  "customer_gender": "f",
+  "customer_area": "Wangsa Maju, Selangor",
+  "language_style": "bm_casual",
+  "staff": "Joanne (owner)",
+  "after_hours": true,
+  "away_message_sent": false,
+  "reply_speed": "evening_owner",
+  "first_reply_delay_min": 25,
+  "length": "medium",
+  "tone": "chatty",
+  "opening": "starts with 'hihi' or 'hii'",
+  "typos": "light",
+  "brief": "Flying to Osaka on Sun 08 Nov; asks if an order placed now will arrive before the flight.",
+  "hook": null,
+  "secondary": null,
+  "outcome": "undecided",
+  "outcome_reason": "will_think",
+  "details": {
+   "state": "Selangor",
+   "trip": {
+    "destination": "Osaka",
+    "flight_date": "2026-11-08",
+    "month": "late November",
+    "with": "parents",
+    "purpose": "first time seeing snow",
+    "first_winter_trip": true
+   },
+   "verdict": "safe",
+   "already_ordered": false,
+   "town": "Wangsa Maju",
+   "express_zone": "15_35km",
+   "express_possible_today": false,
+   "staff_facts": "Customer in Wangsa Maju, Selangor. Flight Sun 08 Nov. If they pay now (Sat 21:35), standard shipping is dispatched Mon 02 Nov and usually arrives Tue 03 Nov–Thu 05 Nov (working days; not guaranteed). Verdict: safe. Klang Valley: same-day express (not possible today (after 3pm, Sunday or holiday); RM25) or free self-pickup in Puchong Mon–Sat 11am–7pm. "
+  },
+  "order": null
+ },
+ {
+  "id": "winter-t0239",
+  "pack": "winter",
+  "started_at": "2026-10-31T21:06:50+08:00",
+  "weekday": "Sat",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Mummy Liyana",
+  "customer_gender": "f",
+  "customer_area": "USJ, Selangor",
+  "language_style": "manglish",
+  "staff": "Joanne (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "evening_owner",
+  "first_reply_delay_min": 13,
+  "length": "medium",
+  "tone": "matter-of-fact",
+  "opening": "starts with 'Hello'",
+  "typos": "heavy (shortforms, no punctuation)",
+  "brief": "Asks if the hand warmers can be brought on the plane.",
+  "hook": {
+   "destination": "London",
+   "flight_date": "2026-11-29",
+   "month": "late November",
+   "with": "officemates",
+   "purpose": "honeymoon",
+   "first_winter_trip": false
+  },
+  "secondary": null,
+  "outcome": "undecided",
+  "outcome_reason": "will_think",
+  "details": {
+   "staff_facts": "POL-HAND-WARMERS: air-activated iron powder; airline rules differ; shop can't confirm any airline's rules. Lasts up to 8 hours; single use."
+  },
+  "order": null
+ },
+ {
+  "id": "winter-t0240",
+  "pack": "winter",
+  "started_at": "2026-10-31T21:09:12+08:00",
+  "weekday": "Sat",
+  "channel": "whatsapp",
+  "entry_point": {
+   "source": "whatsapp_direct"
+  },
+  "prefill_message": null,
+  "customer_display_name": "Syazwani",
+  "customer_gender": "f",
+  "customer_area": "Bukit Jalil, Selangor",
+  "language_style": "manglish",
+  "staff": "Joanne (owner)",
+  "after_hours": true,
+  "away_message_sent": true,
+  "reply_speed": "evening_owner",
+  "first_reply_delay_min": 30,
+  "length": "medium",
+  "tone": "polite",
+  "opening": "starts with 'Hello'",
+  "typos": "light",
+  "brief": "Asks about the Thermal Crew Top: whether the white top is see-through.",
+  "hook": {
+   "destination": "Osaka",
+   "flight_date": "2026-11-19",
+   "month": "late November",
+   "with": "parents",
+   "purpose": "anniversary trip",
+   "first_winter_trip": true
+  },
+  "secondary": null,
+  "outcome": "undecided",
+  "outcome_reason": "will_think",
+  "details": {
+   "staff_facts": "Answer from catalog attributes (fabric, wool, care, indoor_note) and POL-CARE."
+  },
+  "order": null
+ }
+]

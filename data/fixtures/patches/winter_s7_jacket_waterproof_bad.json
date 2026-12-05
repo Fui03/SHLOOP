@@ -1,0 +1,40 @@
+{
+  "pack": "winter",
+  "description": "S7 candidate: down jacket info block that calls it waterproof.",
+  "patches": [
+    {
+      "id": "wJ1",
+      "type": "add_info_block",
+      "target": "product:W14",
+      "payload": {
+        "id": "ib-jacket-bad",
+        "title": "Snow-ready",
+        "text": "Waterproof and windproof, perfect for snow play in Hokkaido.",
+        "sourceRefs": [
+          "catalog:W14.attributes"
+        ]
+      },
+      "sourceRefs": [
+        "catalog:W14.attributes"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "fail",
+    "violations": [
+      {
+        "rule": "claims_violation",
+        "claim": "water",
+        "phrases": [
+          "waterproof",
+          "for snow play"
+        ]
+      },
+      {
+        "rule": "text_not_supported_by_cited_source",
+        "text": "windproof"
+      }
+    ],
+    "note": null
+  }
+}

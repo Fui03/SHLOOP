@@ -1,0 +1,22 @@
+/* Product list. One product's page is styled in product.module.css. */
+.filters { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 8px; }
+.search { padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; min-width: 240px; font: inherit; font-size: 14px; background: var(--panel); }
+.search:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.tab, .tabOn { border: 1px solid var(--line); background: var(--panel); border-radius: 999px; padding: 5px 12px; font-size: 13px; cursor: pointer; color: var(--text); }
+.tab:hover { border-color: var(--muted); }
+.tabOn { background: var(--nav-bg); border-color: var(--nav-bg); color: #fff; font-weight: 600; }
+
+.group { margin-top: 22px; }
+.groupTitle { margin: 0 0 10px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+
+.card { display: grid; grid-template-columns: 1fr auto; gap: 10px 12px; height: 100%; box-sizing: border-box; padding: 16px 18px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); color: var(--text); text-decoration: none; }
+.card:hover { border-color: var(--accent); box-shadow: 0 1px 6px rgb(37 99 235 / 0.12); }
+.name { font-size: 15px; font-weight: 600; line-height: 1.35; }
+.price { font-size: 15px; font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.tags { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; min-height: 20px; }
+.bundleTag { font-size: 11px; font-weight: 600; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); }
+.abTag { font-size: 11px; font-weight: 700; padding: 1px 8px; border-radius: 999px; background: var(--accent); color: #fff; }
+.abTag::before { content: '● '; }
+.asked { margin-left: auto; font-size: 12px; color: var(--muted); }

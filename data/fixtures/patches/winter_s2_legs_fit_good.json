@@ -1,0 +1,84 @@
+{
+  "pack": "winter",
+  "description": "S2: Legs Warm Set gets a leggings-style choice (free) and a sock choice (crew +RM2, knee-high +RM5 a pair), both prefilled with today's contents.",
+  "patches": [
+    {
+      "id": "wL1",
+      "type": "add_option_group",
+      "target": "product:B02",
+      "payload": {
+        "id": "leggings_style",
+        "label": "Leggings style",
+        "type": "single",
+        "required": false,
+        "values": [
+          {
+            "id": "footed",
+            "label": "Footed",
+            "surcharge": 0,
+            "default": true
+          },
+          {
+            "id": "footless",
+            "label": "Footless (ankle length)",
+            "surcharge": 0
+          },
+          {
+            "id": "stirrup",
+            "label": "Stirrup",
+            "surcharge": 0
+          }
+        ]
+      },
+      "sourceRefs": [
+        "catalog:W04.page.option_groups.style",
+        "catalog:W04.attributes.style_notes"
+      ]
+    },
+    {
+      "id": "wL2",
+      "type": "add_option_group",
+      "target": "product:B02",
+      "payload": {
+        "id": "socks",
+        "label": "Socks (2 pairs)",
+        "type": "slots",
+        "component": "socks",
+        "count": 2,
+        "required": false,
+        "default": [
+          "ankle",
+          "ankle"
+        ],
+        "values": [
+          {
+            "id": "ankle",
+            "label": "Ankle",
+            "surcharge": 0
+          },
+          {
+            "id": "crew",
+            "label": "Crew (+RM2)",
+            "surcharge": 2.0
+          },
+          {
+            "id": "knee",
+            "label": "Knee-high (+RM5)",
+            "surcharge": 5.0
+          }
+        ],
+        "max_total_surcharge": 10.0
+      },
+      "sourceRefs": [
+        "catalog:W06",
+        "catalog:W07",
+        "catalog:W08"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "pass",
+    "violations": [],
+    "note": "Both groups match rules.option_rules for B02."
+  }
+}

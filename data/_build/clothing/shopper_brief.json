@@ -1,0 +1,63 @@
+{
+  "store_id": "clothing",
+  "source": "Derived from orders.json and the customer chats (topic shares). Contains no information about planned store changes.",
+  "what_customers_ask_about": {
+    "asks which size to buy": 0.388,
+    "asks about fabric or sheerness": 0.094,
+    "got the wrong size and wants to exchange": 0.087,
+    "asks about shipping time or fee": 0.081,
+    "asks where their order is": 0.075,
+    "asks about exchanges before buying": 0.069,
+    "wants an out-of-stock variant": 0.05,
+    "asks for products we don't sell": 0.044,
+    "asks about the sale code": 0.037,
+    "asks if colours match the photos": 0.031,
+    "other": 0.025,
+    "asks about the next collection": 0.019
+  },
+  "orders": {
+    "count": 234,
+    "average_order_value_myr": 106.48
+  },
+  "size_questions": {
+    "by_product": {
+      "C01": 18,
+      "C08": 12,
+      "C02": 12,
+      "C05": 8,
+      "C03": 6,
+      "C07": 4,
+      "C04": 2
+    },
+    "body_sizes": {
+      "M": 19,
+      "L": 14,
+      "S": 12,
+      "XL": 12,
+      "XS": 4,
+      "XXL": 1
+    },
+    "share_between_sizes": 0.42,
+    "oversized_tee_askers_wanting_a_regular_fit": 1.0,
+    "how_they_describe_themselves": {
+      "height_weight": 39,
+      "usual_size_elsewhere": 12,
+      "measurements": 11
+    }
+  },
+  "ship_to_states": {
+    "Selangor": 65,
+    "Kuala Lumpur": 43,
+    "Johor": 24,
+    "Perak": 19,
+    "Negeri Sembilan": 18,
+    "Kelantan": 15,
+    "Penang": 13,
+    "Pahang": 11,
+    "Terengganu": 8,
+    "Melaka": 6,
+    "Sarawak": 5,
+    "Sabah": 5,
+    "Kedah": 2
+  }
+}

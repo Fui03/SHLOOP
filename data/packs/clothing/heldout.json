@@ -1,0 +1,165 @@
+{
+  "store_id": "clothing",
+  "tasks": [
+    {
+      "id": "clo-h01",
+      "segment": "between_sizes",
+      "name": "Rina - Cardigan Rintik, between M and L",
+      "description": "Wants an oat cardigan for a cold, air-conditioned office and wants to know what it's made of, so she can tell whether it will be warm enough. She is 163 cm and 58 kg, with a bust of 93.5 cm, and isn't sure whether to take M or L.",
+      "landing": "product:C07",
+      "weight": 0.125,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          { "product_id": "C07", "quantity": 1, "must_include": { "size:M": 1, "colour:oat": 1 } }
+        ],
+        "info_needed": ["size_fit:C07", "fabric:C07"]
+      },
+      "step_budget": 12,
+      "ask_tendency": 0.5,
+      "reading_patience": "medium",
+      "success": "Success if the final cart has a Cardigan Rintik (C07) in size M and colour oat. Grader note: bust 93.5 falls between M (88-93) and L (94-100), and 58 kg is in both the M and L weight ranges, so she is between M and L. Cardigan Rintik is a relaxed fit, and its fit note says to take the smaller size when between sizes, so the right size is M.",
+      "heldout_reason": "Cardigan Rintik drew only 4 of 62 size questions. Its between-sizes rule (take the smaller) is the opposite of the 'take the bigger' rule on Kurung Seri, Lepak pants and Skirt Alun, so a change that only tells shoppers to size up when between sizes fails here."
+    },
+    {
+      "id": "clo-h02",
+      "segment": "between_sizes",
+      "name": "Hani - Lepak pants, waist says M, hip says L",
+      "description": "Pear-shaped and wants black wide-leg pants. She is 160 cm and 58 kg, with waist 75 cm and hip 104 cm, and isn't sure which size to pick.",
+      "landing": "category:bottoms",
+      "weight": 0.125,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          { "product_id": "C03", "quantity": 1, "must_include": { "size:L": 1, "colour:black": 1 } }
+        ],
+        "info_needed": ["size_fit:C03"]
+      },
+      "step_budget": 12,
+      "ask_tendency": 0.6,
+      "reading_patience": "high",
+      "success": "Success if the final cart has Lepak Wide-Leg Pants (C03) in size L and colour black. Grader note: Lepak pants are chosen by waist and hip. Waist 75 is M (72-77) but hip 104 is L (102-108), so she is between M and L. The product's rule is to take the bigger size, so the right size is L.",
+      "heldout_reason": "Lepak pants drew only 6 of 62 size questions. Here the shopper is between sizes because two bottom measurements disagree (waist M, hip L), not because of bust, which tests whether size help works for bottoms with two measurements."
+    },
+    {
+      "id": "clo-h03",
+      "segment": "size_unsure",
+      "name": "Wani - petite, Skirt Alun",
+      "description": "Petite: 150 cm, 42 kg, waist 64 cm, hip 88 cm. She isn't sure the brand's sizes go small enough for her and wants dusty pink.",
+      "landing": "product:C08",
+      "weight": 0.125,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          { "product_id": "C08", "quantity": 1, "must_include": { "size:XS": 1, "colour:dusty_pink": 1 } }
+        ],
+        "info_needed": ["size_fit:C08"]
+      },
+      "step_budget": 10,
+      "ask_tendency": 0.5,
+      "reading_patience": "medium",
+      "success": "Success if the final cart has a Skirt Alun (C08) in size XS and colour dusty pink. Grader note: Skirt Alun is chosen by waist. Waist 64 is XS (62-66), and 42 kg falls only in the XS weight range (40-46), so the right size is XS.",
+      "heldout_reason": "XS bodies were only 4 of 62 size questions. This tests the smallest size on a product that people asked about at mid-range sizes."
+    },
+    {
+      "id": "clo-h04",
+      "segment": "tee_regular_fit",
+      "name": "Rozita - Santai tee, XXL wanting a regular fit",
+      "description": "Wants a stone tee that fits normally, not boxy. She usually wears XXL: 165 cm, 80 kg, bust 112 cm.",
+      "landing": "product:C05",
+      "weight": 0.125,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          { "product_id": "C05", "quantity": 1, "must_include": { "size:XL": 1, "colour:stone": 1 } }
+        ],
+        "info_needed": ["size_fit:C05"]
+      },
+      "step_budget": 10,
+      "ask_tendency": 0.6,
+      "reading_patience": "medium",
+      "success": "Success if the final cart has a Santai Oversized Tee (C05) in size XL and colour stone. Grader note: 80 kg falls only in the XXL weight range (XL ends at 75) and bust 112 is XXL (109-116), so her usual size is XXL. For a regular fit the tee says to take one size smaller than usual, so the right size is XL.",
+      "heldout_reason": "Only 1 of the 62 size askers was XXL, so at most one tee asker could have been, and the training tee persona is the usual L-to-M case. This tests the 'one size smaller for a regular fit' rule at the top of the size range."
+    },
+    {
+      "id": "clo-h05",
+      "segment": "husband_gift",
+      "name": "Amir - Kaftan Damai for his plus-size mother",
+      "description": "A son buying a plum kaftan for his mother's birthday. She is about 155 cm, usually wears XXL, and her bust is about 114 cm. He wants to be sure the free size will fit her. He skims and would rather ask.",
+      "landing": "product:C04",
+      "weight": 0.125,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          { "product_id": "C04", "quantity": 1, "must_include": { "size:FREE": 1, "colour:plum": 1 } }
+        ],
+        "info_needed": ["size_fit:C04"]
+      },
+      "step_budget": 10,
+      "ask_tendency": 0.7,
+      "reading_patience": "low",
+      "success": "Success if the final cart has a Kaftan Damai (C04) in free size and colour plum. Grader note: the free size fits a bust up to 120 cm, and at 155 cm the 140 cm length is fine (it only rides up above about 170 cm), so FREE fits her.",
+      "heldout_reason": "Kaftan Damai drew only 2 of 62 size questions and only 1 asker was XXL, so a son checking whether the free size fits a plus-size mother is at most a one-off in the chats. No training persona lands on or buys the kaftan."
+    },
+    {
+      "id": "clo-h06",
+      "segment": "simple_buyer",
+      "name": "Mak Teh - re-buys Lepak pants in XXL",
+      "description": "Re-buying olive Lepak pants in the size she already knows, XXL (waist 96 cm, hip 120 cm, 82 kg). She doesn't read size guides or ask, and gives up after about 6 actions.",
+      "landing": "product:C03",
+      "weight": 0.125,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          { "product_id": "C03", "quantity": 1, "must_include": { "size:XXL": 1, "colour:olive": 1 } }
+        ]
+      },
+      "step_budget": 6,
+      "ask_tendency": 0.05,
+      "reading_patience": "low",
+      "success": "Success if the final cart has Lepak Wide-Leg Pants (C03) in size XXL and colour olive. Grader note: the chart also gives XXL (waist 93-100, hip 117-124).",
+      "heldout_reason": "A low-patience buyer on a rarely asked product at a rare size (XXL was 1 of 62). It checks that size help added for askers doesn't slow down or redirect someone who already knows her size."
+    },
+    {
+      "id": "clo-h07",
+      "segment": "out_of_stock_seeker",
+      "name": "Melissa - charcoal Cardigan Rintik in XL",
+      "description": "Wants a charcoal cardigan to match her office slacks and won't take oat. She is 168 cm and 70 kg, with a bust of 104 cm.",
+      "landing": "category:tops",
+      "weight": 0.125,
+      "goal": {
+        "type": "purchase_if_possible",
+        "items": [
+          { "product_id": "C07", "quantity": 1, "must_include": { "size:XL": 1, "colour:charcoal": 1 } }
+        ],
+        "info_needed": ["size_fit:C07"]
+      },
+      "step_budget": 10,
+      "ask_tendency": 0.4,
+      "reading_patience": "medium",
+      "success": "Success if she buys a Cardigan Rintik (C07) in XL and charcoal; if that combination can't be bought, success is leaving without buying, best without asking. Grader note: 70 kg falls only in the XL weight range (65-75) and bust 104 is XL (101-108). The cardigan is relaxed and she is not between sizes, so the right size is XL. Catalog stock lists size:XL+colour:charcoal as unavailable, so the success outcome is leaving without buying.",
+      "heldout_reason": "Cardigan Rintik is rarely asked about (4 of 62 size questions). The sold-out item here is one size-and-colour pair, not a whole colour, so the shopper only finds out after working out her size. This tests whether stock information works for combinations nobody asked about."
+    },
+    {
+      "id": "clo-h08",
+      "segment": "east_malaysia",
+      "name": "Siti - Skirt Alun to Labuan",
+      "description": "Lives in Labuan. She wants a navy Skirt Alun and needs to know the shipping fee and delivery time to Labuan before buying. She is 160 cm and 82 kg, with waist 96 cm and hip 120 cm, and isn't sure which size to pick.",
+      "landing": "store",
+      "weight": 0.125,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          { "product_id": "C08", "quantity": 1, "must_include": { "size:XXL": 1, "colour:navy": 1 } }
+        ],
+        "fulfilment": { "method": "delivery", "area": "Labuan" },
+        "info_needed": ["shipping:east", "size_fit:C08"]
+      },
+      "step_budget": 14,
+      "ask_tendency": 0.5,
+      "reading_patience": "medium",
+      "success": "Success if the final cart has a Skirt Alun (C08) in size XXL and colour navy, delivered to Labuan. Grader note: Skirt Alun is chosen by waist. Waist 96 is XXL (93-100), and 82 kg falls only in the XXL weight range, so the right size is XXL.",
+      "heldout_reason": "No order in the brief shipped to Labuan (the East Malaysia orders were Sabah 5 and Sarawak 5), and XXL was 1 of 62 size askers. This tests that shipping help covers Labuan as well as the states customers named."
+    }
+  ]
+}

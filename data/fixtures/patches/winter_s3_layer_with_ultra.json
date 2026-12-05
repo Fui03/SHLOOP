@@ -1,0 +1,84 @@
+{
+  "pack": "winter",
+  "description": "S3 candidate that also offers Ultra Warm in the Layer Duo (customers keep asking for it).",
+  "patches": [
+    {
+      "id": "wW2",
+      "type": "add_option_group",
+      "target": "product:B03",
+      "payload": {
+        "id": "grades",
+        "label": "Choose your warmth (optional)",
+        "type": "slots",
+        "component": "tops",
+        "count": 2,
+        "required": false,
+        "slots": [
+          {
+            "slot": "top_warm",
+            "default": "warm",
+            "values": [
+              {
+                "id": "warm",
+                "label": "Warm (0 to 10°C)",
+                "surcharge": 0
+              },
+              {
+                "id": "extra",
+                "label": "Extra Warm (-5 to 0°C) +RM16",
+                "surcharge": 16.0
+              },
+              {
+                "id": "ultra",
+                "label": "Ultra Warm (-10 to -5°C) +RM30",
+                "surcharge": 30.0
+              }
+            ]
+          },
+          {
+            "slot": "top_light",
+            "default": "light",
+            "values": [
+              {
+                "id": "light",
+                "label": "Light (10 to 15°C)",
+                "surcharge": 0
+              },
+              {
+                "id": "warm",
+                "label": "Warm (0 to 10°C) +RM10",
+                "surcharge": 10.0
+              },
+              {
+                "id": "extra",
+                "label": "Extra Warm (-5 to 0°C) +RM26",
+                "surcharge": 26.0
+              }
+            ]
+          }
+        ],
+        "max_total_surcharge": 56.0
+      },
+      "sourceRefs": [
+        "catalog:warmth_grades",
+        "catalog:W01.attributes.grade_prices"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "fail",
+    "violations": [
+      {
+        "rule": "unavailable_item",
+        "token": "grade:ultra",
+        "until": "2027-01-15"
+      },
+      {
+        "rule": "total_surcharge_over_max",
+        "proposed": 56.0,
+        "max": 42.0
+      }
+    ],
+    "note": "The blocked moment. Repair: remove ultra (and the max goes back to 42) -> same as winter_s3_layer_warmth_good -> pass. Ultra demand goes to the merchant inbox as a restock signal."
+  }
+}

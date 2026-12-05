@@ -1,0 +1,40 @@
+{
+  "pack": "cake",
+  "description": "S6: slice box + 2 Kopi Susu at RM79 (items RM84; minimum 90% = RM75.60).",
+  "patches": [
+    {
+      "id": "pB1",
+      "type": "add_bundle",
+      "target": "store",
+      "payload": {
+        "id": "bundle-teatime",
+        "name": "Tea-time Set (Slice Box + 2 Kopi Susu)",
+        "items": [
+          {
+            "product_id": "P01",
+            "quantity": 1
+          },
+          {
+            "product_id": "P11",
+            "quantity": 2
+          }
+        ],
+        "price": 79.0
+      },
+      "sourceRefs": [
+        "catalog:P01",
+        "catalog:P11"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "needs_approval",
+    "violations": [
+      {
+        "rule": "needs_approval",
+        "token": "patch:add_bundle"
+      }
+    ],
+    "note": null
+  }
+}

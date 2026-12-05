@@ -1,0 +1,3417 @@
+{
+ "store_id": "winter",
+ "count": 341,
+ "note": "Product reviews left after delivery on the website and the marketplace store. Linked to orders.json by order_id.",
+ "reviews": [
+  {
+   "id": "winter-r0001",
+   "order_id": "KB-10015",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-10-23T00:19:32+08:00",
+   "rating": 4,
+   "author": "Dad Tom",
+   "text": "The Warm and Light pair suited our Tokyo and Osaka itinerary well, Light for the heated trains and department stores and Warm for evenings outdoors, though I would have appreciated a colour option other than black."
+  },
+  {
+   "id": "winter-r0002",
+   "order_id": "KB-10021",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-10-24T16:07:46+08:00",
+   "rating": 5,
+   "author": "Malini 🧳",
+   "text": "Can wear under jeans the whole day walking around, not bulky and the waist don't dig in, super comfortable lah."
+  },
+  {
+   "id": "winter-r0003",
+   "order_id": "KB-10077",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-10-24T17:51:51+08:00",
+   "rating": 5,
+   "author": "Ooi Kah Wai",
+   "text": "Solid quality for RM49, really good value."
+  },
+  {
+   "id": "winter-r0004",
+   "order_id": "KB-10071",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-10-25T14:25:35+08:00",
+   "rating": 3,
+   "author": "Melanie M.",
+   "text": "Fabric is thin but surprisingly warm, doesn't bulk up under a sweater at all. 3 stars only because the M is really snug around the arms, should've sized up."
+  },
+  {
+   "id": "winter-r0005",
+   "order_id": "KB-10247",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-10-25T14:52:09+08:00",
+   "rating": 5,
+   "author": "Aqilah",
+   "text": "Warna beige sama macam dalam gambar, kain lembut, suka sangat."
+  },
+  {
+   "id": "winter-r0006",
+   "order_id": "KB-10044",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-10-26T05:25:50+08:00",
+   "rating": 5,
+   "author": "Fatin Ibrahim",
+   "text": "Order pagi Isnin, Selasa dah sampai Shah Alam, super fast delivery, thank you!"
+  },
+  {
+   "id": "winter-r0007",
+   "order_id": "KB-10090",
+   "product_id": "W06",
+   "channel": "website",
+   "posted_at": "2026-10-27T00:46:36+08:00",
+   "rating": 5,
+   "author": "Yamini Ramasamy",
+   "text": "RM15 one pair but the quality really worth it, thick and got merino inside some more. Bought 4 pairs for the whole family, everybody say warm and soft."
+  },
+  {
+   "id": "winter-r0008",
+   "order_id": "KB-10137",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-10-27T00:57:03+08:00",
+   "rating": 5,
+   "author": "Tharshini N.",
+   "text": "Navy colour exactly like the photo, not too dark not too bright. Material soft, next time order the black one also."
+  },
+  {
+   "id": "winter-r0009",
+   "order_id": "KB-10135",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-10-28T02:43:08+08:00",
+   "rating": 5,
+   "author": "Grace Tay",
+   "text": "Wah, the fleece inside really thick and soft, first time wear already feel warm warm one. I took the beige leggings for my December Hokkaido trip, tried at home in the aircond room also can feel the difference, hen nuan he. The two pairs of socks bu cuo, black easy to match. Size M fit me nicely, waist not tight. Jin worth it for RM69 lor."
+  },
+  {
+   "id": "winter-r0010",
+   "order_id": "KB-10192",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-10-28T03:57:32+08:00",
+   "rating": 3,
+   "author": "Pei Shan",
+   "text": "Really can tahan with the Extra Warm grade, walking outside at night in Harbin around -3°C still ok. But the merino quite itchy at the neck, first two days I scratch until red, and RM65 also not cheap leh. After a few washes it got softer a bit, so 3 stars lor."
+  },
+  {
+   "id": "winter-r0011",
+   "order_id": "KB-10109",
+   "product_id": "B04",
+   "channel": "website",
+   "posted_at": "2026-10-28T09:20:53+08:00",
+   "rating": 4,
+   "author": "Abah Zikri",
+   "text": "Set ni lengkap, baju dan legging lembut, sarung tangan dengan beanie pun panas. Cuma semua warna hitam je, harap lepas ni ada pilihan warna lain."
+  },
+  {
+   "id": "winter-r0012",
+   "order_id": "KB-10113",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-10-28T12:35:05+08:00",
+   "rating": 4,
+   "author": "Li Ying",
+   "text": "Legging dia memang selesa dan warm, fleece dalam lembut. Cuma saya prefer footless sebab nak pakai stokin sendiri dengan boots, sayang set ni footed je."
+  },
+  {
+   "id": "winter-r0013",
+   "order_id": "KB-10228",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-10-28T14:19:39+08:00",
+   "rating": 3,
+   "author": "iman.a",
+   "text": "Packed nicely, siap ada thank you card, tapi size M tu ketat sangat kat lengan, so 3 stars."
+  },
+  {
+   "id": "winter-r0014",
+   "order_id": "KB-10158",
+   "product_id": "W14",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-10-28T15:38:49+08:00",
+   "rating": 3,
+   "author": "Mummy Liyana",
+   "text": "Jacket thin but really warm and not bulky, but to stuff it back into the pouch very leceh, every time take 10 minutes."
+  },
+  {
+   "id": "winter-r0015",
+   "order_id": "KB-10042",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-10-28T16:01:28+08:00",
+   "rating": 4,
+   "author": "Joanna",
+   "text": "Normally I wear S so I ordered S, but the Duo hug until tight at the chest and armpit, so now exchanging to M. Admin reply fast and very helpful about the exchange. Only wish the page say clearly it's cut snug, then I size up from the start lah."
+  },
+  {
+   "id": "winter-r0016",
+   "order_id": "KB-10268",
+   "product_id": "W14",
+   "channel": "website",
+   "posted_at": "2026-10-29T00:19:17+08:00",
+   "rating": 5,
+   "author": "Fatin R.",
+   "text": "Came folded inside its own pouch, then inside a box some more, very neat. The pouch only like one water bottle size, can throw in my backpack for Seoul next month."
+  },
+  {
+   "id": "winter-r0017",
+   "order_id": "KB-10465",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-10-29T05:06:16+08:00",
+   "rating": 2,
+   "author": "Mummy Mei",
+   "text": "Kept me warm at -4°C on Jungfraujoch, sure, but the Extra Warm is so itchy I had to wear a cotton tee under it, not worth RM65 for me."
+  },
+  {
+   "id": "winter-r0018",
+   "order_id": "KB-10054",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-10-29T10:58:57+08:00",
+   "rating": 5,
+   "author": "Bryan",
+   "text": "White colour same like picture, not see-through, steady."
+  },
+  {
+   "id": "winter-r0019",
+   "order_id": "KB-10053",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-10-29T17:10:51+08:00",
+   "rating": 4,
+   "author": "Nadia I.",
+   "text": "Baju nipis tapi panas, tak nampak tebal bila pakai bawah sweater, cuma kolar agak ketat sikit."
+  },
+  {
+   "id": "winter-r0020",
+   "order_id": "KB-10062",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-10-29T17:31:27+08:00",
+   "rating": 5,
+   "author": "Mummy Fiona",
+   "text": "The fleece inside the leggings damn warm, wore them at night in Kanas and the cold never came through. Grey colour nice, socks also comfy."
+  },
+  {
+   "id": "winter-r0021",
+   "order_id": "KB-10296",
+   "product_id": "W05",
+   "channel": "website",
+   "posted_at": "2026-10-29T18:34:52+08:00",
+   "rating": 3,
+   "author": "Pavithra Rajendran",
+   "text": "Bought the Extra Warm long johns for my husband for our Lapland trip. He says they kept his legs warm even at -6°C while we waited outside for the aurora, so no complaints about the warmth. The 3 stars is because the waistband rolls down when he walks a lot and the ankle cuffs feel tight. He picked L going by the waist chart, maybe XL would have been better."
+  },
+  {
+   "id": "winter-r0022",
+   "order_id": "KB-10029",
+   "product_id": "B01",
+   "channel": "marketplace",
+   "posted_at": "2026-10-29T23:51:45+08:00",
+   "rating": 4,
+   "author": "Deepa",
+   "text": "Arrived well packed, each top folded in its own bag. Only minus one star cos the outer box got a bit dented by the courier, but contents fine."
+  },
+  {
+   "id": "winter-r0023",
+   "order_id": "KB-10037",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-10-30T03:21:14+08:00",
+   "rating": 4,
+   "author": "Abah Aqil",
+   "text": "I was worried they'd be too thin when I unboxed them, but they kept me warm under a hoodie on a 4°C morning in Nikko. Super light, not bulky at all, just wish the hem was a bit longer since it rides up when I lift my arms."
+  },
+  {
+   "id": "winter-r0024",
+   "order_id": "KB-10110",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-10-30T19:33:28+08:00",
+   "rating": 4,
+   "author": "Shahirah Mustafa",
+   "text": "Light grade only RM39, quite worth it, so I bought black, navy and beige. Fit nice, only a bit short for me since I'm tall, hem stop right at the hip."
+  },
+  {
+   "id": "winter-r0025",
+   "order_id": "KB-10168",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-10-31T04:15:02+08:00",
+   "rating": 5,
+   "author": "Hisham ✈️",
+   "text": "Beli untuk isteri, dia pakai bawah jeans seharian masa kami jalan kat Nami Island, katanya selesa dan langsung tak ketat. Saiz M ngam-ngam."
+  },
+  {
+   "id": "winter-r0026",
+   "order_id": "KB-10473",
+   "product_id": "B02",
+   "channel": "marketplace",
+   "posted_at": "2026-10-31T15:38:23+08:00",
+   "rating": 5,
+   "author": "Zikri Sulaiman",
+   "text": "Ikut size chart ambil M, memang true to size, waist pun tak ketat. Sampai cepat, socks pun lembut."
+  },
+  {
+   "id": "winter-r0027",
+   "order_id": "KB-10560",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-10-31T17:03:32+08:00",
+   "rating": 4,
+   "author": "Sofea",
+   "text": "Save a bit compared to buying separately, RM79 get two tops, worth it. Light one I wear in the hotel, Warm one go outside. Only the Light one quite thin, can see a bit my singlet line."
+  },
+  {
+   "id": "winter-r0028",
+   "order_id": "KB-10631",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-10-31T17:59:35+08:00",
+   "rating": 3,
+   "author": "Shahirah ✨",
+   "text": "Up at Titlis -5 the Extra Warm confirm warm. But go down to town and enter cafe or train, sweat like crazy and cannot take off since it's the base layer. Next time Warm grade enough for me."
+  },
+  {
+   "id": "winter-r0029",
+   "order_id": "KB-10430",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-10-31T22:01:20+08:00",
+   "rating": 3,
+   "author": "jia.h",
+   "text": "Leggings true to size, but the two pairs of socks only black and quite thick, cannot fit into my sneakers."
+  },
+  {
+   "id": "winter-r0030",
+   "order_id": "KB-10169",
+   "product_id": "B01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-01T01:20:47+08:00",
+   "rating": 4,
+   "author": "Melissa Chan",
+   "text": "Material soft, two tops enough for 8 days, wear one wash one. Will buy again for next trip, minus 1 star cos took 4 days to reach Penang."
+  },
+  {
+   "id": "winter-r0031",
+   "order_id": "KB-10188",
+   "product_id": "W13",
+   "channel": "marketplace",
+   "posted_at": "2026-11-01T01:51:48+08:00",
+   "rating": 3,
+   "author": "Siew Ling",
+   "text": "Fleece jacket ting bu cuo, wear over my thermal quite nuan, but delivery slower than I expected leh, Thursday order until Monday only arrive."
+  },
+  {
+   "id": "winter-r0032",
+   "order_id": "KB-10496",
+   "product_id": "W13",
+   "channel": "marketplace",
+   "posted_at": "2026-11-01T10:56:49+08:00",
+   "rating": 4,
+   "author": "yamini.p",
+   "text": "Thick fleece for RM129, decent value, just runs a bit roomy."
+  },
+  {
+   "id": "winter-r0033",
+   "order_id": "KB-10397",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-01T23:07:47+08:00",
+   "rating": 5,
+   "author": "Athirah ✈️",
+   "text": "Tebal dan lembut fleece dalam dia, naik belon kat Cappadocia pagi-pagi pun kaki tak sejuk langsung."
+  },
+  {
+   "id": "winter-r0034",
+   "order_id": "KB-10179",
+   "product_id": "B01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-02T01:26:45+08:00",
+   "rating": 4,
+   "author": "Kavitha",
+   "text": "Two Warm tops for RM89 represent good value compared with buying them individually, although the fit is slightly snug for my build."
+  },
+  {
+   "id": "winter-r0035",
+   "order_id": "KB-10409",
+   "product_id": "B01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-02T13:23:00+08:00",
+   "rating": 5,
+   "author": "Husna",
+   "text": "Worth it for the price, but hope next time the Duo got grey + beige or grey + black, not grey grey only."
+  },
+  {
+   "id": "winter-r0036",
+   "order_id": "KB-10604",
+   "product_id": "W04",
+   "channel": "marketplace",
+   "posted_at": "2026-11-02T13:52:16+08:00",
+   "rating": 4,
+   "author": "Lee Yong Sheng",
+   "text": "Bought for my gf, Extra Warm leggings true to size, at Gornergrat -7°C she still say warm, only waist a bit high for her."
+  },
+  {
+   "id": "winter-r0037",
+   "order_id": "KB-10353",
+   "product_id": "W14",
+   "channel": "website",
+   "posted_at": "2026-11-02T14:34:41+08:00",
+   "rating": 5,
+   "author": "Syahmi",
+   "text": "The jacket super soft and warm, inside like hugging a pillow haha. Wore it in Tromsø with a thermal underneath, very shiok."
+  },
+  {
+   "id": "winter-r0038",
+   "order_id": "KB-10433",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-02T15:05:10+08:00",
+   "rating": 5,
+   "author": "Ummi Siti",
+   "text": "Great value for two tops, though I'd love a version that mixes colours, maybe one grey and one black."
+  },
+  {
+   "id": "winter-r0039",
+   "order_id": "KB-10507",
+   "product_id": "B04",
+   "channel": "website",
+   "posted_at": "2026-11-02T15:55:56+08:00",
+   "rating": 5,
+   "author": "Syazwani",
+   "text": "Last minute person here, ordered at 1pm the day before my flight and the rider reached my house in Subang by 6pm. Set complete, everything inside, really saved me."
+  },
+  {
+   "id": "winter-r0040",
+   "order_id": "KB-10724",
+   "product_id": "W14",
+   "channel": "website",
+   "posted_at": "2026-11-02T17:08:28+08:00",
+   "rating": 5,
+   "author": "Abah Rizal",
+   "text": "Initially only for myself, but after the trip my wife also want one, so will buy again for her next trip. Navy colour nice and packs so small."
+  },
+  {
+   "id": "winter-r0041",
+   "order_id": "KB-10562",
+   "product_id": "B01",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-11-02T17:12:48+08:00",
+   "rating": 2,
+   "author": "Michelle Tay",
+   "text": "The fabric is decent and I'd probably still buy these for my next trip, but this order was frustrating. I asked on WhatsApp whether one of the two could be black instead of grey, never got a straight answer, paid anyway and received two grey tops."
+  },
+  {
+   "id": "winter-r0042",
+   "order_id": "KB-10470",
+   "product_id": "W03",
+   "channel": "website",
+   "posted_at": "2026-11-02T23:50:20+08:00",
+   "rating": 5,
+   "author": "wei.l",
+   "text": "For RM59 this long top really worth it. Length cover until my hip, can wear under my long cardigan, no need worry when bend down. The thumb holes also very useful when walking outside, hand don't feel the wind. I got dusty pink, very sweet colour. Already wash 3 times, no pilling yet."
+  },
+  {
+   "id": "winter-r0043",
+   "order_id": "KB-10481",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-03T07:08:18+08:00",
+   "rating": 3,
+   "author": "Logesh",
+   "text": "Harga berbaloi untuk baju thermal, tapi yang Light terlalu nipis untuk saya. Pakai kat Mount Fuji pagi-pagi masih rasa sejuk, kena tambah lapisan lagi."
+  },
+  {
+   "id": "winter-r0044",
+   "order_id": "KB-10254",
+   "product_id": "W03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-03T07:19:17+08:00",
+   "rating": 5,
+   "author": "revathi.s",
+   "text": "The Extra Warm long top got me through -5°C nights up at Shymbulak, and the thumb holes are a nice touch."
+  },
+  {
+   "id": "winter-r0045",
+   "order_id": "KB-10365",
+   "product_id": "W04",
+   "channel": "website",
+   "posted_at": "2026-11-03T10:44:36+08:00",
+   "rating": 5,
+   "author": "Shahirah Mohd Noor",
+   "text": "Saiz ikut chart memang tepat, yang Extra Warm ni pakai kat Ulaanbaatar -8°C pun kaki tetap panas."
+  },
+  {
+   "id": "winter-r0046",
+   "order_id": "KB-10693",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-03T12:58:26+08:00",
+   "rating": 5,
+   "author": "Tom Rozario",
+   "text": "Both tops very useful for my Osaka trip, will buy again next round for my kids."
+  },
+  {
+   "id": "winter-r0047",
+   "order_id": "KB-10591",
+   "product_id": "W14",
+   "channel": "website",
+   "posted_at": "2026-11-03T15:05:13+08:00",
+   "rating": 1,
+   "author": "li.y",
+   "text": "Fast delivery only, the jacket keep leaking feathers, one week my black sweater full of white fluff, RM289 leh."
+  },
+  {
+   "id": "winter-r0048",
+   "order_id": "KB-10163",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-03T21:47:41+08:00",
+   "rating": 4,
+   "author": "Desmond Lai",
+   "text": "Placed my order Thursday around 1pm, Friday morning already reach my office in Cyberjaya, really fast. Took the Warm grade black size L, fit snug like the page say, good for under shirt. Washed twice already, shape still ok. Minus one star only because I feel RM49 slightly pricey, but quality is there."
+  },
+  {
+   "id": "winter-r0049",
+   "order_id": "KB-10752",
+   "product_id": "B04",
+   "channel": "website",
+   "posted_at": "2026-11-04T00:00:00+08:00",
+   "rating": 3,
+   "author": "Lee Siew Ling",
+   "text": "One set for me and one for hubby, but the leggings are women's cut so he cannot wear, my fault for not reading properly. Top, socks, beanie all ok, will buy again for next trip but separate items for him."
+  },
+  {
+   "id": "winter-r0050",
+   "order_id": "KB-10212",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-04T06:56:44+08:00",
+   "rating": 5,
+   "author": "Aisyah Rashid",
+   "text": "Iceland -3 with strong wind, Extra Warm still power under my jacket."
+  },
+  {
+   "id": "winter-r0051",
+   "order_id": "KB-10385",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-04T07:42:53+08:00",
+   "rating": 5,
+   "author": "Cheryl",
+   "text": "Survived a -6°C night in Tateyama with the Extra Warm, no regrets."
+  },
+  {
+   "id": "winter-r0052",
+   "order_id": "KB-10656",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-04T09:31:57+08:00",
+   "rating": 3,
+   "author": "Liyana",
+   "text": "Warm dan selesa, tapi size chart agak confusing, saya ambil S tapi ketat sangat. Will buy again for next trip, tapi kali ni size up."
+  },
+  {
+   "id": "winter-r0053",
+   "order_id": "KB-10958",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-04T12:51:23+08:00",
+   "rating": 3,
+   "author": "Joanna",
+   "text": "The leggings itself is good, but I wanted footless because I wear my own thick socks with boots. Set only got footed, asked in chat and they say need to buy separately, end up pay more."
+  },
+  {
+   "id": "winter-r0054",
+   "order_id": "KB-10615",
+   "product_id": "B03",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-11-04T13:33:23+08:00",
+   "rating": 4,
+   "author": "Fatin",
+   "text": "Admin WhatsApp tolong explain beza Warm dengan Light, so ambil Layer Duo untuk trip Tokyo-Osaka. Memang sesuai, siang pakai Light je bawah cardigan sebab train dan mall panas, malam tukar Warm bila jalan kat Dotonbori. Kain lembut, tak gatal. Tolak satu bintang sebab black je ada, nak juga warna beige."
+  },
+  {
+   "id": "winter-r0055",
+   "order_id": "KB-10569",
+   "product_id": "B01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-04T15:59:38+08:00",
+   "rating": 5,
+   "author": "Khairul Jamaluddin",
+   "text": "Dua helai RM89 je, berbaloi gila, kain pun elok."
+  },
+  {
+   "id": "winter-r0056",
+   "order_id": "KB-10263",
+   "product_id": "W05",
+   "channel": "website",
+   "posted_at": "2026-11-04T18:34:29+08:00",
+   "rating": 4,
+   "author": "Tharshini Muniandy",
+   "text": "Ordered Monday and it arrived in Ipoh on Wednesday, pretty quick. The long johns fit my husband well and the fly front is handy. Took off one star because the navy looks a little darker than in the photo."
+  },
+  {
+   "id": "winter-r0057",
+   "order_id": "KB-10778",
+   "product_id": "W14",
+   "channel": "website",
+   "posted_at": "2026-11-05T11:36:25+08:00",
+   "rating": 5,
+   "author": "Fatin",
+   "text": "Paid before 2pm, next day reach KL, jacket nice and light, recommended."
+  },
+  {
+   "id": "winter-r0058",
+   "order_id": "KB-11033",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-05T13:01:26+08:00",
+   "rating": 4,
+   "author": "Ivan",
+   "text": "Extra Warm did the job at -2°C in Hokkaido, just a little scratchy for the first couple of wears."
+  },
+  {
+   "id": "winter-r0059",
+   "order_id": "KB-10595",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-05T14:16:44+08:00",
+   "rating": 5,
+   "author": "Nur Izzah Hamid",
+   "text": "Same deep black as the photos on both tops, no fading after a few washes."
+  },
+  {
+   "id": "winter-r0060",
+   "order_id": "KB-10582",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-05T19:01:18+08:00",
+   "rating": 5,
+   "author": "Iman Mustafa",
+   "text": "Bayar pukul 12 tengah hari, esoknya dah sampai rumah kat Bangi. Pantas betul, baju pun elok, terima kasih!"
+  },
+  {
+   "id": "winter-r0061",
+   "order_id": "KB-10334",
+   "product_id": "W05",
+   "channel": "website",
+   "posted_at": "2026-11-05T20:49:45+08:00",
+   "rating": 5,
+   "author": "Clarice",
+   "text": "Got these for my dad for his Korea tour and he hasn't stopped talking about how comfy they are. Will buy again for our next trip, maybe in grey."
+  },
+  {
+   "id": "winter-r0062",
+   "order_id": "KB-10839",
+   "product_id": "W06",
+   "channel": "marketplace",
+   "posted_at": "2026-11-06T08:03:07+08:00",
+   "rating": 3,
+   "author": "Luqman",
+   "text": "Socks are warm but quite thick, my sneakers felt cramped all day. Would buy again for next trip, probably the crew ones to wear with boots instead."
+  },
+  {
+   "id": "winter-r0063",
+   "order_id": "KB-10412",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-06T08:26:22+08:00",
+   "rating": 5,
+   "author": "Liew Wei Jie",
+   "text": "Went Annapurna base camp end October, morning -6°C, I wear the Extra Warm black under fleece and down jacket, body totally warm, only face cold haha. Material a bit thick but still soft, not itchy for me. Hand washed at the teahouse and it dried quite fast. Size L nice fit for 172cm 68kg. Next trip Japan in Feb confirm bring again."
+  },
+  {
+   "id": "winter-r0064",
+   "order_id": "KB-10887",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-06T09:56:32+08:00",
+   "rating": 5,
+   "author": "Iman Mohd Noor",
+   "text": "Mula-mula ingat nipis sangat, tapi bila pakai memang warm. Tak bulky langsung, boleh pakai bawah blouse tanpa nampak tebal. Yang Light tu sesuai untuk indoor, Warm untuk luar. Seller packing kemas, sampai 2 hari je. Highly recommended untuk first-time winter."
+  },
+  {
+   "id": "winter-r0065",
+   "order_id": "KB-10938",
+   "product_id": "W04",
+   "channel": "marketplace",
+   "posted_at": "2026-11-06T19:34:28+08:00",
+   "rating": 5,
+   "author": "Chloe",
+   "text": "Bought this footless version separately because the Legs Warm Set only got footed, wish the set can choose footless also, leggings itself perfect."
+  },
+  {
+   "id": "winter-r0066",
+   "order_id": "KB-10957",
+   "product_id": "B02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-06T19:56:48+08:00",
+   "rating": 5,
+   "author": "Nabil",
+   "text": "Sister wear under jeans for her Busan trip, say comfy and not bulky. Socks also thick, worth it."
+  },
+  {
+   "id": "winter-r0067",
+   "order_id": "KB-10916",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-06T20:31:08+08:00",
+   "rating": 5,
+   "author": "Shu Fen 🌸",
+   "text": "Soft, snug and washes well, definitely buying another for our next trip."
+  },
+  {
+   "id": "winter-r0068",
+   "order_id": "KB-10737",
+   "product_id": "W10",
+   "channel": "website",
+   "posted_at": "2026-11-06T20:51:09+08:00",
+   "rating": 3,
+   "author": "Mum Rachel",
+   "text": "Next day already sampai, fast delivery. Gloves warm enough but touchscreen only thumb and index can use, typing quite slow. And after playing with snow the inside all wet."
+  },
+  {
+   "id": "winter-r0069",
+   "order_id": "KB-11080",
+   "product_id": "B02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-07T05:11:14+08:00",
+   "rating": 5,
+   "author": "Hidayah Sulaiman",
+   "text": "Bulu dalam legging ni tebal, panas sangat, puas hati."
+  },
+  {
+   "id": "winter-r0070",
+   "order_id": "KB-11121",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-07T05:18:02+08:00",
+   "rating": 5,
+   "author": "Daniel",
+   "text": "I follow the size chart, waist 70cm take M, fit nicely, true to size. Height 160 so the foot part no problem, not pulling at the heel. Bought black for my wife and grey for my sister, both also happy. The socks quality also good, thick enough. Delivery fast too, two days to Johor Bahru."
+  },
+  {
+   "id": "winter-r0071",
+   "order_id": "KB-10652",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-07T11:24:14+08:00",
+   "rating": 5,
+   "author": "Mummy Shu",
+   "text": "The tops arrived neatly folded in a sturdy box with a handwritten thank-you note; excellent presentation."
+  },
+  {
+   "id": "winter-r0072",
+   "order_id": "KB-11074",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-07T11:49:16+08:00",
+   "rating": 4,
+   "author": "Rachel",
+   "text": "Upon first handling these tops I was sceptical, as they are much thinner than I expected. However, during our week in Seoul they kept me comfortably warm under a sweater and coat, and they did not add any bulk. Having two identical tops was convenient for alternating while one dried. My only reservation is that the sleeves are slightly long for my height."
+  },
+  {
+   "id": "winter-r0073",
+   "order_id": "KB-10768",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-07T13:11:26+08:00",
+   "rating": 5,
+   "author": "Hani Zainal",
+   "text": "Kelabu dia memang sebijik macam dalam gambar, lepas basuh pun tak pudar."
+  },
+  {
+   "id": "winter-r0074",
+   "order_id": "KB-11025",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-07T15:30:12+08:00",
+   "rating": 5,
+   "author": "Hui Min M.",
+   "text": "Layer both tops together at Seoraksan -2°C, warm like wearing Extra Warm liao, no need buy the extra grade."
+  },
+  {
+   "id": "winter-r0075",
+   "order_id": "KB-11049",
+   "product_id": "W01",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-11-07T16:04:51+08:00",
+   "rating": 5,
+   "author": "Atikah 🌸",
+   "text": "Messaged on WhatsApp, paid by link before lunch and it was at my door in Klang the next day."
+  },
+  {
+   "id": "winter-r0076",
+   "order_id": "KB-11122",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-07T19:08:13+08:00",
+   "rating": 4,
+   "author": "Fiona L.",
+   "text": "RM89 for two Warm tops, compare buy one by one cheaper, bu cuo. Material soft and stretchy, wear in Busan very ok. But why the Duo only got grey grey one? I wanted one grey one beige, asked in chat they say bundle fixed cannot change, suan le. If can mix colour I give 5 stars."
+  },
+  {
+   "id": "winter-r0077",
+   "order_id": "KB-10561",
+   "product_id": "W13",
+   "channel": "website",
+   "posted_at": "2026-11-08T02:09:16+08:00",
+   "rating": 5,
+   "author": "Kamal ❄️",
+   "text": "Bungkusan kemas, jaket dilipat elok dalam plastik dan kotak. Fleece tebal, sesuai untuk cuaca luruh kat Korea."
+  },
+  {
+   "id": "winter-r0078",
+   "order_id": "KB-11285",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-08T04:18:53+08:00",
+   "rating": 3,
+   "author": "Low Wei Ling",
+   "text": "I'm 172cm and the footed leggings pull at my heel every time I sit down or climb stairs, so they keep sliding down at the waist. The fleece is lovely, but I really wish the set came footless. I took M by waist and should've sized up."
+  },
+  {
+   "id": "winter-r0079",
+   "order_id": "KB-10691",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-08T06:43:25+08:00",
+   "rating": 5,
+   "author": "Imran Salleh",
+   "text": "Barang sampai dalam keadaan elok, bungkus kemas dan rapi."
+  },
+  {
+   "id": "winter-r0080",
+   "order_id": "KB-11139",
+   "product_id": "B02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-08T12:05:45+08:00",
+   "rating": 5,
+   "author": "azura.r",
+   "text": "Kain luar licin, dalam berbulu tebal, memang hangat. Stokin dua pasang pun selesa, berbaloi sangat."
+  },
+  {
+   "id": "winter-r0081",
+   "order_id": "KB-10897",
+   "product_id": "W01",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-11-08T14:00:01+08:00",
+   "rating": 5,
+   "author": "Marcus ✨",
+   "text": "Took the Extra Warm after the admin recommend on WhatsApp, Daegwallyeong morning -2°C also no problem. Wore it 4 days straight, still no smell haha."
+  },
+  {
+   "id": "winter-r0082",
+   "order_id": "KB-11007",
+   "product_id": "W14",
+   "channel": "website",
+   "posted_at": "2026-11-08T14:00:14+08:00",
+   "rating": 1,
+   "author": "Hafizah S.",
+   "text": "Although the jacket is soft and warm, the main zip came apart on the second day of our trip, which is unacceptable at RM289."
+  },
+  {
+   "id": "winter-r0083",
+   "order_id": "KB-11409",
+   "product_id": "B02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-08T18:22:10+08:00",
+   "rating": 5,
+   "author": "Hannah",
+   "text": "Wore them under jeans all day, comfy and not bulky."
+  },
+  {
+   "id": "winter-r0084",
+   "order_id": "KB-11087",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-09T10:03:28+08:00",
+   "rating": 4,
+   "author": "Winnie Tan",
+   "text": "The oat beige matches the product photograph accurately, although the fabric does attract a little lint."
+  },
+  {
+   "id": "winter-r0085",
+   "order_id": "KB-10322",
+   "product_id": "W04",
+   "channel": "marketplace",
+   "posted_at": "2026-11-09T16:06:03+08:00",
+   "rating": 5,
+   "author": "Cheryl ☕",
+   "text": "True to size, went with S off the chart and they fit perfectly."
+  },
+  {
+   "id": "winter-r0086",
+   "order_id": "KB-11161",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-10T00:39:51+08:00",
+   "rating": 4,
+   "author": "Kah Wai",
+   "text": "Wife's Korea trip, she wear the beige one under her skinny jeans whole day, said very comfortable and not bulky, can still sit down properly. Colour also nice in real life. Only one thing, the socks only black, would be nice if can choose same colour as the leggings. Overall quite happy with it."
+  },
+  {
+   "id": "winter-r0087",
+   "order_id": "KB-10713",
+   "product_id": "B02",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-11-10T15:38:23+08:00",
+   "rating": 5,
+   "author": "logesh.m",
+   "text": "Had questions about sizing so I ordered through WhatsApp, and the reply was quick. The fleece lining is seriously cosy, it felt like wearing pyjamas under my trousers. Wore them on a 3°C night at Namsan in Seoul and my legs stayed warm the whole time. The socks are a nice bonus too."
+  },
+  {
+   "id": "winter-r0088",
+   "order_id": "KB-11134",
+   "product_id": "W05",
+   "channel": "website",
+   "posted_at": "2026-11-10T19:01:22+08:00",
+   "rating": 5,
+   "author": "Yee Ling L.",
+   "text": "Buy for my husband, size L fit very nice, not tight not loose, the fly front also convenient. He say hen shu fu, wear whole day walking in Beijing also ok."
+  },
+  {
+   "id": "winter-r0089",
+   "order_id": "KB-11042",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-10T23:24:40+08:00",
+   "rating": 4,
+   "author": "Aqilah",
+   "text": "Pakai Extra Warm kat Pahalgam -4°C pun ok, memang power, cuma gatal sikit mula-mula."
+  },
+  {
+   "id": "winter-r0090",
+   "order_id": "KB-11027",
+   "product_id": "W13",
+   "channel": "marketplace",
+   "posted_at": "2026-11-11T03:47:38+08:00",
+   "rating": 5,
+   "author": "Irfan",
+   "text": "Very soft and warm, wear over thermal in Busan also enough."
+  },
+  {
+   "id": "winter-r0091",
+   "order_id": "KB-11060",
+   "product_id": "W10",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-11-11T08:23:39+08:00",
+   "rating": 5,
+   "author": "Melissa Foo",
+   "text": "Touchscreen tips actually work on my phone and they were warm enough for Osaka, grabbing another pair (grey this time) before our next trip."
+  },
+  {
+   "id": "winter-r0092",
+   "order_id": "KB-11177",
+   "product_id": "B04",
+   "channel": "marketplace",
+   "posted_at": "2026-11-11T08:53:23+08:00",
+   "rating": 4,
+   "author": "Leon",
+   "text": "Everything in the set fit well, top in M and leggings in S were spot on. Gloves in S/M are a bit snug on the fingers but fine. Good kit for a first winter trip."
+  },
+  {
+   "id": "winter-r0093",
+   "order_id": "KB-11345",
+   "product_id": "W06",
+   "channel": "marketplace",
+   "posted_at": "2026-11-11T09:32:50+08:00",
+   "rating": 3,
+   "author": "Joanne Chan",
+   "text": "Merino socks first wear you dian yang, a bit itchy on my ankle, and delivery also man, five days only reach Cheras, hai ke yi lah."
+  },
+  {
+   "id": "winter-r0094",
+   "order_id": "KB-11347",
+   "product_id": "B02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-11T11:53:55+08:00",
+   "rating": 3,
+   "author": "Mummy Sharon",
+   "text": "Leggings are comfy enough under jeans for a full day out, though five days for a parcel to Seri Kembangan felt slow."
+  },
+  {
+   "id": "winter-r0095",
+   "order_id": "KB-11374",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-11T13:14:56+08:00",
+   "rating": 3,
+   "author": "adib.i",
+   "text": "Price wise very worth it lah, two Warm tops for RM89 cannot complain. But why only grey ah, I want black or navy also cannot choose. Delivery also slow, order Thursday night then wait until Tuesday only reach Kajang."
+  },
+  {
+   "id": "winter-r0096",
+   "order_id": "KB-11022",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-11T19:01:07+08:00",
+   "rating": 5,
+   "author": "Anusha Rajendran",
+   "text": "Took S based on the chart and both tops fit nicely, snug but not until cannot breathe. The Light one I wear alone in the hotel also nice. Very happy with it."
+  },
+  {
+   "id": "winter-r0097",
+   "order_id": "KB-10891",
+   "product_id": "W14",
+   "channel": "marketplace",
+   "posted_at": "2026-11-11T19:37:45+08:00",
+   "rating": 4,
+   "author": "Siew Ling L.",
+   "text": "Olive is exactly the shade in the photos, not too green, not too brown. Packs down small into its pouch too. One star off only because the sleeves are a little long on me."
+  },
+  {
+   "id": "winter-r0098",
+   "order_id": "KB-11207",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-11T21:37:40+08:00",
+   "rating": 3,
+   "author": "Imran",
+   "text": "Kain lembut, saiz XL pun ngam dengan badan saya. Cuma penghantaran lambat, order petang Rabu tapi Selasa minggu depan baru sampai Teluk Intan. Harap lepas ni courier lebih cepat."
+  },
+  {
+   "id": "winter-r0099",
+   "order_id": "KB-10797",
+   "product_id": "W03",
+   "channel": "website",
+   "posted_at": "2026-11-11T23:21:28+08:00",
+   "rating": 4,
+   "author": "yvonne.s",
+   "text": "Wore the Extra Warm long top in Biei, -4°C in the morning also hen nuan, thumb holes very useful, just sleeves a bit long for me."
+  },
+  {
+   "id": "winter-r0100",
+   "order_id": "KB-11259",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-12T00:35:32+08:00",
+   "rating": 3,
+   "author": "Revathi P.",
+   "text": "Tops ok lah, but almost one week only reach Taiping, courier really slow."
+  },
+  {
+   "id": "winter-r0101",
+   "order_id": "KB-11395",
+   "product_id": "B04",
+   "channel": "marketplace",
+   "posted_at": "2026-11-12T04:17:36+08:00",
+   "rating": 4,
+   "author": "Malini",
+   "text": "Whole set very soft, the leggings got fleece inside so quite warm. Beanie and neck warmer also comfy. Only thing is everything black, hope can choose colour next time."
+  },
+  {
+   "id": "winter-r0102",
+   "order_id": "KB-11199",
+   "product_id": "W04",
+   "channel": "marketplace",
+   "posted_at": "2026-11-12T04:52:41+08:00",
+   "rating": 5,
+   "author": "Hidayah Rahman",
+   "text": "I purchased the footless Extra Warm leggings individually, as the Legs Warm Set is only offered with feet; a footless option within the set would be welcome. They kept me comfortably warm at -3°C on an early morning in Seoul. Highly recommended."
+  },
+  {
+   "id": "winter-r0103",
+   "order_id": "KB-10954",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-12T05:11:17+08:00",
+   "rating": 5,
+   "author": "Cheryl Y.",
+   "text": "Zhen de zhi de, two grey tops for RM89, xia ci go Korea sure buy again."
+  },
+  {
+   "id": "winter-r0104",
+   "order_id": "KB-11300",
+   "product_id": "B02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-12T12:26:02+08:00",
+   "rating": 3,
+   "author": "Nurin Osman",
+   "text": "Lapisan fleece kat dalam tebal, pakai sekejap dah rasa panas, memang sesuai untuk tempat sejuk. Tapi lima hari baru sampai Subang Jaya, courier agak lambat."
+  },
+  {
+   "id": "winter-r0105",
+   "order_id": "KB-11893",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-12T16:03:21+08:00",
+   "rating": 3,
+   "author": "Jenny Fernandez",
+   "text": "The Warm top performed well, but the Light top was far too thin for the colder days in Sapporo, so I would suggest a different pairing for Hokkaido."
+  },
+  {
+   "id": "winter-r0106",
+   "order_id": "KB-11859",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-12T17:40:47+08:00",
+   "rating": 3,
+   "author": "wei.l",
+   "text": "Thin and not bulky at all, which I like, but I expected the Warm one to feel a bit more substantial for the price."
+  },
+  {
+   "id": "winter-r0107",
+   "order_id": "KB-11264",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-12T18:47:31+08:00",
+   "rating": 3,
+   "author": "Shahirah H.",
+   "text": "Nothing wrong with the tops, I just expected the 1–3 days on the shipping page and ended up waiting almost a week for my parcel in Penang."
+  },
+  {
+   "id": "winter-r0108",
+   "order_id": "KB-11827",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-12T19:57:25+08:00",
+   "rating": 5,
+   "author": "Xin Yi",
+   "text": "Went with M by my waist like the chart said and the leggings fit perfectly, the two pairs of socks are a nice bonus."
+  },
+  {
+   "id": "winter-r0109",
+   "order_id": "KB-11152",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-12T21:13:12+08:00",
+   "rating": 3,
+   "author": "Farah",
+   "text": "Yang Warm tu ok, tapi yang Light terlalu nipis untuk Seoul masa hari sejuk. Kena pakai dua lapis baru tahan. Untuk Korea lebih baik ambil Extra Warm."
+  },
+  {
+   "id": "winter-r0110",
+   "order_id": "KB-10998",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-12T21:56:50+08:00",
+   "rating": 1,
+   "author": "Hidayah",
+   "text": "Ya thin and not bulky, warm also, but the side seam split after the first cold wash, RM49 leh, very disappointed."
+  },
+  {
+   "id": "winter-r0111",
+   "order_id": "KB-10886",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-12T22:58:57+08:00",
+   "rating": 3,
+   "author": "Shirley Goh",
+   "text": "Warm top ok, but the Light one really too thin for Hokkaido, wear also like never wear. Should have bought two Warm or the Extra one. Lesson learnt lah."
+  },
+  {
+   "id": "winter-r0112",
+   "order_id": "KB-11514",
+   "product_id": "B01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-13T01:05:03+08:00",
+   "rating": 4,
+   "author": "Patrick Sipaun",
+   "text": "The heather grey is exactly as shown in the listing photographs, and both tops are consistent in shade."
+  },
+  {
+   "id": "winter-r0113",
+   "order_id": "KB-10942",
+   "product_id": "W04",
+   "channel": "website",
+   "posted_at": "2026-11-13T01:31:45+08:00",
+   "rating": 4,
+   "author": "Winnie Leong",
+   "text": "Ambil size L ikut waist, memang true to size, cuma panjang sikit untuk I yang 158cm."
+  },
+  {
+   "id": "winter-r0114",
+   "order_id": "KB-11173",
+   "product_id": "W03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-13T02:51:09+08:00",
+   "rating": 5,
+   "author": "Pavithra ✈️",
+   "text": "Berbaloi sangat untuk harga RM59. Panjang sampai tutup punggung, sesuai pakai bawah jubah masa ke Istanbul. Ada lubang ibu jari, jadi lengan tak naik bila pakai kot. Kain lembut, tak rasa gatal langsung. Dah order satu lagi warna dusty pink."
+  },
+  {
+   "id": "winter-r0115",
+   "order_id": "KB-11334",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-13T03:43:45+08:00",
+   "rating": 3,
+   "author": "jenny.s",
+   "text": "Pleasant indoors, the Light top proved inadequate for the colder outdoor days in Seoul, and I ended up wearing the Warm top every day instead."
+  },
+  {
+   "id": "winter-r0116",
+   "order_id": "KB-11707",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-13T06:51:34+08:00",
+   "rating": 5,
+   "author": "Aisyah ☕",
+   "text": "Wah the material so soft, the Warm one really warm, worth it."
+  },
+  {
+   "id": "winter-r0117",
+   "order_id": "KB-11985",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-13T08:27:56+08:00",
+   "rating": 5,
+   "author": "Faiz",
+   "text": "RM79 get two tops, cheap and good, recommended."
+  },
+  {
+   "id": "winter-r0118",
+   "order_id": "KB-11440",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-13T09:57:54+08:00",
+   "rating": 3,
+   "author": "Dayana",
+   "text": "Top ni okay, fit nice dan lembut. But delivery lambat sikit, order Jumaat petang, Rabu baru sampai. Tracking pun tak gerak dua hari, buat saya risau."
+  },
+  {
+   "id": "winter-r0119",
+   "order_id": "KB-12048",
+   "product_id": "B01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-13T10:15:04+08:00",
+   "rating": 5,
+   "author": "Hisham",
+   "text": "Asked in the order notes for one grey and one black instead of two grey and they actually did it, thank you!"
+  },
+  {
+   "id": "winter-r0120",
+   "order_id": "KB-11056",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-13T11:20:22+08:00",
+   "rating": 5,
+   "author": "Danial Halim",
+   "text": "At RM49 for the Warm grade, this is excellent value for a well-made base layer."
+  },
+  {
+   "id": "winter-r0121",
+   "order_id": "KB-11135",
+   "product_id": "W04",
+   "channel": "website",
+   "posted_at": "2026-11-13T15:05:37+08:00",
+   "rating": 5,
+   "author": "Hani",
+   "text": "Seriously cosy fleece lining, my legs stayed toasty all day walking around Kyoto."
+  },
+  {
+   "id": "winter-r0122",
+   "order_id": "KB-10956",
+   "product_id": "W04",
+   "channel": "marketplace",
+   "posted_at": "2026-11-13T23:17:28+08:00",
+   "rating": 3,
+   "author": "Farah",
+   "text": "Fit dia okay, high waist tak melurut. Tapi strap stirrup tu rasa ketat bawah kaki after a few hours. Boleh la for the price."
+  },
+  {
+   "id": "winter-r0123",
+   "order_id": "KB-10931",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-14T00:32:13+08:00",
+   "rating": 5,
+   "author": "Vivian Yap",
+   "text": "Packing very neat, each top in its own bag with the size label outside. Easy to pass out to the family. Will support again."
+  },
+  {
+   "id": "winter-r0124",
+   "order_id": "KB-11178",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-14T03:56:23+08:00",
+   "rating": 4,
+   "author": "Eric",
+   "text": "Size S ngam ngam follow the chart, but the black socks a bit thick for my sneakers."
+  },
+  {
+   "id": "winter-r0125",
+   "order_id": "KB-11106",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-14T05:28:31+08:00",
+   "rating": 5,
+   "author": "Daddy Desmond",
+   "text": "Bought Extra Warm for the whole family for Jungfraujoch, up there -7 also we still ok with jacket on top. My teens never once complain cold. Solid lah."
+  },
+  {
+   "id": "winter-r0126",
+   "order_id": "KB-11375",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-14T07:23:08+08:00",
+   "rating": 5,
+   "author": "Chee Keong",
+   "text": "Two tops folded properly in separate bags, very neat packing, thank you boss."
+  },
+  {
+   "id": "winter-r0127",
+   "order_id": "KB-11358",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-14T09:26:44+08:00",
+   "rating": 3,
+   "author": "Wen Jie",
+   "text": "XXL size fit me nicely and the fabric soft, mei wen ti. But delivery zhen de hen man, took five days to Ipoh, the status stuck at in transit for two days leh."
+  },
+  {
+   "id": "winter-r0128",
+   "order_id": "KB-11461",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-14T10:30:19+08:00",
+   "rating": 3,
+   "author": "Ben ✨",
+   "text": "The combination of one Warm and one Light top suited our Tokyo and Osaka itinerary very well. I wore the Light top on mild afternoons and in heated shops, and the Warm one in the evenings. Unfortunately, the parcel took six days to reach Penang, considerably longer than the shipping page led me to expect, and I was anxious about it arriving before my flight. The product deserves more, but the delivery experience brings my rating down."
+  },
+  {
+   "id": "winter-r0129",
+   "order_id": "KB-11557",
+   "product_id": "W13",
+   "channel": "marketplace",
+   "posted_at": "2026-11-14T10:42:34+08:00",
+   "rating": 5,
+   "author": "Ravi",
+   "text": "Usual size L also got space for thermal inside, fit nice."
+  },
+  {
+   "id": "winter-r0130",
+   "order_id": "KB-11969",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-14T12:57:04+08:00",
+   "rating": 5,
+   "author": "Michelle Low",
+   "text": "I typed into the order notes asking for one grey and one navy, half expecting two greys anyway. They packed exactly what I asked for. Super happy with the service."
+  },
+  {
+   "id": "winter-r0131",
+   "order_id": "KB-11612",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-14T14:16:55+08:00",
+   "rating": 2,
+   "author": "carmen.w",
+   "text": "Admittedly, the fabric is soft and warm when new. However, after three cold washes inside out, exactly as instructed, the neckband has stretched and the hem has begun to curl. For RM49 I expected it to last longer than a fortnight."
+  },
+  {
+   "id": "winter-r0132",
+   "order_id": "KB-11560",
+   "product_id": "W13",
+   "channel": "website",
+   "posted_at": "2026-11-14T18:24:41+08:00",
+   "rating": 5,
+   "author": "Azlan",
+   "text": "Damn comfortable over my thermal in Osaka, and not heavy at all. My husband keep borrowing it, so will buy another one for him before our next trip. Navy colour also nice."
+  },
+  {
+   "id": "winter-r0133",
+   "order_id": "KB-11966",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-14T19:20:26+08:00",
+   "rating": 5,
+   "author": "Najwa Mustafa",
+   "text": "Light for the trains, Warm for the evening walks, perfect combo for Tokyo and Osaka."
+  },
+  {
+   "id": "winter-r0134",
+   "order_id": "KB-11447",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-14T20:12:21+08:00",
+   "rating": 4,
+   "author": "Qistina",
+   "text": "I was worried a thermal would make me look puffy under my coat, but these are thin and sit flat. Even so, they kept me warm in Busan when it was windy and around 5°C. Being able to wear one and wash the other was handy on a 10-day trip. Only knocking a star because the grey shows sweat marks at the underarms. Still a solid buy."
+  },
+  {
+   "id": "winter-r0135",
+   "order_id": "KB-11764",
+   "product_id": "W04",
+   "channel": "website",
+   "posted_at": "2026-11-14T21:17:21+08:00",
+   "rating": 5,
+   "author": "Hani",
+   "text": "Wear under my jeans whole day also not itchy, not tight, best."
+  },
+  {
+   "id": "winter-r0136",
+   "order_id": "KB-11895",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-15T00:41:29+08:00",
+   "rating": 5,
+   "author": "Ryan Chong",
+   "text": "Layer Duo covered Tokyo, then I added an Extra Warm top from the shop for Asahikawa at -6°C and stayed warm the whole time."
+  },
+  {
+   "id": "winter-r0137",
+   "order_id": "KB-11937",
+   "product_id": "W03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-15T00:52:50+08:00",
+   "rating": 5,
+   "author": "amir.h",
+   "text": "Warna dusty pink sama macam gambar, cantik."
+  },
+  {
+   "id": "winter-r0138",
+   "order_id": "KB-11299",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-15T03:18:29+08:00",
+   "rating": 3,
+   "author": "Ummi Dayana",
+   "text": "My sister used the same set in Tokyo and Osaka and the Warm + Light combo was perfect for her, so I ordered one too. But my M is too tight at the chest, now exchanging for L. Size chart should say more clearly it's cut snug, I thought normal fit."
+  },
+  {
+   "id": "winter-r0139",
+   "order_id": "KB-11205",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-15T05:57:16+08:00",
+   "rating": 4,
+   "author": "Nadia Salleh",
+   "text": "This bundle represents good value: two Warm tops for RM89, against RM98 if bought separately. The quality is consistent across both pieces. I would have preferred the option of a darker colour."
+  },
+  {
+   "id": "winter-r0140",
+   "order_id": "KB-12439",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-15T08:06:51+08:00",
+   "rating": 5,
+   "author": "Yong Sheng S.",
+   "text": "I requested one grey and one black top in the order notes, and the shop honoured the request without any fuss. Both tops arrived correctly labelled and neatly folded. Excellent customer service."
+  },
+  {
+   "id": "winter-r0141",
+   "order_id": "KB-11652",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-15T08:44:42+08:00",
+   "rating": 4,
+   "author": "Nick Martin",
+   "text": "Warm and comfy, but I'm 174 cm and the footed leggings pull at the heel, wish the set came footless."
+  },
+  {
+   "id": "winter-r0142",
+   "order_id": "KB-11731",
+   "product_id": "W03",
+   "channel": "website",
+   "posted_at": "2026-11-15T11:33:34+08:00",
+   "rating": 5,
+   "author": "Izzati",
+   "text": "Material so soft like hugging a blanket, and the long cut keep my lower back warm also."
+  },
+  {
+   "id": "winter-r0143",
+   "order_id": "KB-12090",
+   "product_id": "B02",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-11-15T13:01:52+08:00",
+   "rating": 5,
+   "author": "Atikah Ismail",
+   "text": "Legging dan stokin semua ok, cuma harap set ni ada pilihan tanpa kaki sebab I suka pakai stokin sendiri."
+  },
+  {
+   "id": "winter-r0144",
+   "order_id": "KB-12254",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-15T14:22:54+08:00",
+   "rating": 4,
+   "author": "Mira Hassan",
+   "text": "Pakai bawah jeans masa jalan-jalan Seoul pun comfortable, tak rasa sendat langsung."
+  },
+  {
+   "id": "winter-r0145",
+   "order_id": "KB-11399",
+   "product_id": "W04",
+   "channel": "website",
+   "posted_at": "2026-11-15T17:29:37+08:00",
+   "rating": 5,
+   "author": "boon.h",
+   "text": "These leggings are comfortable beneath slim-fit jeans and do not bunch at the knees. The high waist stays in place throughout the day. I am very satisfied with the purchase."
+  },
+  {
+   "id": "winter-r0146",
+   "order_id": "KB-12223",
+   "product_id": "B01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-15T17:43:33+08:00",
+   "rating": 3,
+   "author": "Hidayah 🧳",
+   "text": "Wrote 'one grey, one black please' in the notes but still got two greys, would be easier if we could just pick colours on the page."
+  },
+  {
+   "id": "winter-r0147",
+   "order_id": "KB-11668",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-15T18:27:53+08:00",
+   "rating": 4,
+   "author": "jia.h",
+   "text": "Both tops fit well, snug like a base layer should be without riding up. They're a touch short when I raise my arms though. Otherwise great."
+  },
+  {
+   "id": "winter-r0148",
+   "order_id": "KB-11994",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-16T01:02:55+08:00",
+   "rating": 3,
+   "author": "Khadijah ☕",
+   "text": "Combo Warm + Light memang ngam untuk Tokyo/Osaka, tapi for Hokkaido I kena beli Extra Warm separately baru tahan bawah zero."
+  },
+  {
+   "id": "winter-r0149",
+   "order_id": "KB-12324",
+   "product_id": "W13",
+   "channel": "website",
+   "posted_at": "2026-11-16T02:12:49+08:00",
+   "rating": 4,
+   "author": "Thivya Selvam",
+   "text": "Parcel reach in one piece, jacket folded nicely inside a zip bag with a small thank-you card. No smell, no loose threads. Fleece quite thick but still light to carry. Only thing is the zip a bit stiff at first, after a few days ok already. Overall happy lah."
+  },
+  {
+   "id": "winter-r0150",
+   "order_id": "KB-11665",
+   "product_id": "W03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-16T04:21:28+08:00",
+   "rating": 5,
+   "author": "Hafiz",
+   "text": "Kat Furano -5 pun tak menggigil pakai yang Extra Warm ni, mantap."
+  },
+  {
+   "id": "winter-r0151",
+   "order_id": "KB-12161",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-16T07:02:59+08:00",
+   "rating": 5,
+   "author": "Haziq ❄️",
+   "text": "Trip depan confirm beli lagi, puas hati."
+  },
+  {
+   "id": "winter-r0152",
+   "order_id": "KB-11310",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-16T08:43:16+08:00",
+   "rating": 3,
+   "author": "Hani I.",
+   "text": "Set husband ok size tapi Light top tu nipis sangat for Seoul, and my set size M tak muat, tengah exchange, size chart boleh lagi jelas."
+  },
+  {
+   "id": "winter-r0153",
+   "order_id": "KB-11808",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-16T10:11:34+08:00",
+   "rating": 5,
+   "author": "Foo Mei Yee",
+   "text": "Black colour exactly like the photo, yi yang, no fading after washing. Both tops hen shu fu. Will recommend to my friends going Japan."
+  },
+  {
+   "id": "winter-r0154",
+   "order_id": "KB-11385",
+   "product_id": "W13",
+   "channel": "marketplace",
+   "posted_at": "2026-11-16T11:09:45+08:00",
+   "rating": 5,
+   "author": "syazwani.a",
+   "text": "Ordered Thursday, Friday already reach, fast!"
+  },
+  {
+   "id": "winter-r0155",
+   "order_id": "KB-11765",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-16T11:21:44+08:00",
+   "rating": 5,
+   "author": "Hui Min M.",
+   "text": "First time buy thermal, scared it will be thick and make me look fat. Actually very thin one, wear under my blouse also cannot see. But wah, the Warm one really keep me warm in Busan, the Light one I use for indoor. Luggage also save space. Very worth it."
+  },
+  {
+   "id": "winter-r0156",
+   "order_id": "KB-11735",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-16T11:25:49+08:00",
+   "rating": 5,
+   "author": "Jia Hui ☕",
+   "text": "Follow the size chart take L, fit just nice, no need exchange, good."
+  },
+  {
+   "id": "winter-r0157",
+   "order_id": "KB-11294",
+   "product_id": "W14",
+   "channel": "marketplace",
+   "posted_at": "2026-11-16T11:40:28+08:00",
+   "rating": 3,
+   "author": "Tom Fernandez",
+   "text": "Jacket's great, but five days for a parcel to travel from Puchong to, well, Puchong is a bit much."
+  },
+  {
+   "id": "winter-r0158",
+   "order_id": "KB-11336",
+   "product_id": "W04",
+   "channel": "marketplace",
+   "posted_at": "2026-11-16T12:30:04+08:00",
+   "rating": 3,
+   "author": "Aisyah Hamid",
+   "text": "Selesa pakai Extra Warm bawah jeans, tahan -2 pagi-pagi kat Seoul, tapi warna hitam cepat pudar lepas basuh."
+  },
+  {
+   "id": "winter-r0159",
+   "order_id": "KB-11539",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-16T14:03:44+08:00",
+   "rating": 5,
+   "author": "Michelle Chew",
+   "text": "Got the Warm grade in beige for my Europe trip. The fabric soft like baby clothes, not scratchy at all, and quite stretchy. Wore it under my coat in Paris, around 4°C, still feel warm. Washed a few times already also still nice. Going to get the navy one next."
+  },
+  {
+   "id": "winter-r0160",
+   "order_id": "KB-11587",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-16T15:22:48+08:00",
+   "rating": 5,
+   "author": "Kelvin Liew",
+   "text": "Hen nuan the leggings, socks also bu cuo. Only hope the set can choose footless, because I prefer my own socks with boots. Otherwise zhen de very worth it."
+  },
+  {
+   "id": "winter-r0161",
+   "order_id": "KB-11418",
+   "product_id": "B04",
+   "channel": "marketplace",
+   "posted_at": "2026-11-16T15:32:14+08:00",
+   "rating": 4,
+   "author": "Azura Aziz",
+   "text": "Bungkus kemas, setiap barang dalam plastik sendiri, cuma sampai lambat sehari."
+  },
+  {
+   "id": "winter-r0162",
+   "order_id": "KB-11710",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-16T16:26:35+08:00",
+   "rating": 4,
+   "author": "Sarah Jaimin",
+   "text": "Handled -4°C nights in Tromso under my down jacket, so the Extra Warm grade did its job. It's a little itchy for the first couple of wears because of the merino. That faded after a few washes."
+  },
+  {
+   "id": "winter-r0163",
+   "order_id": "KB-11830",
+   "product_id": "B01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-16T18:24:08+08:00",
+   "rating": 4,
+   "author": "Shirley Koh",
+   "text": "Soft material, quite warm, wore in Osaka every day. Grey colour a bit boring only. Still recommend."
+  },
+  {
+   "id": "winter-r0164",
+   "order_id": "KB-11302",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-16T19:07:30+08:00",
+   "rating": 3,
+   "author": "Zulaikha",
+   "text": "Item ok, delivery slow like tortoise, wait until next Tuesday only sampai."
+  },
+  {
+   "id": "winter-r0165",
+   "order_id": "KB-11324",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-16T19:08:21+08:00",
+   "rating": 5,
+   "author": "Joanna Sipaun",
+   "text": "Used the chart, went with XS, and both tops fit like they were made for me. No baggy bits under my sweater. Really pleased."
+  },
+  {
+   "id": "winter-r0166",
+   "order_id": "KB-11901",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-16T20:24:33+08:00",
+   "rating": 5,
+   "author": "Calvin Lau",
+   "text": "RM89 for two Warm tops, compared to buying separately save RM9, zhi de. Quality also hen hao, stitching neat. Already told my colleagues."
+  },
+  {
+   "id": "winter-r0167",
+   "order_id": "KB-11909",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-16T23:26:34+08:00",
+   "rating": 3,
+   "author": "Low Shu Fen",
+   "text": "No complaint about the packing, nice and tidy. But the sleeves a bit long for me, must fold up. Ok lah."
+  },
+  {
+   "id": "winter-r0168",
+   "order_id": "KB-11489",
+   "product_id": "B02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-16T23:50:33+08:00",
+   "rating": 3,
+   "author": "Stephanie",
+   "text": "Lovely warm fleece lining, but nearly a week from checkout to my door in Melaka is too long."
+  },
+  {
+   "id": "winter-r0169",
+   "order_id": "KB-12287",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-17T01:47:09+08:00",
+   "rating": 5,
+   "author": "Fatin",
+   "text": "Below RM90 for two tops, where to find, very worth it. Only hope next time got black or navy Duo also, I prefer darker colour for travel photos. But still five star for the quality."
+  },
+  {
+   "id": "winter-r0170",
+   "order_id": "KB-12335",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-17T02:05:21+08:00",
+   "rating": 5,
+   "author": "Jasmine",
+   "text": "Worth the upgrade: Extra Warm under a puffer kept me fine at -5°C in Hokkaido."
+  },
+  {
+   "id": "winter-r0171",
+   "order_id": "KB-12447",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-17T05:35:10+08:00",
+   "rating": 4,
+   "author": "Nabil",
+   "text": "Isteri cakap fleece dalam memang tebal dan panas, cuma pinggang tinggi sangat untuk dia."
+  },
+  {
+   "id": "winter-r0172",
+   "order_id": "KB-12019",
+   "product_id": "W05",
+   "channel": "marketplace",
+   "posted_at": "2026-11-17T06:56:15+08:00",
+   "rating": 5,
+   "author": "Faizal Osman",
+   "text": "Navy dia sama macam dalam gambar, tak gelap sangat. Kain selesa, bukaan depan senang."
+  },
+  {
+   "id": "winter-r0173",
+   "order_id": "KB-11783",
+   "product_id": "W02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-17T09:06:45+08:00",
+   "rating": 5,
+   "author": "Yong Sheng ❄️",
+   "text": "Turtleneck fit snug nicely, neck not too tight, good."
+  },
+  {
+   "id": "winter-r0174",
+   "order_id": "KB-11315",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-17T11:14:03+08:00",
+   "rating": 3,
+   "author": "Jeevan Naidu",
+   "text": "I ordered the Layer Duo two weeks before my departure, expecting the one to three working days stated on the shipping page. The parcel was dispatched the same afternoon, yet it took five days to reach Seri Kembangan, and the tracking showed little movement for most of that time. The tops themselves are well made and fit as described. However, an update on the delay would have been appreciated. I would order again, but earlier."
+  },
+  {
+   "id": "winter-r0175",
+   "order_id": "KB-11949",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-17T11:22:58+08:00",
+   "rating": 5,
+   "author": "Joanna",
+   "text": "Tokyo daytime wear Light, night time change to Warm, Osaka also same. Really the best combo for Japan this season. Thanks!"
+  },
+  {
+   "id": "winter-r0176",
+   "order_id": "KB-11987",
+   "product_id": "W06",
+   "channel": "website",
+   "posted_at": "2026-11-17T13:21:24+08:00",
+   "rating": 2,
+   "author": "Cheryl Ooi",
+   "text": "Bao zhuang very nice, but after two washes the heel already pilling, RM15 one pair hen gui leh."
+  },
+  {
+   "id": "winter-r0177",
+   "order_id": "KB-11663",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-17T14:29:23+08:00",
+   "rating": 5,
+   "author": "Michelle Liew",
+   "text": "Cheaper than buying separately, RM79 for one Warm one Light. Both quality also good, no loose thread. Recommend for first time winter trip."
+  },
+  {
+   "id": "winter-r0178",
+   "order_id": "KB-12429",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-17T16:44:28+08:00",
+   "rating": 5,
+   "author": "Rizal Mustafa",
+   "text": "Wife say the fleece inside super warm, Tokyo at night also no problem."
+  },
+  {
+   "id": "winter-r0179",
+   "order_id": "KB-11213",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-17T19:37:00+08:00",
+   "rating": 3,
+   "author": "Hannah",
+   "text": "The tops are fine and fit true to size. Delivery though was slow, close to a week from order to doorstep in Cheras. Order early if you're flying soon."
+  },
+  {
+   "id": "winter-r0180",
+   "order_id": "KB-11443",
+   "product_id": "W14",
+   "channel": "marketplace",
+   "posted_at": "2026-11-17T20:51:24+08:00",
+   "rating": 3,
+   "author": "Mama Nadia",
+   "text": "Very nice jacket, light and pack into the pouch so small. But the wait was long, almost one week only reach Ayer Keroh, and my flight getting near so I was quite stressed. Seller reply chat quite fast lah, but the courier really slow, tracking stuck for a few days. Three star for the waiting."
+  },
+  {
+   "id": "winter-r0181",
+   "order_id": "KB-11411",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-17T22:09:26+08:00",
+   "rating": 3,
+   "author": "Nick Rozario",
+   "text": "Leggings itself not bad, but why the set only comes in footed? Wish got footless option, plus the parcel took four days to Penang, slower than I thought."
+  },
+  {
+   "id": "winter-r0182",
+   "order_id": "KB-12303",
+   "product_id": "W04",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-11-17T22:12:26+08:00",
+   "rating": 4,
+   "author": "Aqilah",
+   "text": "WhatsApp order, took the Extra Warm one, wear under jeans very comfy and Sapporo -4°C also can tahan, only the waist a bit tight for me."
+  },
+  {
+   "id": "winter-r0183",
+   "order_id": "KB-11777",
+   "product_id": "B02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-17T22:23:27+08:00",
+   "rating": 3,
+   "author": "eric.c",
+   "text": "Leggings are warm but I'm 171cm and the closed foot keeps pulling at my heel. Would've happily paid the same for a footless version in the set. Socks are nice though."
+  },
+  {
+   "id": "winter-r0184",
+   "order_id": "KB-11864",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-18T00:17:03+08:00",
+   "rating": 5,
+   "author": "Nurul Ain Ismail",
+   "text": "Beli warna Oat Beige, colour memang sama macam dalam gambar, tak pucat langsung. Fabric pun lembut, sesuai sangat buat inner bawah jacket."
+  },
+  {
+   "id": "winter-r0185",
+   "order_id": "KB-12309",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-18T02:09:44+08:00",
+   "rating": 4,
+   "author": "Wei Jie J.",
+   "text": "Tokyo night around 4°C, the Warm one under my coat enough already. Light one I wear in the hotel and on the Shinkansen. Minus one star cos the collar a bit tight."
+  },
+  {
+   "id": "winter-r0186",
+   "order_id": "KB-12444",
+   "product_id": "W02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-18T02:41:05+08:00",
+   "rating": 5,
+   "author": "Syafiqah Ibrahim",
+   "text": "Turtleneck ni soft gila, leher pun tak kena angin sejuk. Pakai masa Busan, warm sangat. Recommended!"
+  },
+  {
+   "id": "winter-r0187",
+   "order_id": "KB-12511",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-18T03:59:18+08:00",
+   "rating": 4,
+   "author": "Gerald Gimbang",
+   "text": "Thin but surprisingly warm, can wear under office shirt also don't look bulky, just the sleeves a bit long for me."
+  },
+  {
+   "id": "winter-r0188",
+   "order_id": "KB-11222",
+   "product_id": "B02",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-11-18T05:23:58+08:00",
+   "rating": 3,
+   "author": "Grace",
+   "text": "Really thick fleece inside, my mum wore it every day in Seoul and never complain cold. But I ordered through WhatsApp on Thursday and only got it the next Tuesday, almost panic cos the flight was coming. Product 5 star, delivery 1 star."
+  },
+  {
+   "id": "winter-r0189",
+   "order_id": "KB-12339",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-18T07:21:14+08:00",
+   "rating": 5,
+   "author": "Mummy Evelyn",
+   "text": "Bought for our family Kyoto trip, Light for daytime, Warm for night, damn useful, no need to pack so many clothes."
+  },
+  {
+   "id": "winter-r0190",
+   "order_id": "KB-12171",
+   "product_id": "W04",
+   "channel": "website",
+   "posted_at": "2026-11-18T08:39:08+08:00",
+   "rating": 3,
+   "author": "Alya",
+   "text": "I bought these separately in the footless style because the Legs Warm Set only offers footed leggings, so I missed the bundle saving; delivery also took five days, longer than I had anticipated."
+  },
+  {
+   "id": "winter-r0191",
+   "order_id": "KB-11320",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-18T09:04:50+08:00",
+   "rating": 3,
+   "author": "clarice.r",
+   "text": "Product is satisfactory, but delivery to Johor Bahru took six days, which was longer than I expected for West Malaysia."
+  },
+  {
+   "id": "winter-r0192",
+   "order_id": "KB-11382",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-18T09:19:43+08:00",
+   "rating": 5,
+   "author": "Khairul Razak",
+   "text": "Pergi Osaka 5 hari, yang Light pakai dalam mall, yang Warm pakai waktu malam, memang ngam."
+  },
+  {
+   "id": "winter-r0193",
+   "order_id": "KB-11883",
+   "product_id": "B04",
+   "channel": "website",
+   "posted_at": "2026-11-18T10:47:43+08:00",
+   "rating": 5,
+   "author": "Siti Hajar 🧳",
+   "text": "Semua item hitam sama shade, exactly macam gambar, takde satu pun yang lari warna."
+  },
+  {
+   "id": "winter-r0194",
+   "order_id": "KB-11602",
+   "product_id": "W01",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-11-18T13:08:37+08:00",
+   "rating": 5,
+   "author": "Priya",
+   "text": "The Extra Warm grade, which I ordered via WhatsApp, kept me comfortable at -3°C in Seoul beneath a down coat."
+  },
+  {
+   "id": "winter-r0195",
+   "order_id": "KB-11681",
+   "product_id": "W14",
+   "channel": "website",
+   "posted_at": "2026-11-18T13:51:05+08:00",
+   "rating": 4,
+   "author": "Patrick Martin",
+   "text": "Really soft inside and warm enough for Hokkaido with a thermal under it. Packs down small, which saved a lot of luggage space. Only gripe is the zip feels a bit stiff."
+  },
+  {
+   "id": "winter-r0196",
+   "order_id": "KB-11429",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-18T15:20:03+08:00",
+   "rating": 3,
+   "author": "Aiman ⛄",
+   "text": "Nothing much to complain about the tops. But KL only also need four days to reach, I keep refreshing the tracking until stress. Next time I order earlier la."
+  },
+  {
+   "id": "winter-r0197",
+   "order_id": "KB-11248",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-18T17:14:04+08:00",
+   "rating": 3,
+   "author": "Bryan C.",
+   "text": "The Light one hen ruan, Warm one also ok. But shipping zhen de slow, Wednesday night order until Tuesday only arrive, I was so worried cannot make it before my flight."
+  },
+  {
+   "id": "winter-r0198",
+   "order_id": "KB-11927",
+   "product_id": "W02",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-11-18T19:13:54+08:00",
+   "rating": 5,
+   "author": "Sangeetha N.",
+   "text": "Came in a neat ziplock with the size label outside, very nicely packed, can straight away throw into luggage."
+  },
+  {
+   "id": "winter-r0199",
+   "order_id": "KB-12127",
+   "product_id": "B02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-18T19:23:22+08:00",
+   "rating": 3,
+   "author": "nurul.r",
+   "text": "Size XL memang true to size, tapi delivery agak slow, lima hari baru sampai USJ."
+  },
+  {
+   "id": "winter-r0200",
+   "order_id": "KB-12217",
+   "product_id": "B01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-18T19:56:02+08:00",
+   "rating": 4,
+   "author": "Syazwani",
+   "text": "Harga berbaloi untuk dua helai, cuma harap ada warna lain selain kelabu."
+  },
+  {
+   "id": "winter-r0201",
+   "order_id": "KB-11466",
+   "product_id": "B01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-18T22:55:00+08:00",
+   "rating": 2,
+   "author": "Fatin",
+   "text": "Order Jumaat malam, Khamis minggu depan baru sampai, nasib baik sempat sebelum flight. Tanya dalam chat pun lambat dibalas. Baju ok je tapi pengalaman beli kali ni mengecewakan."
+  },
+  {
+   "id": "winter-r0202",
+   "order_id": "KB-12331",
+   "product_id": "W04",
+   "channel": "marketplace",
+   "posted_at": "2026-11-18T23:36:56+08:00",
+   "rating": 4,
+   "author": "Hani",
+   "text": "Bulu dalam tebal, pakai kat Seoul memang hangat, cuma pinggang tinggi sikit."
+  },
+  {
+   "id": "winter-r0203",
+   "order_id": "KB-12158",
+   "product_id": "B02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-18T23:50:08+08:00",
+   "rating": 4,
+   "author": "Mama Atikah",
+   "text": "Fleece dalam legging tu suam sangat, stokin pun selesa, cuma bungkusan biasa-biasa je."
+  },
+  {
+   "id": "winter-r0204",
+   "order_id": "KB-11919",
+   "product_id": "W14",
+   "channel": "website",
+   "posted_at": "2026-11-18T23:50:30+08:00",
+   "rating": 5,
+   "author": "Wong Li Ying",
+   "text": "Fit very nice, size M with one thermal inside not tight at all, zhen de hen hao kan."
+  },
+  {
+   "id": "winter-r0205",
+   "order_id": "KB-12091",
+   "product_id": "W01",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-11-19T00:40:52+08:00",
+   "rating": 4,
+   "author": "Carmen",
+   "text": "Next Korea trip confirm buy again, this time I go for Extra Warm."
+  },
+  {
+   "id": "winter-r0206",
+   "order_id": "KB-11850",
+   "product_id": "W05",
+   "channel": "marketplace",
+   "posted_at": "2026-11-19T01:25:29+08:00",
+   "rating": 5,
+   "author": "Mum Jenny",
+   "text": "Navy is exactly like the photo, hubby loves it."
+  },
+  {
+   "id": "winter-r0207",
+   "order_id": "KB-12364",
+   "product_id": "B01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-19T01:40:49+08:00",
+   "rating": 5,
+   "author": "Siew Ling",
+   "text": "Wrote in the order note want one grey one beige, they really follow, thank you boss!"
+  },
+  {
+   "id": "winter-r0208",
+   "order_id": "KB-12358",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-19T05:36:28+08:00",
+   "rating": 3,
+   "author": "Insyirah",
+   "text": "Yang Warm ok, tapi yang Light tu nipis sangat untuk Sapporo, terpaksa pakai dua lapis."
+  },
+  {
+   "id": "winter-r0209",
+   "order_id": "KB-11724",
+   "product_id": "W03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-19T10:09:30+08:00",
+   "rating": 5,
+   "author": "Yong Sheng",
+   "text": "Excellent hip-length cut with thumb holes; I will certainly purchase another before my next trip."
+  },
+  {
+   "id": "winter-r0210",
+   "order_id": "KB-11833",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-19T11:33:29+08:00",
+   "rating": 5,
+   "author": "Ahmad I.",
+   "text": "Tokyo siang lebih kurang 12°C pakai Light, malam 3°C tukar Warm, set ni memang padu."
+  },
+  {
+   "id": "winter-r0211",
+   "order_id": "KB-11542",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-19T13:28:00+08:00",
+   "rating": 3,
+   "author": "Siew Ling L.",
+   "text": "Material soft and warm, no complaint there. But the hem quite short, when I lift my arm my back exposed. Maybe should have taken one size up."
+  },
+  {
+   "id": "winter-r0212",
+   "order_id": "KB-12321",
+   "product_id": "B01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-19T13:48:31+08:00",
+   "rating": 5,
+   "author": "jasmine.l",
+   "text": "Two tops below RM90 very worth it, but please la add black or navy for the Duo."
+  },
+  {
+   "id": "winter-r0213",
+   "order_id": "KB-11899",
+   "product_id": "W04",
+   "channel": "marketplace",
+   "posted_at": "2026-11-19T19:40:40+08:00",
+   "rating": 5,
+   "author": "Ng Kah Wai",
+   "text": "Wore under my jeans whole day walking in Busan, not itchy and not bulky at all. Stretchy enough, squat also no problem."
+  },
+  {
+   "id": "winter-r0214",
+   "order_id": "KB-11982",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-19T22:24:43+08:00",
+   "rating": 3,
+   "author": "Shu Fen F.",
+   "text": "Combo work ok for Osaka, but both black only, wanted beige for the Light one, so so lor."
+  },
+  {
+   "id": "winter-r0215",
+   "order_id": "KB-11566",
+   "product_id": "B02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-20T02:45:51+08:00",
+   "rating": 4,
+   "author": "Faiz Hamid",
+   "text": "Ambil saiz S ikut pinggang tapi terlalu ketat, sekarang tengah tukar ke M. Carta saiz patut terangkan pasal ketinggian sekali. Seller layan baik."
+  },
+  {
+   "id": "winter-r0216",
+   "order_id": "KB-11637",
+   "product_id": "W13",
+   "channel": "website",
+   "posted_at": "2026-11-20T03:57:13+08:00",
+   "rating": 3,
+   "author": "Nurin",
+   "text": "Fleece cantik tapi size L terlalu besar, kena exchange ke M, chart tu patut letak ukuran baju juga, bukan ukuran badan je."
+  },
+  {
+   "id": "winter-r0217",
+   "order_id": "KB-11453",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-20T06:25:00+08:00",
+   "rating": 3,
+   "author": "Danial Halim",
+   "text": "A well-made top, though my order took six days to reach Kajang, longer than the shipping page suggests."
+  },
+  {
+   "id": "winter-r0218",
+   "order_id": "KB-11817",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-20T07:58:50+08:00",
+   "rating": 1,
+   "author": "siew.l",
+   "text": "Delivery was fast, I'll give them that. But I typed in the order notes asking for grey + beige instead of two greys and still got grey + grey, nobody even messaged me about it. Now I have to post it back to exchange, really not happy."
+  },
+  {
+   "id": "winter-r0219",
+   "order_id": "KB-12411",
+   "product_id": "B02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-20T12:36:55+08:00",
+   "rating": 5,
+   "author": "Ivan 🌙",
+   "text": "Remarkably warm fleece lining. I wore the leggings daily in Istanbul and did not feel the cold at all. The two pairs of socks are a welcome addition."
+  },
+  {
+   "id": "winter-r0220",
+   "order_id": "KB-12816",
+   "product_id": "B04",
+   "channel": "marketplace",
+   "posted_at": "2026-11-20T16:07:21+08:00",
+   "rating": 5,
+   "author": "Grace C.",
+   "text": "Everything packed in one box nicely sorted, beanie gloves neck warmer all inside, nothing missing, steady."
+  },
+  {
+   "id": "winter-r0221",
+   "order_id": "KB-11718",
+   "product_id": "B02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-20T16:39:19+08:00",
+   "rating": 5,
+   "author": "Harith Abdullah",
+   "text": "Legging panas dan selesa, harap lepas ni ada pilihan tanpa tapak kaki dalam set."
+  },
+  {
+   "id": "winter-r0222",
+   "order_id": "KB-12930",
+   "product_id": "W06",
+   "channel": "marketplace",
+   "posted_at": "2026-11-20T19:24:49+08:00",
+   "rating": 4,
+   "author": "Melissa",
+   "text": "Super warm and cushy, but the wool felt a little itchy the first couple of days. Got softer after I washed them twice. Keeping them for sure."
+  },
+  {
+   "id": "winter-r0223",
+   "order_id": "KB-12261",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-20T19:35:32+08:00",
+   "rating": 5,
+   "author": "Imran Jamaluddin",
+   "text": "Dua-dua top berguna masa di Kyoto, siang pakai satu, malam sejuk layer both, highly recommend."
+  },
+  {
+   "id": "winter-r0224",
+   "order_id": "KB-11476",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-20T20:47:37+08:00",
+   "rating": 5,
+   "author": "Ben",
+   "text": "Hen hao chuan, next time go Japan again sure buy another one."
+  },
+  {
+   "id": "winter-r0225",
+   "order_id": "KB-11625",
+   "product_id": "W05",
+   "channel": "marketplace",
+   "posted_at": "2026-11-20T22:43:40+08:00",
+   "rating": 5,
+   "author": "Grace",
+   "text": "Bought the Extra Warm long johns for hubby, Seoul night -5°C he said legs still warm."
+  },
+  {
+   "id": "winter-r0226",
+   "order_id": "KB-12562",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-20T22:44:42+08:00",
+   "rating": 3,
+   "author": "Haziq Aziz",
+   "text": "Baju ok, cuma courier sesak lepas 11.11, lima hari baru sampai Bangi."
+  },
+  {
+   "id": "winter-r0227",
+   "order_id": "KB-12709",
+   "product_id": "B04",
+   "channel": "marketplace",
+   "posted_at": "2026-11-20T23:47:44+08:00",
+   "rating": 4,
+   "author": "Chloe",
+   "text": "Ordered Monday morning and it arrived Tuesday in PJ. Set has everything I needed for Busan. Gloves run a bit small though."
+  },
+  {
+   "id": "winter-r0228",
+   "order_id": "KB-11692",
+   "product_id": "B01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-21T02:16:20+08:00",
+   "rating": 5,
+   "author": "ahmad.n",
+   "text": "Arrived in 2 days, both tops good quality."
+  },
+  {
+   "id": "winter-r0229",
+   "order_id": "KB-11697",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-21T04:13:37+08:00",
+   "rating": 5,
+   "author": "Wei Ling 🌸",
+   "text": "Went Tokyo & Osaka with my sister for 8 days. Morning around 3°C I wear the Warm one under my coat, afternoon go shopping in the mall change to the Light one cos inside the heater very strong. Got one day quite windy I layer both also ok. Very worth for the price, now my sister also want to buy."
+  },
+  {
+   "id": "winter-r0230",
+   "order_id": "KB-12602",
+   "product_id": "B04",
+   "channel": "website",
+   "posted_at": "2026-11-21T08:38:13+08:00",
+   "rating": 3,
+   "author": "Ain Nabila",
+   "text": "Barang lengkap dan kualiti ok. Masalahnya kurier ada backlog selepas 11.11, order hari Sabtu tapi Jumaat minggu depan baru sampai, risau tak sempat sebelum terbang ke Istanbul."
+  },
+  {
+   "id": "winter-r0231",
+   "order_id": "KB-12902",
+   "product_id": "W04",
+   "channel": "website",
+   "posted_at": "2026-11-21T11:20:36+08:00",
+   "rating": 5,
+   "author": "Ng Mei Yee",
+   "text": "Ambil size M ikut waist, fit elok, not too tight not too loose."
+  },
+  {
+   "id": "winter-r0232",
+   "order_id": "KB-11847",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-21T16:33:13+08:00",
+   "rating": 5,
+   "author": "Syafiqah Aziz",
+   "text": "Black is a proper deep black like the pics, not faded."
+  },
+  {
+   "id": "winter-r0233",
+   "order_id": "KB-12765",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-21T19:08:31+08:00",
+   "rating": 5,
+   "author": "Grace",
+   "text": "Colour matches the website photos, and both tops are the same shade of black too."
+  },
+  {
+   "id": "winter-r0234",
+   "order_id": "KB-12694",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-21T21:24:02+08:00",
+   "rating": 3,
+   "author": "Mummy Izzati",
+   "text": "Light top tu too thin untuk Seoul, the Warm one ok la."
+  },
+  {
+   "id": "winter-r0235",
+   "order_id": "KB-12618",
+   "product_id": "W04",
+   "channel": "website",
+   "posted_at": "2026-11-21T23:30:12+08:00",
+   "rating": 3,
+   "author": "Amma Revathi",
+   "text": "Saya ambil M ikut chart, tapi pinggang longgar, asyik melorot bila jalan. Sekarang tengah exchange ke S, harap size chart lebih clear sebab waist range M dengan S overlap. Delivery pun lambat sikit sebab courier backlog lepas 11.11."
+  },
+  {
+   "id": "winter-r0236",
+   "order_id": "KB-11727",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-21T23:36:38+08:00",
+   "rating": 4,
+   "author": "Syuhada Ismail",
+   "text": "Kain selesa, saiz pun ngam. Trip seterusnya ke Eropah nak beli lagi, mungkin ambil yang lebih tebal."
+  },
+  {
+   "id": "winter-r0237",
+   "order_id": "KB-12244",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-22T01:27:54+08:00",
+   "rating": 5,
+   "author": "syahmi.y",
+   "text": "So cosy, and the socks are a nice bonus. Only thing I'd change is adding a footless option to the set, since I prefer my own socks with boots. Still 5 stars from me."
+  },
+  {
+   "id": "winter-r0238",
+   "order_id": "KB-12277",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-22T01:40:32+08:00",
+   "rating": 5,
+   "author": "Raihana",
+   "text": "Order pukul 11 pagi, esoknya dah sampai depan rumah, cepat betul."
+  },
+  {
+   "id": "winter-r0239",
+   "order_id": "KB-12330",
+   "product_id": "W04",
+   "channel": "marketplace",
+   "posted_at": "2026-11-22T03:36:06+08:00",
+   "rating": 5,
+   "author": "Amirah Jamaluddin",
+   "text": "Beli versi Extra Warm footless sebab set dia ada tapak kaki je. Pakai kat Hokkaido masa -5°C, kaki langsung tak rasa sejuk walaupun jalan lama atas salji. Harap lepas ni set pun ada pilihan footless supaya boleh jimat sikit. Overall puas hati."
+  },
+  {
+   "id": "winter-r0240",
+   "order_id": "KB-12942",
+   "product_id": "B04",
+   "channel": "website",
+   "posted_at": "2026-11-22T03:50:28+08:00",
+   "rating": 5,
+   "author": "Daddy Ivan",
+   "text": "Order Friday morning, Saturday already reach my house in Klang. Got it for my wife, the whole set very complete, next week we go Zurich no worry already."
+  },
+  {
+   "id": "winter-r0241",
+   "order_id": "KB-12727",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-22T06:12:06+08:00",
+   "rating": 5,
+   "author": "alvin.l",
+   "text": "RM49 for the Warm one, quality same as those pricier ones I bought before. Very worth it, bought three already."
+  },
+  {
+   "id": "winter-r0242",
+   "order_id": "KB-12691",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-22T07:38:31+08:00",
+   "rating": 5,
+   "author": "Cheryl",
+   "text": "Ordered on a Tuesday, had it in hand Wednesday, super quick."
+  },
+  {
+   "id": "winter-r0243",
+   "order_id": "KB-11878",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-22T09:21:04+08:00",
+   "rating": 5,
+   "author": "hannah.g",
+   "text": "Very good value for two tops, although I would welcome the Duo in colours other than grey."
+  },
+  {
+   "id": "winter-r0244",
+   "order_id": "KB-11821",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-22T09:59:20+08:00",
+   "rating": 5,
+   "author": "dayana.i",
+   "text": "Went by the size chart and the M fits perfectly."
+  },
+  {
+   "id": "winter-r0245",
+   "order_id": "KB-11971",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-22T11:06:06+08:00",
+   "rating": 5,
+   "author": "Khadijah",
+   "text": "Ini kali pertama saya ke negara sejuk, jadi tak tahu nak beli apa. Set ni senang, satu nipis satu tebal. Masa di Busan memang cukup, tak perlu bawa banyak baju. Tahun depan kami sekeluarga nak ke Jepun, confirm beli lagi untuk anak-anak."
+  },
+  {
+   "id": "winter-r0246",
+   "order_id": "KB-12274",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-22T11:34:01+08:00",
+   "rating": 3,
+   "author": "Shalini Selvam",
+   "text": "Warm top was fine, but the Light one was basically useless for Hokkaido."
+  },
+  {
+   "id": "winter-r0247",
+   "order_id": "KB-11794",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-22T12:35:38+08:00",
+   "rating": 5,
+   "author": "Mum Jenny",
+   "text": "Already planning to grab two more before our London trip next year."
+  },
+  {
+   "id": "winter-r0248",
+   "order_id": "KB-12381",
+   "product_id": "B04",
+   "channel": "website",
+   "posted_at": "2026-11-22T12:50:06+08:00",
+   "rating": 1,
+   "author": "Joanne Leong",
+   "text": "Size all fit well, that part no problem. But the gloves touchscreen totally cannot use, and the neck warmer got loose thread after first wear, aiyo. Sent photo already but until now no reply, very sian."
+  },
+  {
+   "id": "winter-r0249",
+   "order_id": "KB-12507",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-22T13:10:31+08:00",
+   "rating": 3,
+   "author": "yamini.k",
+   "text": "Now in Seoul, last night -4°C and the Extra Warm top really can, under my jacket still ok. But delivery took nearly a week, courier backlog after 11.11, I almost went to buy another brand before my flight."
+  },
+  {
+   "id": "winter-r0250",
+   "order_id": "KB-12792",
+   "product_id": "W04",
+   "channel": "website",
+   "posted_at": "2026-11-22T13:19:59+08:00",
+   "rating": 4,
+   "author": "Faiz",
+   "text": "Inside fleece damn warm, only waistband a bit tight after a long day."
+  },
+  {
+   "id": "winter-r0251",
+   "order_id": "KB-12115",
+   "product_id": "B01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-22T17:05:37+08:00",
+   "rating": 3,
+   "author": "Fatin Aziz",
+   "text": "Harga ok, dua helai bawah RM90. Tapi warna grey je, nak beige pun tak boleh pilih. Delivery pun slow, lima hari baru sampai."
+  },
+  {
+   "id": "winter-r0252",
+   "order_id": "KB-12102",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-22T17:18:34+08:00",
+   "rating": 3,
+   "author": "Xin Yi",
+   "text": "Seoul in December was too cold for the Light top, ended up wearing only the Warm one."
+  },
+  {
+   "id": "winter-r0253",
+   "order_id": "KB-12578",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-22T21:10:10+08:00",
+   "rating": 5,
+   "author": "Khadijah Rashid",
+   "text": "Memang power Extra Warm ni, -2°C kat Cappadocia pagi-pagi naik balloon pun ok."
+  },
+  {
+   "id": "winter-r0254",
+   "order_id": "KB-12176",
+   "product_id": "B03",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-11-22T23:00:13+08:00",
+   "rating": 5,
+   "author": "Kamal",
+   "text": "Sent my height and weight on WhatsApp, they suggest size L, fit nicely."
+  },
+  {
+   "id": "winter-r0255",
+   "order_id": "KB-12948",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-23T02:01:35+08:00",
+   "rating": 5,
+   "author": "Melissa",
+   "text": "Wear inside jeans also hen shu fu, not bulky, the socks also very warm."
+  },
+  {
+   "id": "winter-r0256",
+   "order_id": "KB-12532",
+   "product_id": "W05",
+   "channel": "website",
+   "posted_at": "2026-11-23T03:08:30+08:00",
+   "rating": 3,
+   "author": "Xin Yi ☕",
+   "text": "The long johns themselves are fine, warm, and the fly front is handy. My issue was the wait. I ordered on the 13th and it only arrived on the 19th, which made me nervous since we fly out next week. I get that couriers were backed up after 11.11, but a heads-up about the delay would have helped."
+  },
+  {
+   "id": "winter-r0257",
+   "order_id": "KB-12495",
+   "product_id": "W09",
+   "channel": "website",
+   "posted_at": "2026-11-23T06:46:31+08:00",
+   "rating": 3,
+   "author": "Ivan",
+   "text": "Beanie nice and warm but took almost a week to reach Terengganu, the courier backlog after 11.11 really slow."
+  },
+  {
+   "id": "winter-r0258",
+   "order_id": "KB-12413",
+   "product_id": "B04",
+   "channel": "website",
+   "posted_at": "2026-11-23T09:19:25+08:00",
+   "rating": 4,
+   "author": "Soo Wei Ling",
+   "text": "Arrived the next day, which was great, though the beanie is a little loose on me."
+  },
+  {
+   "id": "winter-r0259",
+   "order_id": "KB-12788",
+   "product_id": "B01",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-11-23T10:23:14+08:00",
+   "rating": 5,
+   "author": "Atikah",
+   "text": "Order melalui WhatsApp pagi, bayar guna link, esok terus sampai. Two tops quality bagus. Fast and easy!"
+  },
+  {
+   "id": "winter-r0260",
+   "order_id": "KB-12561",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-23T11:51:44+08:00",
+   "rating": 3,
+   "author": "Papa Irfan",
+   "text": "Light + Warm combo ok for Osaka weather, but cutting quite snug, my tummy show a lot."
+  },
+  {
+   "id": "winter-r0261",
+   "order_id": "KB-12868",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-23T13:32:37+08:00",
+   "rating": 4,
+   "author": "Mummy Husna",
+   "text": "Mula-mula ragu sebab kain nampak nipis, tapi bila pakai kat Tokyo memang panas. Tak tebal langsung, boleh pakai bawah blaus tanpa nampak gemuk. Cuma lengan panjang sikit untuk saya, jadi bagi empat bintang."
+  },
+  {
+   "id": "winter-r0262",
+   "order_id": "KB-12843",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-23T14:27:25+08:00",
+   "rating": 5,
+   "author": "Nurul Ain Ismail",
+   "text": "Fleece lining super warm, my whole London trip legs never cold."
+  },
+  {
+   "id": "winter-r0263",
+   "order_id": "KB-11766",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-23T16:54:46+08:00",
+   "rating": 2,
+   "author": "Syazwani H.",
+   "text": "Memang soft dan warm, tak nafi. Tapi lepas basuh sekali ikut care label pun dah berbulu-bulu kat lengan, nampak macam baju lama. For RM49 I expected better."
+  },
+  {
+   "id": "winter-r0264",
+   "order_id": "KB-12577",
+   "product_id": "W02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-23T22:09:55+08:00",
+   "rating": 3,
+   "author": "Sharon Ng",
+   "text": "Turtleneck ok but shipping slow, five days to reach me cos courier jammed after 11.11."
+  },
+  {
+   "id": "winter-r0265",
+   "order_id": "KB-12340",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-23T22:59:08+08:00",
+   "rating": 4,
+   "author": "Jeevan R.",
+   "text": "Got the Warm grade in navy for a week in Paris. It's soft against the skin and kept me warm walking around in the evenings under my coat. It did get a bit too hot on the Metro and in museums, so I'd peel off my jacket. Not the shop's fault really, just something to know."
+  },
+  {
+   "id": "winter-r0266",
+   "order_id": "KB-12362",
+   "product_id": "B04",
+   "channel": "marketplace",
+   "posted_at": "2026-11-24T00:42:35+08:00",
+   "rating": 5,
+   "author": "Rizal Hamid",
+   "text": "Whole family used it for the Korea trip, next year Japan confirm order again."
+  },
+  {
+   "id": "winter-r0267",
+   "order_id": "KB-12793",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-24T01:27:14+08:00",
+   "rating": 5,
+   "author": "Aiman J.",
+   "text": "Picked the Extra Warm after reading the grade guide. Sapporo was hovering around -5°C most nights and I was fine with this under a down jacket. A bit itchy the first day because of the merino but it settled down. Worth every ringgit."
+  },
+  {
+   "id": "winter-r0268",
+   "order_id": "KB-11902",
+   "product_id": "W04",
+   "channel": "website",
+   "posted_at": "2026-11-24T07:36:57+08:00",
+   "rating": 5,
+   "author": "Priya Menon",
+   "text": "I'm 170cm so I took the footless one, cos my friend said the footed one will pull at the heel for tall girls. Fits nicely, wore it with my boots whole day in Switzerland no problem. Only wish the Legs Warm Set also got footless, then I can grab the socks together and save a bit. Shop please consider!"
+  },
+  {
+   "id": "winter-r0269",
+   "order_id": "KB-12866",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-24T09:03:49+08:00",
+   "rating": 5,
+   "author": "Grace W.",
+   "text": "Made it through -3°C mornings in Beijing in the Extra Warm top, zero regrets."
+  },
+  {
+   "id": "winter-r0270",
+   "order_id": "KB-13206",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-24T12:24:11+08:00",
+   "rating": 4,
+   "author": "Hui Min",
+   "text": "Leggings hen nuan, socks also ok. But I prefer footless leh, the set only got footed, hope can add the option. Overall still recommend."
+  },
+  {
+   "id": "winter-r0271",
+   "order_id": "KB-13129",
+   "product_id": "W03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-24T16:04:16+08:00",
+   "rating": 4,
+   "author": "Farah",
+   "text": "Extra Warm ni pakai dalam -2°C Seoul pun badan stay warm, cuma lengan panjang sikit for my size."
+  },
+  {
+   "id": "winter-r0272",
+   "order_id": "KB-13409",
+   "product_id": "W14",
+   "channel": "website",
+   "posted_at": "2026-11-24T17:01:12+08:00",
+   "rating": 4,
+   "author": "Koh Li Ying",
+   "text": "Navy colour exactly like the photo, not too dark, quite happy lah, just wish the hood a bit bigger."
+  },
+  {
+   "id": "winter-r0273",
+   "order_id": "KB-12188",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-24T17:19:13+08:00",
+   "rating": 5,
+   "author": "Lau Zhi Hao",
+   "text": "Bought for my wife, she say the fleece leggings damn comfy and the socks also thick. She quite tall so the footed part pulls a bit at the heel lor, hope next time the set got footless option. Other than that no complaints, worth the RM69."
+  },
+  {
+   "id": "winter-r0274",
+   "order_id": "KB-12887",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-24T20:16:43+08:00",
+   "rating": 5,
+   "author": "Hafiz Salleh",
+   "text": "Pergi Tokyo dengan Osaka, pagi sejuk pakai yang Warm, petang dalam mall tukar yang Light, memang sesuai sangat."
+  },
+  {
+   "id": "winter-r0275",
+   "order_id": "KB-12195",
+   "product_id": "W04",
+   "channel": "website",
+   "posted_at": "2026-11-24T22:01:35+08:00",
+   "rating": 5,
+   "author": "Wen Jie",
+   "text": "The fleece inside damn thick and soft, wore it in Busan one morning 2°C and my legs not cold at all. Took footless in black so can wear my own socks with boots. Confirm will recommend to my friends."
+  },
+  {
+   "id": "winter-r0276",
+   "order_id": "KB-13157",
+   "product_id": "W05",
+   "channel": "website",
+   "posted_at": "2026-11-24T23:46:39+08:00",
+   "rating": 3,
+   "author": "Desmond",
+   "text": "Long johns are fine, but the courier was still working through its post-11.11 backlog and took four days to get to Ampang, which cut it close for my trip."
+  },
+  {
+   "id": "winter-r0277",
+   "order_id": "KB-12315",
+   "product_id": "B01",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-11-25T00:52:37+08:00",
+   "rating": 5,
+   "author": "Iman Rashid",
+   "text": "Paid in the morning and both tops arrived the next day in Shah Alam, super quick."
+  },
+  {
+   "id": "winter-r0278",
+   "order_id": "KB-13297",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-25T01:33:32+08:00",
+   "rating": 4,
+   "author": "Ivan",
+   "text": "Got the Duo for a December trip to Osaka and tried them on at home first. The inside is properly brushed and soft, doesn't scratch at all, and it's surprisingly warm for how thin it feels. Wore one around the house with the aircon off as a test and was sweating within an hour, haha. Taking one star off only because the neckline sits a little higher than I like. Otherwise really happy with both."
+  },
+  {
+   "id": "winter-r0279",
+   "order_id": "KB-12944",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-25T08:50:18+08:00",
+   "rating": 3,
+   "author": "Husna",
+   "text": "Ok la, Light one quite thin but price reasonable, next trip still will buy again here."
+  },
+  {
+   "id": "winter-r0280",
+   "order_id": "KB-12876",
+   "product_id": "B01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-25T15:00:29+08:00",
+   "rating": 4,
+   "author": "Siew Ling",
+   "text": "Size M fits nicely, snug but not tight."
+  },
+  {
+   "id": "winter-r0281",
+   "order_id": "KB-13179",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-25T15:56:13+08:00",
+   "rating": 2,
+   "author": "Daddy Yong",
+   "text": "Footed leggings keep pulling at my heel, I'm 172cm, why the set cannot choose footless? Now have to buy another pair separately, sien."
+  },
+  {
+   "id": "winter-r0282",
+   "order_id": "KB-13386",
+   "product_id": "B04",
+   "channel": "website",
+   "posted_at": "2026-11-25T19:32:49+08:00",
+   "rating": 4,
+   "author": "Sarah J.",
+   "text": "For RM199 you get basically everything except the jacket, cheaper than buying piece by piece."
+  },
+  {
+   "id": "winter-r0283",
+   "order_id": "KB-12987",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-25T21:41:28+08:00",
+   "rating": 3,
+   "author": "Stephanie",
+   "text": "Sapporo -5°C this morning, Extra Warm top under my down jacket still ok, really power. But the parcel took six days to reach Kajang because of the courier backlog after 11.11, I was panicking already. 3 star because of the delivery lah."
+  },
+  {
+   "id": "winter-r0284",
+   "order_id": "KB-12606",
+   "product_id": "W10",
+   "channel": "marketplace",
+   "posted_at": "2026-11-26T04:55:13+08:00",
+   "rating": 5,
+   "author": "Ain Nabila",
+   "text": "Soft fleece inside, hands stayed warm, touchscreen works too."
+  },
+  {
+   "id": "winter-r0285",
+   "order_id": "KB-13708",
+   "product_id": "W05",
+   "channel": "website",
+   "posted_at": "2026-11-26T05:11:22+08:00",
+   "rating": 5,
+   "author": "nabil.m",
+   "text": "The navy one same like the website photo, not the purple-ish kind. Fly front quite convenient, I wore them under jeans the whole week in Beijing. Might grab the grey also."
+  },
+  {
+   "id": "winter-r0286",
+   "order_id": "KB-13373",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-26T05:56:48+08:00",
+   "rating": 4,
+   "author": "Calvin C.",
+   "text": "Quality bu cuo, the brushed inside very soft. But I took L and still tai jin, the chart didn't say it's cut so snug, should size up or not also don't know, now exchanging to XL. Hope can write clearer lah, otherwise hai ok."
+  },
+  {
+   "id": "winter-r0287",
+   "order_id": "KB-12301",
+   "product_id": "W12",
+   "channel": "marketplace",
+   "posted_at": "2026-11-26T07:36:06+08:00",
+   "rating": 4,
+   "author": "Mira Ismail",
+   "text": "Packet design and colour same as photo, 10 pairs cukup, not yet try the heat."
+  },
+  {
+   "id": "winter-r0288",
+   "order_id": "KB-13662",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-26T07:46:40+08:00",
+   "rating": 4,
+   "author": "Yamini",
+   "text": "Both tops arrived folded neatly in a sealed bag, each with its own tag showing the warmth grade, which made it easy to tell them apart since both are black. The parcel was well protected and nothing was creased. I will update this review after my trip to Busan."
+  },
+  {
+   "id": "winter-r0289",
+   "order_id": "KB-12628",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-26T08:10:45+08:00",
+   "rating": 1,
+   "author": "Athirah",
+   "text": "The Light top damn thin, wore it in Seoul -6°C under my jacket and was shivering the whole day. Should have just bought two Warm tops, this combo not suitable for really cold places. Very disappointed."
+  },
+  {
+   "id": "winter-r0290",
+   "order_id": "KB-12650",
+   "product_id": "B04",
+   "channel": "marketplace",
+   "posted_at": "2026-11-26T10:17:59+08:00",
+   "rating": 5,
+   "author": "Vivian",
+   "text": "Top S, leggings M, everything fit perfect, gloves also just nice."
+  },
+  {
+   "id": "winter-r0291",
+   "order_id": "KB-13200",
+   "product_id": "B01",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-11-26T10:59:50+08:00",
+   "rating": 3,
+   "author": "Jasmine",
+   "text": "I wrote in the order notes want one grey one beige, but still received two grey. Tops itself quality ok, soft and warm. Hope can let us choose colour on the page directly, notes very easy to miss."
+  },
+  {
+   "id": "winter-r0292",
+   "order_id": "KB-12482",
+   "product_id": "B04",
+   "channel": "website",
+   "posted_at": "2026-11-26T13:06:10+08:00",
+   "rating": 4,
+   "author": "Hakim Salleh",
+   "text": "Got this for my wife's first winter trip since she had literally nothing warm. Seven pieces for under RM200 felt like a steal, and the beanie and neck warmer are better quality than I expected. Only wish there was another colour besides all black."
+  },
+  {
+   "id": "winter-r0293",
+   "order_id": "KB-12924",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-26T16:05:54+08:00",
+   "rating": 5,
+   "author": "Mummy Evelyn",
+   "text": "Second time ordering these tops, will definitely be back before our Switzerland trip next year."
+  },
+  {
+   "id": "winter-r0294",
+   "order_id": "KB-12968",
+   "product_id": "B01",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-11-26T16:44:21+08:00",
+   "rating": 4,
+   "author": "Anusha",
+   "text": "Saiz S fit elok, snug tapi tak rasa sesak. Panjang pun cukup, tak terangkat bila angkat tangan. Bagi 4 dulu sebab belum test kat luar negara."
+  },
+  {
+   "id": "winter-r0295",
+   "order_id": "KB-13676",
+   "product_id": "B04",
+   "channel": "marketplace",
+   "posted_at": "2026-11-26T18:09:48+08:00",
+   "rating": 5,
+   "author": "Mummy Hui",
+   "text": "Each item packed separately in its own bag, came very neat."
+  },
+  {
+   "id": "winter-r0296",
+   "order_id": "KB-13317",
+   "product_id": "W04",
+   "channel": "website",
+   "posted_at": "2026-11-26T19:09:12+08:00",
+   "rating": 4,
+   "author": "Li Ying",
+   "text": "Pakai Extra Warm bawah jeans kat Hokkaido, -4°C pun kaki ok, tak rasa ketat or bulky."
+  },
+  {
+   "id": "winter-r0297",
+   "order_id": "KB-13946",
+   "product_id": "W04",
+   "channel": "website",
+   "posted_at": "2026-11-27T09:13:07+08:00",
+   "rating": 2,
+   "author": "Liyana Y.",
+   "text": "My Extra Warm footless pair kept me warm at -3°C, but I'm annoyed the Legs Warm Set only comes footed, so I ended up paying more buying leggings and socks separately."
+  },
+  {
+   "id": "winter-r0298",
+   "order_id": "KB-13384",
+   "product_id": "W03",
+   "channel": "website",
+   "posted_at": "2026-11-27T10:07:37+08:00",
+   "rating": 4,
+   "author": "Carmen Ng",
+   "text": "The top arrived neatly folded in a resealable bag inside a padded mailer, with no creases at all. The dusty pink is lovely and the thumb holes are well finished. I am deducting one star only because the hem is slightly longer than I anticipated."
+  },
+  {
+   "id": "winter-r0299",
+   "order_id": "KB-13545",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-27T11:41:33+08:00",
+   "rating": 4,
+   "author": "Mama Hani",
+   "text": "Bungkusan kemas, dua-dua baju dilipat elok dalam plastik berzip. Kotak pun sampai elok, tak kemek langsung. Tak sabar nak bawa pergi Korea bulan depan."
+  },
+  {
+   "id": "winter-r0300",
+   "order_id": "KB-13015",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-27T13:43:44+08:00",
+   "rating": 3,
+   "author": "Jia Hui",
+   "text": "Parcel took almost one week to reach KL, courier still clearing the backlog after 11.11. I messaged to ask and only got a reply the next day, quite stressed because my flight was coming. The tops themselves are fine, the Warm one quite cosy and the Light one good for layering. Just next time please warn us earlier that delivery will take longer. 3 star for now."
+  },
+  {
+   "id": "winter-r0301",
+   "order_id": "KB-13140",
+   "product_id": "B02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-27T15:17:24+08:00",
+   "rating": 3,
+   "author": "Shahirah Sulaiman",
+   "text": "Fit ngam ngam in S, true to size, but courier backlog after 11.11 make it slow, waited almost one week."
+  },
+  {
+   "id": "winter-r0302",
+   "order_id": "KB-12677",
+   "product_id": "B02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-27T20:16:38+08:00",
+   "rating": 5,
+   "author": "Wen Jie",
+   "text": "Wear under jeans also not tight, very comfy, beige colour nice."
+  },
+  {
+   "id": "winter-r0303",
+   "order_id": "KB-13785",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-28T02:21:27+08:00",
+   "rating": 4,
+   "author": "Xin Yi Y.",
+   "text": "Thin enough to fit under a fitted sweater but still keeps me warm."
+  },
+  {
+   "id": "winter-r0304",
+   "order_id": "KB-13313",
+   "product_id": "W14",
+   "channel": "marketplace",
+   "posted_at": "2026-11-28T02:39:14+08:00",
+   "rating": 1,
+   "author": "Ummi Husna",
+   "text": "Ya it's thin and not bulky, warm also when walking around, but after 3 days feathers keep poking out at the seams. RM289 jacket like this very disappointing, messaged seller and still waiting for reply."
+  },
+  {
+   "id": "winter-r0305",
+   "order_id": "KB-13095",
+   "product_id": "W13",
+   "channel": "marketplace",
+   "posted_at": "2026-11-28T03:41:46+08:00",
+   "rating": 4,
+   "author": "Wong Zhi Hao",
+   "text": "Usual size L fits well, got space to wear thermal inside. Fleece quite thick and zip smooth. Minus one star because sleeves slightly long for me."
+  },
+  {
+   "id": "winter-r0306",
+   "order_id": "KB-13719",
+   "product_id": "W14",
+   "channel": "website",
+   "posted_at": "2026-11-28T03:44:33+08:00",
+   "rating": 3,
+   "author": "jun.h",
+   "text": "Soft and warm enough for Busan, but the pouch damn hard to stuff back in, every time struggle."
+  },
+  {
+   "id": "winter-r0307",
+   "order_id": "KB-13796",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-28T03:57:04+08:00",
+   "rating": 5,
+   "author": "Yvonne Goh",
+   "text": "White colour exactly same as photo, not see-through also. Took Warm grade, very comfy. Will buy beige next."
+  },
+  {
+   "id": "winter-r0308",
+   "order_id": "KB-14041",
+   "product_id": "B04",
+   "channel": "marketplace",
+   "posted_at": "2026-11-28T08:12:56+08:00",
+   "rating": 2,
+   "author": "Aqil H.",
+   "text": "Top and neck warmer are thin but warm, and the whole set doesn't add bulk under my jacket, I'll give it that. Problem is the leggings. They're women's sizing and footed, which the listing doesn't make obvious at all, so as a guy the foot pulls at my heel and there's no fly. Ended up buying long johns separately. Feels like I paid for a set I can only half use."
+  },
+  {
+   "id": "winter-r0309",
+   "order_id": "KB-13488",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-28T09:18:50+08:00",
+   "rating": 5,
+   "author": "Kah Wai",
+   "text": "Order Monday before lunch, Tuesday already sampai Subang, fast!"
+  },
+  {
+   "id": "winter-r0310",
+   "order_id": "KB-13615",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-28T09:28:21+08:00",
+   "rating": 5,
+   "author": "Yong Sheng",
+   "text": "Left it super late and only remembered I needed thermals four days before flying to Seoul. Ordered before 2pm on a Wednesday and the Duo was at my door in Cheras on Thursday morning. The tops are soft and fit as expected. Huge relief, and good to know there's a local shop that ships this fast. Will be back for leggings."
+  },
+  {
+   "id": "winter-r0311",
+   "order_id": "KB-12900",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-28T11:22:10+08:00",
+   "rating": 5,
+   "author": "Siew Ling",
+   "text": "Zhen de very soft, the Warm one hen nuan, wore to Kyoto no problem."
+  },
+  {
+   "id": "winter-r0312",
+   "order_id": "KB-13864",
+   "product_id": "B01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-28T11:27:17+08:00",
+   "rating": 5,
+   "author": "Liyana 🌸",
+   "text": "Tulis dalam nota nak satu kelabu satu beige, alhamdulillah kedai ikut, terima kasih!"
+  },
+  {
+   "id": "winter-r0313",
+   "order_id": "KB-13202",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-28T13:19:49+08:00",
+   "rating": 5,
+   "author": "Daniel Tay",
+   "text": "I'm 170cm 65kg, took L and fit just nice, snug but arms still can move freely. Length long enough, won't ride up when I bend down. Very satisfied."
+  },
+  {
+   "id": "winter-r0314",
+   "order_id": "KB-13955",
+   "product_id": "B02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-28T14:32:42+08:00",
+   "rating": 5,
+   "author": "Hafizah Hamid",
+   "text": "Ikut size chart ambil M, memang true to size, selesa."
+  },
+  {
+   "id": "winter-r0315",
+   "order_id": "KB-13077",
+   "product_id": "W12",
+   "channel": "marketplace",
+   "posted_at": "2026-11-28T14:54:41+08:00",
+   "rating": 5,
+   "author": "Daddy Kelvin",
+   "text": "Two days only reach Penang, steady."
+  },
+  {
+   "id": "winter-r0316",
+   "order_id": "KB-12684",
+   "product_id": "W02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-28T15:34:37+08:00",
+   "rating": 3,
+   "author": "Syazwani",
+   "text": "Extra Warm turtleneck kept me cosy on a -6°C night in Seoul, but with the courier backlog after 11.11 it reached me so late, almost didn't make it for my flight."
+  },
+  {
+   "id": "winter-r0317",
+   "order_id": "KB-13700",
+   "product_id": "B02",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-11-28T16:17:48+08:00",
+   "rating": 5,
+   "author": "Marcus",
+   "text": "My wife wore these the whole Hokkaido trip with jeans on top. The fleece inside really hou kau, she said even walking at night in Otaru her legs never cold. The two pairs socks also hen hao, thick but not itchy. Ordering through WhatsApp very easy, reply fast. Overall hen zhi de, will get another set for my daughter."
+  },
+  {
+   "id": "winter-r0318",
+   "order_id": "KB-12761",
+   "product_id": "B03",
+   "channel": "website",
+   "posted_at": "2026-11-28T16:42:56+08:00",
+   "rating": 3,
+   "author": "Yong Sheng 🌙",
+   "text": "Had to exchange S to M because damn tight, chart should say clearly it's snug fit, but after that the Warm + Light combo was perfect for Tokyo and Osaka."
+  },
+  {
+   "id": "winter-r0319",
+   "order_id": "KB-13965",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-28T16:58:04+08:00",
+   "rating": 5,
+   "author": "Melissa Tan",
+   "text": "Super warm and the socks bonus is shiok, just hope got footless choice in the set for those of us who wear boots."
+  },
+  {
+   "id": "winter-r0320",
+   "order_id": "KB-13323",
+   "product_id": "W01",
+   "channel": "website",
+   "posted_at": "2026-11-28T17:32:51+08:00",
+   "rating": 4,
+   "author": "Hakim ☕",
+   "text": "Really impressed with how this was packed. The top came folded in a zip bag with a little thank-you card, and the mailer was sturdy enough that nothing got squashed even though the courier clearly threw it around. It's a small thing but it made me trust the shop more. The beige Light top itself is nice, a bit sheer when stretched though, so I'll wear it under something. Four stars."
+  },
+  {
+   "id": "winter-r0321",
+   "order_id": "KB-13740",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-28T21:40:14+08:00",
+   "rating": 3,
+   "author": "Siti Hajar Hashim",
+   "text": "Fitting M ok kat badan, tak terlalu ketat. Tapi bila pakai lama dalam train rasa panas sangat, maybe salah pilih grade. So so je."
+  },
+  {
+   "id": "winter-r0322",
+   "order_id": "KB-13051",
+   "product_id": "B04",
+   "channel": "marketplace",
+   "posted_at": "2026-11-28T21:44:32+08:00",
+   "rating": 1,
+   "author": "Joanne G.",
+   "text": "The set landed the day after I flew out, five days after I ordered thanks to the courier backlog after 11.11, so I ended up buying everything overseas."
+  },
+  {
+   "id": "winter-r0323",
+   "order_id": "KB-13683",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-28T22:28:58+08:00",
+   "rating": 4,
+   "author": "Zulaikha ⛄",
+   "text": "Pinggang L muat elok, saiz memang ikut carta, stokin pun selesa."
+  },
+  {
+   "id": "winter-r0324",
+   "order_id": "KB-14598",
+   "product_id": "B02",
+   "channel": "website",
+   "posted_at": "2026-11-28T22:59:04+08:00",
+   "rating": 4,
+   "author": "Deepa",
+   "text": "Comfy enough under jeans all day, and same-day express got it to me in PJ hours before my flight, lifesaver."
+  },
+  {
+   "id": "winter-r0325",
+   "order_id": "KB-14083",
+   "product_id": "W05",
+   "channel": "website",
+   "posted_at": "2026-11-29T00:30:46+08:00",
+   "rating": 3,
+   "author": "Cheryl T.",
+   "text": "Extra grade really did the job, -5°C in Zurich my legs still ok. But first few days the merino quite itchy, scratching the whole time. After two washes better already, so 3 star."
+  },
+  {
+   "id": "winter-r0326",
+   "order_id": "KB-12704",
+   "product_id": "W01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-29T04:29:05+08:00",
+   "rating": 5,
+   "author": "Logesh",
+   "text": "RM49 for Warm grade, quality like more expensive ones, worth it."
+  },
+  {
+   "id": "winter-r0327",
+   "order_id": "KB-13516",
+   "product_id": "B01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-29T04:50:44+08:00",
+   "rating": 5,
+   "author": "Rizal",
+   "text": "Two tops RM89 very worth, material soft and thick enough. Only wish got black or navy Duo also, wear grey every day until people think I never change shirt haha. Still 5 star for the price."
+  },
+  {
+   "id": "winter-r0328",
+   "order_id": "KB-13781",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-29T04:51:09+08:00",
+   "rating": 4,
+   "author": "Sofea Hassan",
+   "text": "Fits true to my usual XS, hugs nicely without riding up."
+  },
+  {
+   "id": "winter-r0329",
+   "order_id": "KB-13963",
+   "product_id": "B02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-29T05:27:19+08:00",
+   "rating": 5,
+   "author": "Khoo Chee Keong",
+   "text": "Follow chart take S, fit perfect, no need exchange."
+  },
+  {
+   "id": "winter-r0330",
+   "order_id": "KB-13275",
+   "product_id": "B01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-29T07:02:31+08:00",
+   "rating": 3,
+   "author": "Khadijah",
+   "text": "Price ok but only got grey, want black also cannot, plus courier still slow from the 11.11 backlog, four days only reach Teluk Intan."
+  },
+  {
+   "id": "winter-r0331",
+   "order_id": "KB-13744",
+   "product_id": "B02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-29T07:50:31+08:00",
+   "rating": 5,
+   "author": "Jun Hao",
+   "text": "True to size, waistband stays put."
+  },
+  {
+   "id": "winter-r0332",
+   "order_id": "KB-14044",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-29T08:34:30+08:00",
+   "rating": 2,
+   "author": "Hani",
+   "text": "Harga memang berbaloi, tak nafikan. Tapi dua-dua kelabu, saya nak hitam untuk pakai bawah baju kurung gelap sebab kelabu nampak bila lengan terselak. Kalau tahu tak boleh pilih warna, baik saya beli satu-satu."
+  },
+  {
+   "id": "winter-r0333",
+   "order_id": "KB-12776",
+   "product_id": "B02",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-11-29T08:57:45+08:00",
+   "rating": 3,
+   "author": "Faizal Ibrahim",
+   "text": "Fleece inside is very warm, almost too warm on heated trains, and the socks only come in black."
+  },
+  {
+   "id": "winter-r0334",
+   "order_id": "KB-13039",
+   "product_id": "W14",
+   "channel": "website",
+   "posted_at": "2026-11-29T10:16:54+08:00",
+   "rating": 3,
+   "author": "Eric",
+   "text": "The jacket is well made, but my usual M was too snug over a fleece, so I am exchanging it for an L; the page should state the sizing advice more clearly."
+  },
+  {
+   "id": "winter-r0335",
+   "order_id": "KB-13728",
+   "product_id": "B02",
+   "channel": "marketplace",
+   "posted_at": "2026-11-29T11:27:58+08:00",
+   "rating": 5,
+   "author": "Hui Min M.",
+   "text": "Love it, but a footless option in the set would be great."
+  },
+  {
+   "id": "winter-r0336",
+   "order_id": "KB-13893",
+   "product_id": "W14",
+   "channel": "whatsapp_order",
+   "posted_at": "2026-11-29T12:35:40+08:00",
+   "rating": 2,
+   "author": "Karthik Ramasamy",
+   "text": "Olive colour same as photo, that part no complaint. But the main zip keep stuck halfway, and one pocket stitching already coming loose after a week. For RM289 expect better leh."
+  },
+  {
+   "id": "winter-r0337",
+   "order_id": "KB-13218",
+   "product_id": "W05",
+   "channel": "marketplace",
+   "posted_at": "2026-11-29T13:03:14+08:00",
+   "rating": 5,
+   "author": "Raihana Sulaiman",
+   "text": "Beli untuk suami, dia suka sangat, next trip confirm repeat order lagi."
+  },
+  {
+   "id": "winter-r0338",
+   "order_id": "KB-12782",
+   "product_id": "B03",
+   "channel": "marketplace",
+   "posted_at": "2026-11-29T16:37:47+08:00",
+   "rating": 3,
+   "author": "xin.y",
+   "text": "The combo actually very smart. In Tokyo daytime around 10°C I just wear the Light one, night time in Osaka switch to the Warm, and on the coldest day I layer both. But delivery was slow because the courier got backlog after 11.11, five days only reach Putrajaya and I nearly went to buy at the airport. Tops 5 star, courier 1 star, so average 3 lor."
+  },
+  {
+   "id": "winter-r0339",
+   "order_id": "KB-13522",
+   "product_id": "W13",
+   "channel": "marketplace",
+   "posted_at": "2026-11-29T18:58:06+08:00",
+   "rating": 5,
+   "author": "Abah Irfan",
+   "text": "Not thick but quite warm, fold into luggage also not bulky, good buy."
+  },
+  {
+   "id": "winter-r0340",
+   "order_id": "KB-13251",
+   "product_id": "B01",
+   "channel": "marketplace",
+   "posted_at": "2026-11-29T19:17:46+08:00",
+   "rating": 5,
+   "author": "Li Ying",
+   "text": "Super value lah, RM89 get two Warm tops, one wear one wash. Hope next time the Duo got beige or black option, grey quite boring. Otherwise no complaints."
+  },
+  {
+   "id": "winter-r0341",
+   "order_id": "KB-13244",
+   "product_id": "B01",
+   "channel": "website",
+   "posted_at": "2026-11-29T20:58:30+08:00",
+   "rating": 5,
+   "author": "Wei Ling",
+   "text": "The heather grey matches the product photos precisely, and the fabric quality is excellent for the price."
+  }
+ ]
+}

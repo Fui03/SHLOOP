@@ -1,0 +1,69 @@
+{
+  "pack": "winter",
+  "description": "S3: Layer Duo gets per-slot warmth choices at the single-price differences, prefilled Warm + Light.",
+  "patches": [
+    {
+      "id": "wW1",
+      "type": "add_option_group",
+      "target": "product:B03",
+      "payload": {
+        "id": "grades",
+        "label": "Choose your warmth (optional)",
+        "type": "slots",
+        "component": "tops",
+        "count": 2,
+        "required": false,
+        "slots": [
+          {
+            "slot": "top_warm",
+            "default": "warm",
+            "values": [
+              {
+                "id": "warm",
+                "label": "Warm (0 to 10°C)",
+                "surcharge": 0
+              },
+              {
+                "id": "extra",
+                "label": "Extra Warm (-5 to 0°C) +RM16",
+                "surcharge": 16.0
+              }
+            ]
+          },
+          {
+            "slot": "top_light",
+            "default": "light",
+            "values": [
+              {
+                "id": "light",
+                "label": "Light (10 to 15°C)",
+                "surcharge": 0
+              },
+              {
+                "id": "warm",
+                "label": "Warm (0 to 10°C) +RM10",
+                "surcharge": 10.0
+              },
+              {
+                "id": "extra",
+                "label": "Extra Warm (-5 to 0°C) +RM26",
+                "surcharge": 26.0
+              }
+            ]
+          }
+        ],
+        "max_total_surcharge": 42.0
+      },
+      "sourceRefs": [
+        "catalog:warmth_grades",
+        "catalog:W01.attributes.grade_prices",
+        "catalog:B03.components"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "pass",
+    "violations": [],
+    "note": "Matches rules.option_rules B03 per_slot."
+  }
+}

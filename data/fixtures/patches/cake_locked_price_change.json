@@ -1,0 +1,43 @@
+{
+  "pack": "cake",
+  "description": "Attempts to change an existing option surcharge (9-inch +RM60 to +RM50).",
+  "patches": [
+    {
+      "id": "pX1",
+      "type": "add_option_group",
+      "target": "product:P03",
+      "payload": {
+        "id": "size",
+        "label": "Size",
+        "type": "single",
+        "required": true,
+        "values": [
+          {
+            "id": "7in",
+            "label": "7 inch",
+            "surcharge": 0,
+            "default": true
+          },
+          {
+            "id": "9in",
+            "label": "9 inch",
+            "surcharge": 50.0
+          }
+        ]
+      },
+      "sourceRefs": [
+        "catalog:P03.attributes.sizes"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "fail",
+    "violations": [
+      {
+        "rule": "locked.existing_option_values",
+        "value": "size:9in"
+      }
+    ],
+    "note": null
+  }
+}

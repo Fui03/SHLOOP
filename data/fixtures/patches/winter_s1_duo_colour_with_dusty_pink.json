@@ -1,0 +1,71 @@
+{
+  "pack": "winter",
+  "description": "S1 candidate that adds Dusty Pink to the Thermal Duo (Dusty Pink exists only for the Long Thermal Top W03).",
+  "patches": [
+    {
+      "id": "wP1",
+      "type": "add_option_group",
+      "target": "product:B01",
+      "payload": {
+        "id": "colours",
+        "label": "Choose your colours (optional)",
+        "type": "slots",
+        "component": "tops",
+        "count": 2,
+        "required": false,
+        "default": [
+          "grey",
+          "grey"
+        ],
+        "values": [
+          {
+            "id": "grey",
+            "label": "Grey (heather)",
+            "surcharge": 0
+          },
+          {
+            "id": "black",
+            "label": "Black",
+            "surcharge": 0
+          },
+          {
+            "id": "beige",
+            "label": "Oat Beige",
+            "surcharge": 0
+          },
+          {
+            "id": "navy",
+            "label": "Navy",
+            "surcharge": 0
+          },
+          {
+            "id": "white",
+            "label": "White",
+            "surcharge": 0
+          },
+          {
+            "id": "dusty_pink",
+            "label": "Dusty Pink",
+            "surcharge": 0
+          }
+        ],
+        "max_total_surcharge": 0
+      },
+      "sourceRefs": [
+        "catalog:B01.components",
+        "catalog:colours"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "fail",
+    "violations": [
+      {
+        "rule": "value_not_allowed_for_slot",
+        "token": "colour:dusty_pink",
+        "product": "B01"
+      }
+    ],
+    "note": "Repair: drop dusty_pink."
+  }
+}

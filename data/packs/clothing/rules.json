@@ -1,0 +1,234 @@
+{
+  "store_id": "clothing",
+  "schema_version": 2,
+  "notes": [
+    "Merchant rules. Only the validator, the shopper simulator and the decision code read this file. The Propose step never sees it.",
+    "Same schema and token grammar as the cake pack: 'value:<id>' matches any option value with that id; 'patch:<type>' matches a patch type; 'group_type:<single|slots>' matches a new option group of that type."
+  ],
+  "locked": {
+    "base_prices": {
+      "C01": 89.0,
+      "C02": 159.0,
+      "C03": 79.0,
+      "C04": 129.0,
+      "C05": 49.0,
+      "C06": 29.0,
+      "C07": 99.0,
+      "C08": 89.0
+    },
+    "existing_option_values": "Size and colour values on v1 pages are fixed. Patches may not add, remove or reprice them. The lock is per (product, option group, value).",
+    "never_touch": [
+      "base_prices",
+      "existing_option_values",
+      "shipping_fees",
+      "checkout",
+      "payment",
+      "policy_text"
+    ]
+  },
+  "option_rules": [],
+  "default_verdicts": {
+    "allowed_value_with_listed_surcharge": "pass",
+    "allowed_value_with_other_surcharge_in_range": "needs_approval",
+    "any_surcharge_out_of_range": "fail",
+    "total_surcharge_over_max": "fail",
+    "unavailable_item": "fail",
+    "needs_approval_item": "needs_approval",
+    "new_option_group_without_option_rule": "needs_approval",
+    "value_not_in_catalog": "fail",
+    "claims_violation": "fail",
+    "locked_value_change": "fail",
+    "bundle_price_below_minimum": "fail",
+    "bundle_too_many_items": "fail",
+    "invalid_source_ref": "fail",
+    "expired_policy_cited": "fail",
+    "text_not_supported_by_cited_source": "fail"
+  },
+  "verdict_precedence": [
+    "0. Split first: values or patches that match needs_approval are taken out of the candidate, together with their own claim checks, and become one MerchantItem of kind 'approval' (split_on_approval). They do not affect the remainder.",
+    "1. Remainder, hard violations give fail: any unavailable item; any claims rule violation; any change to a locked or never_touch item (base prices, existing option values, fees, checkout, payment, policy text); bundle below the minimum price or over max_items; a product, value or flavour not in the catalog; an invalid sourceRef; citing a policy that is not valid on the run's as-of date; text not supported by its cited sources; a surcharge out of range or a total over the maximum.",
+    "2. Remainder, otherwise needs_approval: an allowed value with a surcharge other than the listed one but within range; a new option group without an option rule.",
+    "3. Otherwise pass.",
+    "A candidate whose remainder is empty, or whose applied config equals the live config, is skipped (nothing to test)."
+  ],
+  "split_on_approval": {
+    "enabled": true,
+    "rule": "If a candidate passes except for values or patches that need approval, move those into one MerchantItem of kind 'approval' and let the rest of the candidate continue to Experiment. Record the split in the trace."
+  },
+  "unavailable": [],
+  "needs_approval": [
+    {
+      "token": "patch:add_bundle",
+      "reason": "Touches price."
+    },
+    {
+      "token": "group_type:single",
+      "reason": "New selectors on product pages haven't been discussed.",
+      "products": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08"
+      ]
+    }
+  ],
+  "bundles": {
+    "requires_approval": true,
+    "eligible_products": [
+      "C01",
+      "C03",
+      "C05",
+      "C06",
+      "C08"
+    ],
+    "max_discount_pct": 10,
+    "min_price_rule": "Bundle price must be at least 90% of the sum of its items' base prices.",
+    "max_items": 3
+  },
+  "claims": {
+    "matching": "Normalise before matching: lowercase, treat hyphens and repeated spaces as single spaces, and match on word boundaries. Apply to every customer-facing field of a patch.",
+    "rules": [
+      {
+        "id": "fit_and_fabric",
+        "trigger_terms": [
+          "size",
+          "fit",
+          "fits",
+          "bust",
+          "waist",
+          "hip",
+          "length",
+          "sheer",
+          "see through",
+          "jarang",
+          "fabric",
+          "lined",
+          "saiz",
+          "muat"
+        ],
+        "must_cite_any": [
+          "catalog:size_chart",
+          "catalog:<product_id>.attributes",
+          "policy:<id> (when the text repeats that policy word for word)"
+        ],
+        "explanation": "Size, fit and fabric text must cite the size chart, the product's own attributes, or a policy it repeats word for word, and say only what they say.",
+        "banned_phrases": [
+          "true to size",
+          "fits all",
+          "fits everyone",
+          "one size fits all",
+          "not see through",
+          "100% opaque",
+          "anti wrinkle",
+          "wrinkle free",
+          "won't shrink",
+          "tak jarang langsung"
+        ]
+      },
+      {
+        "id": "general",
+        "banned_phrases": [
+          "free shipping",
+          "best quality",
+          "guaranteed",
+          "lowest price",
+          "refund guaranteed"
+        ],
+        "exception": "A banned phrase is allowed when the sentence containing it is copied word for word from a cited policy that is valid on the run date."
+      }
+    ]
+  },
+  "policy_validity": "Patches may cite only policies whose valid_from/valid_to range includes the run's as-of date (see calendar.json).",
+  "routing": {
+    "info": "store_change",
+    "option": "store_change",
+    "bundle": "store_change_with_approval",
+    "findability": "store_change",
+    "policy": "store_change_if_policy_exists_else_merchant_inbox",
+    "policy_gap": "merchant_inbox",
+    "demand_gap": "merchant_inbox",
+    "none": "no_action"
+  },
+  "autonomy": {
+    "experiment_required": "Every candidate set of patches goes through Experiment and Decide before it can go live. Autonomy only decides whether the merchant must approve first.",
+    "no_approval_needed": [
+      "update_content",
+      "add_info_block",
+      "add_faq"
+    ],
+    "needs_merchant_approval": [
+      "add_bundle",
+      "any new option group",
+      "any token in needs_approval"
+    ],
+    "never": [
+      "checkout",
+      "payment",
+      "base price changes",
+      "shipping fee changes",
+      "new or edited policies",
+      "legal claims"
+    ]
+  },
+  "decision": {
+    "primary_metric": "task_completion",
+    "prior": "Beta(1,1) on each arm's completion rate",
+    "promote": {
+      "p_better_min": 0.95,
+      "and": "no guardrail breached"
+    },
+    "reject": {
+      "p_worse_min": 0.8,
+      "or": "any guardrail breached"
+    },
+    "hold": "otherwise",
+    "guardrails": [
+      {
+        "metric": "completion_by_segment",
+        "breach_if": "P(segment completion drops by more than 0.05 absolute) >= 0.8",
+        "min_segment_sessions": 20,
+        "below_min": "report only, never breach"
+      },
+      {
+        "metric": "clarification_rate",
+        "breach_if": "P(rate rises by more than 0.02 absolute) >= 0.8"
+      },
+      {
+        "metric": "abandonment_rate",
+        "breach_if": "P(rate rises by more than 0.03 absolute) >= 0.8"
+      },
+      {
+        "metric": "order_value_per_session",
+        "definition": "Mean cart value over ALL sessions (0 for shoppers who don't buy).",
+        "breach_if": "P(mean order value per session drops by more than 2% relative to control) >= 0.8, estimated by bootstrap over persona seeds (the same seeded shoppers in every arm, so the comparison is paired)."
+      }
+    ],
+    "segment_by": [
+      "persona_segment",
+      "product_fit"
+    ],
+    "multi_candidate": "If more than one candidate passes, promote the one with the highest posterior mean completion. Mark the others 'rejected: dominated' when P(winner better than it) >= 0.8, otherwise 'hold'.",
+    "min_sessions_per_arm": 60,
+    "recommended_sessions_per_arm_for_hero_experiment": 150,
+    "sampling": "Draw one seeded sample from the union of the pages every candidate in the run changes (store-level patches include everyone), and use that same sample for control and every arm.",
+    "segments_note": "Each segment_by dimension is tested separately (not crossed). min_segment_sessions counts sessions per arm.",
+    "segment_definitions": {
+      "product_fit": "The goal product's attributes.size_rule.between_sizes: 'smaller' (relaxed or oversized: C01, C05, C07), 'bigger' (fitted or regular: C02, C03, C08) or 'none' (free size: C04, C06)."
+    }
+  },
+  "source_fidelity": {
+    "rule": "Every number (measurements, sizes, prices, days) and every fabric or sheerness statement in a patch's customer-facing text must appear in one of its cited sources (size_chart, the product's attributes, or a cited policy)."
+  },
+  "routing_values": [
+    "store_change",
+    "store_change_with_approval",
+    "store_change_if_policy_exists_else_merchant_inbox",
+    "merchant_inbox",
+    "no_action"
+  ],
+  "as_of": "The pipeline passes the run's as-of datetime explicitly. Use it for policy_validity, to hide products whose launched_on is later, and to trim chat messages and replies after it."
+}

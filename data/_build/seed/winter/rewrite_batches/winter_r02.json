@@ -1,0 +1,4087 @@
+[
+ {
+  "thread_id": "winter-t0281",
+  "fine_topic": "fit_swap",
+  "products": [
+   "B02"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0281-m01",
+    "from": "customer",
+    "author": "@pei.shan_",
+    "text": "Hello 👋 the legs warm set, the leggings can make it the no-feet kind ah? wanna wear them to sleep in the hotel, sleeping with my feet covered feels so weird"
+   },
+   {
+    "id": "winter-t0281-m02",
+    "from": "customer",
+    "author": "@pei.shan_",
+    "text": "going sapporo end nov w my parents, first time winter so honestly idk what im doing 😅 size L i think"
+   },
+   {
+    "id": "winter-t0281-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Pei Shan! Boleh je 😊 Footless is the same price as footed, no top-up. Just order the Legs Warm Set on our website and write 'footless' in the order notes, we'll pack it for you, subject to stock.\nhttps://kabus.example/products/legs-warm-set\nL is for about 160–170cm, waist around 72–82cm."
+   },
+   {
+    "id": "winter-t0281-m04",
+    "from": "customer",
+    "author": "@pei.shan_",
+    "text": "hmm was thinking whether to just take footed for outside also... nvm footless lah. done order, grey L, wrote footless in the notes. tq!"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0281-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0286",
+  "fine_topic": "payment_issue",
+  "products": [],
+  "messages": [
+   {
+    "id": "winter-t0286-m01",
+    "from": "customer",
+    "author": "rizal.h",
+    "text": "sy dah bayar guna FPX tadi utk legs warm set tp lepas tu page keluar payment failed. duit dah tolak dr akaun. email confirmation pun xde. mcm mana ni? patut bayar sekali lg ke"
+   },
+   {
+    "id": "winter-t0286-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Selamat pagi Rizal, maaf baru balas, semalam dah lepas waktu chat 🙏 Saya dah check senarai order: order KB-11057 tu memang status payment failed, maksudnya bayaran tu tak masuk ke sistem kami. Boleh hantar screenshot potongan dari bank tu?"
+   },
+   {
+    "id": "winter-t0286-m04",
+    "from": "customer",
+    "author": "rizal.h",
+    "text": "[screenshot: bank app transaction, RM83.00 to Kabus Travel Wear, status 'pending']"
+   },
+   {
+    "id": "winter-t0286-m05",
+    "from": "customer",
+    "author": "rizal.h",
+    "text": "ni dia. takut kalau bayar lg sekali kena tolak 2 kali pulak"
+   },
+   {
+    "id": "winter-t0286-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Terima kasih, dah terima. Untuk FPX yang gagal tapi duit dah ditolak, bank biasanya pulangkan sendiri dalam 1–7 hari bekerja. Kalau masih nak set tu, kena buat order baru ye. Kalau risau, boleh cuba Touch 'n Go eWallet atau DuitNow QR kali ni. Kalau lepas 7 hari bekerja duit belum masuk balik, call bank dengan screenshot ni."
+   },
+   {
+    "id": "winter-t0286-m07",
+    "from": "customer",
+    "author": "rizal.h",
+    "text": "hmm ok la sy tunggu duit masuk balik dulu baru order semula. tq"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0286-m06",
+    "why": [
+     "refund"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0290",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0290-m01",
+    "from": "customer",
+    "author": "Shirley Foo",
+    "text": "hii good evening 😊 can ask abt the thermal duo"
+   },
+   {
+    "id": "winter-t0290-m03",
+    "from": "customer",
+    "author": "Shirley Foo",
+    "text": "is it only grey? honestly i really don't like grey, makes me look so pale in photos haha"
+   },
+   {
+    "id": "winter-t0290-m04",
+    "from": "customer",
+    "author": "Shirley Foo",
+    "text": "if possible want 1 black 1 beige, size S"
+   },
+   {
+    "id": "winter-t0290-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Shirley, good morning! Sorry for the late reply, our chat closes at 7pm 🙏 The Duo page only shows grey, but boleh je, we can pack 1 black + 1 beige for you. Order the Thermal Duo (size S) and write the colours in the order notes, we'll pack accordingly, subject to stock. Same price RM89, no extra charge for colour."
+   },
+   {
+    "id": "winter-t0290-m06",
+    "from": "customer",
+    "author": "Shirley Foo",
+    "text": "oh really can? nice. beige S got stock now right?"
+   },
+   {
+    "id": "winter-t0290-m07",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Jap saya check... yes, beige S and black S both available 👍"
+   },
+   {
+    "id": "winter-t0290-m08",
+    "from": "customer",
+    "author": "Shirley Foo",
+    "text": "ok and to kota bharu how long ah"
+   },
+   {
+    "id": "winter-t0290-m09",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Shipping is RM7 for West Malaysia, usually 1–3 working days after dispatch. If paid by 2pm today, it goes out today."
+   },
+   {
+    "id": "winter-t0290-m10",
+    "from": "customer",
+    "author": "Shirley Foo",
+    "text": "ok done order, wrote 'pls 1 black 1 beige' in the notes. thank you Aiman!"
+   },
+   {
+    "id": "winter-t0290-m11",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Received 😊 Will pack it this afternoon, thanks Shirley!"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0290-m05",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "winter-t0290-m06",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0298",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0298-m01",
+    "from": "customer",
+    "author": "pei.s",
+    "text": "going busan on the 20th with my cousins and i need thermals asap"
+   },
+   {
+    "id": "winter-t0298-m02",
+    "from": "customer",
+    "author": "pei.s",
+    "text": "is the duo grey only?? i can't stand grey tbh, can both be black?"
+   },
+   {
+    "id": "winter-t0298-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi! Boleh 😊 The Duo is grey by default, but we can do 2 black for you at the same RM89. Order the Thermal Duo in your size and put 'both black' in the order notes, we'll pack it that way, subject to stock."
+   },
+   {
+    "id": "winter-t0298-m04",
+    "from": "customer",
+    "author": "pei.s",
+    "text": "ok good. L for me. black L in stock?"
+   },
+   {
+    "id": "winter-t0298-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Jap saya check... yes, black L ada 👍 If you pay by 2pm it goes out today."
+   },
+   {
+    "id": "winter-t0298-m06",
+    "from": "customer",
+    "author": "pei.s",
+    "text": "ok ordering now"
+   },
+   {
+    "id": "winter-t0298-m07",
+    "from": "customer",
+    "author": "pei.s",
+    "text": "done paid. OH NO wait i typed '1 grey 1 black' in the notes 🤦‍♀️ was thinking of that earlier lol. i want BOTH black pls"
+   },
+   {
+    "id": "winter-t0298-m08",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Haha no worries, noted here ya: 2 black, size L, I'll make sure that's what goes in the box 😊 Paid before 2pm so it goes out today."
+   },
+   {
+    "id": "winter-t0298-m09",
+    "from": "customer",
+    "author": "pei.s",
+    "text": "phew tq!! 🙏"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0298-m03",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "winter-t0298-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0302",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0302-m01",
+    "from": "customer",
+    "author": "Jenny J.",
+    "text": "Hello, any chance the thermal duo can be all black? grey really not my thing. M size"
+   },
+   {
+    "id": "winter-t0302-m02",
+    "from": "customer",
+    "author": "Jenny J.",
+    "text": "hello? flying to tokyo on the 12th, need to sort this out soon pls"
+   },
+   {
+    "id": "winter-t0302-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Jenny, so sorry for the very late reply, lots of orders to pack today 🙏 Yes can. The listing is grey only, but order the Thermal Duo in M here and type '2 black' in the order notes, we'll swap both to black when packing, subject to stock. Black M is in stock now."
+   },
+   {
+    "id": "winter-t0302-m04",
+    "from": "customer",
+    "author": "Jenny J.",
+    "text": "ok. will it reach batu pahat before the 12th?"
+   },
+   {
+    "id": "winter-t0302-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Since it's past 2pm, an order today goes out tomorrow. Johor is usually 1–3 working days after dispatch, so it should reach you well before the 12th, though courier dates aren't guaranteed. Marketplace orders go with the app's courier."
+   },
+   {
+    "id": "winter-t0302-m06",
+    "from": "customer",
+    "author": "Jenny J.",
+    "text": "ok placed the order, wrote it in the notes"
+   },
+   {
+    "id": "winter-t0302-m07",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Thanks Jenny, noted 2 black M 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0302-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0304",
+  "fine_topic": "fit_swap",
+  "products": [
+   "B02"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0304-m01",
+    "from": "customer",
+    "author": "Daniel",
+    "text": "hi"
+   },
+   {
+    "id": "winter-t0304-m02",
+    "from": "customer",
+    "author": "Daniel",
+    "text": "the legs warm set ah"
+   },
+   {
+    "id": "winter-t0304-m03",
+    "from": "customer",
+    "author": "Daniel",
+    "text": "my wife wants to sleep in it at the hotel but she hates having her feet wrapped at night, says they get sweaty but her legs still cold 😅 can make it the open-ankle kind instead? she damn scared of cold one"
+   },
+   {
+    "id": "winter-t0304-m04",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Daniel, sorry for the wait, was at the packing table 🙏 Can, we have the footless version, ends at the ankle. Same price as the footed one, so nothing to top up. Put 'footless' in the order notes when you check out and we'll swap it when packing, subject to stock. What size is she?"
+   },
+   {
+    "id": "winter-t0304-m05",
+    "from": "customer",
+    "author": "Daniel",
+    "text": "she's 150cm, normally S"
+   },
+   {
+    "id": "winter-t0304-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "S is right for 150cm 👍 Hotels in cold countries are usually heated, so footless leggings are a comfy choice for sleeping. If her feet get cold she can just pull on a pair of socks."
+   },
+   {
+    "id": "winter-t0304-m07",
+    "from": "customer",
+    "author": "Daniel",
+    "text": "ok paid. beige S, typed 'change leggings to footless ya' in the notes. thanks bro"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0304-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0307",
+  "fine_topic": "warmth_advice",
+  "products": [
+   "W01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0307-m01",
+    "from": "customer",
+    "author": "Ain Nabila J.",
+    "text": "which grade shld i buy for seoul ah. going 19 nov alone, 1st time hopefully see snow 🥺 dunno light warm or extra"
+   },
+   {
+    "id": "winter-t0307-m03",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "Hi Ain! Joanne here, apologies for getting back so late 🙏 For Seoul I'd go Extra Warm. Our guide puts Seoul at about -8 to 3°C in Dec–Jan; late Nov is usually a bit milder, but at night with the wind it really bites. Extra Warm is rated -5 to 0°C as a base layer under a jacket. It's a guide, not a promise ya, it depends on the wind and your time outside, so pair it with a proper jacket, beanie and gloves. (Ultra is sold out till mid Jan anyway.)"
+   },
+   {
+    "id": "winter-t0307-m04",
+    "from": "customer",
+    "author": "Ain Nabila J.",
+    "text": "ok extra then. extra got wool rite? my skin ok one. leggings which grade ah"
+   },
+   {
+    "id": "winter-t0307-m05",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "Yes, Extra has 20% merino; some people find it slightly itchy at first, it softens after a few washes. For leggings, most people do Warm (0 to 10°C) under jeans in Seoul; Extra leggings (RM59) if you feel the cold easily. And fingers crossed for your first snow ❄️"
+   },
+   {
+    "id": "winter-t0307-m06",
+    "from": "customer",
+    "author": "Ain Nabila J.",
+    "text": "ok i take extra top beige L n warm leggings footless beige S. done order! tq Joanne 🥰"
+   },
+   {
+    "id": "winter-t0307-m07",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "Received, thank you Ain! Will pack tomorrow 😊 Enjoy Seoul!"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0307-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0309",
+  "fine_topic": "misc",
+  "products": [],
+  "messages": [
+   {
+    "id": "winter-t0309-m01",
+    "from": "customer",
+    "author": "Zhi Hao",
+    "text": "do u guys do dropship or reseller? i run a small travel accessories page on ig n tiktok, wan to add thermals to my catalogue"
+   },
+   {
+    "id": "winter-t0309-m03",
+    "from": "customer",
+    "author": "Zhi Hao",
+    "text": "wat margin can give"
+   },
+   {
+    "id": "winter-t0309-m04",
+    "from": "customer",
+    "author": "Zhi Hao",
+    "text": "hello anyone there"
+   },
+   {
+    "id": "winter-t0309-m05",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "Hi Zhi Hao, Joanne here (owner), sorry for the late reply 🙏 Thanks for thinking of us! Honestly, we don't have a dropship or reseller programme right now, so there's no reseller price or margin I can offer."
+   },
+   {
+    "id": "winter-t0309-m06",
+    "from": "customer",
+    "author": "Zhi Hao",
+    "text": "aiya y not. dropship no risk for u wat, i do all the marketing"
+   },
+   {
+    "id": "winter-t0309-m07",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "I know, a few people have asked 😅 We're still small, stock gets tight in peak season, and I prefer to handle size advice and exchanges ourselves because thermals are quite tricky to fit. Not saying never, just not this season."
+   },
+   {
+    "id": "winter-t0309-m08",
+    "from": "customer",
+    "author": "Zhi Hao",
+    "text": "so no special price at all? even if i buy bulk"
+   },
+   {
+    "id": "winter-t0309-m09",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "The only bulk thing we have is 5% off for 20 items or more in one order, through WhatsApp, mostly for tour groups and company trips. Same for everyone, not a reseller rate."
+   },
+   {
+    "id": "winter-t0309-m10",
+    "from": "customer",
+    "author": "Zhi Hao",
+    "text": "5% cmon too little to resell la. ok nvm"
+   },
+   {
+    "id": "winter-t0309-m11",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "Understand, no worries! Feel free to check with us again next year. All the best with your page 😊 – Joanne"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0309-m07",
+    "why": [
+     "stock",
+     "refund"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0314",
+  "fine_topic": "fit_swap",
+  "products": [
+   "B02"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0314-m01",
+    "from": "customer",
+    "author": "Kah Wai",
+    "text": "Good evening. For the Legs Warm Set, can the leggings be the stirrup type instead of footed? My wife saw a travel creator wearing the stirrup ones and now she only wants those 😅 Size L for her."
+   },
+   {
+    "id": "winter-t0314-m03",
+    "from": "customer",
+    "author": "Kah Wai",
+    "text": "Also for the Thermal Duo, which size for me? 163cm, 49kg, chest about 85cm. First time going somewhere cold, Kyoto on the 11th."
+   },
+   {
+    "id": "winter-t0314-m04",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "Good evening Kah Wai, Joanne here, only saw this now, sorry 🙏 Yes can. Stirrup is the same price as footed, no extra. Order the Legs Warm Set in L and write 'stirrup' in the order notes, we'll follow your note when packing, as long as stock is there. The strap goes under the arch so they don't ride up; wear socks over the strap."
+   },
+   {
+    "id": "winter-t0314-m05",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "For you, S. 85cm chest and 49kg are right in the middle of our S. The tops are meant to hug the body, that's what keeps the warm air in, so no need to size up. For Kyoto, Warm is what our guide suggests, so the Duo is a good fit."
+   },
+   {
+    "id": "winter-t0314-m06",
+    "from": "customer",
+    "author": "Kah Wai",
+    "text": "Great, thanks. I'll get the leggings set first, the Duo maybe next payday haha"
+   },
+   {
+    "id": "winter-t0314-m07",
+    "from": "customer",
+    "author": "Kah Wai",
+    "text": "Ordered, put it in the notes."
+   },
+   {
+    "id": "winter-t0314-m08",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "Thank you! Will pack it in the morning. Enjoy Kyoto, the autumn colours should still be around 🍁 – Joanne"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0314-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0317",
+  "fine_topic": "fit_swap",
+  "products": [
+   "B02"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0317-m01",
+    "from": "customer",
+    "author": "@eric.teh",
+    "text": "seoul on the 20th with my gf. she wants the legs warm set but minus the foot part, gonna wear her ankle boots with her own socks. possible? L size. reply fast pls 🙏"
+   },
+   {
+    "id": "winter-t0317-m02",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Morning Eric, sorry ya, we only start replying at 10 🙏 Possible! Footless costs the same as the footed one, so no extra. Just get the set in size L from this link and key in 'footless' under order notes, we'll pack the footless one for her as long as stock is there.\nhttps://kabus.example/products/legs-warm-set"
+   },
+   {
+    "id": "winter-t0317-m03",
+    "from": "customer",
+    "author": "@eric.teh",
+    "text": "settled. beige L, notes say pls change to footless. cheers!"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0317-m02",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0324",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0324-m01",
+    "from": "customer",
+    "author": "Nadia Salleh",
+    "text": "Hello good afternoon I would like to ask whether the Thermal Duo can come in 1 grey n 1 beige instead of 2 grey I think beige looks nicer in photos for our Cappadocia trip w my best friends also not sure abt size I am 168cm 52kg S or M"
+   },
+   {
+    "id": "winter-t0324-m02",
+    "from": "customer",
+    "author": "Nadia Salleh",
+    "text": "Hello may I know if anyone is available"
+   },
+   {
+    "id": "winter-t0324-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hello Nadia, so sorry for the slow reply, we've been packing orders all afternoon 🙏 Yes can. The page only shows grey, but just write '1 grey 1 beige' in the order notes at checkout and we'll pack it that way, subject to stock. Still RM89, colour change no extra charge.\nSize: S. By weight you're in our S range (45–53kg), by height more like M. When you're between sizes, for a base layer we go with the smaller one so it sits snug. Our thermals are cut close to the body on purpose."
+   },
+   {
+    "id": "winter-t0324-m04",
+    "from": "customer",
+    "author": "Nadia Salleh",
+    "text": "Ok noted thank you I have placed the order size S n wrote 1 grey 1 beige in the notes"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0324-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0325",
+  "fine_topic": "warmth_advice",
+  "products": [
+   "W01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0325-m01",
+    "from": "customer",
+    "author": "Li Ying",
+    "text": "Hi admin, going Cappadocia end of this month, flight on 29th. Which thermal I should buy ah? So many grade I blur already"
+   },
+   {
+    "id": "winter-t0325-m02",
+    "from": "customer",
+    "author": "Li Ying",
+    "text": "hello? anyone there"
+   },
+   {
+    "id": "winter-t0325-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Li Ying, sorry ya slow reply, busy packing since morning 🙏 Our grades:\n- Light: 10 to 15°C\n- Warm: 0 to 10°C\n- Extra Warm: -5 to 0°C\n(Ultra Warm sold out until mid Jan)\nCappadocia in Dec–Jan is about -5 to 4°C in our guide, so Extra Warm is what we suggest, especially if you're doing the early-morning balloon. These are guides for walking around outside with a jacket on top, not guarantees, wind makes a big difference."
+   },
+   {
+    "id": "winter-t0325-m04",
+    "from": "customer",
+    "author": "Li Ying",
+    "text": "Extra Warm got wool right? I bit sensitive one leh, last time wool scarf until my neck red"
+   },
+   {
+    "id": "winter-t0325-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Ya, Extra has 20% merino. Some sensitive skin feel a bit itchy at first, usually softens after a few washes. Light and Warm have no wool at all, it's brushed polyester-spandex."
+   },
+   {
+    "id": "winter-t0325-m06",
+    "from": "customer",
+    "author": "Li Ying",
+    "text": "but Warm only until 0 right. if -5 then how. the warmest one really no stock ah"
+   },
+   {
+    "id": "winter-t0325-m07",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Ultra really sold out, restock around 15 Jan, sorry. If you go Warm, you'll need to layer more on top (fleece or sweater + a proper jacket) for the cold mornings. Extra is the one that matches -5 better. Also depends how long you're outside."
+   },
+   {
+    "id": "winter-t0325-m08",
+    "from": "customer",
+    "author": "Li Ying",
+    "text": "aiyo one side itchy one side not warm 😩 actually I'm there for my friend's graduation, mostly indoor ceremony and dinner, only 1 morning go balloon"
+   },
+   {
+    "id": "winter-t0325-m09",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "If mostly indoors, Warm might be more comfortable since Extra can feel hot inside heated halls. For that one balloon morning you'd just layer up. Either way is ok, depends which bothers you more 😊"
+   },
+   {
+    "id": "winter-t0325-m10",
+    "from": "customer",
+    "author": "Li Ying",
+    "text": "aiya still cannot decide which one, nvm lah I skip first. tq boss"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0325-m03",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "winter-t0325-m06",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "winter-t0325-m07",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0330",
+  "fine_topic": "fit_swap",
+  "products": [
+   "B02"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0330-m02",
+    "from": "customer",
+    "author": "Grace",
+    "text": "hi going istanbul 29 nov w hubby n kids, got 1 day hiking in the itinerary"
+   },
+   {
+    "id": "winter-t0330-m03",
+    "from": "customer",
+    "author": "Grace",
+    "text": "this legs set the socks can change to longer one or not, ankle one sure cold when hiking"
+   },
+   {
+    "id": "winter-t0330-m04",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Grace! Sorry ya slow sikit, tengah packing 🙏 Boleh. Crew socks (mid-calf) are RM17 a pair vs RM15 for ankle, so +RM2 a pair, RM4 for both. Knee-high also have, RM20, +RM5 a pair. Tell me which one, I'll note it in the order, subject to stock 😊"
+   },
+   {
+    "id": "winter-t0330-m05",
+    "from": "customer",
+    "author": "Grace",
+    "text": "knee one warmer right? hmm but hiking w boots knee high v hot no"
+   },
+   {
+    "id": "winter-t0330-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Crew is what most people wear with boots, sits mid-calf. Knee-high is more for skirts, dresses or tall boots."
+   },
+   {
+    "id": "winter-t0330-m07",
+    "from": "customer",
+    "author": "Grace",
+    "text": "ok crew lah. leggings XL grey. im 175 tall btw ok or not"
+   },
+   {
+    "id": "winter-t0330-m08",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "XL ok for the waist. Just to share, footed XL is for up to about 173cm, so at 175 the foot part might pull a bit at the heel. If you prefer, footless or stirrup is the same price."
+   },
+   {
+    "id": "winter-t0330-m09",
+    "from": "customer",
+    "author": "Grace",
+    "text": "nvm footed ok i like the feet warm one, my sis also footed no problem. can u key in for me, send to subang"
+   },
+   {
+    "id": "winter-t0330-m10",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Noted 👍 Legs Warm Set XL grey footed, 2 pairs black crew socks instead of ankle.\nRM69 + RM7 postage = RM76: [payment link: Kabus Travel Wear, RM76.00]\nAnd the socks top-up RM4: [payment link: Kabus Travel Wear, RM4.00]"
+   },
+   {
+    "id": "winter-t0330-m11",
+    "from": "customer",
+    "author": "Grace",
+    "text": "paid both. oh i typed knee socks in the remark box just now, ignore ya, crew one"
+   },
+   {
+    "id": "winter-t0330-m12",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Received both, tq Grace! No worries, I follow crew like we discussed 😊 Will send it out today."
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0330-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0331",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0331-m01",
+    "from": "customer",
+    "author": "@insyirahsalleh84",
+    "text": "Hello, nampak thermal duo ni dari post travel girl tu. Grey + grey je ke? Grey nampak macam uncle sikit la 😅 boleh tak 1 grey 1 beige?"
+   },
+   {
+    "id": "winter-t0331-m02",
+    "from": "customer",
+    "author": "@insyirahsalleh84",
+    "text": "Tapi beige senang kotor ke? hmm tak sure"
+   },
+   {
+    "id": "winter-t0331-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi! Maaf baru reply, msg you masuk semalam masa kami dah nak tutup 🙏 Boleh je. Page tu grey only, tapi tulis '1 grey 1 beige' dalam order notes masa checkout, kami pack ikut tu, subject to stock. Harga sama RM89.\nhttps://kabus.example/products/thermal-duo\nBeige ok je, cuma basuh dengan warna cerah, air sejuk, terbalikkan."
+   },
+   {
+    "id": "winter-t0331-m04",
+    "from": "customer",
+    "author": "@insyirahsalleh84",
+    "text": "Ok la, grey tu I pakai dalam, beige untuk gambar 😂 Seoul with my mum end of Nov. Size S ok tak? I'm 155cm 47kg"
+   },
+   {
+    "id": "winter-t0331-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "S ngam untuk you (S: 152–162cm, 45–53kg). Thermal ni memang fit rapat, so jangan size up 😊"
+   },
+   {
+    "id": "winter-t0331-m06",
+    "from": "customer",
+    "author": "@insyirahsalleh84",
+    "text": "Dah order, tulis dalam notes 1 grey 1 beige. Thanks!"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0331-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0334",
+  "fine_topic": "material_care",
+  "products": [
+   "W01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0334-m03",
+    "from": "customer",
+    "author": "Nick Martin",
+    "text": "hi"
+   },
+   {
+    "id": "winter-t0334-m04",
+    "from": "customer",
+    "author": "Nick Martin",
+    "text": "the crew top got wool or not"
+   },
+   {
+    "id": "winter-t0334-m05",
+    "from": "customer",
+    "author": "Nick Martin",
+    "text": "my skin quite sensitive, wool makes me itchy"
+   },
+   {
+    "id": "winter-t0334-m06",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "Hi Nick! Joanne here, sorry for the wait 😊 Depends on the grade:\n- Light and Warm: no wool, brushed polyester + spandex\n- Extra Warm: 20% merino wool\n(Ultra also merino, but sold out now)\nMerino blends can feel slightly itchy at first on sensitive skin, usually softens after a few washes. Where are you heading?"
+   },
+   {
+    "id": "winter-t0334-m07",
+    "from": "customer",
+    "author": "Nick Martin",
+    "text": "seoul end nov w wife n kids. extra one itchy how bad"
+   },
+   {
+    "id": "winter-t0334-m08",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "Honestly mild for most people. When I went Seoul two winters back I wore Extra, first day a bit scratchy at the collar, after 2 washes ok already. Wash before you wear, cold water, inside out. Seoul nights in our guide go down to about -8°C in Dec–Jan, that's why we suggest Extra there; end Nov usually not so cold yet. If your skin really can't take it, Warm with an extra layer on top also works. Btw our socks are wool blend too (40% merino), just so you know."
+   },
+   {
+    "id": "winter-t0334-m09",
+    "from": "customer",
+    "author": "Nick Martin",
+    "text": "ok ordered the extra XL, 3 crew socks n 2 navy beanies for the kids. tq"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0334-m06",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0337",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0337-m03",
+    "from": "customer",
+    "author": "Fiona",
+    "text": "the duo can do 1 black 1 white instead of grey grey? one for me one for my mum so we dont take wrong one haha. going turkey 28 nov so excited!!"
+   },
+   {
+    "id": "winter-t0337-m04",
+    "from": "customer",
+    "author": "Fiona",
+    "text": "both size S"
+   },
+   {
+    "id": "winter-t0337-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Morning Fiona! Sorry for the late reply, chat was closed last night 🙏 Yes can. The page only has grey, but just write '1 black 1 white' in the order notes when you check out here in the app, we'll pack accordingly, depending on stock. Still RM89 for both."
+   },
+   {
+    "id": "winter-t0337-m06",
+    "from": "customer",
+    "author": "Fiona",
+    "text": "wah ok nice. the white one see through or not ah"
+   },
+   {
+    "id": "winter-t0337-m07",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Warm is our thicker brushed fabric (220gsm), so most people find it's not see-through as a base layer. Under a thin white blouse might show a bit lah, but under normal tops ok."
+   },
+   {
+    "id": "winter-t0337-m08",
+    "from": "customer",
+    "author": "Fiona",
+    "text": "alamak my mum just told me she bought already from her friend last week 😅 so dont need 2 liao. nvm first ya sorry boss"
+   },
+   {
+    "id": "winter-t0337-m09",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "No worries! If you need just one for yourself, a single Warm top is RM49 😊 Have fun in Turkey!"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0337-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0338",
+  "fine_topic": "warmth_advice",
+  "products": [
+   "W01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0338-m01",
+    "from": "customer",
+    "author": "Azura",
+    "text": "which thermal for beijing ah going 12 nov company trip, alone w colleagues frm other branch, first time winter scared i freeze. also scared sweat in the bus n hotel heater 😓"
+   },
+   {
+    "id": "winter-t0338-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Morning Azura! Sorry, only saw this now, we start at 10 🙏\nOur grades: Light (10 to 15°C), Warm (0 to 10°C), Extra Warm (-5 to 0°C), Ultra sold out till mid Jan. Beijing in Dec–Jan is about -9 to 2°C in our guide, so for that we suggest Extra; mid Nov is usually milder.\nAbout sweating: Warm and above can feel hot in heated buses and hotels. Most travellers wear the thermal under a jacket and take the jacket off indoors. Guide only, not a guarantee, depends on wind chill and how long you stay outdoors."
+   },
+   {
+    "id": "winter-t0338-m04",
+    "from": "customer",
+    "author": "Azura",
+    "text": "company giving us long down coat. we mostly in bus n meeting room, outside maybe 1-2 hrs a day. light ok ah"
+   },
+   {
+    "id": "winter-t0338-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Light is rated 10 to 15°C, so for outdoors in Beijing it's on the thin side. Some people who run hot do go Light under a thick coat and stay comfortable indoors, but if you feel the cold easily I'd go Warm. Gloves and thicker socks help a lot too, hands and feet get cold first."
+   },
+   {
+    "id": "winter-t0338-m06",
+    "from": "customer",
+    "author": "Azura",
+    "text": "i always sweat one, ok light black S. plus gloves n 2 crew socks. order now today ship?"
+   },
+   {
+    "id": "winter-t0338-m07",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Yes, paid before 2pm goes out today 👍 Gloves S/M is for palm width under 8.5cm, L/XL above that."
+   },
+   {
+    "id": "winter-t0338-m08",
+    "from": "customer",
+    "author": "Azura",
+    "text": "ordered liao tq"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0338-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0339",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0339-m01",
+    "from": "customer",
+    "author": "@jasonfoo.my",
+    "text": "the thermal duo can 1 grey 1 black ah? black for me grey for my wife. both XL she like loose loose"
+   },
+   {
+    "id": "winter-t0339-m02",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Jason! Yes can 😊 Order here: https://kabus.example/products/thermal-duo, and write '1 grey 1 black' in the order notes, we'll pack it your way while stock lasts. Still RM89. Just note our thermals are cut snug, so XL will be roomy on her if she's smaller; a base layer works best when it touches the skin."
+   },
+   {
+    "id": "winter-t0339-m03",
+    "from": "customer",
+    "author": "@jasonfoo.my",
+    "text": "hmm ok she say loose also nvm. done ordered, wrote in the notes"
+   },
+   {
+    "id": "winter-t0339-m04",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Noted, we'll pack 1 grey 1 black 👍"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0339-m02",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0342",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0342-m01",
+    "from": "customer",
+    "author": "Shirley L.",
+    "text": "Hi, Thermal Duo ni boleh tak 1 navy 1 grey? Anak lelaki I nak navy, school colour dia. Size S."
+   },
+   {
+    "id": "winter-t0342-m02",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi! Boleh 😊 Page tu grey je, tapi tulis '1 navy 1 grey' dalam order notes masa checkout, kami pack ikut tu, subject to stock. Harga sama, RM89."
+   },
+   {
+    "id": "winter-t0342-m03",
+    "from": "customer",
+    "author": "Shirley L.",
+    "text": "Ok good. Btw for me pulak, Legs Warm Set size apa ah? I 162cm, 50kg."
+   },
+   {
+    "id": "winter-t0342-m04",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "For you M. 50kg tu border S/M, tapi tinggi 162cm dah lepas range S (148–158cm), and since leggings ni footed, kalau size kecil sangat tumit akan tertarik. M is 155–165cm, 48–58kg, ngam."
+   },
+   {
+    "id": "winter-t0342-m05",
+    "from": "customer",
+    "author": "Shirley L.",
+    "text": "Hmm ok. Actually showroom you kat Puchong kan? Maybe Saturday I bawa anak I try dulu, dia ni cerewet sikit pasal fit"
+   },
+   {
+    "id": "winter-t0342-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Boleh, showroom kami kat Bandar Puteri Puchong, Mon–Sat 11am–7pm, ada try-on room 😊 Sabtu petang parking agak susah sikit, datang awal lagi senang."
+   },
+   {
+    "id": "winter-t0342-m07",
+    "from": "customer",
+    "author": "Shirley L.",
+    "text": "Ok noted, see you Saturday maybe. Thanks!"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0342-m02",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0344",
+  "fine_topic": "order_status",
+  "products": [],
+  "messages": [
+   {
+    "id": "winter-t0344-m01",
+    "from": "customer",
+    "author": "Tharshini K.",
+    "text": "Good afternoon! My parcel when will reach ah? Ordered on Sunday, so excited for my trip haha"
+   },
+   {
+    "id": "winter-t0344-m02",
+    "from": "customer",
+    "author": "Tharshini K.",
+    "text": "got tracking no or not?"
+   },
+   {
+    "id": "winter-t0344-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Good afternoon! Jap ya I check 😊 Your order KB-10925 went out on Mon 2 Nov. Here's the tracking:\n[screenshot: courier tracking page, 'out for delivery', Kulai, today]\nShould reach you today."
+   },
+   {
+    "id": "winter-t0344-m04",
+    "from": "customer",
+    "author": "Tharshini K.",
+    "text": "yay ok ok. going hokkaido w my sis on the 18th, first time see snow!!"
+   },
+   {
+    "id": "winter-t0344-m05",
+    "from": "customer",
+    "author": "Tharshini K.",
+    "text": "eh the courier came already 😂 just received, tq!"
+   },
+   {
+    "id": "winter-t0344-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hahaha perfect timing! Enjoy Hokkaido, take lots of snow photos ya 😊 If any size issue, exchange within 7 days, unworn with tags on."
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0344-m06",
+    "why": [
+     "refund"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0349",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0349-m01",
+    "from": "customer",
+    "author": "Wei Ling",
+    "text": "hihi duo got all black version? 1 for me 1 for my bf, our old ones all grey later confuse when packing. size S"
+   },
+   {
+    "id": "winter-t0349-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Morning Wei Ling! Sorry ya, baru buka chat pagi ni 🙏 Yes can, write 'both black' in the order notes at checkout and we'll pack 2 black, subject to stock. Still RM89."
+   },
+   {
+    "id": "winter-t0349-m04",
+    "from": "customer",
+    "author": "Wei Ling",
+    "text": "ok done order. wrote in notes"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0349-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0352",
+  "fine_topic": "size_advice",
+  "products": [
+   "W05"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0352-m01",
+    "from": "customer",
+    "author": "pavithra.n",
+    "text": "Hi dear, need size for the men's long johns for my dad. he's 169cm 62kg. S or M?"
+   },
+   {
+    "id": "winter-t0352-m03",
+    "from": "customer",
+    "author": "pavithra.n",
+    "text": "also my crew top came on monday, too tight on me. can exchange to bigger?"
+   },
+   {
+    "id": "winter-t0352-m04",
+    "from": "customer",
+    "author": "pavithra.n",
+    "text": "pls reply asap, need to settle before weekend"
+   },
+   {
+    "id": "winter-t0352-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi! Morning, sorry for the late reply, chat closes at 7pm 🙏 For your dad: M. 62kg sits on the S/M border, but at 169cm he's above S's height range (160–168cm), and M is 165–173cm, 60–70kg. Long johns go mainly by waist, do you know his waist roughly? M is 74–82cm."
+   },
+   {
+    "id": "winter-t0352-m06",
+    "from": "customer",
+    "author": "pavithra.n",
+    "text": "no idea his waist lol. he's normal slim size"
+   },
+   {
+    "id": "winter-t0352-m07",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Then M should be fine for him. They're meant to fit snug, like all our thermals."
+   },
+   {
+    "id": "winter-t0352-m08",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "For your crew top: yes, exchange within 7 days of delivery, unworn, unwashed, tags on. Monday is still ok 👍 You post it back (return postage on you) and we send the new size free, once."
+   },
+   {
+    "id": "winter-t0352-m09",
+    "from": "customer",
+    "author": "pavithra.n",
+    "text": "only tried on, tags still there. it's black M want L"
+   },
+   {
+    "id": "winter-t0352-m10",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Ok, send me your order number when free, I'll check the L stock and email you the return address."
+   },
+   {
+    "id": "winter-t0352-m11",
+    "from": "customer",
+    "author": "pavithra.n",
+    "text": "ok let me find the email. dad's one i ask my mum first then only order"
+   },
+   {
+    "id": "winter-t0352-m12",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Sure, no rush 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0352-m03",
+    "why": [
+     "refund"
+    ]
+   },
+   {
+    "id": "winter-t0352-m08",
+    "why": [
+     "refund"
+    ]
+   },
+   {
+    "id": "winter-t0352-m10",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0353",
+  "fine_topic": "fit_swap",
+  "products": [
+   "B02"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0353-m03",
+    "from": "customer",
+    "author": "boon.h",
+    "text": "Good evening."
+   },
+   {
+    "id": "winter-t0353-m04",
+    "from": "customer",
+    "author": "boon.h",
+    "text": "I am looking at the Legs Warm Set for my wife. She will be wearing boots, so she would prefer footless leggings and longer socks instead of the ankle socks."
+   },
+   {
+    "id": "winter-t0353-m05",
+    "from": "customer",
+    "author": "boon.h",
+    "text": "Is that possible? We are going to Osaka and she is very worried about the cold, it is her first time."
+   },
+   {
+    "id": "winter-t0353-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Good morning! Sorry for the delay, your messages came in after our chat hours 🙏 Yes possible. Footless is the same price as footed. Crew socks (mid-calf) are RM17 a pair vs RM15 for ankle, so +RM2 a pair, RM4 in total. Just order the set and write 'footless + crew socks' in the order notes, we'll pack it that way, subject to stock. What size is she?"
+   },
+   {
+    "id": "winter-t0353-m07",
+    "from": "customer",
+    "author": "boon.h",
+    "text": "She is L, 161 cm. To be honest I am worried the notes may be missed, and this trip is important to her. Could I simply buy the footless leggings and two pairs of crew socks individually instead? We are in Melaka."
+   },
+   {
+    "id": "winter-t0353-m08",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Of course. Footless leggings L RM49 + 2 pairs crew socks RM34 = RM83, plus RM7 postage. (The set with notes would come to RM73, but either way is fine.) For Osaka our guide suggests Warm, about 2 to 11°C in Dec–Jan, so Warm leggings with a good jacket should be ok for walking around. It's a guide, not a guarantee, so if she feels the cold easily, add a layer."
+   },
+   {
+    "id": "winter-t0353-m09",
+    "from": "customer",
+    "author": "boon.h",
+    "text": "Thank you. I have placed the order for the separate items."
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0353-m06",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0354",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0354-m01",
+    "from": "customer",
+    "author": "Ummi Nadia",
+    "text": "salam"
+   },
+   {
+    "id": "winter-t0354-m03",
+    "from": "customer",
+    "author": "Ummi Nadia",
+    "text": "thermal duo blh tukar 1 jd hitam x? hitam x nampak kotor"
+   },
+   {
+    "id": "winter-t0354-m04",
+    "from": "customer",
+    "author": "Ummi Nadia",
+    "text": "size XS. pg kyoto dgn husband hujung bulan"
+   },
+   {
+    "id": "winter-t0354-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Waalaikumsalam Ummi! Maaf lambat reply, semalam dah tutup 🙏 Boleh je, tukar warna tak ada caj. Saya boleh key in terus: Thermal Duo XS, 1 grey 1 hitam, RM89 + pos RM7 (Semenanjung) = RM96. Nak saya hantar link?"
+   },
+   {
+    "id": "winter-t0354-m06",
+    "from": "customer",
+    "author": "Ummi Nadia",
+    "text": "ok blh, pos kuantan"
+   },
+   {
+    "id": "winter-t0354-m07",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "[payment link: Kabus Travel Wear, RM96.00]\nDah tulis dalam notes '1 grey 1 black', subject to stock 👍"
+   },
+   {
+    "id": "winter-t0354-m08",
+    "from": "customer",
+    "author": "Ummi Nadia",
+    "text": "dah bayar. tq"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0354-m07",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0364",
+  "fine_topic": "material_care",
+  "products": [
+   "W01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0364-m01",
+    "from": "customer",
+    "author": "Dayana",
+    "text": "hii nk tnya white thermal top tu see through x? nk pakai as top je mase concert kt london nnti 🙈"
+   },
+   {
+    "id": "winter-t0364-m02",
+    "from": "customer",
+    "author": "Dayana",
+    "text": "hello?"
+   },
+   {
+    "id": "winter-t0364-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Dayana, sorry lambat sikit, tengah packing orders 🙏 Depends on the grade ya. Light is thin jersey (150gsm), so white Light may show a bit if you wear a dark inner. Warm is thicker brushed fleece-back (220gsm), much less see-through, but white is still white lah 😅 If nak pakai as a top on its own, beige or black is safer.\nFor London our guide suggests Warm (around 2 to 9°C in Dec–Jan), under a coat."
+   },
+   {
+    "id": "winter-t0364-m04",
+    "from": "customer",
+    "author": "Dayana",
+    "text": "ooo ok then amik beige je la. XL ok kn sbb sy biasa pakai XL. nk stirrup leggings grey L jgk"
+   },
+   {
+    "id": "winter-t0364-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Boleh je. If XL is your usual size, XL ok, it's cut snug 👍 Beige XL ada stock, stirrup grey L pun ada 😊"
+   },
+   {
+    "id": "winter-t0364-m06",
+    "from": "customer",
+    "author": "Dayana",
+    "text": "ok dh order, tambah crew socks grey sekali. tq!"
+   },
+   {
+    "id": "winter-t0364-m07",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Noted, thanks Dayana! Payment came in after 2pm so it ships tomorrow (Sat). Enjoy the concert 💜"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0364-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0366",
+  "fine_topic": "size_advice",
+  "products": [
+   "W01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0366-m02",
+    "from": "customer",
+    "author": "alvin.l",
+    "text": "Hi, going Busan with my kakis end of Nov, 5D4N 😁"
+   },
+   {
+    "id": "winter-t0366-m03",
+    "from": "customer",
+    "author": "alvin.l",
+    "text": "thermal top which size ah? 168cm 83kg. abit tummy one haha"
+   },
+   {
+    "id": "winter-t0366-m04",
+    "from": "customer",
+    "author": "alvin.l",
+    "text": "hello? anyone"
+   },
+   {
+    "id": "winter-t0366-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Alvin, sorry for the wait ya, packing orders since morning 🙏 For 168cm 83kg, XL is the one. Weight matters more here, XL covers 72–84kg. Our thermals are meant to fit close, it should hug the body to keep the warmth in."
+   },
+   {
+    "id": "winter-t0366-m06",
+    "from": "customer",
+    "author": "alvin.l",
+    "text": "my height is L range leh. XL won't be too long?"
+   },
+   {
+    "id": "winter-t0366-m07",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "XL length is about 73cm vs L 71cm, only 2cm difference 😊 L would be tight at the tummy for 83kg. You're near the top of XL, so as a base layer under a jacket XL is right. Only if you want to wear it alone like a normal tee, then XXL is more relaxed."
+   },
+   {
+    "id": "winter-t0366-m08",
+    "from": "customer",
+    "author": "alvin.l",
+    "text": "ok XL. busan cold or not ah, warm one can?"
+   },
+   {
+    "id": "winter-t0366-m09",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Busan Dec–Jan usually about -1 to 9°C, our guide suggests Warm. End Nov usually a bit milder. Wear it under a jacket, and if you feel cold easily, can go Extra Warm. Just a guide ya, the wind by the sea can be quite strong."
+   },
+   {
+    "id": "winter-t0366-m10",
+    "from": "customer",
+    "author": "alvin.l",
+    "text": "ok take warm. colour beige nice or not haha my gf say beige"
+   },
+   {
+    "id": "winter-t0366-m11",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Haha follow gf lah, safer 😂 Beige XL in stock."
+   },
+   {
+    "id": "winter-t0366-m12",
+    "from": "customer",
+    "author": "alvin.l",
+    "text": "ok done order, beige XL warm 👍"
+   },
+   {
+    "id": "winter-t0366-m13",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Got it, thanks Alvin! 2pm cut-off already passed, so it goes out tomorrow. Enjoy Busan with the geng!"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0366-m11",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0369",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0369-m01",
+    "from": "customer",
+    "author": "Qistina",
+    "text": "hii duo can 1 grey 1 beige? beige nicer in pics. sz L"
+   },
+   {
+    "id": "winter-t0369-m02",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi! Boleh tukar colour, no extra charge, just type it in the order notes at checkout 😊 But sorry, beige in L just sold out today, restock about 10 Dec. Black, navy or white in L are available."
+   },
+   {
+    "id": "winter-t0369-m03",
+    "from": "customer",
+    "author": "Qistina",
+    "text": "aw ok then grey n black. will put in notes tq"
+   },
+   {
+    "id": "winter-t0369-m04",
+    "from": "customer",
+    "author": "Qistina",
+    "text": "done order 👍"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0369-m02",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0372",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0372-m02",
+    "from": "customer",
+    "author": "Daddy Alvin",
+    "text": "Good afternoon. My wife and I are going to Seoul on 6 December for our honeymoon, our first time seeing snow and we are both very excited! I would like the Thermal Duo in one grey and one black, size M, as most of my outfits are black. Also, which size of the Legs Warm Set would suit my wife? She is 154cm and 65kg."
+   },
+   {
+    "id": "winter-t0372-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Good afternoon, and congratulations on the wedding! 🎉 Yes, can do. Pop a note like 'one grey, one black' in the order notes at checkout and we'll pack accordingly, subject to stock. Price stays RM89.\nFor your wife, I'd go L for the leggings. We size by waist first; without that, 65kg sits in L (56–68kg). They're snug on purpose, so please don't size down."
+   },
+   {
+    "id": "winter-t0372-m04",
+    "from": "customer",
+    "author": "Daddy Alvin",
+    "text": "Thanks, this helps a lot. I will discuss with my wife tonight before placing the order."
+   },
+   {
+    "id": "winter-t0372-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Sure, take your time 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0372-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0377",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0377-m01",
+    "from": "customer",
+    "author": "Chin Jia Hui",
+    "text": "Hi dear, we going Busan 13 Nov with my hubby n kids, our 10th anniversary so got a small photoshoot by the beach 😍"
+   },
+   {
+    "id": "winter-t0377-m03",
+    "from": "customer",
+    "author": "Chin Jia Hui",
+    "text": "can I get a white one instead of one of the greys? need it under my white shirt for the photos, grey sure show through 😂 size L"
+   },
+   {
+    "id": "winter-t0377-m04",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "Hi Jia Hui, Joanne here, sorry ya only replying now 😊 Can lah! Just type '1 white 1 grey' in the notes box at checkout and I'll tell the packer, subject to stock. Still RM89, colour change no extra. White L is in stock now. Happy anniversary!! Busan by the sea can get windy, our guide there is about -1 to 9°C in Dec–Jan, so the Warm grade in the duo is a good pick."
+   },
+   {
+    "id": "winter-t0377-m05",
+    "from": "customer",
+    "author": "Chin Jia Hui",
+    "text": "yay tq!! the white one not too thin right? scared later see bra 🙈"
+   },
+   {
+    "id": "winter-t0377-m06",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "The Warm grade is the thicker brushed fabric (220gsm), much thicker than our Light tops, so under a shirt it should be fine 👍"
+   },
+   {
+    "id": "winter-t0377-m07",
+    "from": "customer",
+    "author": "Chin Jia Hui",
+    "text": "ok done order, wrote in notes liao ✅"
+   },
+   {
+    "id": "winter-t0377-m08",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "Got it! I'll make sure the white goes in. Goes out tomorrow, enjoy Busan 🌊 – Joanne"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0377-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0380",
+  "fine_topic": "warmth_swap",
+  "products": [
+   "B03"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0380-m01",
+    "from": "customer",
+    "author": "Aiman Rahman",
+    "text": "assalamualaikum min, sy nk g umrah + turki dgn mak hujung bln ni, ada cappadocia skali. dgr ckp pagi2 naik belon sejuk gila"
+   },
+   {
+    "id": "winter-t0380-m03",
+    "from": "customer",
+    "author": "Aiman Rahman",
+    "text": "layer duo ni blh tukar jd ultra warm x? satu ultra satu extra. size L"
+   },
+   {
+    "id": "winter-t0380-m04",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "Waalaikumsalam! Maaf lambat, Joanne di sini 🙏 Ultra Warm memang sold out sejak 10 Okt, restock lebih kurang 15 Jan 2027, so tak boleh pack 😔 Untuk Cappadocia, guide kami lebih kurang -5 to 4°C, cadang Extra Warm, especially subuh masa naik belon. Kalau nak, duo boleh jadi 2 Extra Warm, beza RM42. Order duo, tulis kat notes, nanti kami hantar payment link untuk beza tu. Pakai dengan down jacket dan tambah layer kalau cepat rasa sejuk."
+   },
+   {
+    "id": "winter-t0380-m05",
+    "from": "customer",
+    "author": "Aiman Rahman",
+    "text": "hmm mak sy cpt sejuk, sy nk ultra jgk. xpe la sy cari kat tmpt lain dulu. tq min"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0380-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0384",
+  "fine_topic": "fit_swap",
+  "products": [
+   "B02"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0384-m01",
+    "from": "customer",
+    "author": "Kenneth Foo",
+    "text": "hi going umrah + turkey w my wife, fly this sun 8 nov, last min shopping haha. legs warm set can change the socks to crew? got 1 day hiking in cappadocia, ankle socks sure cold. size M, she 151cm"
+   },
+   {
+    "id": "winter-t0384-m03",
+    "from": "customer",
+    "author": "Kenneth Foo",
+    "text": "n if order tonite can reach putrajaya before sun?"
+   },
+   {
+    "id": "winter-t0384-m04",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "Hi Kenneth, Joanne here, sorry for the late one 🙏 Socks: can, just note 'crew socks' when you check out and we'll swap them in, subject to stock. Crew is RM17 vs ankle RM15, that's RM2 more a pair, so RM4 for both, I'll send a small link for that.\nDelivery though, by courier no chance, sorry: anything paid tonight ships on Sat, then we're closed 8–9 Nov for Deepavali, so Putrajaya would usually see it around Tue 10–Thu 12 Nov. Same-day express is also closed for today. If you can make it, collecting at our Puchong showroom tomorrow between 11am and 7pm would work."
+   },
+   {
+    "id": "winter-t0384-m05",
+    "from": "customer",
+    "author": "Kenneth Foo",
+    "text": "aiya tmr full day at my in laws, cannot go puchong. ok lah this trip no chance"
+   },
+   {
+    "id": "winter-t0384-m06",
+    "from": "customer",
+    "author": "Kenneth Foo",
+    "text": "wife say still want, keep for our japan trip next yr. i jus buy the leggings n 2 crew socks separately lah, the notes thing later kena miss 😂"
+   },
+   {
+    "id": "winter-t0384-m07",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "Haha ok, separately also can: footed leggings M RM49 + 2 pairs crew socks RM34 = RM83, plus RM7 shipping. A bit more than the set but no notes needed 😊 Safe trip for the umrah!"
+   },
+   {
+    "id": "winter-t0384-m08",
+    "from": "customer",
+    "author": "Kenneth Foo",
+    "text": "ordered ✅ tq"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0384-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0385",
+  "fine_topic": "fit_swap",
+  "products": [
+   "B02"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0385-m01",
+    "from": "customer",
+    "author": "@balqis.noor_",
+    "text": "Hi admin! saw ur reel on the legs warm set 😍 the socks can change to knee high ah? i'll be in long skirt n jubah most of the trip, ankle socks sure nampak and sejuk"
+   },
+   {
+    "id": "winter-t0385-m02",
+    "from": "customer",
+    "author": "@balqis.noor_",
+    "text": "size L, 154cm. going w my besties, first time winter hehe"
+   },
+   {
+    "id": "winter-t0385-m03",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "Hi Balqis! Joanne here, sorry for the wait 😊 Yes can. Just mention knee-high socks in the order notes and we'll put in 2 pairs knee-high instead, subject to stock. Knee-high is RM20 vs ankle RM15, +RM5 a pair, so RM10 for both. They come in black or grey, we'll do black to match unless you say otherwise. Here's the link for the RM10, just pay it after you've ordered 🙏\n[payment link: Kabus Travel Wear – RM10.00]\nSet is here: kabus.example/products/legs-warm-set"
+   },
+   {
+    "id": "winter-t0385-m04",
+    "from": "customer",
+    "author": "@balqis.noor_",
+    "text": "black is good!"
+   },
+   {
+    "id": "winter-t0385-m05",
+    "from": "customer",
+    "author": "@balqis.noor_",
+    "text": "ok done order, paying the RM10 now. in the notes i wrote stirrup style if can, forgot to ask u just now 😅 the knee high one u noted already ya?"
+   },
+   {
+    "id": "winter-t0385-m06",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "Morning Balqis! Yes, knee-highs noted on my side ✅ and the RM10 came in, thanks! Stirrup is same price, but the set normally goes out footed, so tell me if you really want stirrup, otherwise we pack footed so it can go out today 😊"
+   },
+   {
+    "id": "winter-t0385-m07",
+    "from": "customer",
+    "author": "@balqis.noor_",
+    "text": "footed ok la, dun want delay ✅ tq Joanne!"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0385-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0386",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0386-m01",
+    "from": "customer",
+    "author": "Yvonne",
+    "text": "Hi admin, my son going Osaka early Dec with my sister, first time he go somewhere cold, I worried he fall sick there 😟"
+   },
+   {
+    "id": "winter-t0386-m03",
+    "from": "customer",
+    "author": "Yvonne",
+    "text": "is it possible to have one navy in the duo? navy is his school colour, he only want navy 😅 size M"
+   },
+   {
+    "id": "winter-t0386-m04",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "Hi Yvonne! Joanne here, sorry to keep you waiting 😊 Can, just note navy + grey in the order notes and we'll pack it that way if stock is there, same price. For Osaka our guide is around 2 to 11°C in Dec–Jan and Warm is the suggested grade, which is what the duo is. Under a proper jacket he should be ok walking around. If he feels the cold easily, add a beanie and gloves."
+   },
+   {
+    "id": "winter-t0386-m05",
+    "from": "customer",
+    "author": "Yvonne",
+    "text": "ok good, jacket he got already. ship to sandakan how long ah"
+   },
+   {
+    "id": "winter-t0386-m06",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "If you order tonight it goes out tomorrow, then Sabah usually 3–6 working days after that, and we don't dispatch on 8–9 Nov. Plenty of time before early Dec 👍"
+   },
+   {
+    "id": "winter-t0386-m07",
+    "from": "customer",
+    "author": "Yvonne",
+    "text": "ok ordered liao, wrote navy+grey in notes. tq"
+   },
+   {
+    "id": "winter-t0386-m08",
+    "from": "staff",
+    "author": "Joanne",
+    "text": "Thanks Yvonne! We'll pack the navy one for him 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0386-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0391",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0391-m01",
+    "from": "customer",
+    "author": "Aqilah 🌸",
+    "text": "hii can mix black n beige for the duo ah"
+   },
+   {
+    "id": "winter-t0391-m03",
+    "from": "customer",
+    "author": "Aqilah 🌸",
+    "text": "1 for me 1 for my sis so we dont mix up 😂 both XS. n ur leggings bulky under jeans x"
+   },
+   {
+    "id": "winter-t0391-m04",
+    "from": "staff",
+    "author": "Kavitha",
+    "text": "Good morning dear, sorry for the delay 🙏 The Thermal Duo is a fixed set in grey only, so we're unable to change the colours. You can buy the single Warm tops in black and beige XS at RM49 each (RM98 for both); beige XS is in stock. For the leggings, they're smooth on the outside with soft fleece inside and a high waist, made to wear under jeans. If your jeans are very skinny they may feel a little snug."
+   },
+   {
+    "id": "winter-t0391-m05",
+    "from": "customer",
+    "author": "Aqilah 🌸",
+    "text": "ok buy singles lah. ordered 2 tq kak 💕"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0391-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0400",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0400-m02",
+    "from": "customer",
+    "author": "Faiz Rashid",
+    "text": "Hi admin 👋 can the thermal duo be both black? really not a grey person 😅 size L. and flying Kyoto 14 Nov, if I order now will it reach Kepong in time?"
+   },
+   {
+    "id": "winter-t0400-m03",
+    "from": "staff",
+    "author": "Kavitha",
+    "text": "Hi Faiz! Yes, just type '2 black' in the order notes, packing will follow it if stock is there, still RM89 😊 If you pay now it goes out on Tue 10 Nov (Saturday cut-off was 12pm, and we're off Sun–Mon for Deepavali), and Kepong usually gets it Wed 11 to Fri 13 Nov. Usually ok for the 14th, but couriers can be unpredictable, so I can't promise. If you'd rather have it today, there's same-day express (RM25, pay by 3pm) or you can collect from our Puchong showroom until 7pm, free."
+   },
+   {
+    "id": "winter-t0400-m04",
+    "from": "customer",
+    "author": "Faiz Rashid",
+    "text": "standard is fine. ordered, put 2 black in notes ✅ thanks!"
+   },
+   {
+    "id": "winter-t0400-m05",
+    "from": "staff",
+    "author": "Kavitha",
+    "text": "Received, thank you Faiz! Have a great trip 🙏"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0400-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0406",
+  "fine_topic": "warmth_advice",
+  "products": [
+   "W01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0406-m02",
+    "from": "customer",
+    "author": "Hui Min ✨",
+    "text": "Hi my company sponsor trip go beijing 16 nov wif my hubby 🥳 first time winter leh which one shd buy light warm or extra ah"
+   },
+   {
+    "id": "winter-t0406-m03",
+    "from": "customer",
+    "author": "Hui Min ✨",
+    "text": "also jacket shd get the fleece or the down one ar? so many choice i blur already"
+   },
+   {
+    "id": "winter-t0406-m04",
+    "from": "staff",
+    "author": "Kavitha",
+    "text": "Hi dear, sorry for the wait and congrats on the trip! 😊 Our guide for Beijing (Dec–Jan) is about -9 to 2°C, so we'd suggest Extra Warm (-5 to 0°C) under a jacket. The guide is for Dec–Jan, so for mid-Nov kindly check the forecast closer to the date. Warm is 0 to 10°C, Light 10 to 15°C (more for indoors). Ultra Warm is sold out until about 15 Jan.\n\nJackets: the Packable Down Jacket (RM289) is rated -5 to 0°C layered over a Warm thermal top, wind-resistant and water-repellent (not waterproof), and packs into its own pouch, 420 g. The Fleece Jacket (RM129) is more of a mid layer, 0 to 10°C over a thermal, and not water-resistant. For Beijing nights the down jacket is the warmer outer layer."
+   },
+   {
+    "id": "winter-t0406-m05",
+    "from": "customer",
+    "author": "Hui Min ✨",
+    "text": "wah ok tq. i check weather app the week we go say 0 to 8 only. my hubby very hot body one, always complain aircon not cold enough 😂 him warm can ar? XL"
+   },
+   {
+    "id": "winter-t0406-m06",
+    "from": "staff",
+    "author": "Kavitha",
+    "text": "If the forecast is around 0 to 8°C, Warm should be ok for walking around with a jacket, especially for someone who runs warm. It still depends on how windy it is and how long you're out in it. For yourself, if you feel the cold easily, Extra Warm is the safer pick. Warm XL is available in black, grey, navy and white.\nJust to note, orders after 12pm today go out on Tue 10 Nov (we're closed Sun–Mon for Deepavali), and Penang usually takes 1–3 working days after that."
+   },
+   {
+    "id": "winter-t0406-m07",
+    "from": "customer",
+    "author": "Hui Min ✨",
+    "text": "ok ordered 1 warm grey XL for him first. mine n jacket i think abit more 😅 happy deepavali in advance ya"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0406-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0408",
+  "fine_topic": "material_care",
+  "products": [
+   "W01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0408-m01",
+    "from": "customer",
+    "author": "Suresh Pillai",
+    "text": "Hi dear, good evening. May I know what fabric the Thermal Crew Top is made of? Is any of it cotton?"
+   },
+   {
+    "id": "winter-t0408-m03",
+    "from": "customer",
+    "author": "Suresh Pillai",
+    "text": "I will be in Osaka from 17 November with my colleagues. I generally prefer wool to synthetic fabrics."
+   },
+   {
+    "id": "winter-t0408-m04",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Mr Suresh, so sorry for the slow reply, we were closed Sunday and Monday for Deepavali 🙏 None of the grades are cotton. By grade:\n- Light: thin brushed jersey, 92% polyester 8% spandex, 150 gsm\n- Warm: brushed fleece-back jersey, 88% polyester 12% spandex, 220 gsm\n- Extra Warm: double-brushed jersey with merino, 70% polyester 20% merino wool 10% spandex, 280 gsm\nSo if you prefer wool, Extra Warm is the one with merino. Ultra Warm also has merino but it's sold out until about 15 Jan."
+   },
+   {
+    "id": "winter-t0408-m05",
+    "from": "customer",
+    "author": "Suresh Pillai",
+    "text": "Understood, thank you. Does the merino itch? And how should I wash it? I may have to wash it in the hotel sink."
+   },
+   {
+    "id": "winter-t0408-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Merino blends can feel slightly itchy at first on sensitive skin, and it usually softens after a few washes. Washing: cold water, inside out, with similar colours. No tumble dryer, no ironing, no dry-cleaning. A hotel sink wash and hang dry is fine."
+   },
+   {
+    "id": "winter-t0408-m07",
+    "from": "customer",
+    "author": "Suresh Pillai",
+    "text": "Noted. Would Extra Warm be too warm for Osaka? I do feel the cold more than most people."
+   },
+   {
+    "id": "winter-t0408-m08",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Our guide for Osaka (Dec–Jan) is about 2 to 11°C, so Warm is the usual suggestion. But if you feel the cold easily, going one grade up is reasonable. Just note Extra Warm can feel hot in heated trains, malls and hotels, so most people take the jacket off indoors."
+   },
+   {
+    "id": "winter-t0408-m09",
+    "from": "customer",
+    "author": "Suresh Pillai",
+    "text": "Understood. I will take the Extra Warm in black, size L, and place the order through the app now."
+   },
+   {
+    "id": "winter-t0408-m10",
+    "from": "customer",
+    "author": "Suresh Pillai",
+    "text": "Done, ordered. Thank you for the detailed answers."
+   },
+   {
+    "id": "winter-t0408-m11",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Noted, thank you Mr Suresh! It'll go out this afternoon. Enjoy Osaka 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0408-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0412",
+  "fine_topic": "size_advice",
+  "products": [
+   "W01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0412-m01",
+    "from": "customer",
+    "author": "@sofea_hassan",
+    "text": "Assalamualaikum, nak tanya size Thermal Crew Top 😊"
+   },
+   {
+    "id": "winter-t0412-m02",
+    "from": "customer",
+    "author": "@sofea_hassan",
+    "text": "Saya 152cm, 58kg. Rendah tapi berisi sikit hehe 🙈"
+   },
+   {
+    "id": "winter-t0412-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Waalaikumsalam Sofea 😊 Maaf lambat, chat kami tutup masa cuti Deepavali. Untuk 58kg, size M (53–62kg). Tinggi 152cm tu lebih kepada S, tapi untuk top kami ikut berat & dada dulu, sebab tu yang tentukan fit kat badan. Thermal kami memang snug on purpose, base layer kena rapat baru dia simpan haba."
+   },
+   {
+    "id": "winter-t0412-m04",
+    "from": "customer",
+    "author": "@sofea_hassan",
+    "text": "Oh M ye. Tak panjang sangat ke untuk saya? Takut labuh sangat"
+   },
+   {
+    "id": "winter-t0412-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "M panjang dia 68cm, S 65cm, beza 3cm je. Hem jatuh kat pinggul, boleh tuck in dalam seluar."
+   },
+   {
+    "id": "winter-t0412-m06",
+    "from": "customer",
+    "author": "@sofea_hassan",
+    "text": "Ok noted. Nak pakai bawah blouse ofis pun boleh kan? Tak nampak sangat bentuk badan?"
+   },
+   {
+    "id": "winter-t0412-m07",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Boleh, ramai pakai bawah blouse atau baju kurung. Kalau blouse nipis warna cerah, putih kurang ketara. Beige pulak size M habis stok buat masa ni."
+   },
+   {
+    "id": "winter-t0412-m08",
+    "from": "customer",
+    "author": "@sofea_hassan",
+    "text": "Okay, blouse sy kebanyakan gelap, so M Warm hitam satu. Nanti saya order kat website ya"
+   },
+   {
+    "id": "winter-t0412-m09",
+    "from": "customer",
+    "author": "@sofea_hassan",
+    "text": "Dah order 😊 Terima kasih banyak atas bantuan"
+   },
+   {
+    "id": "winter-t0412-m10",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Sama-sama Sofea! Order dah masuk, kami pos hari ni 🙏"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0412-m07",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0418",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0418-m01",
+    "from": "customer",
+    "author": "hannah.g",
+    "text": "Good evening. Pls advise if the Thermal Duo can be blk + blk instd of grey, I alrdy hv a grey one frm last yr. Size XS. Also I fly to London on Thu 12 Nov, if I order now wl it arrive b4 that? Thk u"
+   },
+   {
+    "id": "winter-t0418-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Good morning, apologies for the late reply, we were closed on 8–9 Nov for Deepavali. Yes, black + black is possible: kindly write it in the order notes and we'll follow your note when packing, as long as stock is there (XS black is available now). Same RM89.\nFor delivery: orders paid by 2pm today go out today. Sepang is normally 1–3 working days, so it would most likely arrive between Wed 11 and Fri 13 Nov. With the flight on Thursday it is cutting it close, and we can't promise the courier's timing."
+   },
+   {
+    "id": "winter-t0418-m04",
+    "from": "customer",
+    "author": "hannah.g",
+    "text": "Noted, wl take the chance. Ordered, wrote blk + blk in notes."
+   },
+   {
+    "id": "winter-t0418-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Received, thank you! 2 black XS, going out this afternoon. Have a lovely trip 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0418-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0419",
+  "fine_topic": "fit_swap",
+  "products": [
+   "B02"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0419-m01",
+    "from": "customer",
+    "author": "liyana.r",
+    "text": "Hi admin! 👋 the legs warm set can get footless one ah? I'll be wearing ankle boots w my own socks 😊"
+   },
+   {
+    "id": "winter-t0419-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Liyana! Sorry ya, only saw this now 🙏 Boleh: just write 'footless' in the order notes and we'll pack it, subject to stock. Same price, RM69, footless costs the same as footed. Socks are still the 2 pairs of black ankle socks."
+   },
+   {
+    "id": "winter-t0419-m04",
+    "from": "customer",
+    "author": "liyana.r",
+    "text": "yay ok! I'm 160cm, usually L for bottoms. L footless ok? and beige got? going Beijing w my in-laws, wanna look nice in the autumn photos 🍂📸"
+   },
+   {
+    "id": "winter-t0419-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "L should be right if your waist is about 72–82cm, and at 160cm you're within the L height range. Beige L ada stock now 👍"
+   },
+   {
+    "id": "winter-t0419-m06",
+    "from": "customer",
+    "author": "liyana.r",
+    "text": "nice!! let me ask my MIL if she want one also then we order together, will come back 🥰"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0419-m03",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "winter-t0419-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0421",
+  "fine_topic": "fit_swap",
+  "products": [
+   "B02"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0421-m01",
+    "from": "customer",
+    "author": "Priya Rajendran",
+    "text": "Hello boss!! 🥳"
+   },
+   {
+    "id": "winter-t0421-m03",
+    "from": "customer",
+    "author": "Priya Rajendran",
+    "text": "going Seoul w hubby, 2 kids n my parents. their first time overseas so everyone super excited"
+   },
+   {
+    "id": "winter-t0421-m04",
+    "from": "customer",
+    "author": "Priya Rajendran",
+    "text": "the legs warm set can change to footless ah? i'm only 152cm, scared the feet part pull at my heel. size L"
+   },
+   {
+    "id": "winter-t0421-m05",
+    "from": "customer",
+    "author": "Priya Rajendran",
+    "text": "oh n the down jacket, 152cm 56kg which size? 🙏"
+   },
+   {
+    "id": "winter-t0421-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Priya! Happy Deepavali 🪔 Sorry for the delayed reply, we were closed for it. Footless can: just type 'footless' in your order notes, we follow it when packing if stock allows, same RM69. Actually the heel pulling usually happens when someone is taller than the size range. L is for 160–170cm, so at 152cm the footed one usually won't pull, more likely a bit of extra length at the foot. Either way footless is fine.\nDown jacket: M for you (53–62kg). The cut is regular, enough space for a thermal inside; size up only if you plan to wear a fleece under it."
+   },
+   {
+    "id": "winter-t0421-m07",
+    "from": "customer",
+    "author": "Priya Rajendran",
+    "text": "ohh so i order the set n jacket together, then type footless in the notes?"
+   },
+   {
+    "id": "winter-t0421-m08",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Yes, both in one cart, and type 'footless' in the order notes before you pay. We pack from the notes."
+   },
+   {
+    "id": "winter-t0421-m09",
+    "from": "customer",
+    "author": "Priya Rajendran",
+    "text": "aiyo i always forget the notes part 😅 last time another online shop ignored my notes, had to post back, so leceh. think i go mall tonight n try on myself lah. thanks boss"
+   },
+   {
+    "id": "winter-t0421-m10",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "No worries Priya, hope you find what you need! Have a great trip with the family 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0421-m06",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "winter-t0421-m09",
+    "why": [
+     "refund"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0427",
+  "fine_topic": "size_advice",
+  "products": [
+   "W14"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0427-m03",
+    "from": "customer",
+    "author": "Desmond",
+    "text": "Hi, which size should I get for this jacket? I'm 180cm but really skinny, 51kg 😅"
+   },
+   {
+    "id": "winter-t0427-m04",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hey Desmond, sorry for the wait! Will you wear just a thermal under it, or a fleece too?"
+   },
+   {
+    "id": "winter-t0427-m05",
+    "from": "customer",
+    "author": "Desmond",
+    "text": "just a thermal, maybe a tee. no fleece"
+   },
+   {
+    "id": "winter-t0427-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Then S. At 51kg you're in S (45–53kg). Do you know your chest roughly? Just to double check."
+   },
+   {
+    "id": "winter-t0427-m07",
+    "from": "customer",
+    "author": "Desmond",
+    "text": "around 86cm. but S for 180cm? won't it be short"
+   },
+   {
+    "id": "winter-t0427-m08",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "86cm is right in S (84–90cm). For the jacket we go by chest and weight first; at your frame M would hang loose and let cold air in. It's a regular fit with room for a thermal. If you were adding a fleece underneath I'd say size up, but for thermal + tee, S."
+   },
+   {
+    "id": "winter-t0427-m09",
+    "from": "customer",
+    "author": "Desmond",
+    "text": "ok fair. all colours available in S?"
+   },
+   {
+    "id": "winter-t0427-m10",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Yes, black, navy and olive are all in stock in S right now."
+   },
+   {
+    "id": "winter-t0427-m11",
+    "from": "customer",
+    "author": "Desmond",
+    "text": "ordered S black in the app 👍"
+   },
+   {
+    "id": "winter-t0427-m12",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Received, thanks Desmond! It'll go out today 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0427-m10",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0435",
+  "fine_topic": "warmth_swap",
+  "products": [
+   "B03"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0435-m01",
+    "from": "customer",
+    "author": "Jun Hao",
+    "text": "layer duo can upgrade to ultra warm or not ah 😂 goin cappadocia end nov, sunrise balloon sure v cold one"
+   },
+   {
+    "id": "winter-t0435-m03",
+    "from": "customer",
+    "author": "Jun Hao",
+    "text": "warm one change to ultra, light one change to extra. size M"
+   },
+   {
+    "id": "winter-t0435-m04",
+    "from": "customer",
+    "author": "Jun Hao",
+    "text": "oh ya my wife leggings what size ah, at the big japanese chain she always take XL"
+   },
+   {
+    "id": "winter-t0435-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Jun Hao! Sorry late reply, Deepavali off days 😅 Bad news first: Ultra Warm is sold out since 10 Oct, restock only around 15 Jan 2027, so we can't pack it. For Cappadocia our guide is about -5 to 4°C (Dec–Jan) and the suggestion is Extra Warm, plus a down jacket for the early balloon mornings. We can do both tops in Extra Warm: order the Layer Duo M, write 'both Extra Warm' in the notes, and we send a payment link for RM42 (Warm→Extra RM16 + Light→Extra RM26)."
+   },
+   {
+    "id": "winter-t0435-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "For your wife, roughly what's her height and weight? Leggings go by waist, then height."
+   },
+   {
+    "id": "winter-t0435-m07",
+    "from": "customer",
+    "author": "Jun Hao",
+    "text": "163 73kg"
+   },
+   {
+    "id": "winter-t0435-m08",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Then XL for her 👍 (66–80kg, 163–173cm, waist 80–92cm). At 163 the footed ones are fine."
+   },
+   {
+    "id": "winter-t0435-m09",
+    "from": "customer",
+    "author": "Jun Hao",
+    "text": "hmm but extra only until -5 rite. balloon morning i read can go -10 🥶 aiya i really want the ultra one leh"
+   },
+   {
+    "id": "winter-t0435-m10",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Yes, Extra Warm is rated -5 to 0°C. For colder mornings people usually layer: Extra Warm + fleece or down jacket + neck warmer and gloves. It's a guide though, I can't tell you what will be enough on the day."
+   },
+   {
+    "id": "winter-t0435-m11",
+    "from": "customer",
+    "author": "Jun Hao",
+    "text": "nvm la i go find ultra somewhere else, tq bro 🙏"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0435-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0442",
+  "fine_topic": "warmth_swap",
+  "products": [
+   "B03"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0442-m01",
+    "from": "customer",
+    "author": "Kimberly Gimbang",
+    "text": "hihi good evening, i would like to enquire abt the layer duo. my husband n i r flying to beijing on 16 nov, our first time seeing snow so v excited but also abit worried abt the cold"
+   },
+   {
+    "id": "winter-t0442-m03",
+    "from": "customer",
+    "author": "Kimberly Gimbang",
+    "text": "wld it be possible to upgrade the warm top to ultra warm n the light top to extra warm. i read beijing can go v cold at night. kindly advise the additional charges thank u"
+   },
+   {
+    "id": "winter-t0442-m04",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Kimberly, good morning! Apologies for the slow reply, we were closed for the Deepavali break 🙏 Ultra Warm is sold out right now, restock only around 15 Jan, so we can't pack it for your 16 Nov trip 😔"
+   },
+   {
+    "id": "winter-t0442-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Beijing in our winter guide is roughly -9 to 2°C, so Extra Warm under a down jacket is what we'd point you to, plus extra layers on windy nights. We can do the Layer Duo as Extra + Extra: just place the Layer Duo order with a note saying Extra + Extra, then we'll send you a separate payment link for the difference. Warm→Extra is +RM16, Light→Extra +RM26, so RM42 total. The grades are a guide only ya, depends on the weather that day and how long you're out."
+   },
+   {
+    "id": "winter-t0442-m06",
+    "from": "customer",
+    "author": "Kimberly Gimbang",
+    "text": "noted with thanks. also after beijing we will continue to tokyo for abt a week b4 flying home, which grade wld u recommend for tokyo in late nov"
+   },
+   {
+    "id": "winter-t0442-m07",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Tokyo is a lot milder, roughly 1 to 11°C in our guide, so Warm under a jacket is usually the pick for walking around. Light is handy for indoors or the heated trains."
+   },
+   {
+    "id": "winter-t0442-m08",
+    "from": "customer",
+    "author": "Kimberly Gimbang",
+    "text": "i see, thank u for the detailed explanation. for beijing we really had our hearts set on the ultra warm since we will be outdoors most of the day, so we will look around elsewhere first. thank u for ur help"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0442-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0443",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0443-m01",
+    "from": "customer",
+    "author": "@ben_laux",
+    "text": "the thermal duo can change colour or not ah? want 1 black 1 white, last yr already bought a grey one liao. XL"
+   },
+   {
+    "id": "winter-t0443-m02",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Ben, sorry ya late reply, we just reopened after Deepavali 🙏 Can 😊 Order the Duo in XL and write the colours in the order notes, we'll pack accordingly, depending on stock. Price still RM89, colour change no extra."
+   },
+   {
+    "id": "winter-t0443-m03",
+    "from": "customer",
+    "author": "@ben_laux",
+    "text": "hmm or 1 grey 1 white nicer ah.. company trip to cappadocia 1 dec, dunno which one lah aiya"
+   },
+   {
+    "id": "winter-t0443-m04",
+    "from": "customer",
+    "author": "@ben_laux",
+    "text": "ok ordered, wrote in the notes liao. tq"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0443-m02",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0445",
+  "fine_topic": "fit_swap",
+  "products": [
+   "B02"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0445-m03",
+    "from": "customer",
+    "author": "Mummy Siti",
+    "text": "osaka this wed 11 nov for my friend's grad then tokyo with my besties 4 dec 🙂 can swap the ankle socks in this set to crew? ankle ones keep sliding down inside my boots. leggings xl black, n stirrup type if got"
+   },
+   {
+    "id": "winter-t0445-m04",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Siti! Sorry lambat, we were on Deepavali break until yesterday 🙏 Both can 😊 Stirrup is the same price as footed. Crew socks are RM17 vs ankle RM15, so +RM2 a pair, RM4 for both. Just put it in the order notes and we pack it, subject to stock, then we send you a payment link for the RM4."
+   },
+   {
+    "id": "winter-t0445-m05",
+    "from": "customer",
+    "author": "Mummy Siti",
+    "text": "ok done order, wrote stirrup in the notes, the crew socks i settle w the link. eh but i fly osaka wed, will it reach b4 that ah 😬"
+   },
+   {
+    "id": "winter-t0445-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Since it's paid before the 2pm cut-off, it goes out today 👍 Bentong usually 1–3 working days, so Wed to Fri, most likely won't make it before your Wed flight, sorry 😔 Should be fine for Tokyo in Dec. RM4 link coming in a min ya."
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0445-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0451",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0451-m01",
+    "from": "customer",
+    "author": "@calvin.lau95",
+    "text": "Hi sis, the thermal duo only got grey ah?"
+   },
+   {
+    "id": "winter-t0451-m02",
+    "from": "customer",
+    "author": "@calvin.lau95",
+    "text": "want 1 grey 1 beige, beige look nicer in photo. going seoul with my brother 18 nov for the autumn leaves, sure snap a lot of pic one"
+   },
+   {
+    "id": "winter-t0451-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Calvin, sorry for the wait, shop closed for Deepavali and we're just catching up on messages 🙏 Page only shows grey, but can do 1 grey 1 beige 😊 Just write it in the order notes when you checkout and we pack follow, subject to stock. What size you need?"
+   },
+   {
+    "id": "winter-t0451-m04",
+    "from": "customer",
+    "author": "@calvin.lau95",
+    "text": "XXL. beige got stock? heard beige sold out"
+   },
+   {
+    "id": "winter-t0451-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Beige sold out only in M and L, XXL still have 👍"
+   },
+   {
+    "id": "winter-t0451-m06",
+    "from": "customer",
+    "author": "@calvin.lau95",
+    "text": "price same 89 ah? no extra?"
+   },
+   {
+    "id": "winter-t0451-m07",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Same RM89, colour change no extra charge 😊 Two singles separately is RM98, so the Duo still cheaper."
+   },
+   {
+    "id": "winter-t0451-m08",
+    "from": "customer",
+    "author": "@calvin.lau95",
+    "text": "ok can. the beige one kotor easy or not, scared later photo look dirty lol"
+   },
+   {
+    "id": "winter-t0451-m09",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Lighter colour does show marks a bit more lah haha. Wash cold water, inside out, no tumble dry, it'll stay nice longer 😊"
+   },
+   {
+    "id": "winter-t0451-m10",
+    "from": "customer",
+    "author": "@calvin.lau95",
+    "text": "ok done order liao, wrote 1 grey 1 beige in the notes"
+   },
+   {
+    "id": "winter-t0451-m11",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Noted Calvin, will pack 1 grey 1 beige XXL for you 👍 Enjoy Seoul!"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0451-m03",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "winter-t0451-m04",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "winter-t0451-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0453",
+  "fine_topic": "fit_swap",
+  "products": [
+   "B02"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0453-m01",
+    "from": "customer",
+    "author": "Liyana Razak",
+    "text": "Hi, Legs Warm Set ni leggings dia ada kaki kan? Sy prefer footless, sebab yg footed buat kaki berpeluh bila masuk mall or train yg heater kuat."
+   },
+   {
+    "id": "winter-t0453-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Liyana, sorry lambat reply ya, baru buka balik lepas cuti Deepavali 🙏 Boleh je tukar footless. Tulis 'footless' dalam order notes masa checkout, nanti kami pack ikut notes, subject to stock ya. Harga sama, no extra charge."
+   },
+   {
+    "id": "winter-t0453-m04",
+    "from": "customer",
+    "author": "Liyana Razak",
+    "text": "Oh ok senang. Size XL ok kan, sy 157cm."
+   },
+   {
+    "id": "winter-t0453-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Footless habis kat ankle, so takde masalah tarik kat tumit macam footed, paling-paling berkedut sikit kat buku lali 😊 Leggings kami ikut waist dulu: XL utk waist 80–92cm. Kalau waist dalam range tu, XL ok."
+   },
+   {
+    "id": "winter-t0453-m06",
+    "from": "customer",
+    "author": "Liyana Razak",
+    "text": "Waist ngam. Dah order, dah tulis footless dlm notes 👍"
+   },
+   {
+    "id": "winter-t0453-m07",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Noted Liyana, nanti kami pack footless 👍"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0453-m03",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "winter-t0453-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0455",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0455-m01",
+    "from": "customer",
+    "author": "Tay Yong Sheng",
+    "text": "boss the duo got black version or not? want 2 black, 1 for me 1 for my gf. our whole travel gang buying the grey one from u, later hotel laundry sure mix up"
+   },
+   {
+    "id": "winter-t0455-m03",
+    "from": "customer",
+    "author": "Tay Yong Sheng",
+    "text": "also wat size for me 162cm 46kg. kyoto 18 nov btw"
+   },
+   {
+    "id": "winter-t0455-m04",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Yong Sheng, thanks for waiting, we were away for Deepavali 🙏 Can do 2 black 😊 Just order the Thermal Duo and leave a note saying '2 black', we'll pack it your way while stock lasts. Price still RM89.\nFor 162cm 46kg, S 😊 You're within S for height (152–162cm) and weight (45–53kg). Snug fit on purpose, base layer should touch the skin."
+   },
+   {
+    "id": "winter-t0455-m05",
+    "from": "customer",
+    "author": "Tay Yong Sheng",
+    "text": "ok tq. but my gf smaller, maybe XS. duo both must same size ah"
+   },
+   {
+    "id": "winter-t0455-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Yes, the Duo size is for both tops. If you two different size, can take 2 singles Warm instead, RM49 each (RM98 for two)."
+   },
+   {
+    "id": "winter-t0455-m07",
+    "from": "customer",
+    "author": "Tay Yong Sheng",
+    "text": "hmm ok i check her size 1st then decide"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0455-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0458",
+  "fine_topic": "fit_swap",
+  "products": [
+   "B02"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0458-m01",
+    "from": "customer",
+    "author": "Priya Menon",
+    "text": "hii, this set the leggings can change to footless n the socks to crew? going osaka w hubby to hunt christmas markets, will wear boots whole day so footed + ankle socks not so ngam"
+   },
+   {
+    "id": "winter-t0458-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Priya, hope you had a good Deepavali break! Sorry for the slow reply, we were closed Sun–Mon 🙏 Can 😊 Footless is the same price, crew socks RM17 vs ankle RM15 so +RM2 a pair, RM4 total. Just order the set, write 'footless + crew socks' in the order notes, we'll pack based on the note if the stock is there, then we send a link for the RM4."
+   },
+   {
+    "id": "winter-t0458-m04",
+    "from": "customer",
+    "author": "Priya Menon",
+    "text": "hmm order then pay another link ah.. bit leceh leh. n if ur packer miss the notes how. i rather add to cart one by one lah, sure correct"
+   },
+   {
+    "id": "winter-t0458-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Also can 😊 Footless leggings Warm RM49 + 2 pairs crew socks RM17 each = RM83. A bit more than the set + top-up (RM73), but up to you ya."
+   },
+   {
+    "id": "winter-t0458-m06",
+    "from": "customer",
+    "author": "Priya Menon",
+    "text": "ok nvm i just buy separate, can pick beige socks also. size M ok ah for leggings, i 162cm"
+   },
+   {
+    "id": "winter-t0458-m07",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "M ok 😊 M is for 155–165cm, and footless no heel issue anyway. Just check waist 66–74cm."
+   },
+   {
+    "id": "winter-t0458-m08",
+    "from": "customer",
+    "author": "Priya Menon",
+    "text": "waist ok. ordered liao 👍"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0458-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0460",
+  "fine_topic": "fit_swap",
+  "products": [
+   "B02"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0460-m01",
+    "from": "customer",
+    "author": "Ng Kah Wai",
+    "text": "Taking my wife to Korea end of the month, her first winter, she's so excited!! Can the leggings in this set be footless or not ah? She'll wear ankle boots with her own socks one"
+   },
+   {
+    "id": "winter-t0460-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Kah Wai! Sorry for the late one, shop was closed for the holiday 🙏 Can, just put 'footless' as a note when you check out and we'll pack that instead, same RM69, as long as stock is there. The set comes with 2 pairs black ankle socks; if she doesn't need socks, the footless leggings alone are RM49."
+   },
+   {
+    "id": "winter-t0460-m04",
+    "from": "customer",
+    "author": "Ng Kah Wai",
+    "text": "Ah ok lah, then I just take the footless single, XL black. Wife just told me her socks all thin cotton haha, and she wants beige not black, so I added 2 pairs beige ankle socks separately. Ordered!"
+   },
+   {
+    "id": "winter-t0460-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Got it Kah Wai, going out this afternoon 👍 Have fun in Korea!"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0460-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0467",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0467-m01",
+    "from": "customer",
+    "author": "@adrian_martinx",
+    "text": "hii! my first time going somewhere cold, tokyo end nov for my friend's graduation 🎓"
+   },
+   {
+    "id": "winter-t0467-m02",
+    "from": "customer",
+    "author": "@adrian_martinx",
+    "text": "saw the thermal duo, any chance 1 grey 1 black? most of my outfits are black so a black one would be nice"
+   },
+   {
+    "id": "winter-t0467-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Adrian! Sorry for the slow reply, Deepavali holiday yesterday 🙏 Can 😊 Order the Duo and write '1 grey 1 black' in the order notes, we'll make sure it's packed that way, stock permitting. Same price RM89. What size are you?"
+   },
+   {
+    "id": "winter-t0467-m04",
+    "from": "customer",
+    "author": "@adrian_martinx",
+    "text": "XL usually. nice nice"
+   },
+   {
+    "id": "winter-t0467-m05",
+    "from": "customer",
+    "author": "@adrian_martinx",
+    "text": "eh wait my housemate just said he has 2 thermal tops he never used, he'll pass them to me lol. let me try them first, if dont fit i come back"
+   },
+   {
+    "id": "winter-t0467-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Haha ok no problem Adrian, just message us anytime 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0467-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0475",
+  "fine_topic": "fit_swap",
+  "products": [
+   "B02"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0475-m01",
+    "from": "customer",
+    "author": "Ain Nabila",
+    "text": "hi sis this set can get the leggings tak bertapak one? the footed one i wore last time v sweaty in the mall n hotel. going istanbul w my mum 15/11, still scared of the cold also 😣"
+   },
+   {
+    "id": "winter-t0475-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Ain, sorry for the late reply ya 🙏 Can, just type 'footless' in the order notes and we'll swap it when packing, stock permitting. Same price, no extra 😊 It's still the same Warm fleece, just ends at the ankle, so pair with warm socks. Istanbul in our guide is about 3 to 9°C, and Warm is what we usually suggest there, with a jacket on top and more layers if it's windy."
+   },
+   {
+    "id": "winter-t0475-m04",
+    "from": "customer",
+    "author": "Ain Nabila",
+    "text": "ok tq sis, ordered L beige, wrote in notes"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0475-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0478",
+  "fine_topic": "payment_issue",
+  "products": [],
+  "messages": [
+   {
+    "id": "winter-t0478-m01",
+    "from": "customer",
+    "author": "Melissa Foo",
+    "text": "hii why i kena charge twice ah? i only order once, the legs warm set + hand warmers, now my bank show 2x rm135 😤"
+   },
+   {
+    "id": "winter-t0478-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Melissa, sorry for the slow reply, just back from the long weekend 🙏 Checked our order list: there are 2 identical orders from your account on Sun, a few minutes apart. I'll cancel the second one and refund it through the app. The first one, KB-11701, goes out today 👍"
+   },
+   {
+    "id": "winter-t0478-m04",
+    "from": "customer",
+    "author": "Melissa Foo",
+    "text": "ok pls. how long the refund"
+   },
+   {
+    "id": "winter-t0478-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "I'll cancel it within the hour ✅ The refund goes back to your original payment via the app, usually within 1–7 working days depending on the app and your bank. If nothing comes in after 7 working days, msg me and I'll follow up."
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0478-m03",
+    "why": [
+     "refund"
+    ]
+   },
+   {
+    "id": "winter-t0478-m04",
+    "why": [
+     "refund"
+    ]
+   },
+   {
+    "id": "winter-t0478-m05",
+    "why": [
+     "refund"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0479",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0479-m01",
+    "from": "customer",
+    "author": "Izzati",
+    "text": "Hello! Hubby and I finally booked our first trip somewhere cold 🥳 Can the Thermal Duo come in 1 navy and 1 grey? Navy for him, grey for me. Both M."
+   },
+   {
+    "id": "winter-t0479-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Izzati, congrats on the trip! 🥳 Sorry for the delayed reply, we were closed yesterday. Yes can, order the Duo in M and pop '1 navy 1 grey' into the order notes, we'll pack them that way, subject to stock. Same RM89 😊"
+   },
+   {
+    "id": "winter-t0479-m04",
+    "from": "customer",
+    "author": "Izzati",
+    "text": "Yay! Just ordered and wrote it in the notes. Thank you!"
+   },
+   {
+    "id": "winter-t0479-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Received, thanks Izzati! Going out today 👍"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0479-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0480",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0480-m03",
+    "from": "customer",
+    "author": "Mummy Mei",
+    "text": "Sapporo 6 Dec with the in-laws and still haven't settled our thermals 😩"
+   },
+   {
+    "id": "winter-t0480-m04",
+    "from": "customer",
+    "author": "Mummy Mei",
+    "text": "is the grey fixed for the duo? grey looks so uncle leh, can make one of them beige?"
+   },
+   {
+    "id": "winter-t0480-m05",
+    "from": "customer",
+    "author": "Mummy Mei",
+    "text": "size S"
+   },
+   {
+    "id": "winter-t0480-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Mei, sorry to keep you waiting since last night 🙏 Can 😊 Order the Duo in S and write '1 grey 1 beige' in the order notes, we'll follow your note when packing. Beige S is still in stock, only M and L are sold out. Same price RM89."
+   },
+   {
+    "id": "winter-t0480-m07",
+    "from": "customer",
+    "author": "Mummy Mei",
+    "text": "ok good. sapporo very cold right, warm one enough or not"
+   },
+   {
+    "id": "winter-t0480-m08",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Our guide puts Sapporo at around -8 to 0°C in Dec–Jan, which is colder than the Warm rating (0 to 10°C), so for Sapporo we normally recommend Extra Warm plus a down jacket. Some people manage with Warm under a good down jacket, but it really depends on wind and how long you're outdoors. If you get cold easily, better go one grade up."
+   },
+   {
+    "id": "winter-t0480-m09",
+    "from": "customer",
+    "author": "Mummy Mei",
+    "text": "aiya no time to think liao, i just take this first and layer more. ordered, wrote in notes"
+   },
+   {
+    "id": "winter-t0480-m10",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Ok Mei, noted: S, one grey one beige 👍 Goes out today."
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0480-m06",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0483",
+  "fine_topic": "warmth_swap",
+  "products": [
+   "B03"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0483-m01",
+    "from": "customer",
+    "author": "stephanie.l",
+    "text": "Hi, looking at the Layer Duo. Flying to Zurich this Friday with my husband (his work trip, im tagging along lol). Can the warm one be Ultra Warm and the light one Extra Warm instead? Size L. I heard its freezing there"
+   },
+   {
+    "id": "winter-t0483-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Stephanie, sorry, only back online this morning after the holiday 🙏 Upgrades in the Layer Duo we can do: you order the bundle, write the change in the order notes, and we WhatsApp you a payment link for the extra amount. But Ultra Warm is sold out since 10 Oct, restock only around 15 Jan 2027, so I can't pack that one, sorry."
+   },
+   {
+    "id": "winter-t0483-m04",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "What I can do is Extra Warm for both (rated -5 to 0°C): that's +RM42 on top of the RM79 (+RM16 for the Warm top, +RM26 for the Light top). Our guide puts Zurich at about -2 to 4°C in Dec–Jan, and Extra Warm is what we'd suggest there, with a proper down jacket on top. It's a guide only though, wind and how long you're outside make a big difference."
+   },
+   {
+    "id": "winter-t0483-m05",
+    "from": "customer",
+    "author": "stephanie.l",
+    "text": "hmm. my husbands colleague said it can go lower than that at night and up the mountains, thats why i wanted the thickest one"
+   },
+   {
+    "id": "winter-t0483-m06",
+    "from": "customer",
+    "author": "stephanie.l",
+    "text": "i think ill look for something thicker elsewhere since the ultra isnt available, sorry! thanks for checking tho"
+   },
+   {
+    "id": "winter-t0483-m07",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "No problem at all, safe trip to Zurich! If you change your mind, the Extra Warm tops are in stock 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0483-m03",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "winter-t0483-m07",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0484",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0484-m03",
+    "from": "customer",
+    "author": "Prakash",
+    "text": "Hello. Can this Duo be 1 grey + 1 beige instead? Going Beijing with my brother for a friend's graduation, at the ceremony I'll be in a white shirt and grey shows through. Size L."
+   },
+   {
+    "id": "winter-t0484-m04",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hello Prakash, thanks for waiting, just got to the chats this morning 🙏 Normally yes, colour change in the Duo is no extra charge, just write it in the order notes and we'll pack it like that if stock allows. But beige in size L is sold out since 6 Nov, next stock around 10 Dec, so after your flight unfortunately."
+   },
+   {
+    "id": "winter-t0484-m05",
+    "from": "customer",
+    "author": "Prakash",
+    "text": "Ah. Which colours are still available in L?"
+   },
+   {
+    "id": "winter-t0484-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "For Warm grade in L we still have black, grey, navy and white 😊 White is the safest under a white shirt but it shows stains faster. Black under white can show a bit, depends how thin the shirt is."
+   },
+   {
+    "id": "winter-t0484-m07",
+    "from": "customer",
+    "author": "Prakash",
+    "text": "My shirt is quite thick actualy. Black is more useful for the rest of the trip. Grey + black then. Is Warm ok for Beijing btw? First time going in winter."
+   },
+   {
+    "id": "winter-t0484-m08",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Our guide has Beijing at about -9 to 2°C in Dec–Jan, so it's on the cold side for Warm. For walking around in the day it should be ok under a good jacket, but at night or if you feel the cold easily, Extra Warm (RM65 single) or an extra layer helps. Guide only, wind makes a big difference there."
+   },
+   {
+    "id": "winter-t0484-m09",
+    "from": "customer",
+    "author": "Prakash",
+    "text": "Noted. I'll layer a fleece over it."
+   },
+   {
+    "id": "winter-t0484-m10",
+    "from": "customer",
+    "author": "Prakash",
+    "text": "Ordered just now, wrote 'As discussed in chat: grey + black' in the notes."
+   },
+   {
+    "id": "winter-t0484-m11",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Received 👍 Noted grey + black, size L. Paid before 2pm so it goes out today. Enjoy Beijing!"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0484-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0485",
+  "fine_topic": "material_care",
+  "products": [
+   "W01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0485-m01",
+    "from": "customer",
+    "author": "Nur Izzah Yusof",
+    "text": "Hi, this thermal top if I wear inside the train or mall over there will I sweat a lot? I'm the type who gets hot very easily one"
+   },
+   {
+    "id": "winter-t0485-m02",
+    "from": "customer",
+    "author": "Nur Izzah Yusof",
+    "text": "hello? anyone there"
+   },
+   {
+    "id": "winter-t0485-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi sis, sorry for the wait, a lot of orders coming in before 11.11 🙏 Fair worry. Heated trains, malls and hotels can get quite warm, and Warm grade and above can feel hot indoors. Most travellers wear Light or Warm as the base layer and just take the jacket off once they're inside."
+   },
+   {
+    "id": "winter-t0485-m04",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Light is the thinnest (brushed jersey, 150 gsm), rated 10 to 15°C, and both Light and Warm have no wool, so less stuffy. If you get hot easily Light is a good pick, depending on where you're going. Wash cold, inside out, no dryer, it lasts longer that way."
+   },
+   {
+    "id": "winter-t0485-m05",
+    "from": "customer",
+    "author": "Nur Izzah Yusof",
+    "text": "ok light then. grey M, checking out now"
+   },
+   {
+    "id": "winter-t0485-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Noted sis 😊 Grey Light M is in stock, once paid we pack it today."
+   },
+   {
+    "id": "winter-t0485-m07",
+    "from": "customer",
+    "author": "Nur Izzah Yusof",
+    "text": "done paid"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0485-m06",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0488",
+  "fine_topic": "warmth_advice",
+  "products": [
+   "W01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0488-m01",
+    "from": "customer",
+    "author": "Winnie",
+    "text": "hi going harbin end nov w my sister"
+   },
+   {
+    "id": "winter-t0488-m02",
+    "from": "customer",
+    "author": "Winnie",
+    "text": "this thermal enough for skiing or not? n can tahan like -20 or not"
+   },
+   {
+    "id": "winter-t0488-m03",
+    "from": "customer",
+    "author": "Winnie",
+    "text": "which grade shud i take"
+   },
+   {
+    "id": "winter-t0488-m04",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Winnie! Honest answer: Harbin is beyond what our thermals are made for. Our guide puts it around -24 to -12°C in Dec–Jan. The warmest grade we have in stock now is Extra Warm (-5 to 0°C); Ultra Warm (-10 to -5°C) is sold out until about 15 Jan."
+   },
+   {
+    "id": "winter-t0488-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "For skiing, snow play or anything below -10°C you'll need specialist gear, which we don't sell. Our grades are for walking around outdoors under a jacket, and even then they're a guide, not a promise."
+   },
+   {
+    "id": "winter-t0488-m06",
+    "from": "customer",
+    "author": "Winnie",
+    "text": "aiyo so even extra warm also cannot ah. ok lor i go find proper ski stuff, tq for being honest"
+   },
+   {
+    "id": "winter-t0488-m07",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Sorry we couldn't help this time 🙏 Have a great trip with your sister!"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0488-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0491",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0491-m02",
+    "from": "customer",
+    "author": "Farah",
+    "text": "is the duo grey only? hoping to swap one to beige, it's for under my white blouse n grey shows thru. size L. also will warm be too hot in the concert hall / subway? going seoul w hubby for a concert"
+   },
+   {
+    "id": "winter-t0491-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Farah, so sorry for the long wait, been stuck packing since morning 🙏 Grey is just what the page shows, we can change the colour for free if you put it in the order notes, subject to stock. Problem is beige in L, it ran out on 6 Nov and the restock is only around 10 Dec, after you fly. For L I can still do black, navy or white to go with the grey.\n\nIndoors: Warm can feel hot in heated subways, malls and concert halls, so most people take the jacket off once inside. It's brushed fleece-back jersey with no wool, so not too stuffy."
+   },
+   {
+    "id": "winter-t0491-m04",
+    "from": "customer",
+    "author": "Farah",
+    "text": "aw ok. grey + black then. ordering now, will put it in the notes 👍"
+   },
+   {
+    "id": "winter-t0491-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Noted ya, grey + black L 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0491-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0495",
+  "fine_topic": "fit_swap",
+  "products": [
+   "B02"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0495-m01",
+    "from": "customer",
+    "author": "Nurin Hamid",
+    "text": "Hi admin, nak tanya for this Legs Warm Set, boleh tukar socks jadi crew socks tak? Ankle socks selalu melorot dalam boots I 😅 Size L, I'm 160cm."
+   },
+   {
+    "id": "winter-t0495-m02",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Nurin! Boleh je 😊 Just write it in the order notes and we'll pack crew socks instead, subject to stock. Crew socks are RM17 vs ankle RM15, so +RM2 a pair, RM4 for both pairs. Lepas you order, I'll send a small payment link for the RM4. L at 160cm is fine for the footed leggings."
+   },
+   {
+    "id": "winter-t0495-m03",
+    "from": "customer",
+    "author": "Nurin Hamid",
+    "text": "Ok noted, thanks! Nanti I order ya"
+   },
+   {
+    "id": "winter-t0495-m04",
+    "from": "customer",
+    "author": "Nurin Hamid",
+    "text": "Admin, dah order. Notes pun dah tulis 👍"
+   },
+   {
+    "id": "winter-t0495-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Received! Eh, notes tu tulis 'change leggings to footless' pulak, tapi tadi you minta crew socks kan? Nak confirm: leggings kekal footed, socks tukar crew? Here's the link for the RM4:\n[payment link: Kabus Travel Wear, RM4.00]"
+   },
+   {
+    "id": "winter-t0495-m06",
+    "from": "customer",
+    "author": "Nurin Hamid",
+    "text": "Alamak salah tulis 😅 Yes footed ok, crew socks je. Done bayar. Eh lupa nak tanya, flight I to Seoul Sunday 15 Nov, sempat sampai tak?"
+   },
+   {
+    "id": "winter-t0495-m07",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Terima kasih, RM4 received 😊 Noted, footed leggings + crew socks. Since the order came in after today's 2pm cut-off, it goes out tomorrow (Wed 11 Nov), and Bukit Jalil usually receives between Thu 12 and Sat 14 Nov, so should be ok for Sunday. Courier can't promise exact dates though, especially with 11.11 volume. Rider express today dah tak sempat (lepas 3pm), but kalau nak lagi peace of mind, boleh tukar ke self-pickup kat Bandar Puteri Puchong, Mon–Sat 11am–7pm, free."
+   },
+   {
+    "id": "winter-t0495-m08",
+    "from": "customer",
+    "author": "Nurin Hamid",
+    "text": "Takpe, normal delivery ok. Anniversary trip, bawa budak2 sekali, harap2 dapat nampak salji 😆"
+   },
+   {
+    "id": "winter-t0495-m09",
+    "from": "customer",
+    "author": "Nurin Hamid",
+    "text": "Thanks admin!"
+   },
+   {
+    "id": "winter-t0495-m10",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Have fun with the family! 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0495-m02",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0496",
+  "fine_topic": "warmth_swap",
+  "products": [
+   "B03"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0496-m01",
+    "from": "customer",
+    "author": "Hannah F.",
+    "text": "Hello, I am going to Seoul on 23 November with my sister. I would like the Layer Duo but with the Warm top changed to Ultra Warm and the Light one to Extra Warm, size M. It will be very cold so I want the thickest available."
+   },
+   {
+    "id": "winter-t0496-m02",
+    "from": "customer",
+    "author": "Hannah F.",
+    "text": "Is anyone attending to this chat?"
+   },
+   {
+    "id": "winter-t0496-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hello Hannah, apologies for the wait 🙏 Grade changes in the Layer Duo are possible: you check out the Duo as usual, put the grades you want in the order notes, and we send a separate link for the difference. The catch is Ultra Warm: it has been out of stock since 10 Oct and the next batch is only expected around 15 Jan 2027, so that one I can't pack."
+   },
+   {
+    "id": "winter-t0496-m04",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Nearest option is to make both tops Extra Warm (-5 to 0°C). That works out to RM42 more: RM16 to go up from Warm, RM26 from Light. Seoul is about -8 to 3°C in Dec–Jan on our guide; late Nov can be a little milder, but for cold nights we'd put a down jacket on top, maybe a fleece in between. All guides only, not a promise."
+   },
+   {
+    "id": "winter-t0496-m05",
+    "from": "customer",
+    "author": "Hannah F.",
+    "text": "I see. That is more than I had planned to spend. I will think about it and discuss with my sister first."
+   },
+   {
+    "id": "winter-t0496-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Of course, take your time 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0496-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0502",
+  "fine_topic": "size_advice",
+  "products": [
+   "W01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0502-m01",
+    "from": "customer",
+    "author": "Wani Rashid",
+    "text": "Assalamualaikum, thermal crew top what size for me? 162cm 60kg. going tokyo w my in laws end nov, one day they want go ski resort also"
+   },
+   {
+    "id": "winter-t0502-m03",
+    "from": "customer",
+    "author": "Wani Rashid",
+    "text": "hello? need to order soon"
+   },
+   {
+    "id": "winter-t0502-m04",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Waalaikumsalam Wani! Maaf ya, our chat closes at 7pm so only seeing this now 🙏 For 162 cm, 60 kg, take M. Our M is 158–168 cm and 53–62 kg, so you're inside on both. It's cut snug on purpose, it should touch the skin to keep you warm."
+   },
+   {
+    "id": "winter-t0502-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "For Tokyo our guide says about 1 to 11°C in Dec–Jan, so Warm grade is what we'd suggest for walking around. For the ski resort day: if you're skiing or playing in the snow, that needs proper ski wear, and we don't carry that."
+   },
+   {
+    "id": "winter-t0502-m06",
+    "from": "customer",
+    "author": "Wani Rashid",
+    "text": "ok noted. ski i just go see only la, not playing 😅 i take light grey M, mostly in mall n train"
+   },
+   {
+    "id": "winter-t0502-m07",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Noted 😊 Light is rated 10 to 15°C, so bring a warmer jacket for outside. Light grey in M ada stock, boleh order terus."
+   },
+   {
+    "id": "winter-t0502-m08",
+    "from": "customer",
+    "author": "Wani Rashid",
+    "text": "ok ordered"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0502-m07",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0506",
+  "fine_topic": "warmth_advice",
+  "products": [
+   "W01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0506-m03",
+    "from": "customer",
+    "author": "Zulaikha Sulaiman",
+    "text": "Selamat malam. Sy nak tanya, thermal ni nak amik grade yang mana utk Seoul awal Disember? Pergi dgn suami dan anak2, nak tgk konsert K-pop 😊"
+   },
+   {
+    "id": "winter-t0506-m04",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Selamat pagi puan, maaf lambat balas, semalam dah lepas waktu chat 🙏 Ikut guide kami, Seoul bulan Dis–Jan lebih kurang -8 hingga 3°C, jadi kami cadangkan Extra Warm (-5 hingga 0°C, RM65), terutama kalau keluar waktu malam. Kalau banyak masa dalam mall, train atau dewan konsert, ramai juga pakai Warm (RM49), sebab dalam bangunan panas."
+   },
+   {
+    "id": "winter-t0506-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Ultra Warm habis stok sampai lebih kurang 15 Jan. Semua grade ni panduan je, bukan janji, angin dan berapa lama kat luar pun beri kesan. Pakai dengan jaket tebal kat luar ya."
+   },
+   {
+    "id": "winter-t0506-m06",
+    "from": "customer",
+    "author": "Zulaikha Sulaiman",
+    "text": "Konsert tu outdoor kot. Ok sy fikir dulu, nak bincang dgn suami Extra ke Warm. Tq ye"
+   },
+   {
+    "id": "winter-t0506-m07",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Sama-sama puan 😊 Kalau konsert outdoor waktu malam, Extra Warm lebih sesuai. Apa-apa roger je."
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0506-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0507",
+  "fine_topic": "fit_swap",
+  "products": [
+   "B02"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0507-m03",
+    "from": "customer",
+    "author": "Yong Sheng",
+    "text": "Hello boss, this legs set can change to the footless one? my wife 167cm but slim, she normally wear S. scared the feet part pull her heel"
+   },
+   {
+    "id": "winter-t0507-m04",
+    "from": "customer",
+    "author": "Yong Sheng",
+    "text": "n for me the thermal duo which size ah, 179cm 63kg"
+   },
+   {
+    "id": "winter-t0507-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Morning bro! Sorry, only replying now 🙏 Good thinking: S footed is made for about 148–158 cm, so at 167 cm the foot will likely pull at the heel. Footless costs the same, so for the set just write 'footless' in the order notes and we'll pack accordingly, depending on stock."
+   },
+   {
+    "id": "winter-t0507-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "For you: L. By weight you're in L (62–72 kg); by height you're nearer XL, but our thermals are a snug base layer, so take the smaller one. L is 71 cm long, fine under clothes, a bit short if you want to wear it on its own."
+   },
+   {
+    "id": "winter-t0507-m07",
+    "from": "customer",
+    "author": "Yong Sheng",
+    "text": "the set socks only black right? she want everything beige. aiya so many things to write in notes later sure kena miss one, i just buy separately lah. footless beige S + 2 pairs beige socks, got voucher in the app also. my duo i settle later"
+   },
+   {
+    "id": "winter-t0507-m08",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Yes, set socks are black (colour change in the notes is free, but fair enough 😊). Separately it's RM49 for the leggings + RM15 a pair for the socks, before your voucher. Thanks boss!"
+   },
+   {
+    "id": "winter-t0507-m09",
+    "from": "customer",
+    "author": "Yong Sheng",
+    "text": "ok done checkout"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0507-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0510",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0510-m01",
+    "from": "customer",
+    "author": "Yee Ling L.",
+    "text": "Good evening! Is the Thermal Duo only available in grey? I'd like one navy for my husband and one grey for me. We're both size L."
+   },
+   {
+    "id": "winter-t0510-m03",
+    "from": "customer",
+    "author": "Yee Ling L.",
+    "text": "Or should I just buy two singles? Not sure which is easier."
+   },
+   {
+    "id": "winter-t0510-m04",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Yee Ling, good morning and sorry for the late reply 🙏 The page only shows grey, but we can pack navy + grey for the same RM89, colour change is free. Just order the Duo in L and write 'navy + grey' in the order notes, we'll pack it your way while stock lasts. Two singles would be RM98, so the Duo is cheaper."
+   },
+   {
+    "id": "winter-t0510-m05",
+    "from": "customer",
+    "author": "Yee Ling L.",
+    "text": "Oh nice. Is navy in L in stock?"
+   },
+   {
+    "id": "winter-t0510-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Yes, Warm navy L is available now 😊"
+   },
+   {
+    "id": "winter-t0510-m07",
+    "from": "customer",
+    "author": "Yee Ling L.",
+    "text": "Okay, ordered and wrote 'As discussed in chat: navy + grey' in the notes. Thank you!"
+   },
+   {
+    "id": "winter-t0510-m08",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Received, thanks! We'll pack navy + grey L 👍"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0510-m04",
+    "why": [
+     "stock"
+    ]
+   },
+   {
+    "id": "winter-t0510-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0512",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0512-m01",
+    "from": "customer",
+    "author": "@jenny_jabu85",
+    "text": "hi saw ur reel on the thermal duo"
+   },
+   {
+    "id": "winter-t0512-m02",
+    "from": "customer",
+    "author": "@jenny_jabu85",
+    "text": "can i get 1 grey 1 black? black dun show stain so i can wear 2 3 days 🙈 size XL"
+   },
+   {
+    "id": "winter-t0512-m03",
+    "from": "customer",
+    "author": "@jenny_jabu85",
+    "text": "going busan 22 nov w my in laws, hubby's business trip, 1st time winter n i v scared of cold"
+   },
+   {
+    "id": "winter-t0512-m04",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Jenny! Thanks for waiting, 11.11 morning rush here 🙏 Yes can, colour change is free. Just write '1 grey 1 black' in the order notes when you order the Duo in XL and we'll pack it, subject to stock. Black XL is in stock now 😊\nhttps://kabus.example/products/thermal-duo\nRM89 for both."
+   },
+   {
+    "id": "winter-t0512-m05",
+    "from": "customer",
+    "author": "@jenny_jabu85",
+    "text": "is warm enuf for busan? my in laws say v windy there"
+   },
+   {
+    "id": "winter-t0512-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Our guide puts Busan at about -1 to 9°C in Dec–Jan, and Warm is what we'd suggest for walking around under a jacket. Wind does make it feel colder, so a neck warmer or beanie helps a lot, and if you're the type who gets cold fast, add a fleece in between."
+   },
+   {
+    "id": "winter-t0512-m07",
+    "from": "customer",
+    "author": "@jenny_jabu85",
+    "text": "ok ordered, wrote nak 1 grey 1 black in the notes 👍"
+   },
+   {
+    "id": "winter-t0512-m08",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Received, thank you Jenny! Noted 1 grey 1 black XL. Enjoy Busan 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0512-m04",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0515",
+  "fine_topic": "colour_swap",
+  "products": [
+   "B01"
+  ],
+  "messages": [
+   {
+    "id": "winter-t0515-m02",
+    "from": "customer",
+    "author": "Fatin Salleh",
+    "text": "hihi can tukar colour x? i rly dont like grey 😣 nak black n beige"
+   },
+   {
+    "id": "winter-t0515-m03",
+    "from": "customer",
+    "author": "Fatin Salleh",
+    "text": "size S"
+   },
+   {
+    "id": "winter-t0515-m04",
+    "from": "customer",
+    "author": "Fatin Salleh",
+    "text": "going seoul 11 dec w in laws visit my sis who study there, 1st time winter n i v takut sejuk"
+   },
+   {
+    "id": "winter-t0515-m05",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Fatin! Sorry for the wait, 11.11 today, everyone ordering at once 🙏 Yes can, colour change is free. Order the Duo in S and write 'black + beige' in the order notes, we'll pack based on the note if the stock is there. Beige S is still available (only M and L are sold out), black S too."
+   },
+   {
+    "id": "winter-t0515-m06",
+    "from": "customer",
+    "author": "Fatin Salleh",
+    "text": "yay ok. but warm enuf for seoul?? my sis said v cold at nite"
+   },
+   {
+    "id": "winter-t0515-m07",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Our guide puts Seoul at about -8 to 3°C in Dec–Jan, so for nights we usually suggest Extra Warm. In the day, Warm under a good jacket should be ok for walking around. If you feel the cold easily, layer a fleece over the Warm, or add one Extra Warm top (RM65) for the night outings. Guide only ya, the wind there can bite."
+   },
+   {
+    "id": "winter-t0515-m08",
+    "from": "customer",
+    "author": "Fatin Salleh",
+    "text": "hmm ok i get the duo first, my sis got extra jacket can borrow"
+   },
+   {
+    "id": "winter-t0515-m09",
+    "from": "customer",
+    "author": "Fatin Salleh",
+    "text": "ordered! wrote colour black and beige pls in the notes"
+   },
+   {
+    "id": "winter-t0515-m10",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Received 👍 Black + beige S, going out today. Enjoy Seoul with your sis 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0515-m05",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ },
+ {
+  "thread_id": "winter-t0520",
+  "fine_topic": "delivery_flight",
+  "products": [],
+  "messages": [
+   {
+    "id": "winter-t0520-m01",
+    "from": "customer",
+    "author": "Yamini Selvam",
+    "text": "Hiii flying to Kyoto 18 Nov with hubby n kids 🥰 hoping to see snow for the first time!"
+   },
+   {
+    "id": "winter-t0520-m02",
+    "from": "customer",
+    "author": "Yamini Selvam",
+    "text": "how many days to Taiping if i order today? need it before that"
+   },
+   {
+    "id": "winter-t0520-m03",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Hi Yamini! So sorry for the slow reply, baru habis pack parcel for the courier 🙏 Since it's past our 2pm cut-off, if you pay now it goes out tomorrow (Thu 12 Nov), and Perak usually receives between Fri 13 and Mon 16 Nov. Courier dates aren't fixed, and they're a bit slower after 11.11, but that still leaves some buffer before your 18 Nov flight 😊"
+   },
+   {
+    "id": "winter-t0520-m04",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Also, today till 13 Nov there's KABUS11 on the website: 11% off with min spend RM100, plus free West Malaysia shipping."
+   },
+   {
+    "id": "winter-t0520-m05",
+    "from": "customer",
+    "author": "Yamini Selvam",
+    "text": "yay ok good to know 😍 let me discuss w hubby what to get for both of us first, then i decide"
+   },
+   {
+    "id": "winter-t0520-m06",
+    "from": "staff",
+    "author": "Aiman",
+    "text": "Sure! Just message us if you need help picking 😊"
+   }
+  ],
+  "flagged": [
+   {
+    "id": "winter-t0520-m03",
+    "why": [
+     "stock"
+    ]
+   }
+  ]
+ }
+]

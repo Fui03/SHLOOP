@@ -1,0 +1,44 @@
+{
+  "note": "Simulation assumptions, as for the cake pack.",
+  "info:size_guide": {
+    "C01": {
+      "add_to_cart_rate": 1.12,
+      "chat_open_rate": 0.6
+    },
+    "C02": {
+      "add_to_cart_rate": 1.15,
+      "chat_open_rate": 0.6
+    },
+    "C03": {
+      "add_to_cart_rate": 1.08,
+      "chat_open_rate": 0.7
+    },
+    "C05": {
+      "add_to_cart_rate": 1.1,
+      "chat_open_rate": 0.6
+    },
+    "C08": {
+      "add_to_cart_rate": 1.08,
+      "chat_open_rate": 0.7
+    },
+    "exchanges": "wrong-size exchanges fall by about 70% (10 of 14 wrong-size exchange chats are labelled preventable by the size guide)"
+  },
+  "info:fabric": {
+    "C01": {
+      "chat_open_rate": 0.85
+    },
+    "C06": {
+      "chat_open_rate": 0.85
+    }
+  },
+  "faq:exchange": {
+    "site": {
+      "chat_opens": 0.97
+    }
+  },
+  "faq:shipping": {
+    "site": {
+      "chat_opens": 0.97
+    }
+  }
+}

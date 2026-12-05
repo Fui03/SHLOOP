@@ -1,0 +1,8 @@
+[
+  { "id": "ev_1", "sessionId": "s_1", "personaId": "P01", "experimentId": "exp_001", "arm": "A", "type": "view", "productId": "B01", "value": 0, "at": "2026-11-05T10:00:00+08:00" },
+  { "id": "ev_2", "sessionId": "s_1", "personaId": "P01", "experimentId": "exp_001", "arm": "A", "type": "click", "productId": "B01", "value": 0, "at": "2026-11-05T10:00:05+08:00" },
+  { "id": "ev_3", "sessionId": "s_2", "personaId": "P01", "experimentId": "exp_001", "arm": "B", "type": "view", "productId": "B01", "value": 0, "at": "2026-11-05T10:01:00+08:00" },
+  { "id": "ev_4", "sessionId": "s_2", "personaId": "P01", "experimentId": "exp_001", "arm": "B", "type": "click", "productId": "B01", "value": 0, "at": "2026-11-05T10:01:04+08:00" },
+  { "id": "ev_5", "sessionId": "s_2", "personaId": "P01", "experimentId": "exp_001", "arm": "B", "type": "add_to_cart", "productId": "B01", "value": 0, "at": "2026-11-05T10:01:30+08:00" },
+  { "id": "ev_6", "sessionId": "s_2", "personaId": "P01", "experimentId": "exp_001", "arm": "B", "type": "buy", "productId": "B01", "value": 89, "at": "2026-11-05T10:02:10+08:00" }
+]

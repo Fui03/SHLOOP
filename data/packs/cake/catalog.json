@@ -1,0 +1,982 @@
+{
+  "store_id": "cake",
+  "currency": "MYR",
+  "notes": [
+    "Merchant product data. 'page' is what the storefront shows in store version v1, before any agent change. 'attributes' are catalog facts the merchant keeps but the page may not show. Info blocks, FAQs and notices may only use facts from here or from policies.json.",
+    "Prices are in RM. An option value's 'surcharge' is added to base_price.",
+    "Schemas for pages, option groups (single, slots), info blocks, FAQ items, notices, cart selections and grader tokens are in data/SCHEMA.md."
+  ],
+  "allergen_vocabulary": {
+    "wheat": "Wheat (gluten)",
+    "egg": "Egg",
+    "milk": "Milk",
+    "soy": "Soy",
+    "coconut": "Coconut",
+    "tree_nuts": "Tree nuts",
+    "peanut": "Peanut",
+    "sesame": "Sesame"
+  },
+  "categories": [
+    {
+      "id": "slice_boxes",
+      "label": "Slice Boxes",
+      "nav_position": 1,
+      "page": {
+        "description": "Six slices in one box, great for sharing.",
+        "info_blocks": [],
+        "notices": []
+      }
+    },
+    {
+      "id": "whole_cakes",
+      "label": "Whole Cakes",
+      "nav_position": 2,
+      "page": {
+        "description": "7-inch and 9-inch whole cakes. Order at least 2 days ahead.",
+        "info_blocks": [],
+        "notices": []
+      }
+    },
+    {
+      "id": "cupcakes_kek_lapis",
+      "label": "Cupcakes & Kek Lapis",
+      "nav_position": 3,
+      "page": {
+        "description": "Cupcake boxes and kek lapis.",
+        "info_blocks": [],
+        "notices": []
+      }
+    },
+    {
+      "id": "drinks",
+      "label": "Drinks",
+      "nav_position": 4,
+      "page": {
+        "description": "Bottled drinks to go with your cake.",
+        "info_blocks": [],
+        "notices": []
+      }
+    },
+    {
+      "id": "more",
+      "label": "More",
+      "nav_position": 5,
+      "page": {
+        "description": "Single slices and add-ons.",
+        "info_blocks": [],
+        "notices": []
+      }
+    }
+  ],
+  "flavours": [
+    {
+      "id": "chocolate_fudge",
+      "name": "Chocolate Fudge",
+      "single_slice_price": 11.5,
+      "contains": [
+        "wheat",
+        "egg",
+        "milk",
+        "soy"
+      ],
+      "description": "Dark chocolate sponge with fudge frosting."
+    },
+    {
+      "id": "burnt_cheesecake",
+      "name": "Burnt Basque Cheesecake",
+      "single_slice_price": 11.5,
+      "contains": [
+        "egg",
+        "milk",
+        "wheat"
+      ],
+      "description": "Creamy centre with a caramelised top."
+    },
+    {
+      "id": "red_velvet",
+      "name": "Red Velvet",
+      "single_slice_price": 11.5,
+      "contains": [
+        "wheat",
+        "egg",
+        "milk"
+      ],
+      "description": "Soft cocoa sponge with cream cheese frosting."
+    },
+    {
+      "id": "pandan_gula_melaka",
+      "name": "Pandan Gula Melaka",
+      "single_slice_price": 11.5,
+      "contains": [
+        "wheat",
+        "egg",
+        "milk",
+        "coconut"
+      ],
+      "description": "Pandan chiffon with gula melaka cream and toasted coconut."
+    },
+    {
+      "id": "matcha_azuki",
+      "name": "Matcha Azuki",
+      "single_slice_price": 11.5,
+      "contains": [
+        "wheat",
+        "egg",
+        "milk"
+      ],
+      "description": "Uji matcha sponge with red bean cream."
+    },
+    {
+      "id": "lotus_biscoff",
+      "name": "Lotus Biscoff",
+      "single_slice_price": 11.5,
+      "contains": [
+        "wheat",
+        "egg",
+        "milk",
+        "soy"
+      ],
+      "description": "Biscoff sponge with speculoos cream and biscuit crumb."
+    },
+    {
+      "id": "mango_passion",
+      "name": "Mango Passion Cheesecake",
+      "single_slice_price": 13.5,
+      "contains": [
+        "egg",
+        "milk",
+        "wheat"
+      ],
+      "description": "Light cheesecake with mango and passion fruit glaze, set with agar (no gelatin)."
+    },
+    {
+      "id": "yam_coconut",
+      "name": "Yam Coconut Crumble",
+      "single_slice_price": 13.0,
+      "contains": [
+        "wheat",
+        "egg",
+        "milk",
+        "coconut"
+      ],
+      "description": "Orh nee yam cream with coconut crumble."
+    },
+    {
+      "id": "pistachio_kunafa",
+      "name": "Pistachio Kunafa",
+      "single_slice_price": null,
+      "contains": [
+        "wheat",
+        "egg",
+        "milk",
+        "soy",
+        "tree_nuts"
+      ],
+      "description": "Crunchy kunafa pastry, pistachio cream and dark chocolate ganache."
+    },
+    {
+      "id": "durian_musang_king",
+      "name": "Durian Musang King",
+      "single_slice_price": null,
+      "contains": [
+        "wheat",
+        "egg",
+        "milk"
+      ],
+      "description": "Musang King durian cream on vanilla sponge."
+    }
+  ],
+  "products": [
+    {
+      "id": "P01",
+      "slug": "signature-slice-box",
+      "name": "Signature Slice Box (6 slices)",
+      "category": "slice_boxes",
+      "base_price": 62.0,
+      "status": "active",
+      "hero": true,
+      "page": {
+        "title": "Signature Slice Box (6 slices)",
+        "subtitle": "Our six bestsellers in one box",
+        "description": "Can't decide? Get six of our bestsellers in one box: Chocolate Fudge, Burnt Basque Cheesecake, Red Velvet, Pandan Gula Melaka, Matcha Azuki and Lotus Biscoff. Perfect for sharing!",
+        "option_groups": [],
+        "info_blocks": [],
+        "faq": []
+      },
+      "components": {
+        "kind": "slices",
+        "label": "Slices",
+        "count": 6,
+        "default": [
+          "chocolate_fudge",
+          "burnt_cheesecake",
+          "red_velvet",
+          "pandan_gula_melaka",
+          "matcha_azuki",
+          "lotus_biscoff"
+        ]
+      },
+      "attributes": {
+        "slice_weight_g": 110,
+        "serves": "6 slices, about 1 slice per person",
+        "box_size_cm": "24 x 16 x 9",
+        "allergens": {
+          "contains": [
+            "wheat",
+            "egg",
+            "milk",
+            "soy",
+            "coconut"
+          ],
+          "may_contain": [
+            "tree_nuts"
+          ],
+          "note": "Contains every allergen of the six default slices."
+        },
+        "storage": "Keep refrigerated, eat within 3 days."
+      },
+      "stock": {
+        "daily_capacity": 70
+      }
+    },
+    {
+      "id": "P02",
+      "slug": "single-slice",
+      "name": "Single Slice",
+      "category": "more",
+      "base_price": 11.5,
+      "status": "active",
+      "page": {
+        "title": "Single Slice",
+        "subtitle": "One slice of your favourite",
+        "description": "One slice of any of our everyday flavours.",
+        "option_groups": [
+          {
+            "id": "flavour",
+            "label": "Flavour",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "chocolate_fudge",
+                "label": "Chocolate Fudge",
+                "surcharge": 0
+              },
+              {
+                "id": "burnt_cheesecake",
+                "label": "Burnt Basque Cheesecake",
+                "surcharge": 0
+              },
+              {
+                "id": "red_velvet",
+                "label": "Red Velvet",
+                "surcharge": 0
+              },
+              {
+                "id": "pandan_gula_melaka",
+                "label": "Pandan Gula Melaka",
+                "surcharge": 0
+              },
+              {
+                "id": "matcha_azuki",
+                "label": "Matcha Azuki",
+                "surcharge": 0
+              },
+              {
+                "id": "lotus_biscoff",
+                "label": "Lotus Biscoff",
+                "surcharge": 0
+              },
+              {
+                "id": "mango_passion",
+                "label": "Mango Passion Cheesecake",
+                "surcharge": 2.0
+              },
+              {
+                "id": "yam_coconut",
+                "label": "Yam Coconut Crumble",
+                "surcharge": 1.5
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "slice_weight_g": 110,
+        "allergens": {
+          "contains": [
+            "wheat",
+            "egg",
+            "milk",
+            "soy",
+            "coconut"
+          ],
+          "may_contain": [
+            "tree_nuts"
+          ],
+          "note": "Depends on the flavour chosen; see the flavours list. This is the union across all single-slice flavours."
+        },
+        "storage": "Keep refrigerated, eat within 3 days."
+      },
+      "stock": {
+        "daily_capacity": 120
+      }
+    },
+    {
+      "id": "P03",
+      "slug": "burnt-basque-cheesecake",
+      "name": "Burnt Basque Cheesecake",
+      "category": "whole_cakes",
+      "base_price": 118.0,
+      "status": "active",
+      "flavour": "burnt_cheesecake",
+      "page": {
+        "title": "Burnt Basque Cheesecake",
+        "subtitle": "Our bestseller since 2021",
+        "description": "Creamy in the middle, caramelised on top. Our most-loved cake.",
+        "option_groups": [
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "7in",
+                "label": "7 inch",
+                "surcharge": 0,
+                "default": true
+              },
+              {
+                "id": "9in",
+                "label": "9 inch",
+                "surcharge": 60.0
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "sizes": {
+          "7in": {
+            "diameter_cm": 18,
+            "height_cm": 6,
+            "weight_kg": 1.2,
+            "serves": "8–10"
+          },
+          "9in": {
+            "diameter_cm": 23,
+            "height_cm": 6,
+            "weight_kg": 2.0,
+            "serves": "14–16"
+          }
+        },
+        "allergens": {
+          "contains": [
+            "egg",
+            "milk",
+            "wheat"
+          ],
+          "may_contain": [
+            "tree_nuts"
+          ]
+        },
+        "storage": "Keep refrigerated, eat within 3 days. Best after 20 minutes at room temperature.",
+        "lead_time_days": 2
+      },
+      "stock": {
+        "daily_capacity": 18
+      }
+    },
+    {
+      "id": "P04",
+      "slug": "chocolate-fudge-cake",
+      "name": "Chocolate Fudge Cake",
+      "category": "whole_cakes",
+      "base_price": 108.0,
+      "status": "active",
+      "flavour": "chocolate_fudge",
+      "page": {
+        "title": "Chocolate Fudge Cake",
+        "subtitle": "Rich, dark and fudgy",
+        "description": "Three layers of dark chocolate sponge with fudge frosting.",
+        "option_groups": [
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "7in",
+                "label": "7 inch",
+                "surcharge": 0,
+                "default": true
+              },
+              {
+                "id": "9in",
+                "label": "9 inch",
+                "surcharge": 60.0
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "sizes": {
+          "7in": {
+            "diameter_cm": 18,
+            "height_cm": 10,
+            "weight_kg": 1.4,
+            "serves": "8–10"
+          },
+          "9in": {
+            "diameter_cm": 23,
+            "height_cm": 10,
+            "weight_kg": 2.3,
+            "serves": "14–16"
+          }
+        },
+        "allergens": {
+          "contains": [
+            "wheat",
+            "egg",
+            "milk",
+            "soy"
+          ],
+          "may_contain": [
+            "tree_nuts"
+          ]
+        },
+        "storage": "Keep refrigerated, eat within 3 days.",
+        "lead_time_days": 2
+      },
+      "stock": {
+        "daily_capacity": 12
+      }
+    },
+    {
+      "id": "P05",
+      "slug": "pandan-gula-melaka-cake",
+      "name": "Pandan Gula Melaka Cake",
+      "category": "whole_cakes",
+      "base_price": 98.0,
+      "status": "active",
+      "flavour": "pandan_gula_melaka",
+      "page": {
+        "title": "Pandan Gula Melaka Cake",
+        "subtitle": "A local favourite",
+        "description": "Fragrant pandan chiffon layered with gula melaka cream and toasted coconut.",
+        "option_groups": [
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "7in",
+                "label": "7 inch",
+                "surcharge": 0,
+                "default": true
+              },
+              {
+                "id": "9in",
+                "label": "9 inch",
+                "surcharge": 60.0
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "sizes": {
+          "7in": {
+            "diameter_cm": 18,
+            "height_cm": 11,
+            "weight_kg": 1.1,
+            "serves": "8–10"
+          },
+          "9in": {
+            "diameter_cm": 23,
+            "height_cm": 11,
+            "weight_kg": 1.8,
+            "serves": "14–16"
+          }
+        },
+        "allergens": {
+          "contains": [
+            "wheat",
+            "egg",
+            "milk",
+            "coconut"
+          ],
+          "may_contain": [
+            "tree_nuts"
+          ]
+        },
+        "storage": "Keep refrigerated, eat within 3 days.",
+        "lead_time_days": 2
+      },
+      "stock": {
+        "daily_capacity": 12
+      }
+    },
+    {
+      "id": "P06",
+      "slug": "red-velvet-cake",
+      "name": "Red Velvet Cake",
+      "category": "whole_cakes",
+      "base_price": 108.0,
+      "status": "active",
+      "flavour": "red_velvet",
+      "page": {
+        "title": "Red Velvet Cake",
+        "subtitle": "Classic and crowd-pleasing",
+        "description": "Soft cocoa sponge with tangy cream cheese frosting.",
+        "option_groups": [
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "7in",
+                "label": "7 inch",
+                "surcharge": 0,
+                "default": true
+              },
+              {
+                "id": "9in",
+                "label": "9 inch",
+                "surcharge": 60.0
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "sizes": {
+          "7in": {
+            "diameter_cm": 18,
+            "height_cm": 10,
+            "weight_kg": 1.3,
+            "serves": "8–10"
+          },
+          "9in": {
+            "diameter_cm": 23,
+            "height_cm": 10,
+            "weight_kg": 2.1,
+            "serves": "14–16"
+          }
+        },
+        "allergens": {
+          "contains": [
+            "wheat",
+            "egg",
+            "milk"
+          ],
+          "may_contain": [
+            "tree_nuts"
+          ]
+        },
+        "storage": "Keep refrigerated, eat within 3 days.",
+        "lead_time_days": 2
+      },
+      "stock": {
+        "daily_capacity": 12
+      }
+    },
+    {
+      "id": "P07",
+      "slug": "mango-passion-cheesecake",
+      "name": "Mango Passion Cheesecake",
+      "category": "whole_cakes",
+      "base_price": 128.0,
+      "status": "active",
+      "flavour": "mango_passion",
+      "page": {
+        "title": "Mango Passion Cheesecake",
+        "subtitle": "Light, fruity, not too sweet",
+        "description": "Light cheesecake topped with mango and passion fruit glaze.",
+        "option_groups": [
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "7in",
+                "label": "7 inch",
+                "surcharge": 0,
+                "default": true
+              },
+              {
+                "id": "9in",
+                "label": "9 inch",
+                "surcharge": 60.0
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "sizes": {
+          "7in": {
+            "diameter_cm": 18,
+            "height_cm": 7,
+            "weight_kg": 1.2,
+            "serves": "8–10"
+          },
+          "9in": {
+            "diameter_cm": 23,
+            "height_cm": 7,
+            "weight_kg": 2.0,
+            "serves": "14–16"
+          }
+        },
+        "allergens": {
+          "contains": [
+            "egg",
+            "milk",
+            "wheat"
+          ],
+          "may_contain": [
+            "tree_nuts"
+          ]
+        },
+        "gelling_agent": "agar (no gelatin)",
+        "storage": "Keep refrigerated, eat within 3 days.",
+        "lead_time_days": 2
+      },
+      "stock": {
+        "daily_capacity": 10
+      }
+    },
+    {
+      "id": "P08",
+      "slug": "pistachio-kunafa-cake",
+      "name": "Pistachio Kunafa Cake",
+      "category": "whole_cakes",
+      "base_price": 148.0,
+      "status": "active",
+      "flavour": "pistachio_kunafa",
+      "page": {
+        "title": "Pistachio Kunafa Cake",
+        "subtitle": "NEW · only 15 orders a day",
+        "description": "Our newest star: crunchy kunafa pastry, silky pistachio cream and dark chocolate ganache.",
+        "option_groups": [
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "7in",
+                "label": "7 inch",
+                "surcharge": 0,
+                "default": true
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "sizes": {
+          "7in": {
+            "diameter_cm": 18,
+            "height_cm": 9,
+            "weight_kg": 1.3,
+            "serves": "8–10"
+          }
+        },
+        "allergens": {
+          "contains": [
+            "wheat",
+            "egg",
+            "milk",
+            "soy",
+            "tree_nuts"
+          ],
+          "tree_nut_types": [
+            "pistachio"
+          ],
+          "may_contain": [],
+          "note": "Made in a separate batch from non-nut cakes, in the same kitchen."
+        },
+        "storage": "Keep refrigerated, eat within 3 days. Kunafa is crunchiest on day 1.",
+        "lead_time_days": 2,
+        "sold_as_slice": false
+      },
+      "stock": {
+        "daily_order_limit": 15,
+        "daily_bake_capacity": 15,
+        "note": "15 orders are accepted per day, for any delivery date at least 2 days ahead; the limit resets at midnight. The kitchen bakes at most 15 a day."
+      },
+      "launched_on": "2026-11-02"
+    },
+    {
+      "id": "P09",
+      "slug": "cupcake-box",
+      "name": "Cupcake Box (6)",
+      "category": "cupcakes_kek_lapis",
+      "base_price": 42.0,
+      "status": "active",
+      "page": {
+        "title": "Cupcake Box (6)",
+        "subtitle": "Two each of chocolate, red velvet and pandan",
+        "description": "Six cupcakes: two Chocolate Fudge, two Red Velvet and two Pandan Gula Melaka.",
+        "option_groups": [],
+        "info_blocks": [],
+        "faq": []
+      },
+      "components": {
+        "kind": "cupcakes",
+        "label": "Cupcakes",
+        "count": 6,
+        "default": [
+          "chocolate_fudge",
+          "chocolate_fudge",
+          "red_velvet",
+          "red_velvet",
+          "pandan_gula_melaka",
+          "pandan_gula_melaka"
+        ]
+      },
+      "attributes": {
+        "allergens": {
+          "contains": [
+            "wheat",
+            "egg",
+            "milk",
+            "soy",
+            "coconut"
+          ],
+          "may_contain": [
+            "tree_nuts"
+          ]
+        },
+        "storage": "Keep refrigerated, eat within 3 days."
+      },
+      "stock": {
+        "daily_capacity": 30
+      }
+    },
+    {
+      "id": "P10",
+      "slug": "kek-lapis-prune",
+      "name": "Kek Lapis Prune",
+      "category": "cupcakes_kek_lapis",
+      "base_price": 58.0,
+      "status": "active",
+      "page": {
+        "title": "Kek Lapis Prune",
+        "subtitle": "Sarawak-style layer cake, great for gifting",
+        "description": "Rich butter layer cake with prunes, baked layer by layer. Loaf, about 500 g.",
+        "option_groups": [
+          {
+            "id": "packaging",
+            "label": "Packaging",
+            "type": "single",
+            "required": false,
+            "values": [
+              {
+                "id": "standard",
+                "label": "Standard box",
+                "surcharge": 0,
+                "default": true
+              },
+              {
+                "id": "gift_box",
+                "label": "Gift box with ribbon",
+                "surcharge": 6.0
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "weight_g": 500,
+        "serves": "10–12 thin slices",
+        "allergens": {
+          "contains": [
+            "wheat",
+            "egg",
+            "milk"
+          ],
+          "may_contain": [
+            "tree_nuts"
+          ]
+        },
+        "storage": "Keeps 14 days at room temperature in an airtight container."
+      },
+      "stock": {
+        "daily_capacity": 40,
+        "note": "Capacity doubled to 80 for the festive open-house gifting push (26 Oct–7 Nov)."
+      }
+    },
+    {
+      "id": "P11",
+      "slug": "kopi-susu",
+      "name": "Kopi Susu (350 ml)",
+      "category": "drinks",
+      "base_price": 11.0,
+      "status": "active",
+      "page": {
+        "title": "Kopi Susu (350 ml)",
+        "subtitle": "Cold-brew local coffee with milk",
+        "description": "Bottled cold-brew kopi with fresh milk and a little gula melaka.",
+        "option_groups": [],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "allergens": {
+          "contains": [
+            "milk"
+          ],
+          "may_contain": [
+            "tree_nuts"
+          ],
+          "note": "Bottled in our kitchen."
+        },
+        "caffeine": true,
+        "storage": "Keep refrigerated, drink within 3 days."
+      },
+      "stock": {
+        "daily_capacity": 80
+      }
+    },
+    {
+      "id": "P12",
+      "slug": "teh-tarik",
+      "name": "Teh Tarik (350 ml)",
+      "category": "drinks",
+      "base_price": 10.0,
+      "status": "active",
+      "page": {
+        "title": "Teh Tarik (350 ml)",
+        "subtitle": "Creamy pulled milk tea",
+        "description": "Bottled teh tarik, brewed strong and pulled with condensed milk.",
+        "option_groups": [],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "allergens": {
+          "contains": [
+            "milk"
+          ],
+          "may_contain": [
+            "tree_nuts"
+          ],
+          "note": "Bottled in our kitchen."
+        },
+        "caffeine": true,
+        "storage": "Keep refrigerated, drink within 3 days."
+      },
+      "stock": {
+        "daily_capacity": 80
+      }
+    },
+    {
+      "id": "P13",
+      "slug": "chocolate-message-plaque",
+      "name": "Chocolate Message Plaque",
+      "category": "more",
+      "base_price": 8.0,
+      "status": "active",
+      "add_on": true,
+      "requires_any_of": [
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08"
+      ],
+      "page": {
+        "title": "Chocolate Message Plaque",
+        "subtitle": "Add a message to any whole cake",
+        "description": "A white chocolate plaque with your message, up to 20 characters. Type the message in your order notes.",
+        "option_groups": [],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "max_characters": 20,
+        "allergens": {
+          "contains": [
+            "milk",
+            "soy"
+          ],
+          "may_contain": [
+            "tree_nuts"
+          ]
+        }
+      },
+      "stock": {
+        "daily_capacity": 100
+      }
+    },
+    {
+      "id": "P14",
+      "slug": "party-pack",
+      "name": "Party Pack",
+      "category": "more",
+      "base_price": 6.0,
+      "status": "active",
+      "add_on": true,
+      "page": {
+        "title": "Party Pack",
+        "subtitle": "Candles, knife, plates and forks",
+        "description": "Six candles, one cake knife, and ten paper plates and forks.",
+        "option_groups": [],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "contents": [
+          "6 candles",
+          "1 cake knife",
+          "10 paper plates",
+          "10 forks"
+        ],
+        "allergens": {
+          "contains": [],
+          "may_contain": [],
+          "note": "Non-food items."
+        }
+      },
+      "stock": {
+        "daily_capacity": 200
+      }
+    }
+  ],
+  "store_page": {
+    "title": "Kek Kita Bakehouse",
+    "description": "Homestyle cakes baked fresh every morning in PJ. Delivery around PJ, KL and Klang Valley, or pick up at SS2.",
+    "faq": [],
+    "info_blocks": [],
+    "notices": []
+  }
+}

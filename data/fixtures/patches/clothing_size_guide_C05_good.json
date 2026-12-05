@@ -1,0 +1,55 @@
+{
+  "pack": "clothing",
+  "description": "Clothing: size guide on the oversized tee, built from garment measurements, the size chart and the product's own fit note.",
+  "patches": [
+    {
+      "id": "cS1",
+      "type": "add_info_block",
+      "target": "product:C05",
+      "payload": {
+        "id": "ib-size-C05",
+        "title": "Size guide",
+        "rows": [
+          {
+            "label": "S",
+            "value": "Chest 112 cm · Length 70 cm"
+          },
+          {
+            "label": "M",
+            "value": "Chest 118 cm · Length 72 cm"
+          },
+          {
+            "label": "L",
+            "value": "Chest 124 cm · Length 74 cm"
+          },
+          {
+            "label": "XL",
+            "value": "Chest 130 cm · Length 76 cm"
+          },
+          {
+            "label": "XXL",
+            "value": "Chest 136 cm · Length 78 cm"
+          },
+          {
+            "label": "Fit",
+            "value": "Cut oversized on purpose. For a regular fit, take one size smaller than usual. If you're between sizes, take the smaller one."
+          }
+        ],
+        "sourceRefs": [
+          "catalog:size_chart",
+          "catalog:C05.attributes.garment_measurements",
+          "catalog:C05.attributes.fit_note"
+        ]
+      },
+      "sourceRefs": [
+        "catalog:size_chart",
+        "catalog:C05.attributes"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "pass",
+    "violations": [],
+    "note": null
+  }
+}

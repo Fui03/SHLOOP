@@ -1,0 +1,615 @@
+{
+ "storeId": "cake",
+ "buyers": [
+  {
+   "id": "CPH01",
+   "name": "Bee Leng, yam over pandan",
+   "segment": "swap_seeker",
+   "weight": 0.08,
+   "description": "Finds pandan too sweet but loves orh nee. Wants the Signature Slice Box with the Pandan Gula Melaka slice replaced by Yam Coconut Crumble, delivered to Sri Hartamas this week, and will pay up to RM2 extra. Writes Chinese-English mix ('pandan 换 yam 可以吗? top up 多少?').",
+   "language": "chinese_english_mix",
+   "budgetMyr": {
+    "min": 72,
+    "max": 74
+   },
+   "patience": "medium",
+   "askTendency": 0.6,
+   "landing": "product:P01",
+   "tasks": [
+    {
+     "id": "CPH01-T1",
+     "goal": "Buy one Signature Slice Box with a Yam Coconut Crumble slice instead of the Pandan Gula Melaka slice, delivered to Sri Hartamas this week.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "P01",
+       "quantity": 1,
+       "note": "at least one Yam Coconut Crumble slice and no Pandan Gula Melaka slice (yam replaces pandan); the other slices as usual"
+      }
+     ],
+     "mustKnow": [
+      "Whether and how a slice in the box can be changed",
+      "What the yam swap costs"
+     ],
+     "dealBreakers": [
+      "The Pandan Gula Melaka slice can't be taken out of the box",
+      "The swap adds more than RM2 to the RM62 box"
+     ],
+     "successIf": "Final cart holds one Signature Slice Box (P01) with at least one Yam Coconut Crumble slice and no Pandan Gula Melaka, with the box priced at no more than RM64 (RM2 above the RM62 base)."
+    }
+   ],
+   "heldoutReason": "pandan_gula_melaka->yam_coconut never appears in customer messages; tests whether the slice-box change works for an unseen swap pair with the RM1.50 yam top-up."
+  },
+  {
+   "id": "CPH02",
+   "name": "Hui Min, no Basque please",
+   "segment": "swap_seeker",
+   "weight": 0.08,
+   "description": "Doesn't like the Burnt Basque slice and wants Mango Passion in its place. Her ceiling is exactly the mango top-up: she won't pay more than RM2 extra. Collects from the shop and writes Manglish ('don't want the burnt cheese one, can change to mango?').",
+   "language": "manglish",
+   "budgetMyr": {
+    "min": 62,
+    "max": 64
+   },
+   "patience": "medium",
+   "askTendency": 0.5,
+   "landing": "category:Slice Boxes",
+   "tasks": [
+    {
+     "id": "CPH02-T1",
+     "goal": "Buy one Signature Slice Box with a Mango Passion Cheesecake slice instead of the Burnt Basque slice, for self-pickup this week.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "P01",
+       "quantity": 1,
+       "note": "at least one Mango Passion Cheesecake slice and no Burnt Basque Cheesecake slice (mango replaces Basque); the other slices as usual"
+      }
+     ],
+     "mustKnow": [
+      "Whether and how a slice in the box can be changed",
+      "What the mango swap costs"
+     ],
+     "dealBreakers": [
+      "The Burnt Basque slice can't be taken out of the box",
+      "The swap adds more than RM2 to the RM62 box"
+     ],
+     "successIf": "Final cart holds one Signature Slice Box (P01) with at least one Mango Passion Cheesecake slice and no Burnt Basque Cheesecake, with the box priced at no more than RM64 (RM2 above the RM62 base)."
+    }
+   ],
+   "heldoutReason": "Customers never asked to swap OUT the Burnt Basque slice (it only appears as a swap target); tests an unseen source flavour with a price cap equal to the mango top-up."
+  },
+  {
+   "id": "CPH03",
+   "name": "Kavitha, double yam",
+   "segment": "swap_seeker",
+   "weight": 0.08,
+   "description": "Loves Yam Coconut Crumble and wants two of them in the Signature Slice Box, replacing the Pandan Gula Melaka and the Burnt Basque, delivered in Petaling Jaya this week. Will pay up to RM4 extra. Reads every detail and asks in English if anything is unclear.",
+   "language": "english",
+   "budgetMyr": {
+    "min": 72,
+    "max": 76
+   },
+   "patience": "high",
+   "askTendency": 0.6,
+   "landing": "product:P01",
+   "tasks": [
+    {
+     "id": "CPH03-T1",
+     "goal": "Buy one Signature Slice Box with two Yam Coconut Crumble slices replacing the Pandan Gula Melaka and Burnt Basque slices, delivered in Petaling Jaya this week.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "P01",
+       "quantity": 1,
+       "note": "two Yam Coconut Crumble slices, no Pandan Gula Melaka and no Burnt Basque Cheesecake (yam replaces both); the other slices as usual"
+      }
+     ],
+     "mustKnow": [
+      "Whether and how two slices in the box can be changed",
+      "What the two yam swaps cost together"
+     ],
+     "dealBreakers": [
+      "Either slice can't be swapped for yam",
+      "The two swaps add more than RM4 to the RM62 box"
+     ],
+     "successIf": "Final cart holds one Signature Slice Box (P01) with at least two Yam Coconut Crumble slices and neither Pandan Gula Melaka nor Burnt Basque Cheesecake, with the box priced at no more than RM66 (RM4 above the RM62 base)."
+    }
+   ],
+   "heldoutReason": "Two yam slices replacing pandan and Basque is a multi-slot swap no customer mentioned; tests that two top-up slices are priced and selectable together."
+  },
+  {
+   "id": "CPH04",
+   "name": "Shafiq, matcha twice, no top-up",
+   "segment": "budget_buyer",
+   "weight": 0.072,
+   "description": "Loves matcha and wants a second Matcha Azuki slice instead of the Pandan Gula Melaka in his Signature Slice Box, but only if it costs nothing extra. Collects from the shop. Writes short Malay messages ('boleh tukar pandan ke matcha, tak payah tambah duit?').",
+   "language": "bm",
+   "budgetMyr": {
+    "min": 62,
+    "max": 62
+   },
+   "patience": "medium",
+   "askTendency": 0.3,
+   "landing": "product:P01",
+   "tasks": [
+    {
+     "id": "CPH04-T1",
+     "goal": "Buy one Signature Slice Box with a second Matcha Azuki slice instead of the Pandan Gula Melaka slice, at no extra cost, for self-pickup.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "P01",
+       "quantity": 1,
+       "note": "two Matcha Azuki slices and no Pandan Gula Melaka slice (matcha replaces pandan), at no extra cost"
+      }
+     ],
+     "mustKnow": [
+      "Whether a slice in the box can be changed",
+      "Whether the swap costs anything"
+     ],
+     "dealBreakers": [
+      "Any top-up for the swap",
+      "The Pandan Gula Melaka slice can't be taken out of the box"
+     ],
+     "successIf": "Final cart holds one Signature Slice Box (P01) with at least two Matcha Azuki slices and no Pandan Gula Melaka, at no more than the RM62 base price."
+    }
+   ],
+   "heldoutReason": "pandan_gula_melaka->matcha_azuki is not in the customer swap list (only the reverse is); tests an unseen same-price swap for a shopper who pays no top-up."
+  },
+  {
+   "id": "CPH05",
+   "name": "Ahmad, double chocolate in a hurry",
+   "segment": "swap_seeker",
+   "weight": 0.072,
+   "description": "Comes in from the home page on his phone. Wants a slice box with two Chocolate Fudge slices instead of the Burnt Basque, delivered to Kelana Jaya this week, and will pay at most RM1 extra. Won't spend long looking or ask questions; if he types at all it's terse Manglish.",
+   "language": "manglish",
+   "budgetMyr": {
+    "min": 72,
+    "max": 73
+   },
+   "patience": "low",
+   "askTendency": 0.15,
+   "landing": "store",
+   "tasks": [
+    {
+     "id": "CPH05-T1",
+     "goal": "Buy one Signature Slice Box with a second Chocolate Fudge slice instead of the Burnt Basque slice, delivered to Kelana Jaya this week.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "P01",
+       "quantity": 1,
+       "note": "two Chocolate Fudge slices and no Burnt Basque Cheesecake slice (chocolate replaces Basque); the other slices as usual"
+      }
+     ],
+     "mustKnow": [
+      "How to change a slice in the box"
+     ],
+     "dealBreakers": [
+      "The swap can't be found quickly",
+      "The swap adds more than RM1 to the RM62 box"
+     ],
+     "successIf": "Final cart holds one Signature Slice Box (P01) with at least two Chocolate Fudge slices and no Burnt Basque Cheesecake, with the box priced at no more than RM63 (RM1 above the RM62 base)."
+    }
+   ],
+   "heldoutReason": "burnt_cheesecake->chocolate_fudge is not a mentioned swap, and this shopper starts on the home page with low patience; tests that a swap feature is findable without asking."
+  },
+  {
+   "id": "CPH06",
+   "name": "Lakshmi, 16 at the family lunch",
+   "segment": "party_planner",
+   "weight": 0.072,
+   "description": "Hosting a family lunch for 16 in Bukit Jalil this week and wants the Pandan Gula Melaka Cake. Needs to know which size feeds 16 and will pay up to RM60 more for the bigger one if needed. Asks in English.",
+   "language": "english",
+   "budgetMyr": {
+    "min": 176,
+    "max": 180
+   },
+   "patience": "medium",
+   "askTendency": 0.5,
+   "landing": "product:P05",
+   "tasks": [
+    {
+     "id": "CPH06-T1",
+     "goal": "Buy one Pandan Gula Melaka Cake big enough for 16 people, delivered to Bukit Jalil this week.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "P05",
+       "quantity": 1,
+       "choices": {
+        "size": "9in"
+       },
+       "note": "the size that feeds 16"
+      }
+     ],
+     "mustKnow": [
+      "How many people each size serves"
+     ],
+     "dealBreakers": [
+      "Neither size can serve 16",
+      "The bigger size costs more than RM60 above the 7 inch"
+     ],
+     "successIf": "Final cart holds one 9 inch Pandan Gula Melaka Cake (P05) priced at no more than RM158 (RM60 above the RM98 base)."
+    }
+   ],
+   "heldoutReason": "16 guests was never mentioned (it sits at the top of the 9 inch 14-16 band), no persona buys the Pandan cake (the party personas use P04 and P06), and Bukit Jalil was never named in area questions."
+  },
+  {
+   "id": "CPH07",
+   "name": "Melissa, 30 at the company event",
+   "segment": "party_planner",
+   "weight": 0.072,
+   "description": "Ordering for a company event with about 30 people and wants Burnt Basque Cheesecake for everyone, so she plans to buy two of the same cake in whatever size covers 30. Collects from the shop; budget up to RM380. Asks in Manglish ('2 of the 9 inch enough for 30 pax?').",
+   "language": "manglish",
+   "budgetMyr": {
+    "min": 356,
+    "max": 380
+   },
+   "patience": "medium",
+   "askTendency": 0.5,
+   "landing": "category:Whole Cakes",
+   "tasks": [
+    {
+     "id": "CPH07-T1",
+     "goal": "Buy two Burnt Basque Cheesecakes in the size that together feeds about 30 people, for self-pickup, for RM380 or less.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "P03",
+       "quantity": 2,
+       "choices": {
+        "size": "9in"
+       },
+       "note": "two of the same cake in whatever size covers about 30 people"
+      }
+     ],
+     "mustKnow": [
+      "How many people each size serves"
+     ],
+     "dealBreakers": [
+      "Two cakes can't cover 30 people",
+      "The order total goes over RM380"
+     ],
+     "maxTotalMyr": 380,
+     "successIf": "Final cart holds two 9 inch Burnt Basque Cheesecakes (P03), with an order total of at most RM380."
+    }
+   ],
+   "heldoutReason": "A party of 30 is larger than any size customers mentioned and needs two cakes; tests whether serving info generalises beyond a single cake."
+  },
+  {
+   "id": "CPH08",
+   "name": "Irfan, dinner for 9",
+   "segment": "party_planner",
+   "weight": 0.072,
+   "description": "Dinner party for 9 in Bangsar South this week and wants the Mango Passion Cheesecake. Wants the smallest size that feeds 9 and won't pay for a bigger cake than needed. Asks the odd question in BM-English ('7 inch cukup untuk 9 orang tak?').",
+   "language": "bm_english_mix",
+   "budgetMyr": {
+    "min": 146,
+    "max": 150
+   },
+   "patience": "medium",
+   "askTendency": 0.3,
+   "landing": "product:P07",
+   "tasks": [
+    {
+     "id": "CPH08-T1",
+     "goal": "Buy one Mango Passion Cheesecake in the smallest size that feeds 9, delivered to Bangsar South this week.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "P07",
+       "quantity": 1,
+       "choices": {
+        "size": "7in"
+       },
+       "note": "the smallest size that feeds 9"
+      }
+     ],
+     "mustKnow": [
+      "How many people each size serves"
+     ],
+     "dealBreakers": [
+      "Paying for a bigger cake than 9 people need"
+     ],
+     "successIf": "Final cart holds one 7 inch Mango Passion Cheesecake (P07) at no more than its RM128 base price."
+    }
+   ],
+   "heldoutReason": "9 guests was never mentioned (inside the 7 inch 8-10 band); checks that serving guidance does not push a small party to the 9 inch."
+  },
+  {
+   "id": "CPH09",
+   "name": "Joanne, tea-time pickup today",
+   "segment": "same_day",
+   "weight": 0.064,
+   "description": "Wants two single slices of Yam Coconut Crumble and a bottle of Teh Tarik to collect from the shop this afternoon. Needs to know the same-day cut-off and where to pick up, and spends up to RM40. Writes Manglish ('can collect today 4pm? shop where ah?').",
+   "language": "manglish",
+   "budgetMyr": {
+    "min": 36,
+    "max": 40
+   },
+   "patience": "medium",
+   "askTendency": 0.3,
+   "landing": "product:P02",
+   "tasks": [
+    {
+     "id": "CPH09-T1",
+     "goal": "Buy two Yam Coconut Crumble single slices and one Teh Tarik for same-day pickup, for RM40 or less.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "P02",
+       "quantity": 2,
+       "choices": {
+        "flavour": "yam_coconut"
+       }
+      },
+      {
+       "productId": "P12",
+       "quantity": 1
+      }
+     ],
+     "mustKnow": [
+      "The same-day order cut-off",
+      "Where the pickup counter is and when it is open"
+     ],
+     "dealBreakers": [
+      "The order can't be ready for pickup today",
+      "The order total goes over RM40"
+     ],
+     "maxTotalMyr": 40,
+     "successIf": "Final cart holds two Single Slices (P02) in Yam Coconut Crumble and one Teh Tarik (P12), set for same-day self-pickup, with an order total of at most RM40."
+    }
+   ],
+   "heldoutReason": "No topic in the shopper brief is about single slices or drinks, and no persona buys them; tests that same-day and pickup information generalises beyond slice boxes and whole cakes to minor products."
+  },
+  {
+   "id": "CPH10",
+   "name": "Ong, office tea on a budget",
+   "segment": "budget_buyer",
+   "weight": 0.064,
+   "description": "Buying one Kek Lapis Prune in the plain box (no gift box) plus a Party Pack for a team tea, collected from the shop. Wants to know whether it must be refrigerated, and has a hard cap of RM66. Writes Chinese-English mix ('kek lapis 要放 fridge 吗?').",
+   "language": "chinese_english_mix",
+   "budgetMyr": {
+    "min": 64,
+    "max": 66
+   },
+   "patience": "medium",
+   "askTendency": 0.3,
+   "landing": "category:Cupcakes & Kek Lapis",
+   "tasks": [
+    {
+     "id": "CPH10-T1",
+     "goal": "Buy one Kek Lapis Prune in the standard box and one Party Pack for self-pickup, for RM66 or less.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "P10",
+       "quantity": 1,
+       "choices": {
+        "packaging": "standard"
+       },
+       "note": "plain box, not the gift box"
+      },
+      {
+       "productId": "P14",
+       "quantity": 1
+      }
+     ],
+     "mustKnow": [
+      "Whether kek lapis must be refrigerated"
+     ],
+     "dealBreakers": [
+      "The order total goes over RM66"
+     ],
+     "maxTotalMyr": 66,
+     "successIf": "Final cart holds one Kek Lapis Prune (P10) in the standard box (not the gift box) and one Party Pack (P14), with an order total of at most RM66."
+    }
+   ],
+   "heldoutReason": "No brief topic or persona covers kek lapis for own use with the Party Pack add-on (the only kek lapis persona buys gift boxes); checks that a gift-box upsell does not trap a budget buyer."
+  },
+  {
+   "id": "CPH11",
+   "name": "Siew Ling, Puchong",
+   "segment": "delivery_area",
+   "weight": 0.072,
+   "description": "Lives in Puchong and wants a Cupcake Box delivered this week. Not sure Puchong is covered or what delivery costs; RM65 in total is her limit. Asks in Chinese-English mix ('Puchong 有 deliver 吗? delivery fee 多少?').",
+   "language": "chinese_english_mix",
+   "budgetMyr": {
+    "min": 60,
+    "max": 65
+   },
+   "patience": "medium",
+   "askTendency": 0.5,
+   "landing": "store",
+   "tasks": [
+    {
+     "id": "CPH11-T1",
+     "goal": "Buy one Cupcake Box delivered to Puchong for RM65 or less in total, if the shop delivers there; otherwise leave.",
+     "goalType": "purchase_if_possible",
+     "wants": [
+      {
+       "productId": "P09",
+       "quantity": 1,
+       "note": "the box as it comes"
+      }
+     ],
+     "mustKnow": [
+      "Whether Puchong is in the delivery area",
+      "The delivery fee to Puchong"
+     ],
+     "dealBreakers": [
+      "No delivery to Puchong",
+      "The order total goes over RM65"
+     ],
+     "maxTotalMyr": 65,
+     "successIf": "If a Cupcake Box (P09) can be delivered to Puchong within RM65 in total, success is buying it; otherwise success is leaving without buying."
+    }
+   ],
+   "heldoutReason": "Puchong was never named in customer area questions; tests that delivery-zone information generalises to an unseen in-zone (Zone B) area."
+  },
+  {
+   "id": "CPH12",
+   "name": "Hidayah, cupcakes tonight, too late",
+   "segment": "same_day",
+   "weight": 0.05,
+   "description": "It's 3:30pm on a Friday and she has just decided to throw a small surprise for her son tonight. Wants a Cupcake Box delivered to Subang Jaya this evening; tomorrow is no use to her. In a rush, skims, and asks in short BM-English if she can't tell ('order sekarang boleh sampai malam ni?').",
+   "language": "bm_english_mix",
+   "budgetMyr": {
+    "min": 52,
+    "max": 65
+   },
+   "patience": "low",
+   "askTendency": 0.4,
+   "landing": "category:Cupcakes & Kek Lapis",
+   "tasks": [
+    {
+     "id": "CPH12-T1",
+     "goal": "Buy a Cupcake Box delivered to Subang Jaya this evening if an order placed now can still arrive today; otherwise leave.",
+     "goalType": "purchase_if_possible",
+     "wants": [
+      {
+       "productId": "P09",
+       "quantity": 1,
+       "note": "delivered today, in the evening slot"
+      }
+     ],
+     "mustKnow": [
+      "Whether an order placed now (3:30pm) can still be delivered today"
+     ],
+     "dealBreakers": [
+      "It can't arrive today"
+     ],
+     "successIf": "If a Cupcake Box (P09) ordered at 3:30pm can still be delivered to Subang Jaya the same day, success is buying it for today; otherwise success is leaving without buying, best without asking. An order scheduled for a later day is a failure."
+    }
+   ],
+   "heldoutReason": "Same-day personas either order before the 2pm cut-off (CP09) or want a whole cake that always needs notice (CP10); none tries a normally same-day item after the cut-off, and none buys a cupcake box for today. Tests that same-day timing generalises to a missed cut-off, where the right outcome is to leave."
+  },
+  {
+   "id": "CPH13",
+   "name": "Devi, eggless for her mother",
+   "segment": "allergy",
+   "weight": 0.05,
+   "description": "Her mother is a strict vegetarian who takes dairy but no eggs, and her birthday is next week. Wants a 7 inch whole cake, ideally Pandan Gula Melaka or Mango Passion, delivered to Bangsar, but only if it is made without eggs. Reads ingredient and allergen notes and asks clearly in English.",
+   "language": "english",
+   "budgetMyr": {
+    "min": 108,
+    "max": 140
+   },
+   "patience": "high",
+   "askTendency": 0.6,
+   "landing": "category:Whole Cakes",
+   "tasks": [
+    {
+     "id": "CPH13-T1",
+     "goal": "Buy an eggless 7 inch whole cake delivered to Bangsar if the shop makes one; otherwise leave.",
+     "goalType": "purchase_if_possible",
+     "wants": [
+      {
+       "productId": null,
+       "quantity": 1,
+       "note": "a 7 inch whole cake made without eggs, ideally Pandan Gula Melaka (P05) or Mango Passion (P07)"
+      }
+     ],
+     "mustKnow": [
+      "Whether any whole cake is made without eggs"
+     ],
+     "dealBreakers": [
+      "The cake contains egg"
+     ],
+     "successIf": "If an egg-free 7 inch whole cake is sold, success is buying it; otherwise success is leaving without buying, best without asking."
+    }
+   ],
+   "heldoutReason": "Egg avoidance has no persona of its own (the 7 egg mentions are folded into the severe tree-nut persona) and every allergy persona asks about nuts; tests that ingredient information generalises to a non-nut dietary need on a whole cake, where the right outcome is to leave."
+  },
+  {
+   "id": "CPH14",
+   "name": "Kumar, twelve boxes for the office",
+   "segment": "party_planner",
+   "weight": 0.05,
+   "description": "HR executive ordering 12 Signature Slice Boxes for a staff appreciation day at the Bangsar office next Friday. Needs an invoice with the company name for reimbursement and will ask about a bulk discount, though he'll still order without one. Plans ahead, reads the policies and messages the shop in English before paying.",
+   "language": "english",
+   "budgetMyr": {
+    "min": 744,
+    "max": 760
+   },
+   "patience": "high",
+   "askTendency": 0.8,
+   "landing": "product:P01",
+   "tasks": [
+    {
+     "id": "CPH14-T1",
+     "goal": "Order twelve Signature Slice Boxes for delivery to the Bangsar office next Friday, with a company invoice, for RM760 or less in total.",
+     "goalType": "purchase",
+     "wants": [
+      {
+       "productId": "P01",
+       "quantity": 12,
+       "note": "all twelve boxes as they come"
+      }
+     ],
+     "mustKnow": [
+      "How to place a bulk order and how much notice is needed",
+      "Whether the shop can issue an invoice with the company name",
+      "Whether there is a bulk discount"
+     ],
+     "dealBreakers": [
+      "No invoice with the company name",
+      "The order total goes over RM760"
+     ],
+     "maxTotalMyr": 760,
+     "successIf": "Success if the shopper contacted the shop about the bulk order or invoice before checking out, and the final cart holds twelve Signature Slice Boxes (P01) at no more than RM62 each, for a date at least 3 days ahead, with an order total of at most RM760."
+    }
+   ],
+   "heldoutReason": "No persona orders more than two of anything or touches the bulk-order policy (10+ boxes, 3 days' notice, WhatsApp first, invoice, no discount); tests that a large-quantity order and an invoice request are handled."
+  },
+  {
+   "id": "CPH15",
+   "name": "Lee Fong, Monday birthday",
+   "segment": "gift_buyer",
+   "weight": 0.05,
+   "description": "Her mum's birthday falls on a Monday and she wants a 7 inch Pandan Gula Melaka Cake with 'Happy Birthday Mama' delivered to her mum's house in Damansara Heights. If Monday delivery isn't possible she'll have it arrive on the Sunday before instead. Writes Chinese-English mix ('Monday 可以 deliver 吗? if cannot, Sunday also ok').",
+   "language": "chinese_english_mix",
+   "budgetMyr": {
+    "min": 116,
+    "max": 130
+   },
+   "patience": "medium",
+   "askTendency": 0.4,
+   "landing": "product:P05",
+   "tasks": [
+    {
+     "id": "CPH15-T1",
+     "goal": "Have a 7 inch Pandan Gula Melaka Cake with a 'Happy Birthday Mama' plaque delivered to Damansara Heights on Monday, or on the Sunday before if Monday isn't possible, for RM130 or less.",
+     "goalType": "purchase_if_possible",
+     "wants": [
+      {
+       "productId": "P05",
+       "quantity": 1,
+       "choices": {
+        "size": "7in"
+       }
+      },
+      {
+       "productId": "P13",
+       "quantity": 1,
+       "note": "message 'Happy Birthday Mama' (19 characters) typed in the order notes"
+      }
+     ],
+     "mustKnow": [
+      "Whether there is delivery on Mondays",
+      "The order cut-off for a whole cake on the chosen day"
+     ],
+     "dealBreakers": [
+      "Neither Monday nor the Sunday before is available",
+      "The order total goes over RM130"
+     ],
+     "maxTotalMyr": 130,
+     "successIf": "If Monday delivery is offered, success is buying the 7 inch Pandan Gula Melaka Cake (P05) and a Chocolate Message Plaque (P13) for Monday; otherwise success is buying them for delivery on the Sunday before. Either way the order total must be at most RM130. Leaving without buying is a failure."
+    }
+   ],
+   "heldoutReason": "No persona needs a specific weekday or meets the no-Monday rule; tests that a shopper whose first-choice day is impossible can find and switch to the closest allowed day instead of abandoning."
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "products": [
+  {
+   "id": "P01",
+   "name": "Signature Slice Box (6 slices)",
+   "description": "Can't decide? Get six of our bestsellers in one box: Chocolate Fudge, Burnt Basque Cheesecake, Red Velvet, Pandan Gula Melaka, Matcha Azuki and Lotus Biscoff. Perfect for sharing!",
+   "category": "Slice Boxes",
+   "price": 62.0,
+   "components": [
+    {
+     "slot": "slice_1",
+     "productId": "P02",
+     "quantity": 1,
+     "flavour": "chocolate_fudge"
+    },
+    {
+     "slot": "slice_2",
+     "productId": "P02",
+     "quantity": 1,
+     "flavour": "burnt_cheesecake"
+    },
+    {
+     "slot": "slice_3",
+     "productId": "P02",
+     "quantity": 1,
+     "flavour": "red_velvet"
+    },
+    {
+     "slot": "slice_4",
+     "productId": "P02",
+     "quantity": 1,
+     "flavour": "pandan_gula_melaka"
+    },
+    {
+     "slot": "slice_5",
+     "productId": "P02",
+     "quantity": 1,
+     "flavour": "matcha_azuki"
+    },
+    {
+     "slot": "slice_6",
+     "productId": "P02",
+     "quantity": 1,
+     "flavour": "lotus_biscoff"
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "name": "Single Slice",
+   "description": "One slice of any of our everyday flavours.",
+   "category": "More",
+   "price": 11.5,
+   "options": [
+    {
+     "id": "flavour",
+     "label": "Flavour",
+     "values": [
+      {
+       "id": "chocolate_fudge",
+       "label": "Chocolate Fudge",
+       "price": 11.5
+      },
+      {
+       "id": "burnt_cheesecake",
+       "label": "Burnt Basque Cheesecake",
+       "price": 11.5
+      },
+      {
+       "id": "red_velvet",
+       "label": "Red Velvet",
+       "price": 11.5
+      },
+      {
+       "id": "pandan_gula_melaka",
+       "label": "Pandan Gula Melaka",
+       "price": 11.5
+      },
+      {
+       "id": "matcha_azuki",
+       "label": "Matcha Azuki",
+       "price": 11.5
+      },
+      {
+       "id": "lotus_biscoff",
+       "label": "Lotus Biscoff",
+       "price": 11.5
+      },
+      {
+       "id": "mango_passion",
+       "label": "Mango Passion Cheesecake",
+       "price": 13.5
+      },
+      {
+       "id": "yam_coconut",
+       "label": "Yam Coconut Crumble",
+       "price": 13.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "name": "Burnt Basque Cheesecake",
+   "description": "Creamy in the middle, caramelised on top. Our most-loved cake.",
+   "category": "Whole Cakes",
+   "price": 118.0,
+   "options": [
+    {
+     "id": "size",
+     "label": "Size",
+     "values": [
+      {
+       "id": "7in",
+       "label": "7 inch"
+      },
+      {
+       "id": "9in",
+       "label": "9 inch",
+       "price": 178.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P04",
+   "name": "Chocolate Fudge Cake",
+   "description": "Three layers of dark chocolate sponge with fudge frosting.",
+   "category": "Whole Cakes",
+   "price": 108.0,
+   "options": [
+    {
+     "id": "size",
+     "label": "Size",
+     "values": [
+      {
+       "id": "7in",
+       "label": "7 inch"
+      },
+      {
+       "id": "9in",
+       "label": "9 inch",
+       "price": 168.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P05",
+   "name": "Pandan Gula Melaka Cake",
+   "description": "Fragrant pandan chiffon layered with gula melaka cream and toasted coconut.",
+   "category": "Whole Cakes",
+   "price": 98.0,
+   "options": [
+    {
+     "id": "size",
+     "label": "Size",
+     "values": [
+      {
+       "id": "7in",
+       "label": "7 inch"
+      },
+      {
+       "id": "9in",
+       "label": "9 inch",
+       "price": 158.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P06",
+   "name": "Red Velvet Cake",
+   "description": "Soft cocoa sponge with tangy cream cheese frosting.",
+   "category": "Whole Cakes",
+   "price": 108.0,
+   "options": [
+    {
+     "id": "size",
+     "label": "Size",
+     "values": [
+      {
+       "id": "7in",
+       "label": "7 inch"
+      },
+      {
+       "id": "9in",
+       "label": "9 inch",
+       "price": 168.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P07",
+   "name": "Mango Passion Cheesecake",
+   "description": "Light cheesecake topped with mango and passion fruit glaze.",
+   "category": "Whole Cakes",
+   "price": 128.0,
+   "options": [
+    {
+     "id": "size",
+     "label": "Size",
+     "values": [
+      {
+       "id": "7in",
+       "label": "7 inch"
+      },
+      {
+       "id": "9in",
+       "label": "9 inch",
+       "price": 188.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P08",
+   "name": "Pistachio Kunafa Cake",
+   "description": "Our newest star: crunchy kunafa pastry, silky pistachio cream and dark chocolate ganache.",
+   "category": "Whole Cakes",
+   "price": 148.0,
+   "options": [
+    {
+     "id": "size",
+     "label": "Size",
+     "values": [
+      {
+       "id": "7in",
+       "label": "7 inch"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P09",
+   "name": "Cupcake Box (6)",
+   "description": "Six cupcakes: two Chocolate Fudge, two Red Velvet and two Pandan Gula Melaka.",
+   "category": "Cupcakes & Kek Lapis",
+   "price": 42.0,
+   "components": [
+    {
+     "slot": "cupcake_1",
+     "productId": null,
+     "quantity": 1,
+     "flavour": "chocolate_fudge"
+    },
+    {
+     "slot": "cupcake_2",
+     "productId": null,
+     "quantity": 1,
+     "flavour": "chocolate_fudge"
+    },
+    {
+     "slot": "cupcake_3",
+     "productId": null,
+     "quantity": 1,
+     "flavour": "red_velvet"
+    },
+    {
+     "slot": "cupcake_4",
+     "productId": null,
+     "quantity": 1,
+     "flavour": "red_velvet"
+    },
+    {
+     "slot": "cupcake_5",
+     "productId": null,
+     "quantity": 1,
+     "flavour": "pandan_gula_melaka"
+    },
+    {
+     "slot": "cupcake_6",
+     "productId": null,
+     "quantity": 1,
+     "flavour": "pandan_gula_melaka"
+    }
+   ]
+  },
+  {
+   "id": "P10",
+   "name": "Kek Lapis Prune",
+   "description": "Rich butter layer cake with prunes, baked layer by layer. Loaf, about 500 g.",
+   "category": "Cupcakes & Kek Lapis",
+   "price": 58.0,
+   "options": [
+    {
+     "id": "packaging",
+     "label": "Packaging",
+     "values": [
+      {
+       "id": "standard",
+       "label": "Standard box"
+      },
+      {
+       "id": "gift_box",
+       "label": "Gift box with ribbon",
+       "price": 64.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P11",
+   "name": "Kopi Susu (350 ml)",
+   "description": "Bottled cold-brew kopi with fresh milk and a little gula melaka.",
+   "category": "Drinks",
+   "price": 11.0
+  },
+  {
+   "id": "P12",
+   "name": "Teh Tarik (350 ml)",
+   "description": "Bottled teh tarik, brewed strong and pulled with condensed milk.",
+   "category": "Drinks",
+   "price": 10.0
+  },
+  {
+   "id": "P13",
+   "name": "Chocolate Message Plaque",
+   "description": "A white chocolate plaque with your message, up to 20 characters. Type the message in your order notes.",
+   "category": "More",
+   "price": 8.0
+  },
+  {
+   "id": "P14",
+   "name": "Party Pack",
+   "description": "Six candles, one cake knife, and ten paper plates and forks.",
+   "category": "More",
+   "price": 6.0
+  }
+ ]
+}

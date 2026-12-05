@@ -1,0 +1,372 @@
+[
+ {
+  "batch": "cake_b01",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b01.json",
+  "output": "_build/cake/written/cake_b01.json",
+  "count": 45,
+  "first_id": "cake-t0001",
+  "last_id": "cake-t0045",
+  "dates": "2026-10-19..2026-10-21"
+ },
+ {
+  "batch": "cake_b02",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b02.json",
+  "output": "_build/cake/written/cake_b02.json",
+  "count": 45,
+  "first_id": "cake-t0046",
+  "last_id": "cake-t0090",
+  "dates": "2026-10-21..2026-10-22"
+ },
+ {
+  "batch": "cake_b03",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b03.json",
+  "output": "_build/cake/written/cake_b03.json",
+  "count": 45,
+  "first_id": "cake-t0091",
+  "last_id": "cake-t0135",
+  "dates": "2026-10-22..2026-10-24"
+ },
+ {
+  "batch": "cake_b04",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b04.json",
+  "output": "_build/cake/written/cake_b04.json",
+  "count": 45,
+  "first_id": "cake-t0136",
+  "last_id": "cake-t0180",
+  "dates": "2026-10-24..2026-10-25"
+ },
+ {
+  "batch": "cake_b05",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b05.json",
+  "output": "_build/cake/written/cake_b05.json",
+  "count": 45,
+  "first_id": "cake-t0181",
+  "last_id": "cake-t0225",
+  "dates": "2026-10-25..2026-10-26"
+ },
+ {
+  "batch": "cake_b06",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b06.json",
+  "output": "_build/cake/written/cake_b06.json",
+  "count": 45,
+  "first_id": "cake-t0226",
+  "last_id": "cake-t0270",
+  "dates": "2026-10-27..2026-10-28"
+ },
+ {
+  "batch": "cake_b07",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b07.json",
+  "output": "_build/cake/written/cake_b07.json",
+  "count": 45,
+  "first_id": "cake-t0271",
+  "last_id": "cake-t0315",
+  "dates": "2026-10-28..2026-10-30"
+ },
+ {
+  "batch": "cake_b08",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b08.json",
+  "output": "_build/cake/written/cake_b08.json",
+  "count": 45,
+  "first_id": "cake-t0316",
+  "last_id": "cake-t0360",
+  "dates": "2026-10-30..2026-10-31"
+ },
+ {
+  "batch": "cake_b09",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b09.json",
+  "output": "_build/cake/written/cake_b09.json",
+  "count": 45,
+  "first_id": "cake-t0361",
+  "last_id": "cake-t0405",
+  "dates": "2026-10-31..2026-11-01"
+ },
+ {
+  "batch": "cake_b10",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b10.json",
+  "output": "_build/cake/written/cake_b10.json",
+  "count": 45,
+  "first_id": "cake-t0406",
+  "last_id": "cake-t0450",
+  "dates": "2026-11-01..2026-11-03"
+ },
+ {
+  "batch": "cake_b11",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b11.json",
+  "output": "_build/cake/written/cake_b11.json",
+  "count": 45,
+  "first_id": "cake-t0451",
+  "last_id": "cake-t0495",
+  "dates": "2026-11-03..2026-11-04"
+ },
+ {
+  "batch": "cake_b12",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b12.json",
+  "output": "_build/cake/written/cake_b12.json",
+  "count": 45,
+  "first_id": "cake-t0496",
+  "last_id": "cake-t0540",
+  "dates": "2026-11-04..2026-11-05"
+ },
+ {
+  "batch": "cake_b13",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b13.json",
+  "output": "_build/cake/written/cake_b13.json",
+  "count": 45,
+  "first_id": "cake-t0541",
+  "last_id": "cake-t0585",
+  "dates": "2026-11-05..2026-11-06"
+ },
+ {
+  "batch": "cake_b14",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b14.json",
+  "output": "_build/cake/written/cake_b14.json",
+  "count": 45,
+  "first_id": "cake-t0586",
+  "last_id": "cake-t0630",
+  "dates": "2026-11-06..2026-11-07"
+ },
+ {
+  "batch": "cake_b15",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b15.json",
+  "output": "_build/cake/written/cake_b15.json",
+  "count": 45,
+  "first_id": "cake-t0631",
+  "last_id": "cake-t0675",
+  "dates": "2026-11-07..2026-11-08"
+ },
+ {
+  "batch": "cake_b16",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b16.json",
+  "output": "_build/cake/written/cake_b16.json",
+  "count": 45,
+  "first_id": "cake-t0676",
+  "last_id": "cake-t0720",
+  "dates": "2026-11-08..2026-11-10"
+ },
+ {
+  "batch": "cake_b17",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b17.json",
+  "output": "_build/cake/written/cake_b17.json",
+  "count": 45,
+  "first_id": "cake-t0721",
+  "last_id": "cake-t0765",
+  "dates": "2026-11-10..2026-11-11"
+ },
+ {
+  "batch": "cake_b18",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b18.json",
+  "output": "_build/cake/written/cake_b18.json",
+  "count": 45,
+  "first_id": "cake-t0766",
+  "last_id": "cake-t0810",
+  "dates": "2026-11-11..2026-11-12"
+ },
+ {
+  "batch": "cake_b19",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b19.json",
+  "output": "_build/cake/written/cake_b19.json",
+  "count": 45,
+  "first_id": "cake-t0811",
+  "last_id": "cake-t0855",
+  "dates": "2026-11-12..2026-11-13"
+ },
+ {
+  "batch": "cake_b20",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b20.json",
+  "output": "_build/cake/written/cake_b20.json",
+  "count": 45,
+  "first_id": "cake-t0856",
+  "last_id": "cake-t0900",
+  "dates": "2026-11-13..2026-11-14"
+ },
+ {
+  "batch": "cake_b21",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b21.json",
+  "output": "_build/cake/written/cake_b21.json",
+  "count": 45,
+  "first_id": "cake-t0901",
+  "last_id": "cake-t0945",
+  "dates": "2026-11-14..2026-11-15"
+ },
+ {
+  "batch": "cake_b22",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b22.json",
+  "output": "_build/cake/written/cake_b22.json",
+  "count": 45,
+  "first_id": "cake-t0946",
+  "last_id": "cake-t0990",
+  "dates": "2026-11-15..2026-11-17"
+ },
+ {
+  "batch": "cake_b23",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b23.json",
+  "output": "_build/cake/written/cake_b23.json",
+  "count": 45,
+  "first_id": "cake-t0991",
+  "last_id": "cake-t1035",
+  "dates": "2026-11-17..2026-11-18"
+ },
+ {
+  "batch": "cake_b24",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b24.json",
+  "output": "_build/cake/written/cake_b24.json",
+  "count": 45,
+  "first_id": "cake-t1036",
+  "last_id": "cake-t1080",
+  "dates": "2026-11-18..2026-11-20"
+ },
+ {
+  "batch": "cake_b25",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b25.json",
+  "output": "_build/cake/written/cake_b25.json",
+  "count": 45,
+  "first_id": "cake-t1081",
+  "last_id": "cake-t1125",
+  "dates": "2026-11-20..2026-11-21"
+ },
+ {
+  "batch": "cake_b26",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b26.json",
+  "output": "_build/cake/written/cake_b26.json",
+  "count": 45,
+  "first_id": "cake-t1126",
+  "last_id": "cake-t1170",
+  "dates": "2026-11-21..2026-11-22"
+ },
+ {
+  "batch": "cake_b27",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b27.json",
+  "output": "_build/cake/written/cake_b27.json",
+  "count": 45,
+  "first_id": "cake-t1171",
+  "last_id": "cake-t1215",
+  "dates": "2026-11-22..2026-11-23"
+ },
+ {
+  "batch": "cake_b28",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b28.json",
+  "output": "_build/cake/written/cake_b28.json",
+  "count": 45,
+  "first_id": "cake-t1216",
+  "last_id": "cake-t1260",
+  "dates": "2026-11-23..2026-11-24"
+ },
+ {
+  "batch": "cake_b29",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b29.json",
+  "output": "_build/cake/written/cake_b29.json",
+  "count": 45,
+  "first_id": "cake-t1261",
+  "last_id": "cake-t1305",
+  "dates": "2026-11-24..2026-11-26"
+ },
+ {
+  "batch": "cake_b30",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b30.json",
+  "output": "_build/cake/written/cake_b30.json",
+  "count": 45,
+  "first_id": "cake-t1306",
+  "last_id": "cake-t1350",
+  "dates": "2026-11-26..2026-11-27"
+ },
+ {
+  "batch": "cake_b31",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b31.json",
+  "output": "_build/cake/written/cake_b31.json",
+  "count": 45,
+  "first_id": "cake-t1351",
+  "last_id": "cake-t1395",
+  "dates": "2026-11-27..2026-11-28"
+ },
+ {
+  "batch": "cake_b32",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b32.json",
+  "output": "_build/cake/written/cake_b32.json",
+  "count": 45,
+  "first_id": "cake-t1396",
+  "last_id": "cake-t1440",
+  "dates": "2026-11-28..2026-11-29"
+ },
+ {
+  "batch": "cake_b33",
+  "pack": "cake",
+  "input": "_build/cake/batches/cake_b33.json",
+  "output": "_build/cake/written/cake_b33.json",
+  "count": 28,
+  "first_id": "cake-t1441",
+  "last_id": "cake-t1468",
+  "dates": "2026-11-29..2026-11-29"
+ },
+ {
+  "batch": "clothing_b01",
+  "pack": "clothing",
+  "input": "_build/clothing/batches/clothing_b01.json",
+  "output": "_build/clothing/written/clothing_b01.json",
+  "count": 40,
+  "first_id": "clothing-t0001",
+  "last_id": "clothing-t0040",
+  "dates": "2026-11-16..2026-11-20"
+ },
+ {
+  "batch": "clothing_b02",
+  "pack": "clothing",
+  "input": "_build/clothing/batches/clothing_b02.json",
+  "output": "_build/clothing/written/clothing_b02.json",
+  "count": 40,
+  "first_id": "clothing-t0041",
+  "last_id": "clothing-t0080",
+  "dates": "2026-11-20..2026-11-24"
+ },
+ {
+  "batch": "clothing_b03",
+  "pack": "clothing",
+  "input": "_build/clothing/batches/clothing_b03.json",
+  "output": "_build/clothing/written/clothing_b03.json",
+  "count": 40,
+  "first_id": "clothing-t0081",
+  "last_id": "clothing-t0120",
+  "dates": "2026-11-24..2026-11-27"
+ },
+ {
+  "batch": "clothing_b04",
+  "pack": "clothing",
+  "input": "_build/clothing/batches/clothing_b04.json",
+  "output": "_build/clothing/written/clothing_b04.json",
+  "count": 40,
+  "first_id": "clothing-t0121",
+  "last_id": "clothing-t0160",
+  "dates": "2026-11-27..2026-11-29"
+ }
+]

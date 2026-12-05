@@ -1,0 +1,8 @@
+{
+  "a": { "arm": "A", "sessions": 300, "views": 300, "clicks": 180, "addToCarts": 60, "buys": 36, "revenue": 3204, "ctr": 0.6, "cvr": 0.12, "aov": 89, "questionsAsked": 9 },
+  "b": { "arm": "B", "sessions": 300, "views": 300, "clicks": 186, "addToCarts": 78, "buys": 51, "revenue": 4539, "ctr": 0.62, "cvr": 0.17, "aov": 89, "questionsAsked": 3 },
+  "metric": "cvr",
+  "lift": 0.4167,
+  "pBetter": 0.96,
+  "pValue": 0.078
+}

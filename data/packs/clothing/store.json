@@ -1,0 +1,64 @@
+{
+  "id": "clothing",
+  "name": "Benang Studio",
+  "tagline": "Easy modest wear, designed in KL",
+  "kind": "apparel",
+  "country": "MY",
+  "city": "Kuala Lumpur",
+  "state": "Wilayah Persekutuan Kuala Lumpur",
+  "pickup_address": null,
+  "website": "https://benangstudio.example",
+  "currency": "MYR",
+  "currency_symbol": "RM",
+  "timezone": "Asia/Kuala_Lumpur",
+  "founded_year": 2023,
+  "opening_hours": {
+    "online_orders": "24/7",
+    "chat_replies": "Mon–Fri 9:00–18:00, Sat 10:00–14:00, no replies on Sunday (extra hours 10:00–18:00 on 28–29 Nov)",
+    "dispatch": "Orders paid by 12pm on a weekday are dispatched the same day"
+  },
+  "channels": [
+    {
+      "id": "whatsapp",
+      "label": "WhatsApp Business",
+      "share_of_chats": 0.5
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram DM",
+      "share_of_chats": 0.3
+    },
+    {
+      "id": "web_chat",
+      "label": "Website chat widget",
+      "share_of_chats": 0.2
+    }
+  ],
+  "team": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "role": "owner and designer; replies to most chats"
+    },
+    {
+      "id": "syaz",
+      "name": "Syaz",
+      "role": "packing and customer service (part-time)"
+    }
+  ],
+  "fulfilment": {
+    "methods": [
+      "courier"
+    ],
+    "courier": "A national courier with tracking by WhatsApp",
+    "see_policy": "POL-SHIPPING"
+  },
+  "traffic_profile": {
+    "sessions_per_day": "≈680 weekday, ≈810 weekend",
+    "orders_per_day": "≈16",
+    "average_order_value_myr": "≈106",
+    "customer_chats_per_day": "≈10 threads, up to ≈15 on the sale weekend",
+    "conversion": "≈2.3% of sessions place an order; about 72% of carts are abandoned"
+  },
+  "customers": "Mostly Malay women aged 20–45 across Malaysia; some husbands and sons buy as gifts."
+}

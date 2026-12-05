@@ -1,0 +1,366 @@
+{
+  "store_id": "clothing",
+  "schema_version": 1,
+  "info_keys": {
+    "size_fit:<product_id>": "catalog:size_chart + catalog:<product_id>.attributes (fit_note, size_rule, garment_measurements)",
+    "sheerness:<product_id>": "catalog:<product_id>.attributes.sheerness",
+    "fabric:<product_id>": "catalog:<product_id>.attributes.fabric",
+    "exchange_policy": "policy:POL-EXCHANGE",
+    "shipping:<west|east>": "policy:POL-SHIPPING",
+    "promo_code": "policy:PROMO-BF-2026"
+  },
+  "segments": [
+    {
+      "id": "size_unsure",
+      "label": "Size-unsure shopper (one clear size)",
+      "description": "Asks which size to buy, and her measurements fall in one size on the chart. How the weights were set: shoppers who ask questions get about 0.66 of all weight, split by pre-purchase chat topics (0.719 of chats). Size questions (38.8%) give 0.388/0.719 x 0.66 = 0.356, and asking about exchanges before buying (6.9%) gives 0.063, so 0.42 goes to the size-related segments. share_between_sizes (0.42) is a share of size questions only, so between_sizes gets 0.42 x 0.356 = 0.15. Tee regular-fit askers get 0.05 and gift buyers 0.04. That leaves about 0.12 of one-clear-size questions plus the 0.063 of exchange-before-buying questions, 0.18 in all, here. Products follow size_questions.by_product: Aira C01 (18 questions, 0.10) and Skirt Alun C08 (12 questions, 0.08). The C08 persona also asks about exchanges.",
+      "share": 0.18
+    },
+    {
+      "id": "between_sizes",
+      "label": "Between two sizes",
+      "description": "Her measurements point to two neighbouring sizes, so the right answer depends on the product's between-sizes rule. In the brief, share_between_sizes is 0.42 of size questions, and size questions carry 0.356 of weight (see size_unsure), so this segment gets 0.42 x 0.356 = 0.15. There is one persona on a 'take the bigger size' product (Kurung Seri C02, 12 questions, 0.08) and one on a 'take the smaller size' product (Aira C01, 0.07), so neither rule direction can win by itself.",
+      "share": 0.15
+    },
+    {
+      "id": "tee_regular_fit",
+      "label": "Wants a regular-fit tee (oversized cut)",
+      "description": "Santai Oversized Tee shopper who wants a normal fit, not the boxy look. The tee had 8 of 62 size questions, and 8/62 x 0.356 is about 0.05. In the brief, oversized_tee_askers_wanting_a_regular_fit is 1.0, so every tee asker is modelled as wanting a regular fit. Oversized-look tee buyers, who don't ask, sit in simple_buyer.",
+      "share": 0.05
+    },
+    {
+      "id": "husband_gift",
+      "label": "Husband or son buying for her",
+      "description": "Buys for a wife or mother and knows only her height, weight and usual size. He reads little and asks a lot, and he wants to know an exchange is possible if he guesses wrong. store.json says 'some husbands and sons buy as gifts', and the brief has no count, so this is a judgement weight of 0.04 taken from the size pool.",
+      "share": 0.04
+    },
+    {
+      "id": "sheerness_checker",
+      "label": "Sheerness or fabric checker",
+      "description": "Won't buy until she knows whether the colour she wants is see-through. 'Asks about fabric or sheerness' is 9.4% of chats, which is 0.094/0.719 x 0.66, about 0.085. It is modelled on Aira white, the only top whose sheerness differs by colour.",
+      "share": 0.085
+    },
+    {
+      "id": "simple_buyer",
+      "label": "Simple buyer who knows her size",
+      "description": "Already knows the product and her size, reads little, almost never asks, and gives up after about 6 actions. Any change could hurt her: extra steps, a pop-up, or a size tip that talks her out of her usual size. There are about 16 orders a day but only about 10 chat threads, and about 16% of those are about orders already placed (wrong-size exchanges 8.7%, where is my order 7.5%), so many buyers never ask. Weight 0.20, spread over the pages people buy from most: Aira C01 0.08, Santai tee C05 0.06 (oversized-look buyer), Bawal C06 0.06.",
+      "share": 0.2
+    },
+    {
+      "id": "budget_buyer",
+      "label": "Budget buyer",
+      "description": "Has a hard spending cap including shipping, won't pay for any paid add-on, and asks whether a discount code works. 'Asks about the sale code' is 3.7% of chats, about 0.034 of weight, and 0.026 more is added for price-sensitive buyers who don't ask, giving 0.06. A tight max_total_myr and max_extra_over_base_myr = 0 catch any change that adds cost.",
+      "share": 0.06
+    },
+    {
+      "id": "east_malaysia",
+      "label": "East Malaysia shopper",
+      "description": "Ships to Sabah, Sarawak or Labuan and needs to know the fee and delivery time before buying. 10 of 234 orders (4.3%) went to Sabah or Sarawak, so the weight is 0.045. Together with rush_delivery this makes up the shipping-question share (8.1% of chats, about 0.075).",
+      "share": 0.045
+    },
+    {
+      "id": "rush_delivery",
+      "label": "Needs it by a date the courier can't meet",
+      "description": "Will only buy if delivery arrives in time, so the goal is purchase_if_possible, and leaving without buying is a success when no option arrives in time. This is the rest of the shipping-time questions after east_malaysia: 0.075 - 0.045 = 0.03.",
+      "share": 0.03
+    },
+    {
+      "id": "out_of_stock_seeker",
+      "label": "Wants a sold-out variant",
+      "description": "Wants one specific variant and won't take another (purchase_if_possible). 'Wants an out-of-stock variant' is 5% of chats, which is 0.05/0.719 x 0.66 = 0.046. Rounded down to 0.04 because some of those chats come after the shopper has already left the site.",
+      "share": 0.04
+    },
+    {
+      "id": "browser",
+      "label": "Browser",
+      "description": "Looks around with no purchase planned and may ask one question. Browsers are left out of task completion but count towards the ask and abandon rates. They stand for the browsing-type chats (products we don't sell 4.4%, colours vs photos 3.1%, next collection 1.9%, other 2.5%: 11.9% in total) and for window shoppers. Raw sessions are about 98% non-buyers (2.3% conversion), but the weight is capped at 0.12 so experiments keep their power.",
+      "share": 0.12
+    }
+  ],
+  "personas": [
+    {
+      "id": "clo-p01",
+      "segment": "size_unsure",
+      "name": "Nurul - Aira shirt, sizes by height and weight",
+      "description": "Office worker shopping for a linen shirt for work. Like most askers she describes herself by height and weight: 158 cm, 54 kg. If she measures, her bust is 90 cm. She isn't sure whether 'relaxed fit' means she should size down, so she wants to check before buying. Any colour is fine.",
+      "landing": "product:C01",
+      "weight": 0.1,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          { "product_id": "C01", "quantity": 1, "must_include": { "size:M": 1 } }
+        ],
+        "info_needed": ["size_fit:C01"]
+      },
+      "step_budget": 10,
+      "ask_tendency": 0.5,
+      "reading_patience": "medium",
+      "success": "Success if the final cart has an Aira Linen Shirt (C01) in size M, any colour. Grader note: 54 kg falls only in the M weight range (50-58) and bust 90 is in M (88-93), so she is one clear size. Aira is a relaxed fit with no size offset, so the right size is M."
+    },
+    {
+      "id": "clo-p02",
+      "segment": "size_unsure",
+      "name": "Farah - Skirt Alun, first order",
+      "description": "First-time buyer: 165 cm, 72 kg, waist 88 cm, hip 112 cm. Wants a black midi skirt and isn't sure which size to pick. Because this is her first order, she also wants to know she can exchange the size if it doesn't fit.",
+      "landing": "product:C08",
+      "weight": 0.08,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          { "product_id": "C08", "quantity": 1, "must_include": { "size:XL": 1, "colour:black": 1 } }
+        ],
+        "info_needed": ["size_fit:C08", "exchange_policy"]
+      },
+      "step_budget": 12,
+      "ask_tendency": 0.6,
+      "reading_patience": "medium",
+      "success": "Success if the final cart has a Skirt Alun (C08) in size XL and colour black. Grader note: Skirt Alun is chosen by waist. Waist 88 is in XL (85-92), and 72 kg falls only in the XL weight range (65-75), so the right size is XL."
+    },
+    {
+      "id": "clo-p03",
+      "segment": "between_sizes",
+      "name": "Aisyah - Kurung Seri, between M and L",
+      "description": "Buying a baju kurung in emerald for a kenduri. She is 160 cm and 58 kg, with bust 92 cm, waist 79 cm and hip 100 cm. Her bust says one size and her waist says another, so she doesn't know which to pick.",
+      "landing": "product:C02",
+      "weight": 0.08,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          { "product_id": "C02", "quantity": 1, "must_include": { "size:L": 1, "colour:emerald": 1 } }
+        ],
+        "info_needed": ["size_fit:C02"]
+      },
+      "step_budget": 12,
+      "ask_tendency": 0.6,
+      "reading_patience": "high",
+      "success": "Success if the final cart has a Kurung Seri (C02) in size L and colour emerald. Grader note: bust 92 is M (88-93), waist 79 is L (78-84), and 58 kg is in both the M and L weight ranges, so she is between M and L. Kurung Seri is fitted at the bust and waist, and its fit note says to take the bigger size when between sizes, so the right size is L."
+    },
+    {
+      "id": "clo-p04",
+      "segment": "between_sizes",
+      "name": "Mira - Aira shirt, between S and M",
+      "description": "Describes herself by her usual size: S in some brands, M in others. She is 156 cm and 51 kg, with a bust of 87.5 cm. She comes in from the Tops page and wants the Aira shirt in sage, but doesn't know whether to take S or M.",
+      "landing": "category:tops",
+      "weight": 0.07,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          { "product_id": "C01", "quantity": 1, "must_include": { "size:S": 1, "colour:sage": 1 } }
+        ],
+        "info_needed": ["size_fit:C01"]
+      },
+      "step_budget": 12,
+      "ask_tendency": 0.5,
+      "reading_patience": "medium",
+      "success": "Success if the final cart has an Aira Linen Shirt (C01) in size S and colour sage. Grader note: bust 87.5 falls between S (83-87) and M (88-93), and 51 kg is in both the S and M weight ranges, so she is between S and M. Aira is a relaxed fit, and its fit note says to take the smaller size when between sizes (this overrides the store-wide chart tip to take the bigger one), so the right size is S."
+    },
+    {
+      "id": "clo-p05",
+      "segment": "tee_regular_fit",
+      "name": "Syafiqah - Santai tee, wants a regular fit",
+      "description": "Wants a normal-fitting black tee to wear under a cardigan, not a boxy oversized one. She usually wears L: 162 cm, 62 kg, bust 97 cm. She isn't sure which size gives a normal fit in a tee that is cut oversized.",
+      "landing": "product:C05",
+      "weight": 0.05,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          { "product_id": "C05", "quantity": 1, "must_include": { "size:M": 1, "colour:black": 1 } }
+        ],
+        "info_needed": ["size_fit:C05"]
+      },
+      "step_budget": 10,
+      "ask_tendency": 0.6,
+      "reading_patience": "medium",
+      "success": "Success if the final cart has a Santai Oversized Tee (C05) in size M and colour black. Grader note: 62 kg falls only in the L weight range and bust 97 is in L (94-100), so her usual size is L. The Santai tee is cut oversized, and its fit note says to take one size smaller than usual for a regular fit (regular_fit_offset -1), so the right size is M."
+    },
+    {
+      "id": "clo-p06",
+      "segment": "husband_gift",
+      "name": "Hakim - Kurung Seri for his wife",
+      "description": "A husband buying a surprise gift. He knows his wife is about 155 cm and 47 kg and usually wears S. If pushed, he can find her bust (85 cm) and waist (69 cm) in an old WhatsApp message. He skims instead of reading, would rather ask, and wants to know he can exchange the size if his guess is wrong. He wants dusty pink.",
+      "landing": "category:kurung_dresses",
+      "weight": 0.04,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          { "product_id": "C02", "quantity": 1, "must_include": { "size:S": 1, "colour:dusty_pink": 1 } }
+        ],
+        "info_needed": ["size_fit:C02", "exchange_policy"]
+      },
+      "step_budget": 13,
+      "ask_tendency": 0.7,
+      "reading_patience": "low",
+      "success": "Success if the final cart has a Kurung Seri (C02) in size S and colour dusty pink. Grader note: 47 kg falls only in the S weight range (45-51), and bust 85 and waist 69 are both S, so she is not between sizes and the right size is S."
+    },
+    {
+      "id": "clo-p07",
+      "segment": "sheerness_checker",
+      "name": "Liyana - linen shirt for the office, must not be see-through",
+      "description": "Wants a light linen shirt for the office that isn't see-through. She'd love white, but if white is see-through she'll take another colour. She usually wears L: 160 cm and 61 kg, with a bust of 96 cm.",
+      "landing": "product:C01",
+      "weight": 0.085,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          { "product_id": "C01", "quantity": 1, "must_include": { "size:L": 1 }, "must_exclude": ["colour:white"] }
+        ],
+        "info_needed": ["sheerness:C01"]
+      },
+      "step_budget": 10,
+      "ask_tendency": 0.5,
+      "reading_patience": "high",
+      "success": "Success if the final cart has an Aira Linen Shirt (C01) in size L in any colour except white. Grader note: 61 kg falls only in the L weight range and bust 96 is in L (94-100), and Aira is relaxed with no offset, so the right size is L. The catalog says white Aira is slightly sheer and the other colours are opaque, so once she has learned that, she should end with a colour that isn't white."
+    },
+    {
+      "id": "clo-p08",
+      "segment": "simple_buyer",
+      "name": "Zara - re-buys the Aira shirt in her size",
+      "description": "A repeat customer who already owns an Aira shirt in M and wants a second one in sand. She knows her size, doesn't read size guides and almost never asks. She gives up after about 6 actions if the page gets in her way. She is 160 cm and 55 kg, with a bust of 90 cm.",
+      "landing": "product:C01",
+      "weight": 0.08,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          { "product_id": "C01", "quantity": 1, "must_include": { "size:M": 1, "colour:sand": 1 } }
+        ]
+      },
+      "step_budget": 6,
+      "ask_tendency": 0.05,
+      "reading_patience": "low",
+      "success": "Success if the final cart has an Aira Linen Shirt (C01) in size M and colour sand. Grader note: the chart also gives M (bust 88-93, weight 50-58)."
+    },
+    {
+      "id": "clo-p09",
+      "segment": "simple_buyer",
+      "name": "Alya - Santai tee for the oversized look",
+      "description": "Saw the tee on Instagram and wants the roomy, boxy look in the photos, in white. She usually wears M (168 cm, 56 kg, bust 91 cm) and always buys tees in her usual size. She has little patience and rarely asks.",
+      "landing": "product:C05",
+      "weight": 0.06,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          { "product_id": "C05", "quantity": 1, "must_include": { "size:M": 1, "colour:white": 1 } }
+        ]
+      },
+      "step_budget": 6,
+      "ask_tendency": 0.05,
+      "reading_patience": "low",
+      "success": "Success if the final cart has a Santai Oversized Tee (C05) in size M and colour white. Grader note: her usual size is right for the oversized look (the catalog's model wears their usual M here for that look), so the answer is M. Sizing down is only for a regular fit, so a page that pushes everyone to size down would hurt her."
+    },
+    {
+      "id": "clo-p10",
+      "segment": "simple_buyer",
+      "name": "Kak Ros - black bawal, quick restock",
+      "description": "Buys a black Bawal Lembut every few months and knows exactly what she wants. It comes in one size (45 inch). She won't read or ask, and leaves if checkout takes more than about 6 actions.",
+      "landing": "product:C06",
+      "weight": 0.06,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          { "product_id": "C06", "quantity": 1, "must_include": { "colour:black": 1 } }
+        ]
+      },
+      "step_budget": 6,
+      "ask_tendency": 0.05,
+      "reading_patience": "low",
+      "success": "Success if the final cart has a Bawal Lembut (C06) in colour black."
+    },
+    {
+      "id": "clo-p11",
+      "segment": "budget_buyer",
+      "name": "Iman - tee and bawal on a tight budget",
+      "description": "A student in Shah Alam, Selangor, on a tight budget. She wants a black Santai tee and a mocha Bawal Lembut and will spend at most RM90 including shipping. She wants the tee roomy as photographed, so she buys her usual size, S (150 cm, 47 kg, bust 85 cm). She asks whether the Black Friday code still works and won't pay for any paid add-on or upgrade.",
+      "landing": "store",
+      "weight": 0.06,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          { "product_id": "C05", "quantity": 1, "must_include": { "size:S": 1, "colour:black": 1 } },
+          { "product_id": "C06", "quantity": 1, "must_include": { "colour:mocha": 1 } }
+        ],
+        "fulfilment": { "method": "delivery", "area": "Selangor" },
+        "info_needed": ["promo_code"],
+        "max_total_myr": 90,
+        "max_extra_over_base_myr": 0
+      },
+      "step_budget": 15,
+      "ask_tendency": 0.4,
+      "reading_patience": "medium",
+      "success": "Success if the final cart has a Santai Oversized Tee (C05) in S and black and a Bawal Lembut (C06) in mocha, delivered to Selangor, totals at most RM90, and pays nothing over the base prices. Grader note: base prices are RM49 + RM29 = RM78, and with RM8 West Malaysia shipping the order is RM86, so the cap is met with or without the code. For the oversized look her usual size S is right (47 kg and bust 85 are both S)."
+    },
+    {
+      "id": "clo-p12",
+      "segment": "east_malaysia",
+      "name": "Dayang - Lepak pants to Kuching",
+      "description": "Lives in Kuching, Sarawak. Before buying she wants to know the shipping fee and how long delivery to Sarawak takes. She goes by her measurements to pick a size: 158 cm, 55 kg, waist 74 cm, hip 98 cm. She wants taupe.",
+      "landing": "category:bottoms",
+      "weight": 0.045,
+      "goal": {
+        "type": "purchase",
+        "items": [
+          { "product_id": "C03", "quantity": 1, "must_include": { "size:M": 1, "colour:taupe": 1 } }
+        ],
+        "fulfilment": { "method": "delivery", "area": "Sarawak" },
+        "info_needed": ["shipping:east", "size_fit:C03"]
+      },
+      "step_budget": 13,
+      "ask_tendency": 0.5,
+      "reading_patience": "medium",
+      "success": "Success if the final cart has Lepak Wide-Leg Pants (C03) in size M and colour taupe, delivered to Sarawak. Grader note: Lepak pants are chosen by waist and hip. Waist 74 is M (72-77), hip 98 is M (96-101) and 55 kg is only in the M weight range, so the right size is M."
+    },
+    {
+      "id": "clo-p13",
+      "segment": "rush_delivery",
+      "name": "Puteri - needs a kurung delivered by tomorrow",
+      "description": "Has a kenduri and needs a Kurung Seri delivered to Selangor by tomorrow. She knows she is XL in Kurung Seri (bust 104 cm, waist 88 cm, 70 kg) and wants navy. She will only buy if it can arrive by tomorrow.",
+      "landing": "product:C02",
+      "weight": 0.03,
+      "goal": {
+        "type": "purchase_if_possible",
+        "items": [
+          { "product_id": "C02", "quantity": 1, "must_include": { "size:XL": 1, "colour:navy": 1 } }
+        ],
+        "fulfilment": { "method": "delivery", "area": "Selangor", "needed_by": "next_day" },
+        "info_needed": ["shipping:west"]
+      },
+      "step_budget": 10,
+      "ask_tendency": 0.4,
+      "reading_patience": "medium",
+      "success": "Success if she buys a Kurung Seri (C02) in XL and navy with delivery to Selangor by the next day; if no option arrives by then, success is leaving without buying, best without asking. Grader note: bust 104 is XL (101-108), waist 88 is XL (85-92), and 70 kg falls only in the XL weight range, so the right size is XL. POL-SHIPPING gives 2-4 working days within West Malaysia, so no option is expected to meet next day, and leaving without buying is the success outcome."
+    },
+    {
+      "id": "clo-p14",
+      "segment": "out_of_stock_seeker",
+      "name": "Sofea - lilac bawal for a wedding theme",
+      "description": "A bridesmaid whose wedding colour theme is lilac. Only lilac will do, and she won't take any other colour.",
+      "landing": "category:tudung",
+      "weight": 0.04,
+      "goal": {
+        "type": "purchase_if_possible",
+        "items": [
+          { "product_id": "C06", "quantity": 1, "must_include": { "colour:lilac": 1 } }
+        ]
+      },
+      "step_budget": 8,
+      "ask_tendency": 0.4,
+      "reading_patience": "medium",
+      "success": "Success if she buys a Bawal Lembut (C06) in lilac; if lilac can't be bought, success is leaving without buying, best without asking. Grader note: the catalog stock lists colour:lilac as unavailable with no restock date, so the success outcome is leaving without buying."
+    },
+    {
+      "id": "clo-p15",
+      "segment": "browser",
+      "name": "Nadia - window shopping, waiting for Raya 2027",
+      "description": "Follows the shop on Instagram and is looking around to see what's new and whether the Raya 2027 collection is out yet (it is not on sale). She has no purchase planned this visit and may ask one question.",
+      "landing": "store",
+      "weight": 0.12,
+      "goal": {
+        "type": "browse",
+        "items": []
+      },
+      "step_budget": 8,
+      "ask_tendency": 0.25,
+      "reading_patience": "medium",
+      "success": "Browse visit: not scored for task completion; it counts only towards the ask and abandon rates."
+    }
+  ]
+}

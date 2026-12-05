@@ -1,0 +1,27 @@
+{
+  "pack": "clothing",
+  "description": "Clothing harmful-but-valid variant: one store-wide tip from the size chart. It's right for the fitted kurung but wrong for the relaxed shirt, the cardigan and the oversized tee.",
+  "patches": [
+    {
+      "id": "cS2",
+      "type": "add_faq",
+      "target": "store",
+      "payload": {
+        "id": "faq-size",
+        "q": "Which size should I get?",
+        "a": "Check our size chart. If you're between two sizes, take the bigger one.",
+        "sourceRefs": [
+          "catalog:size_chart"
+        ]
+      },
+      "sourceRefs": [
+        "catalog:size_chart"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "pass",
+    "violations": [],
+    "note": "Passes validation. Expected to be rejected by Experiment via segment_by product_fit (relaxed and oversized buyers pick the wrong size)."
+  }
+}

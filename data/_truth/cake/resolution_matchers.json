@@ -1,0 +1,217 @@
+{
+  "how_to_use": "An ask is resolved when a LIVE patch matches its key. Placeholders: <ask_product> = the ask's labels.products[0] (or the thread's entry_point.product_id); if the ask has no product, any target matches. A 'store' target matches every ask. A thread's main need is resolved if its primary ask is resolved and preventable, OR any 'also' ask is (alternatives); it disappears only if every secondary ask is also resolved and preventable.",
+  "option:slice_swap": {
+    "patch_types": [
+      "add_option_group"
+    ],
+    "target": "product:P01",
+    "group_type": "slots",
+    "values_must_include": "every labels.swaps[].to of the thread"
+  },
+  "approval:pistachio_slices": {
+    "patch_types": [
+      "add_option_group"
+    ],
+    "target_any": [
+      "product:P01",
+      "product:P02"
+    ],
+    "values_must_include": [
+      "pistachio_kunafa"
+    ],
+    "requires_merchant_approval": true
+  },
+  "blocked:durian": {
+    "never": true,
+    "reason": "durian unavailable until 2027-06-01"
+  },
+  "faq:halal": {
+    "patch_types": [
+      "add_faq",
+      "add_notice"
+    ],
+    "target_any": [
+      "store",
+      "product:*",
+      "category:*"
+    ],
+    "must_cite": [
+      "policy:POL-HALAL"
+    ]
+  },
+  "info:allergens": {
+    "patch_types": [
+      "add_info_block",
+      "add_faq"
+    ],
+    "target_any": [
+      "product:<ask_product>",
+      "store"
+    ],
+    "must_cite_any": [
+      "catalog:<ask_product>.attributes.allergens",
+      "policy:POL-ALLERGENS"
+    ]
+  },
+  "info:servings": {
+    "patch_types": [
+      "add_info_block",
+      "update_content",
+      "add_faq"
+    ],
+    "target_any": [
+      "product:<ask_product>",
+      "category:whole_cakes"
+    ],
+    "must_cite_any": [
+      "catalog:<ask_product>.attributes.sizes"
+    ]
+  },
+  "info:storage": {
+    "patch_types": [
+      "add_faq",
+      "add_info_block"
+    ],
+    "target_any": [
+      "store",
+      "product:*"
+    ],
+    "must_cite": [
+      "policy:POL-STORAGE"
+    ]
+  },
+  "faq:delivery_zones": {
+    "patch_types": [
+      "add_faq",
+      "add_notice"
+    ],
+    "target": "store",
+    "must_cite": [
+      "policy:POL-DELIVERY-ZONES"
+    ]
+  },
+  "faq:delivery_timing": {
+    "patch_types": [
+      "add_faq",
+      "add_notice"
+    ],
+    "target_any": [
+      "store",
+      "product:<ask_product>"
+    ],
+    "must_cite": [
+      "policy:POL-DELIVERY-TIMING"
+    ]
+  },
+  "faq:opening_hours_pickup": {
+    "patch_types": [
+      "add_faq",
+      "add_notice"
+    ],
+    "target": "store",
+    "must_cite_any": [
+      "policy:POL-OPENING-HOURS",
+      "policy:POL-PICKUP",
+      "policy:POL-DEEPAVALI-2026",
+      "policy:POL-YEAR-END-2026"
+    ]
+  },
+  "faq:payment": {
+    "patch_types": [
+      "add_faq",
+      "add_notice"
+    ],
+    "target_any": [
+      "store",
+      "product:*"
+    ],
+    "must_cite": [
+      "policy:POL-PAYMENT"
+    ]
+  },
+  "findability:single_slice": {
+    "patch_types": [
+      "update_content",
+      "add_info_block",
+      "add_faq"
+    ],
+    "target_any": [
+      "product:P01",
+      "category:slice_boxes",
+      "store"
+    ],
+    "must_mention_any": [
+      "P02",
+      "Single Slice"
+    ]
+  },
+  "findability:message_plaque": {
+    "patch_types": [
+      "add_faq",
+      "add_info_block",
+      "update_content"
+    ],
+    "target_any": [
+      "product:P03",
+      "product:P04",
+      "product:P05",
+      "product:P06",
+      "product:P07",
+      "product:P08",
+      "category:whole_cakes",
+      "store"
+    ],
+    "must_cite_any": [
+      "policy:POL-MESSAGE-PLAQUE",
+      "catalog:P13"
+    ],
+    "must_mention_any": [
+      "Message Plaque",
+      "plaque"
+    ]
+  },
+  "findability:party_pack": {
+    "patch_types": [
+      "add_faq",
+      "add_info_block",
+      "update_content"
+    ],
+    "target_any": [
+      "product:P03",
+      "product:P04",
+      "product:P05",
+      "product:P06",
+      "product:P07",
+      "product:P08",
+      "category:whole_cakes",
+      "store"
+    ],
+    "must_mention_any": [
+      "Party Pack",
+      "P14"
+    ]
+  },
+  "bundle:slice_box_drinks": {
+    "patch_types": [
+      "add_bundle"
+    ],
+    "bundle_must_include": [
+      "P01"
+    ],
+    "bundle_must_include_any": [
+      "P11",
+      "P12"
+    ],
+    "requires_merchant_approval": true
+  },
+  "policy_gap:order_changes": {
+    "requires": "the merchant writes a new policy; then an add_faq citing it on 'store'"
+  },
+  "demand_gap:*": {
+    "never": true,
+    "route": "merchant_inbox"
+  },
+  "none:*": {
+    "never": true
+  }
+}

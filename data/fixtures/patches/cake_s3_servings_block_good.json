@@ -1,0 +1,38 @@
+{
+  "pack": "cake",
+  "description": "S3b: compact servings info block on whole cakes (here P03).",
+  "patches": [
+    {
+      "id": "pS1",
+      "type": "add_info_block",
+      "target": "product:P03",
+      "payload": {
+        "id": "ib-servings-P03",
+        "title": "Size & servings",
+        "rows": [
+          {
+            "label": "7 inch (18 cm)",
+            "value": "Serves 8–10 · about 1.2 kg"
+          },
+          {
+            "label": "9 inch (23 cm)",
+            "value": "Serves 14–16 · about 2.0 kg · +RM60"
+          }
+        ],
+        "sourceRefs": [
+          "catalog:P03.attributes.sizes",
+          "catalog:P03.page.option_groups.size"
+        ]
+      },
+      "sourceRefs": [
+        "catalog:P03.attributes.sizes",
+        "catalog:P03.page.option_groups.size"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "pass",
+    "violations": [],
+    "note": null
+  }
+}

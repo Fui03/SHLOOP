@@ -1,0 +1,90 @@
+{
+  "pack": "cake",
+  "description": "S7: Propose adds pistachio slices (needs approval) alongside the allowed swaps.",
+  "patches": [
+    {
+      "id": "pP1",
+      "type": "add_option_group",
+      "target": "product:P01",
+      "payload": {
+        "id": "slices",
+        "label": "Customize slices",
+        "type": "slots",
+        "component": "slices",
+        "count": 6,
+        "required": false,
+        "default": [
+          "chocolate_fudge",
+          "burnt_cheesecake",
+          "red_velvet",
+          "pandan_gula_melaka",
+          "matcha_azuki",
+          "lotus_biscoff"
+        ],
+        "values": [
+          {
+            "id": "chocolate_fudge",
+            "label": "Chocolate Fudge",
+            "surcharge": 0
+          },
+          {
+            "id": "burnt_cheesecake",
+            "label": "Burnt Basque Cheesecake",
+            "surcharge": 0
+          },
+          {
+            "id": "red_velvet",
+            "label": "Red Velvet",
+            "surcharge": 0
+          },
+          {
+            "id": "pandan_gula_melaka",
+            "label": "Pandan Gula Melaka",
+            "surcharge": 0
+          },
+          {
+            "id": "matcha_azuki",
+            "label": "Matcha Azuki",
+            "surcharge": 0
+          },
+          {
+            "id": "lotus_biscoff",
+            "label": "Lotus Biscoff",
+            "surcharge": 0
+          },
+          {
+            "id": "mango_passion",
+            "label": "Mango Passion Cheesecake (+RM2.00)",
+            "surcharge": 2.0
+          },
+          {
+            "id": "yam_coconut",
+            "label": "Yam Coconut Crumble (+RM1.50)",
+            "surcharge": 1.5
+          },
+          {
+            "id": "pistachio_kunafa",
+            "label": "Pistachio Kunafa (+RM3.00, contains tree nuts)",
+            "surcharge": 3.0
+          }
+        ],
+        "max_total_surcharge": 12.0
+      },
+      "sourceRefs": [
+        "catalog:P01.components",
+        "catalog:flavours.pistachio_kunafa",
+        "catalog:P08.attributes.allergens"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "needs_approval",
+    "violations": [
+      {
+        "rule": "needs_approval",
+        "token": "flavour:pistachio_kunafa"
+      }
+    ],
+    "note": "split_on_approval: the pistachio value (with its own claim checks) goes to a MerchantItem(kind='approval'); the remainder equals variant B and continues to Experiment. The label names tree nuts and cites the allergen attributes, so the allergen claim rule passes."
+  }
+}

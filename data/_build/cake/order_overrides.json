@@ -1,0 +1,796 @@
+[
+ {
+  "order_id": "KK-24059",
+  "thread_id": "cake-t0036",
+  "set": {
+   "remarks": "chocolate → mango"
+  },
+  "reason": "The plan staff for this thread is Lina, Tue 19:51 evening shift. The order remarks say '(discussed with Aina)', but Aina never took part and the customer never learned that name. Lina told the customer to write 'chocolate → mango' in Order Notes, so the remarks now say exactly that. Items, contents, RM2 swap top-up and the Wed self-pickup already match the chat."
+ },
+ {
+  "order_id": "KK-24003",
+  "thread_id": "cake-t0001",
+  "set": {
+   "notes": "Customer asked to cancel and refund; owner checked the bake plan, declined the refund and offered to move the date; customer kept the Wed 21 Oct delivery."
+  },
+  "reason": "D_check_with_boss thread. The staff member is Lina, who is the owner, so 'staff checked with the owner' does not fit. In the chat she checks the bake plan herself, refuses the refund, offers a date change, and the customer keeps Wednesday. Status completed and the Wed 21 Oct 2-5pm Kota Damansara delivery already match. Only the notes needed to state that final decision."
+ },
+ {
+  "order_id": "KK-24124",
+  "thread_id": "cake-t0104",
+  "set": {
+   "status": "refunded",
+   "notes": "Customer asked to cancel the day after ordering (friend away, game night called off); staff checked with the owner, who approved a full refund since the cake had not been started. Bank details collected for the transfer."
+  },
+  "reason": "The D_check_with_boss answer came back as an approved refund and the customer sent bank details, but the order still said status=completed. The order now matches what was decided in the chat."
+ },
+ {
+  "order_id": "KK-24216",
+  "thread_id": "cake-t0170",
+  "set": {
+   "items": [
+    {
+     "product_id": "P01",
+     "name": "Signature Slice Box (6 slices)",
+     "quantity": 1,
+     "unit_price": 62,
+     "selections": {},
+     "contents": [
+      "chocolate_fudge",
+      "burnt_cheesecake",
+      "red_velvet",
+      "red_velvet",
+      "burnt_cheesecake",
+      "lotus_biscoff"
+     ]
+    }
+   ],
+   "notes": "After payment the customer asked by WhatsApp to change flavours (pandan → red velvet, matcha → burnt cheese, free swaps). Allowed because it was more than 2 days before delivery; staff updated the box, no extra charge."
+  },
+  "reason": "Staff (variant A_allow_if_2_days) agreed after payment to swap pandan → red velvet and matcha → burnt cheese and said the box was 'updated on our side'. The order still had the default contents, so it must show the final box: Chocolate Fudge, 2 Burnt Basque, 2 Red Velvet, Lotus Biscoff."
+ },
+ {
+  "order_id": "KK-24032",
+  "thread_id": "cake-t0146",
+  "set": {
+   "notes": "Customer typed the wrong delivery address after payment; staff checked with the owner, who approved updating it to the sister's condo (still Bangsar South). Same date and 2-5pm slot."
+  },
+  "reason": "order_change_outcome: after checking with the boss, staff approved the address change. Area, date, slot and fee are unchanged and orders have no address field, so the decision is recorded in notes only."
+ },
+ {
+  "order_id": "KK-24309",
+  "thread_id": "cake-t0187",
+  "set": {
+   "remarks": "choc → mango"
+  },
+  "reason": "The chat took place in the website chat widget, not WhatsApp, so the remark 'As discussed on WhatsApp' does not fit. Staff told the customer to write 'choc → mango' in Order Notes and the customer confirmed they did, so the remark now matches that."
+ },
+ {
+  "order_id": "KK-24318",
+  "thread_id": "cake-t0193",
+  "set": {
+   "remarks": "matcha → burnt cheese"
+  },
+  "reason": "The chat took place in an Instagram DM, but the remark said 'As discussed on WhatsApp'. Staff told the customer to write 'matcha → burnt cheese' in Order Notes, so the remark now matches that."
+ },
+ {
+  "order_id": "KK-24336",
+  "thread_id": "cake-t0205",
+  "set": {
+   "remarks": "choc → red velvet"
+  },
+  "reason": "Staff told the customer that the Red Velvet swap is free with no top-up ('tiada top-up') before the order was placed, and the order has no top-up adjustment. 'will pay the top-up' contradicted the chat, so it was removed. The remark now matches the text staff told the customer to write."
+ },
+ {
+  "order_id": "KK-24276",
+  "thread_id": "cake-t0228",
+  "set": {
+   "items": [
+    {
+     "product_id": "P01",
+     "name": "Signature Slice Box (6 slices)",
+     "quantity": 1,
+     "unit_price": 62,
+     "selections": {},
+     "contents": [
+      "chocolate_fudge",
+      "burnt_cheesecake",
+      "chocolate_fudge",
+      "pandan_gula_melaka",
+      "burnt_cheesecake",
+      "lotus_biscoff"
+     ]
+    }
+   ],
+   "remarks": "Updated by staff via WhatsApp: matcha → burnt cheesecake, red velvet → chocolate fudge",
+   "notes": "Customer asked to change flavours after payment, 2 days before delivery; staff allowed it and updated the box (matcha → burnt cheesecake, red velvet → chocolate fudge). Free swaps, no top-up."
+  },
+  "reason": "In the chat (staff_variant A_allow_if_2_days, on Tue 27 Oct for a Thu 29 Oct delivery), staff agree to swap matcha for Burnt Basque Cheesecake and red velvet for Chocolate Fudge. Staff list the final box (2 choc, 2 burnt cheesecake, pandan, lotus) and say they've updated the order with no extra payment. The order still had the default contents and no remarks. Both swaps are to box flavours, so they're free: no adjustment, and the 6-slice contents list is kept."
+ },
+ {
+  "order_id": "KK-24314",
+  "thread_id": "cake-t0275",
+  "set": {
+   "notes": "Arrived damaged; staff offered a replacement whole cake on the next available date (Sat 31 Oct) or a partial refund; customer chose the partial refund and kept the cake."
+  },
+  "reason": "damaged_remedy_check: the chat now offers a replacement whole Chocolate Fudge Cake (earliest Sat 31 Oct, because the chat was after 2pm Wed and whole cakes need 2 days' notice) or a partial refund. The customer needs it for tomorrow's hospital visit, so they take the partial refund. The old notes said a replacement slice box was offered."
+ },
+ {
+  "order_id": "KK-24274",
+  "thread_id": "cake-t0287",
+  "set": {
+   "notes": "Arrived damaged; staff offered a replacement whole cake on the next available date (Sat 31 Oct) or a partial refund; customer chose the partial refund and kept the cake."
+  },
+  "reason": "damaged_remedy_check: the chat now offers a replacement whole cake (earliest Sat 31 Oct, with the chat before 2pm on Thu) or a partial refund. The customer has to leave by 3pm today, so they take the partial refund and keep the cake. The old notes said a replacement slice box was offered."
+ },
+ {
+  "order_id": "KK-24406",
+  "thread_id": "cake-t0283",
+  "set": {
+   "fulfilment": {
+    "date": "2026-10-31"
+   },
+   "notes": "Delivery moved at the customer's request from Sun 1 Nov (2026-11-01) to Sat 31 Oct, same 17:00-20:00 slot, same Kelana Jaya address."
+  },
+  "reason": "order_change_outcome: under staff variant A, Aina explicitly confirms that {ORDER_ID} has moved to Saturday 31 Oct, 5pm-8pm, but the order still showed Sun 1 Nov. A slice box needs no notice period, Saturday is a service day and the fee is unchanged."
+ },
+ {
+  "order_id": "KK-24476",
+  "thread_id": "cake-t0286",
+  "set": {
+   "fulfilment": {
+    "slot": "17:00-20:00"
+   }
+  },
+  "reason": "The order was paid at 13:41 Thu for the 11:00-14:00 slot the same day, which would end 19 minutes after payment. The chat has staff unable to promise delivery within 2 hours and the customer agreeing to wait until later. The order moves to the same-day 5pm-8pm slot, which is valid (a slice box paid before 2pm), and the customer's message now names that slot."
+ },
+ {
+  "order_id": "KK-24483",
+  "thread_id": "cake-t0338",
+  "set": {
+   "items": [
+    {
+     "product_id": "P01",
+     "name": "Signature Slice Box (6 slices)",
+     "quantity": 1,
+     "unit_price": 62,
+     "selections": {},
+     "contents": [
+      "chocolate_fudge",
+      "burnt_cheesecake",
+      "red_velvet",
+      "chocolate_fudge",
+      "chocolate_fudge",
+      "lotus_biscoff"
+     ]
+    }
+   ],
+   "notes": "Customer asked by chat on Fri 30 Oct (after payment) to change the Matcha Azuki and Pandan Gula Melaka slices to Chocolate Fudge; Lina agreed (at least 2 days before Sunday pickup), no extra charge."
+  },
+  "reason": "Post-purchase flavour change (staff_variant A_allow_if_2_days): Lina confirmed matcha and pandan become 2 Chocolate Fudge and said she added it to the order notes, but the order still had the default six slices. The order now has the agreed contents, still 6 slices, and the price is unchanged because swapping one default flavour for another is free."
+ },
+ {
+  "order_id": "KK-24549",
+  "thread_id": "cake-t0381",
+  "set": {
+   "fulfilment": {
+    "date": "2026-11-05"
+   },
+   "notes": "Customer asked to move the date after payment; staff checked with the boss, who approved. Moved from 2026-11-04 (Wed) to 2026-11-05 (Thu), same 14:00-17:00 slot and address."
+  },
+  "reason": "The staff reply was D_check_with_boss. The boss approved moving delivery from Wed 4 Nov to Thu 5 Nov, 2-5pm, same address. The order still had 2026-11-04. A slice box can move to a later date, and Thursday is not a Monday."
+ },
+ {
+  "order_id": "KK-24561",
+  "thread_id": "cake-t0395",
+  "set": {
+   "fulfilment": {
+    "date": "2026-11-07"
+   },
+   "notes": "Customer asked to move the pickup date after payment; staff checked with the boss, who approved. Moved from 2026-11-03 (Tue) to 2026-11-07 (Sat), self-pickup at SS2, no extra charge."
+  },
+  "reason": "The staff reply was D_check_with_boss. The boss approved moving the kek lapis pickup from Tue 3 Nov to Sat 7 Nov, and the customer confirmed Saturday. The order still had 2026-11-03."
+ },
+ {
+  "order_id": "KK-24631",
+  "thread_id": "cake-t0387",
+  "set": {
+   "remarks": "Plaque: Welcome Baby Aisyah"
+  },
+  "reason": "The order includes the Chocolate Message Plaque and the customer gave the wording 'Welcome Baby Aisyah' (19 characters, under the 20 limit). Order remarks were empty, so the plaque had no message. Thread t0361 uses the same 'Plaque: ...' remarks format."
+ },
+ {
+  "order_id": "KK-24529",
+  "thread_id": "cake-t0434",
+  "set": {
+   "items": [
+    {
+     "product_id": "P01",
+     "name": "Signature Slice Box (6 slices)",
+     "quantity": 1,
+     "unit_price": 62,
+     "selections": {},
+     "contents": [
+      "pandan_gula_melaka",
+      "burnt_cheesecake",
+      "red_velvet",
+      "pandan_gula_melaka",
+      "matcha_azuki",
+      "lotus_biscoff"
+     ]
+    }
+   ],
+   "notes": "Customer asked on WhatsApp on 2 Nov, after payment, to swap Chocolate Fudge to Pandan Gula Melaka (for her grandma). After checking with the kitchen, Lina approved and updated the order. Free swap, no top-up."
+  },
+  "reason": "D_check_with_boss thread: Lina's final reply says the order was changed (choc to pandan, no charge), but the order still had the default box contents. The order now shows that final decision."
+ },
+ {
+  "order_id": "KK-24682",
+  "thread_id": "cake-t0436",
+  "set": {
+   "remarks": "matcha → mango"
+  },
+  "reason": "Staff told the customer to write 'matcha → mango' in Order Notes, and the reply is signed '– Lina' (Monday). The order remark said 'discussed with Aina', which contradicts the chat."
+ },
+ {
+  "order_id": "KK-24676",
+  "thread_id": "cake-t0424",
+  "set": {
+   "remarks": "choc → mango"
+  },
+  "reason": "The chat was answered on Monday by Lina, and the customer says they 'wrote choc → mango in notes'. The remark 'discussed with Aina' names a staff member who wasn't in the chat."
+ },
+ {
+  "order_id": "KK-24664",
+  "thread_id": "cake-t0412",
+  "set": {
+   "remarks": "choc → lotus"
+  },
+  "reason": "Sunday chat (Jess's shift), and staff told the customer to write 'choc → lotus' in Order Notes. The remark 'discussed with Aina' names a staff member who wasn't in the chat."
+ },
+ {
+  "order_id": "KK-24623",
+  "thread_id": "cake-t0457",
+  "set": {
+   "fulfilment": {
+    "date": "2026-11-10"
+   },
+   "notes": "Customer asked to move pickup from Sat 7 Nov (original date 2026-11-07) to Tue 10 Nov; staff checked with the owner, who approved the change."
+  },
+  "reason": "D_check_with_boss thread: boss approved the move and staff confirmed '{ORDER_ID} is now for pickup on Tue 10 Nov at SS2', but the order still showed self-pickup on Sat 7 Nov. Tue 10 Nov is not a Monday and is far more than 2 days after the change (Tue 3 Nov) for the 7-inch Burnt Basque, so it fits store rules."
+ },
+ {
+  "order_id": "KK-24782",
+  "thread_id": "cake-t0492",
+  "set": {
+   "remarks": "As discussed on IG: choc → mango"
+  },
+  "reason": "This chat took place on Instagram DM, but the order remark said 'As discussed on WhatsApp'. Changed the remark to name the right channel. The swap itself (choc → mango, RM2 top-up) already matches."
+ },
+ {
+  "order_id": "KK-24680",
+  "thread_id": "cake-t0527",
+  "set": {
+   "fulfilment": {
+    "area": "Cheras"
+   },
+   "notes": "Customer typed an old address; after payment she asked to send it to her mother's place in Cheras instead of Ampang. Staff checked with the boss, who approved. Both areas are Zone B, so the fee stays RM18; date and slot unchanged (Tue 10 Nov, 11am-2pm)."
+  },
+  "reason": "D_check_with_boss thread: the final decision in the chat is that the boss approves moving delivery from Ampang to Cheras ('Got it, updated. Tue 10 Nov, 11am–2pm to Cheras'). The order still showed Ampang. Cheras is also Zone B, so the fee is unchanged."
+ },
+ {
+  "order_id": "KK-24797",
+  "thread_id": "cake-t0594",
+  "set": {
+   "fulfilment": {
+    "date": "2026-11-12",
+    "slot": "11:00-14:00"
+   },
+   "notes": "Delivery date moved at customer's request after payment (staff checked with boss, approved in chat on Sat 7 Nov). Original date: Tue 10 Nov 2026, 11:00-14:00."
+  },
+  "reason": "Staff said 'let me check with my boss', then came back ~3h later confirming the boss approved and the order was moved to Thu 12 Nov, same 11am–2pm slot. The order still showed Tue 10 Nov. Slice box (same-day product), so no notice issue; Thu is not a Monday; Zone A fee unchanged."
+ },
+ {
+  "order_id": "KK-24818",
+  "thread_id": "cake-t0654",
+  "set": {
+   "fulfilment": {
+    "date": "2026-11-12",
+    "slot": "11:00-14:00"
+   },
+   "notes": "Customer asked to move the date after payment; told no cancellations or refunds once paid, but the date can be moved. Moved from 2026-11-11 (Wed, 17:00-20:00) to 2026-11-12 (Thu, 11:00-14:00)."
+  },
+  "reason": "In the chat, staff (variant B) moved the paid cupcake box from Wed 11 Nov 5-8pm to Thu 12 Nov 11am-2pm, and the last message confirms it ('Done, dah tukar ke Khamis 12 Nov, 11am-2pm'). The order still showed the original Wed 11 Nov 17:00-20:00 slot. A cupcake box is a same-day item, so the date has no notice issue, Thursday is not a Monday, and the Zone A Damansara Utama fee stays RM10."
+ },
+ {
+  "order_id": "KK-25057",
+  "thread_id": "cake-t0750",
+  "set": {
+   "fulfilment": {
+    "date": "2026-11-15"
+   },
+   "notes": "Pickup moved at customer's request via chat from Fri 2026-11-13 (original date) to Sun 2026-11-15; staff allowed it as the request came at least 2 days before the original date."
+  },
+  "reason": "Staff variant A_allow_if_2_days: the chat ends with staff confirming the pickup moved from Fri 13 Nov to Sun 15 Nov, but the order still showed self-pickup on 2026-11-13. Sun 15 Nov is not a Monday and is well past the whole-cake lead time (order placed Tue 10 Nov 04:20)."
+ },
+ {
+  "order_id": "KK-25159",
+  "thread_id": "cake-t0765",
+  "set": {
+   "items": [
+    {
+     "product_id": "P01",
+     "name": "Signature Slice Box (6 slices)",
+     "quantity": 1,
+     "unit_price": 62,
+     "selections": {},
+     "contents": [
+      "chocolate_fudge",
+      "burnt_cheesecake",
+      "red_velvet",
+      "pandan_gula_melaka",
+      "matcha_azuki",
+      "lotus_biscoff"
+     ]
+    },
+    {
+     "product_id": "P09",
+     "name": "Cupcake Box (6)",
+     "quantity": 1,
+     "unit_price": 42,
+     "selections": {},
+     "contents": [
+      "chocolate_fudge",
+      "chocolate_fudge",
+      "red_velvet",
+      "red_velvet",
+      "pandan_gula_melaka",
+      "pandan_gula_melaka"
+     ]
+    },
+    {
+     "product_id": "P12",
+     "name": "Teh Tarik (350 ml)",
+     "quantity": 1,
+     "unit_price": 10,
+     "selections": {}
+    }
+   ],
+   "notes": "11.11 free Zone A delivery did not apply at checkout although item subtotal was RM114; customer paid the RM10 delivery fee and staff refunded it after payment (boss approved)."
+  },
+  "reason": "Promo-glitch thread: the brief and the chat's fix (boss approves refunding the RM10 delivery fee) assume the cart qualified for 11.11, but the order's item subtotal was only RM104 (slice box + cupcake box), so it did not qualify and the fee was correctly charged. The chat also showed the customer counting the delivery fee toward RM111. Adding one Teh Tarik (RM10) brings the item subtotal to RM114, a real 11.11 glitch. Code then recomputes the Zone A fee to RM0 (placed 11 Nov, subtotal >= RM111), so the total is RM114, the net the customer paid after the refund. The chat was edited to match: it now lists the teh tarik, shows the screenshot with subtotal RM114, delivery RM10 and total RM124, and has staff confirm the subtotal is over RM111."
+ },
+ {
+  "order_id": "KK-24988",
+  "thread_id": "cake-t0808",
+  "set": {
+   "notes": "Arrived damaged; staff offered a replacement whole cake on the next available date (earliest Sun 15 Nov) or a partial refund; customer chose the partial refund."
+  },
+  "reason": "damaged_remedy_check: the chat now has staff offering a whole-cake replacement (not a slice box) or a partial refund, and the customer picks the partial refund. The old notes said a replacement slice box was offered."
+ },
+ {
+  "order_id": "KK-25190",
+  "thread_id": "cake-t0796",
+  "set": {
+   "remarks": "choc → burnt cheese (discussed with Lina)"
+  },
+  "reason": "The order remarks said the swap was 'discussed with Aina', but the chat (Wed 23:28) was answered by Lina, who signs off '– Lina'. Aina doesn't cover late nights, so the remarks are changed to match the chat."
+ },
+ {
+  "order_id": "KK-25041",
+  "thread_id": "cake-t0812",
+  "set": {
+   "fulfilment": {
+    "date": "2026-11-15"
+   },
+   "notes": "Originally 2026-11-14 (Sat). Customer asked to move delivery to Sun 15 Nov, 5pm–8pm (function room booked on Sat); staff moved the date and said there is no cancellation or refund after payment."
+  },
+  "reason": "In the chat, staff confirm the move to Sunday 15 Nov, same 5pm–8pm slot, and say they have updated the order. The order still had Sat 14 Nov. A slice box needs no lead time and Sunday is a service day."
+ },
+ {
+  "order_id": "KK-25202",
+  "thread_id": "cake-t0839",
+  "set": {
+   "items": [
+    {
+     "product_id": "P01",
+     "name": "Signature Slice Box (6 slices)",
+     "quantity": 1,
+     "unit_price": 62,
+     "selections": {},
+     "contents": [
+      "chocolate_fudge",
+      "burnt_cheesecake",
+      "red_velvet",
+      "pandan_gula_melaka",
+      "pandan_gula_melaka",
+      "pandan_gula_melaka"
+     ]
+    }
+   ],
+   "notes": "After payment the customer asked to change matcha → pandan and lotus → pandan. Staff allowed it because it was more than 2 days before delivery. Free swap between default flavours."
+  },
+  "reason": "Staff agreed to change both Matcha Azuki and Lotus Biscoff to Pandan Gula Melaka. They then confirmed the box as 3 Pandan Gula Melaka plus Chocolate Fudge, Burnt Basque and Red Velvet. The order still had the default contents."
+ },
+ {
+  "order_id": "KK-25296",
+  "thread_id": "cake-t0851",
+  "set": {
+   "remarks": "Plaque: Happy Retirement!"
+  },
+  "reason": "The customer orders the Chocolate Message Plaque with the message 'Happy Retirement!' (17 characters, which staff confirm). The order includes P13 but its remarks were null, so the plaque had no message."
+ },
+ {
+  "order_id": "KK-25251",
+  "thread_id": "cake-t0841",
+  "set": {
+   "notes": "Wrong item delivered: 2 Teh Tarik instead of 2 Kopi Susu. Staff apologised and sent 2 Kopi Susu as a replacement in the 2pm–5pm slot."
+  },
+  "reason": "wrong_item_check: the chat already shows a wrong item, not a wrong flavour (Teh Tarik delivered instead of the Kopi Susu ordered; drinks have no flavour variants). The notes said 'Wrong flavour delivered', so they are reworded to match the chat."
+ },
+ {
+  "order_id": "KK-25213",
+  "thread_id": "cake-t0897",
+  "set": {
+   "items": [
+    {
+     "product_id": "P01",
+     "name": "Signature Slice Box (6 slices)",
+     "quantity": 1,
+     "unit_price": 62,
+     "selections": {},
+     "contents": [
+      "chocolate_fudge",
+      "burnt_cheesecake",
+      "red_velvet",
+      "pandan_gula_melaka",
+      "red_velvet",
+      "lotus_biscoff"
+     ]
+    }
+   ],
+   "notes": "Post-payment swap requested on 14 Nov: Matcha Azuki → Red Velvet. Staff checked with the owner, who approved it at no extra charge (both default flavours)."
+  },
+  "reason": "D_check_with_boss thread: the boss approved the post-payment swap and staff say they've noted Matcha → Red Velvet on the order, so the box for Sun 15 Nov has 2 Red Velvet. The order still had the default contents and no note."
+ },
+ {
+  "order_id": "KK-25331",
+  "thread_id": "cake-t0865",
+  "set": {
+   "remarks": "choc → red velvet"
+  },
+  "reason": "The order remarks said '(discussed with Aina)', but the chat was answered by Jess on Saturday morning (Aina works Tue–Fri). The customer says they 'wrote choc → red velvet in the notes', so the remarks now match that."
+ },
+ {
+  "order_id": "KK-25350",
+  "thread_id": "cake-t0877",
+  "set": {
+   "remarks": "choc → mango"
+  },
+  "reason": "The order remarks said '(discussed with Aina)', but the chat is with Jess on Saturday 14 Nov (Aina works weekdays only). The customer says they 'wrote choc → mango in the notes', so the remarks now match that."
+ },
+ {
+  "order_id": "KK-25231",
+  "thread_id": "cake-t0907",
+  "set": {
+   "fulfilment": {
+    "date": "2026-11-21",
+    "slot": "14:00-17:00"
+   },
+   "notes": "Customer asked to cancel/refund or move after paying; told no cancel or refund once paid, so the delivery was moved from 2026-11-17 (Tue) to 2026-11-21 (Sat), same 2-5pm slot."
+  },
+  "reason": "In the chat Jess moves the paid order from Tue 17 Nov to Sat 21 Nov, 2-5pm (variant B). The order still showed 17 Nov."
+ },
+ {
+  "order_id": "KK-25365",
+  "thread_id": "cake-t0933",
+  "set": {
+   "fulfilment": {
+    "date": "2026-11-27",
+    "slot": "14:00-17:00"
+   },
+   "notes": "Customer asked to cancel/refund after paying because the team event was postponed; told no cancel or refund once paid, so the delivery was moved from 2026-11-21 (Sat) to 2026-11-27 (Fri), same 2-5pm slot."
+  },
+  "reason": "In the chat staff confirm a move to Friday 27 Nov, 2-5pm ('Dah tukar ke Jumaat 27 Nov'). The order still showed Sat 21 Nov."
+ },
+ {
+  "order_id": "KK-25362",
+  "thread_id": "cake-t0943",
+  "set": {
+   "status": "refunded",
+   "notes": "Customer asked to cancel after paying (potluck cancelled). Owner checked that the kitchen had not started the cake and approved a full refund of RM186; customer sending bank details."
+  },
+  "reason": "Lina's final decision after the check is a full refund of RM186 ('I'll allow it this time'). The order status was still 'completed'."
+ },
+ {
+  "order_id": "KK-25438",
+  "thread_id": "cake-t0939",
+  "set": {
+   "items": [
+    {
+     "product_id": "P01",
+     "name": "Signature Slice Box (6 slices)",
+     "quantity": 1,
+     "unit_price": 62,
+     "selections": {},
+     "contents": [
+      "chocolate_fudge",
+      "burnt_cheesecake",
+      "red_velvet",
+      "pandan_gula_melaka",
+      "matcha_azuki",
+      "lotus_biscoff"
+     ]
+    },
+    {
+     "product_id": "P09",
+     "name": "Cupcake Box (6)",
+     "quantity": 2,
+     "unit_price": 42,
+     "selections": {},
+     "contents": [
+      "chocolate_fudge",
+      "chocolate_fudge",
+      "red_velvet",
+      "red_velvet",
+      "pandan_gula_melaka",
+      "pandan_gula_melaka"
+     ]
+    }
+   ],
+   "notes": "11.11 free Zone A delivery did not apply at checkout although the item subtotal was RM146; customer was charged RM10 delivery, and on the boss's approval staff refunded the RM10 by hand after payment."
+  },
+  "reason": "The plan brief says the cart was above RM111 but checkout still charged delivery. The original items (slice box + 1 cupcake box) total RM104, which is under RM111, so the promo would not apply and there would be no glitch. Making it 2 cupcake boxes gives a RM146 subtotal (fits the ~15-person engagement party). The chat now says '2 cupcake box' and the screenshot shows RM146 + RM10. The recomputed fee will be RM0 under the 11.11 rule, which is the net result after the RM10 refund, so no delivery_fee_waived adjustment was added (it would count the RM10 twice)."
+ },
+ {
+  "order_id": "KK-25414",
+  "thread_id": "cake-t0962",
+  "set": {
+   "fulfilment": {
+    "date": "2026-11-21",
+    "slot": "14:00-17:00"
+   },
+   "notes": "Customer asked on Mon 16 Nov to move delivery from Thu 19 Nov (original date 2026-11-19, 11:00-14:00) to Sat 21 Nov 2pm-5pm; allowed as it was at least 2 days before delivery. No extra charge."
+  },
+  "reason": "In the chat (variant A_allow_if_2_days), Lina agrees to move the kek lapis delivery to Saturday 21 Nov, 2pm-5pm, but the order still showed Thu 19 Nov, 11am-2pm. Sat is a service day and kek lapis has no lead-time limit."
+ },
+ {
+  "order_id": "KK-25472",
+  "thread_id": "cake-t0963",
+  "set": {
+   "remarks": "Plaque: Happy 30th Mama Abah"
+  },
+  "reason": "In the chat the customer and staff agree on the plaque text 'Happy 30th Mama Abah' (20 characters) to go in Order Notes, but the order's remarks were null even though it includes the P13 plaque."
+ },
+ {
+  "order_id": "KK-25467",
+  "thread_id": "cake-t0953",
+  "set": {
+   "remarks": "choc → mango (discussed with Lina)"
+  },
+  "reason": "The order remark said the swap was 'discussed with Aina', but Lina handled the whole chat (it was answered on Monday, when only Lina is on chat, and she signs '– Lina')."
+ },
+ {
+  "order_id": "KK-25536",
+  "thread_id": "cake-t1015",
+  "set": {
+   "fulfilment": {
+    "slot": "14:00-17:00"
+   }
+  },
+  "reason": "The order was placed and paid at 13:41 on Wed 18 Nov for same-day delivery to Bukit Jalil (Zone B), but it was booked into the 11:00-14:00 slot, which had about 19 minutes left. The customer wants it for the team's afternoon makan, so the order should use the 2pm-5pm slot. The staff's last message now says '2pm–5pm slot today'. The method, date, area and fee stay the same."
+ },
+ {
+  "order_id": "KK-25505",
+  "thread_id": "cake-t1037",
+  "set": {
+   "fulfilment": {
+    "date": "2026-11-25"
+   },
+   "notes": "Customer asked after payment to move the delivery; staff allowed it (more than 2 days before delivery). Moved from Fri 2026-11-20 to Wed 2026-11-25, same 11:00-14:00 slot, no extra charge."
+  },
+  "reason": "Lina confirms in the chat that the order is now Wed 25 Nov, 11am-2pm, but the order still has Fri 20 Nov."
+ },
+ {
+  "order_id": "KK-25480",
+  "thread_id": "cake-t1039",
+  "set": {
+   "fulfilment": {
+    "date": "2026-11-22",
+    "slot": "14:00-17:00"
+   },
+   "notes": "Customer asked after payment to move the delivery; staff allowed it (more than 2 days before delivery). Moved from Sat 2026-11-21 17:00-20:00 to Sun 2026-11-22 14:00-17:00, same address, no extra charge."
+  },
+  "reason": "Staff confirm in the chat that the order moves to Sun 22 Nov, 2pm-5pm, but the order still has Sat 21 Nov, 5pm-8pm."
+ },
+ {
+  "order_id": "KK-25521",
+  "thread_id": "cake-t1052",
+  "set": {
+   "items": [
+    {
+     "product_id": "P01",
+     "name": "Signature Slice Box (6 slices)",
+     "quantity": 1,
+     "unit_price": 62,
+     "selections": {},
+     "contents": [
+      "chocolate_fudge",
+      "burnt_cheesecake",
+      "red_velvet",
+      "chocolate_fudge",
+      "chocolate_fudge",
+      "lotus_biscoff"
+     ]
+    }
+   ],
+   "notes": "Customer asked after payment to swap Matcha Azuki and Pandan Gula Melaka for Chocolate Fudge; staff checked with the owner, who approved it this time (free swaps, no top-up)."
+  },
+  "reason": "The answer was to check with the boss, who then approved swapping matcha and pandan to chocolate (the customer says '3 chocolate'), but the order contents were still the default box."
+ },
+ {
+  "order_id": "KK-25484",
+  "thread_id": "cake-t1058",
+  "set": {
+   "notes": "Customer typed the wrong delivery address (office instead of the school); staff checked with the owner and updated it. Both are in Shah Alam, so the fee is unchanged."
+  },
+  "reason": "The answer was to check with the boss, who approved the address change. The area, date and slot are unchanged, so this only adds a note recording the approved change."
+ },
+ {
+  "order_id": "KK-25475",
+  "thread_id": "cake-t1108",
+  "set": {
+   "fulfilment": {
+    "date": "2026-11-22"
+   },
+   "notes": "Customer asked (after payment) to move the pickup from Sat 21 Nov to Sun 22 Nov because the event was postponed; staff said no cancel/refund after payment but moved the pickup date. Original pickup date: 2026-11-21."
+  },
+  "reason": "In the chat Jess confirms the kek lapis pickup has been moved from Saturday to Sunday 22 Nov at the SS2 counter, but the order still says self-pickup on Sat 21 Nov. Sunday pickup is allowed and kek lapis has no lead-time limit."
+ },
+ {
+  "order_id": "KK-25592",
+  "thread_id": "cake-t1110",
+  "set": {
+   "status": "refunded",
+   "notes": "Customer asked to cancel (boss's games night called off); staff checked with the owner, and Lina allowed the cancellation the next morning because pickup (Thu 26 Nov) was almost a week away. Full RM158 refund to the customer's bank account."
+  },
+  "reason": "This was a D_check_with_boss thread. In the final message Lina allows the cancellation and asks for bank details to refund RM158, but the order status was still 'completed'."
+ },
+ {
+  "order_id": "KK-25500",
+  "thread_id": "cake-t1096",
+  "set": {
+   "notes": "Duplicate payment of KK-25499; customer was told no refunds after payment, so this second order was moved from its original self-pickup date Sun 22 Nov (2026-11-22) to Sun 29 Nov (2026-11-29)."
+  },
+  "reason": "The date move already matches the chat (29 Nov), but the notes did not give the original date, and the rules say a moved date must keep the original date in notes. The chat says the first box stays on Sun 22 Nov, so the duplicate was originally for 22 Nov."
+ },
+ {
+  "order_id": "KK-25688",
+  "thread_id": "cake-t1147",
+  "set": {
+   "remarks": "Plaque: Well done team!"
+  },
+  "reason": "Customer orders the Chocolate Message Plaque and says she typed 'Well done team!' in the order notes, but the order's remarks are null. The plaque message has to be in the notes (POL-MESSAGE-PLAQUE). The 'Plaque: <msg>' format is the one other plaque orders in orders.json already use."
+ },
+ {
+  "order_id": "KK-25678",
+  "thread_id": "cake-t1130",
+  "set": {
+   "remarks": "As discussed on IG: matcha → mango"
+  },
+  "reason": "This thread is an Instagram DM: staff send the top-up link there and the customer pays there. The order's remarks say 'As discussed on WhatsApp', which contradicts the chat's channel. The swap (matcha → mango, RM2 top-up) is already correct in contents and adjustments."
+ },
+ {
+  "order_id": "KK-25685",
+  "thread_id": "cake-t1189",
+  "set": {
+   "fulfilment": {
+    "date": "2026-11-28"
+   },
+   "notes": "Customer asked on 22 Nov to move the delivery. Staff checked with the owner, who approved it. Original date 2026-11-24 (Tue), moved to 2026-11-28 (Sat), same 17:00-20:00 slot to Kelana Jaya, no extra charge."
+  },
+  "reason": "This was a check-with-boss thread (D_check_with_boss). The boss approved, and staff confirmed the move to Sat 28 Nov in the same 5-8pm slot. The order still showed Tue 24 Nov."
+ },
+ {
+  "order_id": "KK-25684",
+  "thread_id": "cake-t1200",
+  "set": {
+   "fulfilment": {
+    "date": "2026-11-26"
+   },
+   "notes": "Customer asked to move the pickup because a farewell event was moved. Staff said no cancel or refund once paid, but the date can be moved. Original date 2026-11-28 (Sat), moved to 2026-11-26 (Thu) self-pickup."
+  },
+  "reason": "Under variant B (no cancel, but can move), staff moved the pickup to Thu 26 Nov in the chat. The order still showed Sat 28 Nov."
+ },
+ {
+  "order_id": "KK-25745",
+  "thread_id": "cake-t1207",
+  "set": {
+   "remarks": "Plaque: Well done team!"
+  },
+  "reason": "The order has a Chocolate Message Plaque (P13) but no remarks. In the chat the customer asks staff to check the plaque spelling, and staff say they will follow the order notes, so the order needs a plaque message in its notes (15 characters, under the 20 limit)."
+ },
+ {
+  "order_id": "KK-25798",
+  "thread_id": "cake-t1288",
+  "set": {
+   "fulfilment": {
+    "date": "2026-11-29"
+   },
+   "notes": "Pickup moved from 2026-11-28 (Sat) to 2026-11-29 (Sun) at the customer's request after payment; owner approved, no extra charge."
+  },
+  "reason": "Staff (check-with-boss variant) came back and confirmed the pickup is moved from Sat 28 Nov to Sun 29 Nov, and the customer signs off 'See you Sunday'. The order still showed Sat 28 Nov. A slice box picked up on a Sunday is within the store rules."
+ },
+ {
+  "order_id": "KK-25756",
+  "thread_id": "cake-t1303",
+  "set": {
+   "status": "refunded",
+   "notes": "Customer asked to cancel; staff checked with the owner, who approved cancellation and a full refund of RM136 (bank details collected)."
+  },
+  "reason": "After checking with the boss, staff approved the cancellation and a RM136 refund and collected the bank details. The order was still 'completed' for the Sat 28 Nov delivery."
+ },
+ {
+  "order_id": "KK-25720",
+  "thread_id": "cake-t1313",
+  "set": {
+   "fulfilment": {
+    "date": "2026-11-28",
+    "slot": "17:00-20:00"
+   },
+   "notes": "Customer asked to move the delivery after payment; boss approved, no extra charge. Moved from Sun 29 Nov 2026 (14:00-17:00) to Sat 28 Nov 2026 (17:00-20:00), same Damansara Utama address."
+  },
+  "reason": "D_check_with_boss thread: after the check, staff confirm the boss approved moving the cupcake and teh tarik delivery from Sunday 29 Nov to Saturday 28 Nov. The customer then changes the slot to 5pm-8pm and staff confirm 'changed to Saturday 28 Nov, 5pm–8pm'. The order still showed Sun 29 Nov 14:00-17:00. Cupcake boxes have no 2-day notice rule, and 28 Nov is a Saturday, so the move is within store rules. The zone A fee is unchanged."
+ },
+ {
+  "order_id": "KK-25905",
+  "thread_id": "cake-t1365",
+  "set": {
+   "items": [
+    {
+     "product_id": "P01",
+     "name": "Signature Slice Box (6 slices)",
+     "quantity": 1,
+     "unit_price": 62,
+     "selections": {},
+     "contents": [
+      "chocolate_fudge",
+      "burnt_cheesecake",
+      "red_velvet",
+      "pandan_gula_melaka",
+      "yam_coconut",
+      "lotus_biscoff"
+     ]
+    }
+   ],
+   "adjustments": [
+    {
+     "type": "swap_top_up",
+     "amount": 1.5,
+     "paid_via": "payment_link_after_order"
+    }
+   ],
+   "notes": "Swap added by chat after payment: Matcha Azuki → Yam Coconut Crumble, RM1.50 top-up paid. Customer asked about cancelling; told there are no cancellations after payment but the date can be moved."
+  },
+  "reason": "After paying, the customer asked in chat to swap Matcha Azuki for Yam Coconut Crumble. Staff noted the swap, sent a RM1.50 top-up link, and the customer sent a screenshot showing it was paid. The order still had the default contents and no top-up."
+ },
+ {
+  "order_id": "KK-25872",
+  "thread_id": "cake-t1373",
+  "set": {
+   "fulfilment": {
+    "date": "2026-12-03"
+   },
+   "notes": "Customer asked to move delivery from 2026-12-01 (Tue) to 2026-12-03 (Thu), same 14:00-17:00 slot in Mont Kiara; allowed as it was at least 2 days before delivery."
+  },
+  "reason": "Staff (variant A_allow_if_2_days) agreed to move the delivery from Tue 1 Dec to Thu 3 Dec, 2–5pm, and confirmed it twice in the chat. The order still showed 2026-12-01. The order was placed 26 Nov before 2pm, so 3 Dec meets the whole-cake notice rule and is not a Monday."
+ },
+ {
+  "order_id": "KK-25983",
+  "thread_id": "cake-t1424",
+  "set": {
+   "notes": "Duplicate payment; customer was told no refunds after payment, so the second order was moved from 2026-12-01 to 2026-12-08 (same 2pm-5pm slot)."
+  },
+  "reason": "This is the duplicate order whose date was moved. The order already has 2026-12-08, and the chat was edited to say Tue 8 Dec. These notes add the original date (Tue 1 Dec, the same day as KK-25982), as the rules require for a moved date."
+ }
+]

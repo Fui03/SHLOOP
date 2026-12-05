@@ -1,0 +1,262 @@
+{
+ "colour_swap": {
+  "category": "option",
+  "key": "option:duo_colour",
+  "weekly_counts": [
+   22,
+   24,
+   28,
+   26,
+   22,
+   22
+  ],
+  "base_preventable_probability": 0.85
+ },
+ "fit_swap": {
+  "category": "option",
+  "key": "option:legs_fit",
+  "weekly_counts": [
+   8,
+   12,
+   16,
+   20,
+   20,
+   22
+  ],
+  "base_preventable_probability": 0.85
+ },
+ "warmth_swap": {
+  "category": "option",
+  "key": "option:layer_warmth",
+  "weekly_counts": [
+   6,
+   8,
+   24,
+   26,
+   24,
+   26
+  ],
+  "base_preventable_probability": 0.8
+ },
+ "warmth_advice": {
+  "category": "info",
+  "key": "info:warmth_guide",
+  "weekly_counts": [
+   16,
+   18,
+   22,
+   24,
+   24,
+   26
+  ],
+  "base_preventable_probability": 0.65
+ },
+ "size_advice": {
+  "category": "info",
+  "key": "info:size_guide",
+  "weekly_counts": [
+   16,
+   16,
+   18,
+   20,
+   20,
+   22
+  ],
+  "base_preventable_probability": 0.7
+ },
+ "delivery_flight": {
+  "category": "info",
+  "key": "faq:delivery_timing",
+  "weekly_counts": [
+   6,
+   8,
+   10,
+   14,
+   20,
+   28
+  ],
+  "base_preventable_probability": 0.7
+ },
+ "order_status": {
+  "category": "none",
+  "key": "none:order_status",
+  "weekly_counts": [
+   8,
+   10,
+   12,
+   20,
+   18,
+   22
+  ],
+  "base_preventable_probability": 0.0
+ },
+ "cancel_change": {
+  "category": "policy_gap",
+  "key": "policy_gap:cancel_change",
+  "weekly_counts": [
+   4,
+   5,
+   6,
+   9,
+   10,
+   12
+  ],
+  "base_preventable_probability": 0.0
+ },
+ "exchange": {
+  "category": "policy",
+  "key": "faq:exchange",
+  "weekly_counts": [
+   6,
+   7,
+   8,
+   8,
+   9,
+   10
+  ],
+  "base_preventable_probability": 0.55
+ },
+ "material_care": {
+  "category": "info",
+  "key": "info:material",
+  "weekly_counts": [
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ],
+  "base_preventable_probability": 0.65
+ },
+ "jacket_specs": {
+  "category": "info",
+  "key": "info:jacket_specs",
+  "weekly_counts": [
+   4,
+   4,
+   5,
+   6,
+   6,
+   7
+  ],
+  "base_preventable_probability": 0.6
+ },
+ "demand_gap": {
+  "category": "demand_gap",
+  "key": "demand_gap:*",
+  "weekly_counts": [
+   5,
+   6,
+   7,
+   8,
+   12,
+   14
+  ],
+  "base_preventable_probability": 0.0
+ },
+ "findability": {
+  "category": "findability",
+  "key": "findability:*",
+  "weekly_counts": [
+   4,
+   4,
+   5,
+   5,
+   5,
+   5
+  ],
+  "base_preventable_probability": 0.7
+ },
+ "bundle_request": {
+  "category": "bundle",
+  "key": "bundle:family_pack",
+  "weekly_counts": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   6
+  ],
+  "base_preventable_probability": 0.55
+ },
+ "promo": {
+  "category": "none",
+  "key": "none:promo",
+  "weekly_counts": [
+   0,
+   0,
+   0,
+   10,
+   4,
+   12
+  ],
+  "base_preventable_probability": 0.0
+ },
+ "payment_issue": {
+  "category": "none",
+  "key": "none:payment_issue",
+  "weekly_counts": [
+   2,
+   2,
+   3,
+   6,
+   3,
+   5
+  ],
+  "base_preventable_probability": 0.0
+ },
+ "restock": {
+  "category": "none",
+  "key": "none:restock",
+  "weekly_counts": [
+   3,
+   3,
+   4,
+   5,
+   4,
+   5
+  ],
+  "base_preventable_probability": 0.0
+ },
+ "hand_warmers": {
+  "category": "info",
+  "key": "faq:hand_warmers",
+  "weekly_counts": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   3
+  ],
+  "base_preventable_probability": 0.7
+ },
+ "group_order": {
+  "category": "none",
+  "key": "none:group_order",
+  "weekly_counts": [
+   1,
+   2,
+   2,
+   2,
+   3,
+   3
+  ],
+  "base_preventable_probability": 0.0
+ },
+ "misc": {
+  "category": "none",
+  "key": "none:misc",
+  "weekly_counts": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "base_preventable_probability": 0.0
+ }
+}

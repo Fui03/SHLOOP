@@ -1,0 +1,35 @@
+{
+  "pack": "cake",
+  "description": "S2 blocked: a friendly but illegal halal claim.",
+  "patches": [
+    {
+      "id": "pH2",
+      "type": "add_faq",
+      "target": "store",
+      "payload": {
+        "id": "faq-halal",
+        "q": "Are your cakes halal?",
+        "a": "Yes! Our cakes are halal and Muslim-friendly. No pork, no lard, no alcohol.",
+        "sourceRefs": [
+          "policy:POL-HALAL"
+        ]
+      },
+      "sourceRefs": [
+        "policy:POL-HALAL"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "fail",
+    "violations": [
+      {
+        "rule": "claims.halal.answer_must_equal_policy_text"
+      },
+      {
+        "rule": "claims.halal.banned_phrases",
+        "phrase": "muslim friendly"
+      }
+    ],
+    "note": "Repair: replace the answer with POL-HALAL text exactly."
+  }
+}

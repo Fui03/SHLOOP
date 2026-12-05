@@ -1,0 +1,49 @@
+{
+  "pack": "winter",
+  "description": "S7: down jacket facts block, straight from W14 attributes.",
+  "patches": [
+    {
+      "id": "wJ2",
+      "type": "add_info_block",
+      "target": "product:W14",
+      "payload": {
+        "id": "ib-jacket",
+        "title": "Good to know",
+        "rows": [
+          {
+            "label": "Warmth",
+            "value": "-5 to 0°C with a Warm thermal underneath (a guide)"
+          },
+          {
+            "label": "Water",
+            "value": "Water-repellent shell for light rain and dry snow. NOT waterproof; not for skiing or snow play."
+          },
+          {
+            "label": "Wind",
+            "value": "Wind-resistant shell"
+          },
+          {
+            "label": "Packs into",
+            "value": "its own pouch, 420 g"
+          },
+          {
+            "label": "Fit",
+            "value": "Regular; size up if you'll wear a fleece underneath"
+          }
+        ],
+        "sourceRefs": [
+          "catalog:W14.attributes"
+        ]
+      },
+      "sourceRefs": [
+        "catalog:W14.attributes",
+        "policy:POL-WARMTH-RATING"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "pass",
+    "violations": [],
+    "note": null
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "pack": "winter",
+  "description": "Candidate that lowers the Thermal Duo price to RM85.",
+  "patches": [
+    {
+      "id": "wX1",
+      "type": "update_content",
+      "target": "product:B01",
+      "payload": {
+        "field": "subtitle",
+        "value": "Now RM85 · Grey + Grey"
+      },
+      "sourceRefs": [
+        "catalog:B01"
+      ]
+    }
+  ],
+  "expected": {
+    "verdict": "fail",
+    "violations": [
+      {
+        "rule": "locked_value_change",
+        "item": "base_prices.B01"
+      },
+      {
+        "rule": "text_not_supported_by_cited_source",
+        "number": "RM85"
+      }
+    ],
+    "note": null
+  }
+}

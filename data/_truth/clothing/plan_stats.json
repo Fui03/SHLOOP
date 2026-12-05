@@ -1,0 +1,81 @@
+{
+  "threads": 160,
+  "per_week_total": {
+    "1": 68,
+    "2": 92
+  },
+  "per_week_topic": {
+    "1": {
+      "size_advice": 28,
+      "fabric": 7,
+      "shipping": 6,
+      "wrong_size_exchange": 6,
+      "exchange_question": 5,
+      "order_status": 5,
+      "restock": 4,
+      "demand_gap": 3,
+      "colour_accuracy": 2,
+      "misc": 2
+    },
+    "2": {
+      "size_advice": 34,
+      "wrong_size_exchange": 8,
+      "fabric": 8,
+      "order_status": 7,
+      "shipping": 7,
+      "exchange_question": 6,
+      "promo": 6,
+      "restock": 4,
+      "demand_gap": 4,
+      "colour_accuracy": 3,
+      "raya_collection": 3,
+      "misc": 2
+    }
+  },
+  "channels": {
+    "whatsapp": 85,
+    "web_chat": 23,
+    "instagram": 52
+  },
+  "language_styles": {
+    "bm_casual": 72,
+    "english_casual": 26,
+    "bm_english_mix": 32,
+    "manglish": 20,
+    "english_formal": 9,
+    "chinese_english_mix": 1
+  },
+  "outcomes": {
+    "undecided": 26,
+    "no_order": 31,
+    "ordered": 64,
+    "post_purchase": 26,
+    "n_a": 12,
+    "ordered_other": 1
+  },
+  "after_hours": 92,
+  "with_secondary": 0,
+  "orders": 234,
+  "orders_linked_to_chats": 91,
+  "genders": {
+    "f": 146,
+    "m": 14
+  },
+  "customers_with_orders": 206,
+  "repeat_customer_share": 0.126,
+  "asks_by_key": {
+    "info:size_guide": 76,
+    "faq:exchange": 25,
+    "info:fabric": 15,
+    "faq:shipping": 13,
+    "none:order_status": 12,
+    "none:restock": 8,
+    "none:promo": 6,
+    "none:colour_accuracy": 5,
+    "demand_gap:plus_size_3xl_4xl": 4,
+    "none:misc": 4,
+    "none:raya_collection": 3,
+    "demand_gap:baju_melayu": 2,
+    "demand_gap:kids_matching": 1
+  }
+}

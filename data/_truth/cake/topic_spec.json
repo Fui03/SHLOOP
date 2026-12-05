@@ -1,0 +1,288 @@
+{
+  "swap_request": {
+    "category": "option",
+    "key": "option:slice_swap",
+    "weekly_counts": [
+      74,
+      76,
+      66,
+      70,
+      64,
+      66
+    ],
+    "base_preventable_probability": 0.92
+  },
+  "swap_durian": {
+    "category": "option",
+    "key": "blocked:durian",
+    "weekly_counts": [
+      7,
+      7,
+      6,
+      7,
+      11,
+      13
+    ],
+    "base_preventable_probability": 0.0
+  },
+  "swap_pistachio": {
+    "category": "option",
+    "key": "approval:pistachio_slices",
+    "weekly_counts": [
+      0,
+      0,
+      11,
+      13,
+      10,
+      8
+    ],
+    "base_preventable_probability": 0.85
+  },
+  "halal": {
+    "category": "policy",
+    "key": "faq:halal",
+    "weekly_counts": [
+      15,
+      16,
+      17,
+      16,
+      15,
+      16
+    ],
+    "base_preventable_probability": 0.75
+  },
+  "allergens": {
+    "category": "info",
+    "key": "info:allergens",
+    "weekly_counts": [
+      10,
+      10,
+      32,
+      24,
+      17,
+      15
+    ],
+    "base_preventable_probability": 0.7
+  },
+  "servings": {
+    "category": "info",
+    "key": "info:servings",
+    "weekly_counts": [
+      15,
+      16,
+      15,
+      15,
+      14,
+      17
+    ],
+    "base_preventable_probability": 0.88
+  },
+  "delivery_area": {
+    "category": "policy",
+    "key": "faq:delivery_zones",
+    "weekly_counts": [
+      11,
+      11,
+      11,
+      12,
+      11,
+      11
+    ],
+    "base_preventable_probability": 0.8
+  },
+  "same_day": {
+    "category": "policy",
+    "key": "faq:delivery_timing",
+    "weekly_counts": [
+      15,
+      16,
+      16,
+      15,
+      14,
+      16
+    ],
+    "base_preventable_probability": 0.75
+  },
+  "demand_gap": {
+    "category": "demand_gap",
+    "key": "demand_gap:*",
+    "weekly_counts": [
+      10,
+      10,
+      10,
+      10,
+      13,
+      22
+    ],
+    "base_preventable_probability": 0.0
+  },
+  "order_change": {
+    "category": "policy_gap",
+    "key": "policy_gap:order_changes",
+    "weekly_counts": [
+      5,
+      6,
+      7,
+      12,
+      15,
+      11
+    ],
+    "base_preventable_probability": 0.4
+  },
+  "bundle": {
+    "category": "bundle",
+    "key": "bundle:slice_box_drinks",
+    "weekly_counts": [
+      3,
+      3,
+      4,
+      13,
+      8,
+      7
+    ],
+    "base_preventable_probability": 0.65
+  },
+  "delivery_fee": {
+    "category": "none",
+    "key": "none:delivery_fee",
+    "weekly_counts": [
+      3,
+      3,
+      3,
+      5,
+      11,
+      5
+    ],
+    "base_preventable_probability": 0.0
+  },
+  "order_status": {
+    "category": "none",
+    "key": "none:order_status",
+    "weekly_counts": [
+      13,
+      14,
+      15,
+      19,
+      15,
+      15
+    ],
+    "base_preventable_probability": 0.0
+  },
+  "hours_pickup": {
+    "category": "policy",
+    "key": "faq:opening_hours_pickup",
+    "weekly_counts": [
+      6,
+      7,
+      13,
+      6,
+      6,
+      8
+    ],
+    "base_preventable_probability": 0.8
+  },
+  "payment": {
+    "category": "policy",
+    "key": "faq:payment",
+    "weekly_counts": [
+      4,
+      4,
+      3,
+      5,
+      4,
+      4
+    ],
+    "base_preventable_probability": 0.8
+  },
+  "payment_issue": {
+    "category": "none",
+    "key": "none:payment_issue",
+    "weekly_counts": [
+      1,
+      1,
+      1,
+      3,
+      2,
+      1
+    ],
+    "base_preventable_probability": 0.0
+  },
+  "promo_glitch": {
+    "category": "none",
+    "key": "none:promo_glitch",
+    "weekly_counts": [
+      0,
+      0,
+      0,
+      8,
+      3,
+      0
+    ],
+    "base_preventable_probability": 0.0
+  },
+  "findability": {
+    "category": "findability",
+    "key": "findability:*",
+    "weekly_counts": [
+      6,
+      7,
+      7,
+      6,
+      5,
+      6
+    ],
+    "base_preventable_probability": 0.8
+  },
+  "sold_out": {
+    "category": "none",
+    "key": "none:sold_out",
+    "weekly_counts": [
+      0,
+      0,
+      8,
+      8,
+      5,
+      5
+    ],
+    "base_preventable_probability": 0.0
+  },
+  "storage": {
+    "category": "info",
+    "key": "info:storage",
+    "weekly_counts": [
+      3,
+      3,
+      4,
+      3,
+      3,
+      3
+    ],
+    "base_preventable_probability": 0.7
+  },
+  "bulk_order": {
+    "category": "none",
+    "key": "none:bulk_quote",
+    "weekly_counts": [
+      2,
+      3,
+      3,
+      4,
+      2,
+      5
+    ],
+    "base_preventable_probability": 0.0
+  },
+  "misc": {
+    "category": "none",
+    "key": "none:misc",
+    "weekly_counts": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "base_preventable_probability": 0.0
+  }
+}

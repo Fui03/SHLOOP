@@ -1,0 +1,1027 @@
+{
+  "store_id": "clothing",
+  "currency": "MYR",
+  "notes": [
+    "Merchant product data. 'page' is what the storefront shows in store version v1, before any agent change. 'attributes' are catalog facts the page may not show. Info blocks, FAQs and notices may only use facts from here or from policies.json.",
+    "Measurements are in centimetres. size_chart is the store-wide body-size chart; each product's garment_measurements are measured flat (chest = full circumference).",
+    "Schemas for pages, option groups, info blocks, FAQ items, cart selections and grader tokens are in data/SCHEMA.md."
+  ],
+  "size_chart": {
+    "unit": "cm",
+    "body_measurements": {
+      "XS": {
+        "bust": "78–82",
+        "waist": "62–66",
+        "hip": "86–90",
+        "approx_weight_kg": "40–46"
+      },
+      "S": {
+        "bust": "83–87",
+        "waist": "67–71",
+        "hip": "91–95",
+        "approx_weight_kg": "45–51"
+      },
+      "M": {
+        "bust": "88–93",
+        "waist": "72–77",
+        "hip": "96–101",
+        "approx_weight_kg": "50–58"
+      },
+      "L": {
+        "bust": "94–100",
+        "waist": "78–84",
+        "hip": "102–108",
+        "approx_weight_kg": "57–66"
+      },
+      "XL": {
+        "bust": "101–108",
+        "waist": "85–92",
+        "hip": "109–116",
+        "approx_weight_kg": "65–75"
+      },
+      "XXL": {
+        "bust": "109–116",
+        "waist": "93–100",
+        "hip": "117–124",
+        "approx_weight_kg": "74–85"
+      }
+    },
+    "general_tip": "If you're between two sizes, take the bigger one.",
+    "note": "Weight ranges are a rough guide only. Bust is the best guide for tops; waist and hip for bottoms. Some products fit differently; see each product's fit note."
+  },
+  "categories": [
+    {
+      "id": "tops",
+      "label": "Tops",
+      "nav_position": 1,
+      "page": {
+        "description": "Shirts, tees and cardigans.",
+        "info_blocks": [],
+        "notices": []
+      }
+    },
+    {
+      "id": "kurung_dresses",
+      "label": "Kurung & Dresses",
+      "nav_position": 2,
+      "page": {
+        "description": "Modern baju kurung and kaftans.",
+        "info_blocks": [],
+        "notices": []
+      }
+    },
+    {
+      "id": "bottoms",
+      "label": "Bottoms",
+      "nav_position": 3,
+      "page": {
+        "description": "Pants and skirts.",
+        "info_blocks": [],
+        "notices": []
+      }
+    },
+    {
+      "id": "tudung",
+      "label": "Tudung",
+      "nav_position": 4,
+      "page": {
+        "description": "Bawal and shawls.",
+        "info_blocks": [],
+        "notices": []
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "C01",
+      "slug": "aira-linen-shirt",
+      "name": "Aira Linen Shirt",
+      "category": "tops",
+      "base_price": 89.0,
+      "status": "active",
+      "page": {
+        "title": "Aira Linen Shirt",
+        "subtitle": "Breezy, relaxed, unisex",
+        "description": "A relaxed long-sleeve shirt in a soft linen blend, with a dropped shoulder. Easy to dress up or down.",
+        "option_groups": [
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "XS",
+                "label": "XS",
+                "surcharge": 0
+              },
+              {
+                "id": "S",
+                "label": "S",
+                "surcharge": 0
+              },
+              {
+                "id": "M",
+                "label": "M",
+                "surcharge": 0
+              },
+              {
+                "id": "L",
+                "label": "L",
+                "surcharge": 0
+              },
+              {
+                "id": "XL",
+                "label": "XL",
+                "surcharge": 0
+              },
+              {
+                "id": "XXL",
+                "label": "XXL",
+                "surcharge": 0
+              }
+            ]
+          },
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "white",
+                "label": "White",
+                "surcharge": 0
+              },
+              {
+                "id": "sage",
+                "label": "Sage",
+                "surcharge": 0
+              },
+              {
+                "id": "sand",
+                "label": "Sand",
+                "surcharge": 0
+              },
+              {
+                "id": "navy",
+                "label": "Navy",
+                "surcharge": 0
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "fit": "relaxed",
+        "fit_note": "Relaxed fit with a dropped shoulder. If you're between sizes, take the smaller one.",
+        "garment_measurements": {
+          "XS": {
+            "chest": 104,
+            "length": 70,
+            "sleeve": 54
+          },
+          "S": {
+            "chest": 108,
+            "length": 72,
+            "sleeve": 55
+          },
+          "M": {
+            "chest": 114,
+            "length": 74,
+            "sleeve": 56
+          },
+          "L": {
+            "chest": 120,
+            "length": 76,
+            "sleeve": 57
+          },
+          "XL": {
+            "chest": 126,
+            "length": 78,
+            "sleeve": 58
+          },
+          "XXL": {
+            "chest": 132,
+            "length": 80,
+            "sleeve": 59
+          }
+        },
+        "fabric": "55% linen, 45% cotton",
+        "sheerness": {
+          "white": "slightly sheer",
+          "sage": "opaque",
+          "sand": "opaque",
+          "navy": "opaque"
+        },
+        "model": "Model is 165 cm, usually wears S, and wears S here.",
+        "care": "Machine wash cold, gentle. Iron on medium heat.",
+        "size_rule": {
+          "between_sizes": "smaller",
+          "regular_fit_offset": 0
+        }
+      },
+      "stock": {
+        "unavailable_tokens": []
+      }
+    },
+    {
+      "id": "C02",
+      "slug": "kurung-seri",
+      "name": "Kurung Seri",
+      "category": "kurung_dresses",
+      "base_price": 159.0,
+      "status": "active",
+      "page": {
+        "title": "Kurung Seri",
+        "subtitle": "Modern baju kurung, fully lined",
+        "description": "A modern baju kurung with a gently fitted top and a flowy skirt. Comfortable for work, kenduri and raya.",
+        "option_groups": [
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "XS",
+                "label": "XS",
+                "surcharge": 0
+              },
+              {
+                "id": "S",
+                "label": "S",
+                "surcharge": 0
+              },
+              {
+                "id": "M",
+                "label": "M",
+                "surcharge": 0
+              },
+              {
+                "id": "L",
+                "label": "L",
+                "surcharge": 0
+              },
+              {
+                "id": "XL",
+                "label": "XL",
+                "surcharge": 0
+              },
+              {
+                "id": "XXL",
+                "label": "XXL",
+                "surcharge": 0
+              }
+            ]
+          },
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "dusty_pink",
+                "label": "Dusty pink",
+                "surcharge": 0
+              },
+              {
+                "id": "emerald",
+                "label": "Emerald",
+                "surcharge": 0
+              },
+              {
+                "id": "navy",
+                "label": "Navy",
+                "surcharge": 0
+              },
+              {
+                "id": "cream",
+                "label": "Cream",
+                "surcharge": 0
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "fit": "fitted",
+        "fit_note": "Fitted at the bust and waist. If you're between sizes, take the bigger one.",
+        "garment_measurements": {
+          "XS": {
+            "bust": 86,
+            "waist": 74,
+            "hip": 96,
+            "top_length": 100,
+            "skirt_length": 98
+          },
+          "S": {
+            "bust": 91,
+            "waist": 79,
+            "hip": 101,
+            "top_length": 100,
+            "skirt_length": 98
+          },
+          "M": {
+            "bust": 97,
+            "waist": 85,
+            "hip": 107,
+            "top_length": 102,
+            "skirt_length": 100
+          },
+          "L": {
+            "bust": 104,
+            "waist": 92,
+            "hip": 114,
+            "top_length": 102,
+            "skirt_length": 100
+          },
+          "XL": {
+            "bust": 111,
+            "waist": 99,
+            "hip": 121,
+            "top_length": 104,
+            "skirt_length": 102
+          },
+          "XXL": {
+            "bust": 118,
+            "waist": 106,
+            "hip": 128,
+            "top_length": 104,
+            "skirt_length": 102
+          }
+        },
+        "fabric": "Cotton voile, fully lined with soft cotton",
+        "sheerness": "opaque (lined)",
+        "model": "Model is 160 cm, usually wears M, and wears M here.",
+        "care": "Hand wash or gentle machine wash cold. Iron on low heat.",
+        "size_rule": {
+          "between_sizes": "bigger",
+          "regular_fit_offset": 0
+        }
+      },
+      "stock": {
+        "unavailable_tokens": [
+          "size:XS+colour:emerald"
+        ],
+        "restock": {
+          "size:XS+colour:emerald": "2026-11-20"
+        }
+      }
+    },
+    {
+      "id": "C03",
+      "slug": "lepak-wide-leg-pants",
+      "name": "Lepak Wide-Leg Pants",
+      "category": "bottoms",
+      "base_price": 79.0,
+      "status": "active",
+      "page": {
+        "title": "Lepak Wide-Leg Pants",
+        "subtitle": "Flowy pants with an elastic back",
+        "description": "Wide-leg pants with a flat front and an elastic back waistband. Pairs with everything.",
+        "option_groups": [
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "XS",
+                "label": "XS",
+                "surcharge": 0
+              },
+              {
+                "id": "S",
+                "label": "S",
+                "surcharge": 0
+              },
+              {
+                "id": "M",
+                "label": "M",
+                "surcharge": 0
+              },
+              {
+                "id": "L",
+                "label": "L",
+                "surcharge": 0
+              },
+              {
+                "id": "XL",
+                "label": "XL",
+                "surcharge": 0
+              },
+              {
+                "id": "XXL",
+                "label": "XXL",
+                "surcharge": 0
+              }
+            ]
+          },
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "black",
+                "label": "Black",
+                "surcharge": 0
+              },
+              {
+                "id": "taupe",
+                "label": "Taupe",
+                "surcharge": 0
+              },
+              {
+                "id": "olive",
+                "label": "Olive",
+                "surcharge": 0
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "fit": "regular",
+        "fit_note": "Follows the size chart. Choose by your waist and hip measurements.",
+        "garment_measurements": {
+          "XS": {
+            "waist_relaxed": 62,
+            "waist_stretched": 72,
+            "hip": 98,
+            "inseam": 70,
+            "length": 96
+          },
+          "S": {
+            "waist_relaxed": 67,
+            "waist_stretched": 77,
+            "hip": 103,
+            "inseam": 70,
+            "length": 97
+          },
+          "M": {
+            "waist_relaxed": 72,
+            "waist_stretched": 83,
+            "hip": 108,
+            "inseam": 71,
+            "length": 98
+          },
+          "L": {
+            "waist_relaxed": 78,
+            "waist_stretched": 89,
+            "hip": 114,
+            "inseam": 71,
+            "length": 99
+          },
+          "XL": {
+            "waist_relaxed": 85,
+            "waist_stretched": 96,
+            "hip": 121,
+            "inseam": 72,
+            "length": 100
+          },
+          "XXL": {
+            "waist_relaxed": 93,
+            "waist_stretched": 104,
+            "hip": 129,
+            "inseam": 72,
+            "length": 100
+          }
+        },
+        "fabric": "Polyester-rayon twill",
+        "sheerness": "opaque",
+        "model": "Model is 163 cm and wears S.",
+        "care": "Machine wash cold.",
+        "size_rule": {
+          "between_sizes": "bigger",
+          "regular_fit_offset": 0
+        }
+      },
+      "stock": {
+        "unavailable_tokens": []
+      }
+    },
+    {
+      "id": "C04",
+      "slug": "kaftan-damai",
+      "name": "Kaftan Damai",
+      "category": "kurung_dresses",
+      "base_price": 129.0,
+      "status": "active",
+      "page": {
+        "title": "Kaftan Damai",
+        "subtitle": "One easy piece for every occasion",
+        "description": "A flowing kaftan with wide sleeves and an adjustable inner tie at the waist.",
+        "option_groups": [
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "FREE",
+                "label": "Free size",
+                "surcharge": 0,
+                "default": true
+              }
+            ]
+          },
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "plum",
+                "label": "Plum",
+                "surcharge": 0
+              },
+              {
+                "id": "teal",
+                "label": "Teal",
+                "surcharge": 0
+              },
+              {
+                "id": "black",
+                "label": "Black",
+                "surcharge": 0
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "fit": "free size",
+        "fit_note": "Free size. Fits a bust of up to 120 cm. Length is 140 cm, so it ends above the ankle if you're taller than about 170 cm.",
+        "garment_measurements": {
+          "FREE": {
+            "bust_max": 120,
+            "length": 140,
+            "sleeve_opening": 60
+          }
+        },
+        "fabric": "Rayon crepe",
+        "sheerness": "opaque",
+        "model": "Model is 162 cm.",
+        "care": "Hand wash cold. Hang to dry.",
+        "size_rule": {
+          "between_sizes": null,
+          "regular_fit_offset": 0
+        }
+      },
+      "stock": {
+        "unavailable_tokens": []
+      }
+    },
+    {
+      "id": "C05",
+      "slug": "santai-oversized-tee",
+      "name": "Santai Oversized Tee",
+      "category": "tops",
+      "base_price": 49.0,
+      "status": "active",
+      "page": {
+        "title": "Santai Oversized Tee",
+        "subtitle": "Heavyweight cotton, roomy cut",
+        "description": "A heavyweight cotton tee with a roomy, boxy cut and dropped shoulders.",
+        "option_groups": [
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "S",
+                "label": "S",
+                "surcharge": 0
+              },
+              {
+                "id": "M",
+                "label": "M",
+                "surcharge": 0
+              },
+              {
+                "id": "L",
+                "label": "L",
+                "surcharge": 0
+              },
+              {
+                "id": "XL",
+                "label": "XL",
+                "surcharge": 0
+              },
+              {
+                "id": "XXL",
+                "label": "XXL",
+                "surcharge": 0
+              }
+            ]
+          },
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "white",
+                "label": "White",
+                "surcharge": 0
+              },
+              {
+                "id": "black",
+                "label": "Black",
+                "surcharge": 0
+              },
+              {
+                "id": "stone",
+                "label": "Stone",
+                "surcharge": 0
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "fit": "oversized",
+        "fit_note": "Cut oversized on purpose. For a regular fit, take one size smaller than usual. If you're between sizes, take the smaller one.",
+        "garment_measurements": {
+          "S": {
+            "chest": 112,
+            "length": 70
+          },
+          "M": {
+            "chest": 118,
+            "length": 72
+          },
+          "L": {
+            "chest": 124,
+            "length": 74
+          },
+          "XL": {
+            "chest": 130,
+            "length": 76
+          },
+          "XXL": {
+            "chest": 136,
+            "length": 78
+          }
+        },
+        "fabric": "100% cotton, 220 gsm",
+        "sheerness": "opaque",
+        "model": "Model is 168 cm, usually wears M, and wears M here for an oversized look.",
+        "care": "Machine wash cold, inside out.",
+        "size_rule": {
+          "between_sizes": "smaller",
+          "regular_fit_offset": -1
+        }
+      },
+      "stock": {
+        "unavailable_tokens": []
+      }
+    },
+    {
+      "id": "C06",
+      "slug": "bawal-lembut",
+      "name": "Bawal Lembut",
+      "category": "tudung",
+      "base_price": 29.0,
+      "status": "active",
+      "page": {
+        "title": "Bawal Lembut",
+        "subtitle": "Soft square tudung, easy to style",
+        "description": "A soft square tudung that holds its shape and is easy to pin.",
+        "option_groups": [
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "45in",
+                "label": "45 inch",
+                "surcharge": 0,
+                "default": true
+              }
+            ]
+          },
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "black",
+                "label": "Black",
+                "surcharge": 0
+              },
+              {
+                "id": "cream",
+                "label": "Cream",
+                "surcharge": 0
+              },
+              {
+                "id": "dusty_pink",
+                "label": "Dusty pink",
+                "surcharge": 0
+              },
+              {
+                "id": "sage",
+                "label": "Sage",
+                "surcharge": 0
+              },
+              {
+                "id": "navy",
+                "label": "Navy",
+                "surcharge": 0
+              },
+              {
+                "id": "mocha",
+                "label": "Mocha",
+                "surcharge": 0
+              },
+              {
+                "id": "lilac",
+                "label": "Lilac",
+                "surcharge": 0
+              },
+              {
+                "id": "grey",
+                "label": "Grey",
+                "surcharge": 0
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "dimensions": "45 inch (115 cm) square",
+        "fabric": "Cotton voile",
+        "sheerness": "slightly sheer in light colours; wear with an inner",
+        "care": "Hand wash cold. Iron on low heat.",
+        "size_rule": {
+          "between_sizes": null,
+          "regular_fit_offset": 0
+        }
+      },
+      "stock": {
+        "unavailable_tokens": [
+          "colour:lilac"
+        ]
+      }
+    },
+    {
+      "id": "C07",
+      "slug": "cardigan-rintik",
+      "name": "Cardigan Rintik",
+      "category": "tops",
+      "base_price": 99.0,
+      "status": "active",
+      "page": {
+        "title": "Cardigan Rintik",
+        "subtitle": "Light knit for cold offices",
+        "description": "A light, textured knit cardigan for air-conditioned offices and cool evenings.",
+        "option_groups": [
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "S",
+                "label": "S",
+                "surcharge": 0
+              },
+              {
+                "id": "M",
+                "label": "M",
+                "surcharge": 0
+              },
+              {
+                "id": "L",
+                "label": "L",
+                "surcharge": 0
+              },
+              {
+                "id": "XL",
+                "label": "XL",
+                "surcharge": 0
+              }
+            ]
+          },
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "oat",
+                "label": "Oat",
+                "surcharge": 0
+              },
+              {
+                "id": "charcoal",
+                "label": "Charcoal",
+                "surcharge": 0
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "fit": "relaxed",
+        "fit_note": "Relaxed fit. If you're between sizes, take the smaller one.",
+        "garment_measurements": {
+          "S": {
+            "chest": 100,
+            "length": 66,
+            "sleeve": 56
+          },
+          "M": {
+            "chest": 106,
+            "length": 68,
+            "sleeve": 57
+          },
+          "L": {
+            "chest": 112,
+            "length": 70,
+            "sleeve": 58
+          },
+          "XL": {
+            "chest": 118,
+            "length": 72,
+            "sleeve": 59
+          }
+        },
+        "fabric": "60% cotton, 40% acrylic knit",
+        "sheerness": "opaque",
+        "care": "Hand wash cold. Dry flat.",
+        "size_rule": {
+          "between_sizes": "smaller",
+          "regular_fit_offset": 0
+        }
+      },
+      "stock": {
+        "unavailable_tokens": [
+          "size:XL+colour:charcoal"
+        ]
+      }
+    },
+    {
+      "id": "C08",
+      "slug": "skirt-alun",
+      "name": "Skirt Alun",
+      "category": "bottoms",
+      "base_price": 89.0,
+      "status": "active",
+      "page": {
+        "title": "Skirt Alun",
+        "subtitle": "Lined A-line midi skirt",
+        "description": "An A-line midi skirt with an elastic back waist and full lining.",
+        "option_groups": [
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "XS",
+                "label": "XS",
+                "surcharge": 0
+              },
+              {
+                "id": "S",
+                "label": "S",
+                "surcharge": 0
+              },
+              {
+                "id": "M",
+                "label": "M",
+                "surcharge": 0
+              },
+              {
+                "id": "L",
+                "label": "L",
+                "surcharge": 0
+              },
+              {
+                "id": "XL",
+                "label": "XL",
+                "surcharge": 0
+              },
+              {
+                "id": "XXL",
+                "label": "XXL",
+                "surcharge": 0
+              }
+            ]
+          },
+          {
+            "id": "colour",
+            "label": "Colour",
+            "type": "single",
+            "required": true,
+            "values": [
+              {
+                "id": "black",
+                "label": "Black",
+                "surcharge": 0
+              },
+              {
+                "id": "navy",
+                "label": "Navy",
+                "surcharge": 0
+              },
+              {
+                "id": "dusty_pink",
+                "label": "Dusty pink",
+                "surcharge": 0
+              }
+            ]
+          }
+        ],
+        "info_blocks": [],
+        "faq": []
+      },
+      "attributes": {
+        "fit": "regular",
+        "fit_note": "Follows the size chart. Choose by your waist measurement.",
+        "garment_measurements": {
+          "XS": {
+            "waist_relaxed": 62,
+            "waist_stretched": 72,
+            "length": 88
+          },
+          "S": {
+            "waist_relaxed": 67,
+            "waist_stretched": 77,
+            "length": 88
+          },
+          "M": {
+            "waist_relaxed": 72,
+            "waist_stretched": 83,
+            "length": 90
+          },
+          "L": {
+            "waist_relaxed": 78,
+            "waist_stretched": 89,
+            "length": 90
+          },
+          "XL": {
+            "waist_relaxed": 85,
+            "waist_stretched": 96,
+            "length": 92
+          },
+          "XXL": {
+            "waist_relaxed": 93,
+            "waist_stretched": 104,
+            "length": 92
+          }
+        },
+        "fabric": "Polyester crepe with polyester lining",
+        "sheerness": "opaque (lined)",
+        "care": "Machine wash cold, gentle.",
+        "size_rule": {
+          "between_sizes": "bigger",
+          "regular_fit_offset": 0
+        }
+      },
+      "stock": {
+        "unavailable_tokens": []
+      }
+    }
+  ],
+  "store_page": {
+    "title": "Benang Studio",
+    "description": "Easy modest wear, designed in KL. We ship anywhere in Malaysia.",
+    "faq": [],
+    "info_blocks": [],
+    "notices": []
+  }
+}
